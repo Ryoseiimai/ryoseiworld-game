@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T14:10:32.050Z",
-  "branch": "claude/autodev-art-20261121-230119",
-  "task": "絵",
-  "summary": "できた絵: repair_bench",
-  "result": "pass",
-  "shots": [
-   "shots/1182/mobile-02-mode-select.jpg",
-   "shots/1182/mobile-19-custom-og-credit-card.jpg",
-   "shots/1182/mobile-34-chapter-1-play.jpg",
-   "shots/1182/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "6a16c9f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44911781527"
- },
- {
   "at": "2026-11-21T14:44:32.582Z",
   "branch": "claude/autodev-20261121-2321-R673",
   "task": "R673 届いた修理の机を電気屋の奥に置く",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "9e7c8c8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46176369545"
+ },
+ {
+  "at": "2026-11-28T18:58:32.812Z",
+  "branch": "claude/autodev-20261129-0321-R810",
+  "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
+  "summary": "コマンド戦の BUG KING の王冠の左の縁に、紫の線が縦に見えていた\n絵を読む時に、その縁の四角の中の紫と明るい桃色だけを灰色にした\n確認役の指摘で、赤いアンテナの玉を四角の外に出し、色が残る試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1414/mobile-02-mode-select.jpg",
+   "shots/1414/mobile-19-custom-og-credit-card.jpg",
+   "shots/1414/mobile-34-chapter-1-play.jpg",
+   "shots/1414/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "cb35bed",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46177023233"
  }
 ]
