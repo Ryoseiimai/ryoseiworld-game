@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T13:02:58.706Z",
-  "branch": "claude/autodev-20261121-2141-R670",
-  "task": "R670 届いた図書館用の受付の机を置く",
-  "summary": "図書館に、届いた図書館用の受付の机を右下に置いた\n机は入口と検索の機械の道をふさがない場所にした\nテストに机の確認を足し、前と後のスクショを docs/shots/R670 に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1179/mobile-02-mode-select.jpg",
-   "shots/1179/mobile-19-custom-og-credit-card.jpg",
-   "shots/1179/mobile-34-chapter-1-play.jpg",
-   "shots/1179/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4199c5e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44905609786"
- },
- {
   "at": "2026-11-21T13:40:43.387Z",
   "branch": "claude/autodev-20261121-2222-R671",
   "task": "R671 図書館の雑誌の棚がコンビニと同じ絵で店に見えたので、届いた図書館用の絵本の棚にした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "67d1f2b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46170691898"
+ },
+ {
+  "at": "2026-11-28T17:51:32.671Z",
+  "branch": "claude/autodev-20261129-0221-R809",
+  "task": "R809 部屋と店と公園のゴミ箱の口の中に紫の点が並んで見えていたので、絵を読む時にその紫を灰色にした。確認役が挙げた部屋の中のゴミ箱の足元の草、BUG KING の王冠の左の紫の線、町のベンチの切れ端は次に回した",
+  "summary": "部屋と店と公園のゴミ箱の口の中に、紫の点が横一列に並んで見えていた\n絵を読む時に、ゴミ箱の上の半分の紫を灰色にするようにした\n紫が残らず、本体と足は変わらないことを確かめる試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1411/mobile-02-mode-select.jpg",
+   "shots/1411/mobile-19-custom-og-credit-card.jpg",
+   "shots/1411/mobile-34-chapter-1-play.jpg",
+   "shots/1411/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "10de932",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46171805313"
  }
 ]
