@@ -41,7 +41,9 @@ maps.minamo={name:'ミナモちょう',short:'ミナモちょう',w:30,h:36,outs
  ...props('minamo_flowers',10,100,[[2,24.8],[2,26.4]]),
  // R723: on arrival the grass under the sakura and between the oak and the south lamp was bare down to the map's south edge (mobile-29, mobile-36),
  // so two low flower beds fill that bottom row. They stand on the strip below the lowest walkable row (y 35), so they never block the walk east from the friend's door.
- prop('minamo_flowers_s0',10,6.9,35.6,90,{collider:false}),prop('minamo_flowers_s1',10,12.45,35.6,80,{collider:false}),
+ prop('minamo_flowers_s0',10,6.9,35.6,90,{collider:false}),prop('minamo_flowers_s1',10,12.22,35.6,68,{collider:false}),
+ // R806: at 12.45 and 80 wide its stone rim reached past the grass onto the sidewalk (x 13) by about 14px (desktop-29); it is now 68 wide and 0.23 tiles west,
+ // so its right end stops 3px before the curb while its left end still stays right of the oak trunk (R723).
  // R540: the park tree at 10,22.6 showed only its foot as a thin strip right under the goal line on arrival; it moved north to 21.3 so the place box hides its foot on a phone.
  // R548: at 130 its crown still peeked out as a dark tuft between the top of the screen and the place box on arrival (mobile-29).
  // It cannot move north (row 20 is sidewalk) or south (the park board), so this one park tree is smaller (104): its crown now starts under the place box, its foot stays behind the goal line.

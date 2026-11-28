@@ -4702,9 +4702,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   const sakura=by('minamo_tree7');assert(f0.y-sakura.y>=1.5,'R723: the left bed stands below the sakura trunk, clear of it');
   const oak=by('minamo_tree8');assert(f1.x-f1.w/96>=oak.x+0.9,'R723: the right bed stands right of the oak trunk');
   const lamp=by('minamo_light2');assert(f1.x+f1.w/96<=lamp.x+0.2,'R723: the right bed stays left of the south lamp');
+  for(const f of [f0,f1])assert(f.x*48+f.w/2<=13*48-2,'R806: the flower bed ends on the grass, before the sidewalk column (x 13)');
   r.start();r.tick(1000);assert(r.g.debugStartChapter(2));while(r.g.dialogue)r.dialogue();r.g.debugWarp('minamo',3,35);r.tick(32);while(r.g.dialogue)r.dialogue();
   for(let x=3;x<=14;x+=0.25)assert(!r.g.debugBlocked(x*48,35*48),'R723: the walk east from the friend door along the lowest open row (y 35) is open at x '+x);}
  result.push('R723: ミナモ町に着いた時、南の空いた草地に花壇を2つ置き、家・木・街灯・お母さんにかからず、友達の家から東への道はふさがらない PASS');
+ result.push('R806: ミナモ町の南の右の花壇は、歩道にはみ出さず草の上で終わる PASS');
  // R732: the store was 13 rows while the other rooms are 14, so its floor ended higher and a dark band sat under it (mobile-27).
  {const r=await runtime();const M=r.g.GAME_DATA.maps,st=M.store,door=st.portals[0],town=M.town.objects.find(o=>o.enter==='store');
   for(const id of ['room','electric','minamo_library','minamo_friend'])assert.equal(st.h,M[id].h,'R732: the store is as tall as '+id);
