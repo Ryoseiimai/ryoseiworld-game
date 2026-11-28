@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T17:38:43.135Z",
-  "branch": "claude/autodev-20261122-0221-R676",
-  "task": "R676 遊んで一番気になる所を1つ直す",
-  "summary": "全章を通してスクショを撮り、確認役に気になる所を5つ挙げさせた\n5つとも設計書や前の件で決めたとおりだったので、今回は直さなかった\nネオンの砂嵐の帯は、0.3秒だけ出る演出が写ったものだった",
-  "result": "pass",
-  "shots": [
-   "shots/1186/mobile-02-mode-select.jpg",
-   "shots/1186/mobile-19-custom-og-credit-card.jpg",
-   "shots/1186/mobile-34-chapter-1-play.jpg",
-   "shots/1186/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9eb5449",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44930281561"
- },
- {
   "at": "2026-11-21T17:48:36.743Z",
   "branch": "claude/autodev-20261122-0221-R676",
   "task": "R676 全章のスクショを確認役に見せ、一番大きい「電気屋の奥だけ着いた時に奥の壁が見えず床が浮いて見える」を次の件に分けた（部屋の高さ17を14にすると10を超えるテストの位置が変わり、1回に収まらないため）",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "a5f01dc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46187333997"
+ },
+ {
+  "at": "2026-11-28T20:57:41.336Z",
+  "branch": "claude/autodev-20261129-0521-R812",
+  "task": "R812 町の公園とミナモのベンチの鉄の脚のまわりと下に、紫の抜き残りが点の切れ端に見えていたので、絵を読む時にその紫を灰色にした",
+  "summary": "町の公園とミナモのベンチの脚のまわりと下に、紫の点が残っていた\n絵を読む時に、ベンチの紫だけを灰色にし、木と鉄の色は残した\n紫が残らず木と鉄の色が変わらない試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1418/mobile-02-mode-select.jpg",
+   "shots/1418/mobile-19-custom-og-credit-card.jpg",
+   "shots/1418/mobile-34-chapter-1-play.jpg",
+   "shots/1418/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "6cb6b01",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46188110769"
  }
 ]
