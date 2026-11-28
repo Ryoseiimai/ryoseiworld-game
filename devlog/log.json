@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T19:50:37.928Z",
-  "branch": "claude/autodev-20261122-0421-R678",
-  "task": "R678 コマンド戦の敵の足元の影が背景の波に溶けて、敵が宙に浮いて見えていたので、影を主人公の影と同じ濃さにした",
-  "summary": "全章のスクショを確認役に見せ、敵が宙に浮いて見えるのを一番大きい所に選んだ\nコマンド戦の敵の足元の影を、主人公の影と同じ色と濃さにした\n影の濃さのテストを新しい値に合わせ、色が主人公と同じことも確かめる形にした",
-  "result": "pass",
-  "shots": [
-   "shots/1191/mobile-02-mode-select.jpg",
-   "shots/1191/mobile-19-custom-og-credit-card.jpg",
-   "shots/1191/mobile-34-chapter-1-play.jpg",
-   "shots/1191/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "ce74133",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44942043279"
- },
- {
   "at": "2026-11-21T20:48:50.737Z",
   "branch": "claude/autodev-20261122-0521-R679",
   "task": "R679 キックボードの主人公が町の人に横から近づくと絵が半分重なっていたので、乗っている間は人から44px手前で止まるようにした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "013f882",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46201237873"
+ },
+ {
+  "at": "2026-11-28T23:49:49.094Z",
+  "branch": "claude/autodev-20261129-0821-R815",
+  "task": "R815 章カードと THE END の後ろが薄緑の帯と格子の床だけに見えていたので、札のすぐ上に地面を上げ、家と店を札の上に描いた",
+  "summary": "章の札と THE END の後ろは、家が札の下に隠れて帯と格子だけに見えていた\n札の画面だけ地面を札の上まで上げ、家と店を札の上に描いた\n家が札の上に出て横にはみ出さない試験を足し、前と後のスクショを比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1423/mobile-02-mode-select.jpg",
+   "shots/1423/mobile-19-custom-og-credit-card.jpg",
+   "shots/1423/mobile-34-chapter-1-play.jpg",
+   "shots/1423/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0282f45",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46202640458"
  }
 ]
