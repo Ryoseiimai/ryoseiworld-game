@@ -2912,7 +2912,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  // R785: the school's roof railing and the home's antenna tip kept magenta key colour and read as a purple line on the map (mobile-49). Loading turns it grey; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
-  assert.deepEqual(GREY_TOP,{'buildings:0_2':.34,'buildings:0_0':.09,'props:3_2':.47},'only the school, the home and the waste bin pictures are greyed');
+  assert.deepEqual(GREY_TOP,{'buildings:0_2':.34,'buildings:0_0':.09,'props:3_2':.47,'props:1_0':1},'only the school, the home, the waste bin and the bench pictures are greyed');
   assert(html.includes('clearBelow(name,key,entry);greyTop(name,key,entry);'),'the loader greys them after loading');
   const r=await runtime();const sc=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='school');assert(sc&&sc.kind==='buildings'&&sc.frame===2,'the school uses buildings frame 2 (row 0, col 2)');
   const magenta=(d,w,h,upTo)=>{let n=0;for(let i=0;i<Math.floor(h*upTo)*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=270&&x[0]<=340&&x[1]>.25&&x[2]<=.85)n++;}return n;};
@@ -2947,6 +2947,20 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(clearGrassPixels(d,w,h,.82,110)>=grass,'every grass pixel is cleared');assert.equal(count(0,110,cut,h),0,'no grass is left under the bin');
   assert.equal(count(140,220,cut,h),teal,'the teal legs are kept');assert(above.equals(d.subarray(0,cut*w*4)),'the bin above the grass is unchanged');}
  result.push('R811: ゴミ箱の足元の草を、読み込む時に消した PASS');
+ // R812: the park bench (props 1_0) had magenta key colour round and under its iron legs in the town park and ミナモ (square-25, desktop-25). Loading greys every such pixel; the wood and the green iron stay.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
+  const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
+  assert.equal(GREY_TOP['props:1_0'],1,'the whole bench picture is greyed');
+  const r=await runtime(),benches=[];for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const o of m.objects||[])if(o.kind==='props'&&o.frame===4)benches.push(id+':'+o.id);
+  assert(benches.includes('town:bench')&&benches.includes('minamo:minamo_bench'),'the bench (props 4 = row 1, col 0) stands in the town park and ミナモ: '+benches.join(','));
+  const file=path.join(root,'assets','props','props_r1_c0.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+  const count=(lo,hi,from=0,to=h)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=lo&&x[0]<=hi&&x[1]>.25&&x[2]<=.85)n++;}return n;};
+  const before=count(270,340),wood=count(10,40),iron=count(160,200),alpha=[];for(let i=3;i<d.length;i+=4)alpha.push(d[i]);
+  assert(before>=300,'the bench had magenta: '+before);assert(count(270,340,Math.floor(h*.85))>=50,'some of it sits under the right legs (rows from 211)');
+  assert.equal(greyMagenta(d,w,h,1),before,'every magenta pixel is greyed');assert.equal(count(270,340),0,'no magenta is left');
+  assert.equal(count(10,40),wood,'the wood keeps its colour');assert.equal(count(160,200),iron,'the green iron keeps its colour');
+  for(let i=3,k=0;i<d.length;i+=4,k++)if(d[i]!==alpha[k])assert.fail('the outline of the bench is unchanged');}
+ result.push('R812: 公園のベンチの脚に残った紫を、読み込む時に灰色にした PASS');
  // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
