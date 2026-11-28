@@ -3895,14 +3895,14 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  // R591: on the title the genre box (遊びながら…) sat over the left house's roof (mobile-01). The houses stand lower on the title only, and the box sits closer to the line above it.
  {const drop=Number((html.match(/const TITLE_HOUSE_DROP=(\d+);/)||[])[1]);assert(drop>=20&&drop<=40,'R591: the title houses stand 20 to 40px lower ('+drop+')');
   const body=(html.match(/function drawTitle\(\)\{[^\n]*/)||[''])[0];
-  assert(/sprite\('buildings',0,trees\?105:150,585\+\(trees\?TITLE_HOUSE_DROP:0\),/.test(body)&&/sprite\('buildings',1,trees\?425:390,588\+\(trees\?TITLE_HOUSE_DROP:0\),/.test(body),'R591: only the title (trees) moves the houses down; the chapter card keeps them');
+  /* R815: the card screens now stand the houses on the horizon above the card (foot 216), so the card's own place is checked in the R815 block */assert(/sprite\('buildings',0,trees\?105:170,trees\?585\+TITLE_HOUSE_DROP:216,/.test(body)&&/sprite\('buildings',1,trees\?425:380,trees\?588\+TITLE_HOUSE_DROP:216,/.test(body),'R591: only the title (trees) moves the houses down by TITLE_HOUSE_DROP');
   const mt=Number((html.match(/#title-genre\{display:table;margin:(-?\d+)px auto 0;/)||[])[1]);assert(mt<=-8&&mt>=-16,'R591: the genre box pulls up 8 to 16px into the margin above ('+mt+')');}
  result.push('R591: タイトルの説明の箱が家の屋根に重ならない PASS');
  // R776: at a 26px drop the left house's antenna touched the genre box's bottom edge (mobile-01); the houses now stand at least 34px lower so the antenna tip keeps clear of the box.
  {const drop=Number((html.match(/const TITLE_HOUSE_DROP=(\d+);/)||[])[1]);assert(drop>=34&&drop<=40,'R776: the title houses stand 34 to 40px lower ('+drop+')');}
  result.push('R776: タイトルの左の家のアンテナが説明の箱に届かない PASS');
 // R801: behind the title trees only the store's flat roof and AC unit showed, as a floating gray scrap (mobile-01); the title now draws the store only when the trees are off (the chapter card).
-{const body=(html.match(/function drawTitle\(\)\{[\s\S]*?\n/)||[''])[0];assert(/\*\/if\(!trees\)sprite\('buildings',1,/.test(body),'R801: the title skips the store sprite while the trees are drawn');assert(/sprite\('buildings',0,trees\?105:150,/.test(body)&&!/if\(!trees\)sprite\('buildings',0,/.test(body),'R801: the left house still stands behind the title trees');}
+{const body=(html.match(/function drawTitle\(\)\{[\s\S]*?\n/)||[''])[0];assert(/\*\/if\(!trees\)sprite\('buildings',1,/.test(body),'R801: the title skips the store sprite while the trees are drawn');assert(/sprite\('buildings',0,trees\?105:170,/.test(body)&&!/if\(!trees\)sprite\('buildings',0,/.test(body),'R801: the left house still stands behind the title trees');}
 result.push('R801: タイトルの木の間に店の屋根の切れ端が出ない PASS');
  // R592: the rank 86 plate stood level with ミオ's head and still read as hers; a tail under the plate now points down at num1 itself.
  {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon,mio=m.objects.find(x=>x.id==='neon_mio'),o=m.objects.find(x=>x.id==='neon_num1');
@@ -4442,6 +4442,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   for(const c of e)assert(c[3]>0&&c[4]>0&&c[1]>=0&&c[1]+c[3]<=540&&c[2]>=598&&c[2]+c[4]<=952,'R581: a paving line leaves the sidewalk: '+JSON.stringify(c));
   r.click('ending-title');assert.equal(r.g.screen,'title');assert.equal(pave().length,0,'R581: back on the title the joints are gone');}
  result.push('R581: THE END などの札の後ろの歩道に、うすい敷石の目地を描き、画面の下の端には線を引かない PASS');
+ // R815: behind the chapter card and THE END only a green band and the paving grid showed (mobile-17, mobile-19). The card screens stand the houses in full above the card (top 220).
+ {const r=await runtime();r.tick();r.start();r.tick(1000);r.g.debugWarp('town',8,27);r.g.debugEvent([{ending:[['','みんな、ありがとう。']],title:'おしまい'}]);while(r.g.dialogue)r.dialogue();assert.equal(r.g.screen,'ending');
+  r.canvasCalls.length=0;r.tick(16);const hs=r.canvasCalls.filter(c=>c[0]==='drawImage'&&String(c[1]).includes('/buildings/')).map(c=>c.length>9?[c[6],c[7],c[8],c[9]]:[c[2],c[3],c[4],c[5]]);
+  assert(hs.length>=2,'R815: the card screen draws both houses: '+JSON.stringify(hs));for(const [x,y,w,h] of hs)assert(y>=0&&y+h<=220&&x>=36&&x+w<=504,'R815: a house is hidden by or peeks past the card (top 220, x 36 to 504): '+JSON.stringify([x,y,w,h]));}
+ result.push('R815: 章の札と THE END の後ろで、札の上に家が見え、緑の帯と格子だけにならない PASS');
  // R750: the outside battle houses were plain dark boxes; with the halo hiding the middle ones, the two left read as leftover squares behind the hero and Sora (desktop-48). Each house now has small lit windows and a firmer body.
  {const fn=(html.match(/function battlePlace\(foot\)\{[^\n]*/)||[''])[0];const c=html.match(/const BATTLE_WINDOW='(#[0-9a-f]{6})',BATTLE_WINDOW_ALPHA=([.\d]+),BATTLE_HOUSE_ALPHA=([.\d]+);/);
   assert(fn&&c,'R750: battlePlace and its window colour are found');const out=fn.slice(fn.indexOf('if(m.outside){'),fn.indexOf('}else{'));
