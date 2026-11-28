@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T08:48:05.470Z",
-  "branch": "claude/autodev-20261121-1721-R667",
-  "task": "R667 図書館に自分の部屋と同じ青い丸ラグがあり寝室に見えていたので、ラグを外して受付の机と雑誌の棚を置き、検索の機械とラグの絵を絵係に頼んだ",
-  "summary": "図書館の青い丸ラグを外し、受付の机と雑誌の棚を置いた\n図書館用の検索の機械と読書室のラグの絵を、絵係に頼んだ\n前と後のスクショを docs/shots/R667 に置き、テストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1172/mobile-02-mode-select.jpg",
-   "shots/1172/mobile-19-custom-og-credit-card.jpg",
-   "shots/1172/mobile-34-chapter-1-play.jpg",
-   "shots/1172/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4dcd02a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44885681754"
- },
- {
   "at": "2026-11-21T09:03:00.586Z",
   "branch": "claude/autodev-art-20261121-175320",
   "task": "絵",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "547976f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46150474405"
+ },
+ {
+  "at": "2026-11-28T14:44:12.754Z",
+  "branch": "claude/autodev-20261128-2322-R806",
+  "task": "R806 遊んで一番気になる所を1つ直す",
+  "summary": "スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいた\n縦長のときは背景にぼかしをかけず、帯を舞台の下の端まで伸ばした\nぼかしが無いことと帯の位置を確かめる試験を足した（手元の全試験は通った）",
+  "result": "pass",
+  "shots": [
+   "shots/1405/mobile-02-mode-select.jpg",
+   "shots/1405/mobile-19-custom-og-credit-card.jpg",
+   "shots/1405/mobile-34-chapter-1-play.jpg",
+   "shots/1405/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4c6094d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46155297687"
  }
 ]
