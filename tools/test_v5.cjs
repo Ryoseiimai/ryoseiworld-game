@@ -2935,6 +2935,18 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert.equal(greyMagenta(d,w,h,.47),before,'every magenta pixel in the mouth is greyed');assert.equal(magenta(d,w,0,cut),0,'no magenta is left in the mouth');
   assert(below.equals(d.subarray(cut*w*4)),'the body and legs are unchanged');}
  result.push('R809: ゴミ箱の口の中に残った紫を、読み込む時に灰色にした PASS');
+ // R811: the waste bin (props 3_2) stood on green and brown grass, which showed on the wood floor of the room and the shops (mobile-26). Loading clears it; the teal bin and its legs stay.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const CLEAR_GRASS=[^\n]*\nfunction clearGrassPixels[^\n]*\n/)[0];
+  const {CLEAR_GRASS,clearGrassPixels,hueOf}=new Function(src+'return {CLEAR_GRASS,clearGrassPixels,hueOf};')();
+  assert.deepEqual(CLEAR_GRASS,{'props:3_2':[.82,110]},'only the waste bin has its grass cleared');
+  assert(html.includes('greyTop(name,key,entry);clearGrass(name,key,entry);'),'the loader clears the grass after loading');
+  const file=path.join(root,'assets','props','props_r3_c2.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+  const count=(lo,hi,from,to)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=lo&&x[0]<=hi)n++;}return n;};
+  const cut=Math.floor(h*.82),grass=count(0,110,cut,h),teal=count(140,220,cut,h),above=Buffer.from(d.subarray(0,cut*w*4));
+  assert(grass>=500,'the bin stood on grass: '+grass);assert(teal>=500,'the bin legs are teal: '+teal);
+  assert(clearGrassPixels(d,w,h,.82,110)>=grass,'every grass pixel is cleared');assert.equal(count(0,110,cut,h),0,'no grass is left under the bin');
+  assert.equal(count(140,220,cut,h),teal,'the teal legs are kept');assert(above.equals(d.subarray(0,cut*w*4)),'the bin above the grass is unchanged');}
+ result.push('R811: ゴミ箱の足元の草を、読み込む時に消した PASS');
  // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
