@@ -2935,6 +2935,23 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert.equal(greyMagenta(d,w,h,.47),before,'every magenta pixel in the mouth is greyed');assert.equal(magenta(d,w,0,cut),0,'no magenta is left in the mouth');
   assert(below.equals(d.subarray(cut*w*4)),'the body and legs are unchanged');}
  result.push('R809: ゴミ箱の口の中に残った紫を、読み込む時に灰色にした PASS');
+ // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
+  const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
+  assert.deepEqual(Object.keys(GREY_BOX).sort(),['bugking:0_0','bugking:0_1','bugking:0_2'],'only the three BUG KING battle frames are greyed in a box');
+  assert(/box=GREY_BOX\[id\]/.test(html)&&html.includes('greyMagenta(im.data,c.width,c.height,box[3],box[2],270,box[0],box[1],box[4])')&&GREY_BOX['bugking:0_0'][4]===355,'the loader greys the box');
+  const r=await runtime(),bk=r.g.GAME_DATA.enemies.bugking;assert(bk.art==='bugking'&&bk.animCols===3,'BUG KING battles use bugking frames 0-2 (row 0)');
+  const magenta=(d,w,x0,x1,y0,y1,hi=355)=>{let n=0;for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(q&&q[0]>=270&&q[0]<=hi&&q[1]>.25&&q[2]<=.85)n++;}return n;};
+  for(let c=0;c<3;c++){const [l,rt,t,bt,hi]=GREY_BOX['bugking:0_'+c];const file=path.join(root,'assets','bugking','bugking_r0_c'+c+'.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+   const c0=Math.floor(w*l),c1=Math.floor(w*rt),r0=Math.floor(h*t),r1=Math.floor(h*bt);
+   assert(magenta(d,w,96,105,28,74)>=60,'frame '+c+': the crown edge (columns 96-104, rows 28-73) had magenta');
+   const keep=Buffer.from(d),before=magenta(d,w,c0,c1,r0,r1),outside=magenta(d,w,0,w,0,h)-before;
+   assert.equal(greyMagenta(d,w,h,bt,t,270,l,rt,hi),before,'frame '+c+': every magenta pixel in the box is greyed');
+   assert.equal(magenta(d,w,c0,c1,r0,r1),0,'frame '+c+': no magenta is left on the crown edge');
+   assert.equal(magenta(d,w,0,w,0,h),outside,'frame '+c+': magenta outside the box (the sparks) stays');
+   let changed=0;for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i]!==keep[i]||d[i+1]!==keep[i+1]||d[i+2]!==keep[i+2]||d[i+3]!==keep[i+3]){changed++;assert(x>=c0&&x<c1&&y>=r0&&y<r1,'frame '+c+': only the box changes ('+x+','+y+')');}}
+   assert.equal(changed,before,'frame '+c+': only the magenta pixels change');}}
+ result.push('R810: BUG KING の王冠の左の縁に残った紫を、読み込む時に灰色にした PASS');
  // R792: the vending machine (the first enemy) had a purple smear of key colour under its feet and cans (mobile-48). Loading greys the bottom part; the red machine, red can and blue can keep their colours.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOTTOM,greyMagenta,hueOf}=new Function(src+'return {GREY_BOTTOM,greyMagenta,hueOf};')();
