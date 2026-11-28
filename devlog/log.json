@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T18:50:39.961Z",
-  "branch": "claude/autodev-20261122-0321-R677",
-  "task": "R677 電気屋の奥を他の部屋と同じ高さ14にし、着いた時に奥の壁が見えるようにする",
-  "summary": "電気屋の奥の高さを17から14にし、着いた時に奥の壁が見えるようにした\nテレビのやまとサーバーは壁にかからないよう少しだけ上げ、机は2.5上げた\n高い部屋のテストは17行の写しの部屋で仕組みを確かめる形にした",
-  "result": "pass",
-  "shots": [
-   "shots/1189/mobile-02-mode-select.jpg",
-   "shots/1189/mobile-19-custom-og-credit-card.jpg",
-   "shots/1189/mobile-34-chapter-1-play.jpg",
-   "shots/1189/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "ae64354",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44936744750"
- },
- {
   "at": "2026-11-21T19:50:37.928Z",
   "branch": "claude/autodev-20261122-0421-R678",
   "task": "R678 コマンド戦の敵の足元の影が背景の波に溶けて、敵が宙に浮いて見えていたので、影を主人公の影と同じ濃さにした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "a3dbaaf",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46197950675"
+ },
+ {
+  "at": "2026-11-28T23:32:34.266Z",
+  "branch": "claude/autodev-20261129-0821-R815",
+  "task": "R815 章カードとエンディングのカードの後ろで、タイトル画面の木と街灯が消えて薄緑の帯と格子の床だけに見える所を直す",
+  "summary": "ネオンシティの紫の石の床に立つ木の足元に、草の丸が見えていた\nネオンの木だけ、描く時に足元の緑を消した。町とミナモの木は草を残した\n草が消え幹が残る試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1422/mobile-02-mode-select.jpg",
+   "shots/1422/mobile-19-custom-og-credit-card.jpg",
+   "shots/1422/mobile-34-chapter-1-play.jpg",
+   "shots/1422/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "013f882",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46201237873"
  }
 ]
