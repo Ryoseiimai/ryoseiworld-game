@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T09:03:00.586Z",
-  "branch": "claude/autodev-art-20261121-175320",
-  "task": "絵",
-  "summary": "できた絵: library_set",
-  "result": "pass",
-  "shots": [
-   "shots/1173/mobile-02-mode-select.jpg",
-   "shots/1173/mobile-19-custom-og-credit-card.jpg",
-   "shots/1173/mobile-34-chapter-1-play.jpg",
-   "shots/1173/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "25a26a8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44886990989"
- },
- {
   "at": "2026-11-21T09:50:20.735Z",
   "branch": "claude/autodev-20261121-1822-R668",
   "task": "R668 図書館の検索の機械が家のパソコン机だったので、届いた図書館用の端末の絵にし、緑のラグ・読書の机・返却のワゴンを置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "4c6094d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46155297687"
+ },
+ {
+  "at": "2026-11-28T14:55:06.093Z",
+  "branch": "claude/autodev-20261128-2322-R806",
+  "task": "R806 ミナモ町の南の右の花壇が石のふちごと歩道に14pxはみ出していたので、花壇を少し小さくして西へ寄せ、草の上で終わるようにした",
+  "summary": "ミナモ町の南の右の花壇が、歩道に14pxはみ出していた\n花壇の幅を80から68にして西へ寄せ、歩道の3px手前で終わるようにした\n歩道にはみ出さないことを確かめる試験を足した（手元の全試験と全章の確認は通った）",
+  "result": "pass",
+  "shots": [
+   "shots/1406/mobile-02-mode-select.jpg",
+   "shots/1406/mobile-19-custom-og-credit-card.jpg",
+   "shots/1406/mobile-34-chapter-1-play.jpg",
+   "shots/1406/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e956924",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46156223836"
  }
 ]
