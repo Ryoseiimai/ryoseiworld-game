@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T10:49:52.782Z",
-  "branch": "claude/autodev-20261121-1921-R669",
-  "task": "R669 図書館の受付がコンビニのレジ机と同じ絵で店に見えたので外し、図書館用の受付の絵を絵係に頼んだ",
-  "summary": "図書館の受付がコンビニのレジ机と同じ絵だったので外した\n図書館用の受付の机などの絵を絵係に頼み、置く件を R670 に足した\n前と後のスクショを docs/shots/R669 に置き、テストを直した",
-  "result": "pass",
-  "shots": [
-   "shots/1175/mobile-02-mode-select.jpg",
-   "shots/1175/mobile-19-custom-og-credit-card.jpg",
-   "shots/1175/mobile-34-chapter-1-play.jpg",
-   "shots/1175/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "6c5dabd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44895291910"
- },
- {
   "at": "2026-11-21T11:29:44.247Z",
   "branch": "claude/autodev-art-20261121-202003",
   "task": "絵",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "2d16cb5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46160356806"
+ },
+ {
+  "at": "2026-11-28T15:54:39.506Z",
+  "branch": "claude/autodev-20261129-0021-R807",
+  "task": "R807 ネオンシティの交差点の街灯4本が歩道の下の紫の床に立って見えていたので、0.75マス上げて足を歩道に乗せた",
+  "summary": "ネオンシティの交差点の街灯4本が、歩道の下の紫の床に立って見えていた\n街灯を0.75マス上げて、足が歩道の上に立つようにした\n街灯の足が歩道に乗っていることを確かめる試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1408/mobile-02-mode-select.jpg",
+   "shots/1408/mobile-19-custom-og-credit-card.jpg",
+   "shots/1408/mobile-34-chapter-1-play.jpg",
+   "shots/1408/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "12f4c1b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46161447902"
  }
 ]

@@ -1,36 +1,22 @@
 {
   "branch": "claude/autodev-20261129-0021-R807",
-  "sha": "2d16cb564592601ae013e266f2a79370aaa631ab",
-  "result": "fail",
+  "sha": "12f4c1bcac53252752e03751475ce3fc38d7092c",
+  "result": "pass",
   "checks": {
     "fence": "pass",
     "merge": "ff",
-    "test_v5": "fail",
+    "test_v5": "pass",
     "smoke": "pass"
   },
-  "errors": [
-    "test_v5: 失敗（最後の15行）",
-    "runEvent: unknown dialogue noSuchLine",
-    "runEvent: unknown bond nobody",
-    "R601 boss right edge 246.9 camera left 253.20000000000005",
-    "AssertionError [ERR_ASSERTION]: R604: the lamp next to ミオ is drawn near her tag",
-    "    at /tmp/tmp.AXVXzlhCnH/tree-claude__autodev-20261129-0021-R807/tools/test_v5.cjs:3861:3 {",
-    "  generatedMessage: false,",
-    "  code: 'ERR_ASSERTION',",
-    "  actual: 0,",
-    "  expected: true,",
-    "  operator: '==',",
-    "  diff: 'simple'",
-    "}"
-  ],
+  "errors": [],
   "shots": [
-    "devlog/shots/1407/mobile-02-mode-select.jpg",
-    "devlog/shots/1407/mobile-19-custom-og-credit-card.jpg",
-    "devlog/shots/1407/mobile-34-chapter-1-play.jpg",
-    "devlog/shots/1407/mobile-51-battle-bugking.jpg"
+    "devlog/shots/1408/mobile-02-mode-select.jpg",
+    "devlog/shots/1408/mobile-19-custom-og-credit-card.jpg",
+    "devlog/shots/1408/mobile-34-chapter-1-play.jpg",
+    "devlog/shots/1408/mobile-51-battle-bugking.jpg"
   ],
-  "at": "2026-11-28T15:41:54.355Z",
-  "merged_sha": null,
-  "tested_base": "30a87bf5a097b9579a45346f4cc35005f1ddc405",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46160356806"
+  "at": "2026-11-28T15:54:39.506Z",
+  "merged_sha": "12f4c1bcac53252752e03751475ce3fc38d7092c",
+  "tested_base": "369832ff9a6da9ebad2791db7a0d89966fdb8b9e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46161447902"
 }
