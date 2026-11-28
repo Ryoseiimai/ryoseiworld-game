@@ -2952,11 +2952,11 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
   assert.equal(GREY_TOP['props:1_0'],1,'the whole bench picture is greyed');
   const r=await runtime(),benches=[];for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const o of m.objects||[])if(o.kind==='props'&&o.frame===4)benches.push(id+':'+o.id);
-  assert(benches.includes('town:bench')&&benches.includes('minamo:minamo_bench'),'the bench (props 4 = row 1, col 0) stands in the town park and ミナモ: '+benches.join(','));
+  assert(benches.includes('town:bench')&&benches.includes('minamo:minamo_bench'),'the bench (props 4 = row 1, col 0) stands in the town park and ミナモ: '+benches.join(','));assert.equal(Math.floor(4/4)+'_'+4%4,'1_0','props frame 4 is the picture key 1_0 (4 columns)');assert(benches.length>=4,'the neon benches use it too: '+benches.join(','));
   const file=path.join(root,'assets','props','props_r1_c0.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
   const count=(lo,hi,from=0,to=h)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=lo&&x[0]<=hi&&x[1]>.25&&x[2]<=.85)n++;}return n;};
   const before=count(270,340),wood=count(10,40),iron=count(160,200),alpha=[];for(let i=3;i<d.length;i+=4)alpha.push(d[i]);
-  assert(before>=300,'the bench had magenta: '+before);assert(count(270,340,Math.floor(h*.85))>=50,'some of it sits under the right legs (rows from 211)');
+  assert(before>=300,'the bench had magenta: '+before);assert(count(270,340,Math.floor(h*.85))>=50,'some of it sits under the right legs (rows from 210)');
   assert.equal(greyMagenta(d,w,h,1),before,'every magenta pixel is greyed');assert.equal(count(270,340),0,'no magenta is left');
   assert.equal(count(10,40),wood,'the wood keeps its colour');assert.equal(count(160,200),iron,'the green iron keeps its colour');
   for(let i=3,k=0;i<d.length;i+=4,k++)if(d[i]!==alpha[k])assert.fail('the outline of the bench is unchanged');}
