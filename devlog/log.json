@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T13:55:18.249Z",
-  "branch": "claude/autodev-20261121-2241-R672",
-  "task": "R672 電気屋の奥にボスと同じテレビの山が小さくもう1つあり、どれを調べるか迷うので外し、修理の机の絵を絵係に頼んだ",
-  "summary": "電気屋の奥に、ボスと同じテレビの山が小さくもう1つあった\n小さい方を外し、テレビの山はボスの1つだけにした\n空いた所に置く修理の机の絵を絵係に頼み、前と後のスクショを置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1181/mobile-02-mode-select.jpg",
-   "shots/1181/mobile-19-custom-og-credit-card.jpg",
-   "shots/1181/mobile-34-chapter-1-play.jpg",
-   "shots/1181/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d50906e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44910483586"
- },
- {
   "at": "2026-11-21T14:10:32.050Z",
   "branch": "claude/autodev-art-20261121-230119",
   "task": "絵",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "1297df3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46175941837"
+ },
+ {
+  "at": "2026-11-28T18:47:36.415Z",
+  "branch": "claude/autodev-20261129-0321-R810",
+  "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
+  "summary": "コマンド戦の BUG KING の王冠の左の縁に、紫の線が縦に見えていた\n絵を読む時に、その縁の四角の中の紫と桃色だけを灰色にした\n紫が残らず、火花など四角の外は変わらないことを確かめる試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1413/mobile-02-mode-select.jpg",
+   "shots/1413/mobile-19-custom-og-credit-card.jpg",
+   "shots/1413/mobile-34-chapter-1-play.jpg",
+   "shots/1413/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9e7c8c8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46176369545"
  }
 ]
