@@ -3857,8 +3857,9 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
  {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon,mio=m.objects.find(x=>x.id==='neon_mio');
   r.g.debugWarp('neon',mio.x,mio.y+1.1);r.g.debugFace(3);r.tick(16);r.canvasCalls.length=0;r.tick(16);
   const name=r.canvasCalls.findIndex(c=>c[0]==='fillText'&&c[1]===mio.label);assert(name>0,'R604: ミオ name tag is drawn');const tag=r.canvasCalls.slice(0,name).filter(c=>c[0]==='tag').at(-1);assert(tag,'R604: ミオ name tag plate is drawn');
-  const [,tx,ty,tw,th]=tag,lamps=r.canvasCalls.filter(c=>c[0]==='drawImage'&&String(c[1]).endsWith('props_r1_c1.png')&&c[2]<tx+tw+8&&c[2]+c[4]>tx-8&&c[3]<ty+th+8&&c[3]+c[5]>ty-8);
-  assert(lamps.length,'R604: the lamp next to ミオ is drawn near her tag');
+  const [,tx,ty,tw,th]=tag,lamps=r.canvasCalls.filter(c=>c[0]==='drawImage'&&String(c[1]).endsWith('props_r1_c1.png'));
+  /* R807: the crossing lamps moved up onto the sidewalk (17.85), so none sits beside her tag any more; every lamp on screen is checked instead of only the nearby ones */
+  assert(lamps.length,'R604: a street lamp is drawn on the screen with ミオ');
   for(const l of lamps){const file=root+'/'+l[1],b=fs.readFileSync(file),pw=b.readUInt32BE(16),ph=b.readUInt32BE(20),{data}=pngPixels(file);let near=Infinity;
    for(let y=0;y<ph;y++)for(let x=0;x<pw;x++){if(data[(y*pw+x)*4+3]<=40)continue;const sx=l[2]+(x+.5)*l[4]/pw,sy=l[3]+(y+.5)*l[5]/ph,dx=Math.max(tx-sx,0,sx-tx-tw),dy=Math.max(ty-sy,0,sy-ty-th);near=Math.min(near,Math.hypot(dx,dy));}
    assert(near>=8,'R604: ミオ tag stays 8px or more clear of the lamp at '+l[2]+','+l[3]+' (nearest lamp pixel '+near.toFixed(1)+'px)');}}
@@ -3867,8 +3868,9 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
  {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon;
   for(const o of m.objects.filter(x=>x.kind==='numberperson')){r.g.debugWarp('neon',o.x,o.y+1.1);r.g.debugFace(3);r.tick(16);r.canvasCalls.length=0;r.tick(16);
    const name=r.canvasCalls.findIndex(c=>c[0]==='fillText'&&c[1]===o.label);assert(name>0,'R748: '+o.id+' name tag is drawn');const tag=r.canvasCalls.slice(0,name).filter(c=>c[0]==='tag').at(-1);assert(tag,'R748: '+o.id+' name tag plate is drawn');
-   const [,tx,ty,tw,th]=tag,lamps=r.canvasCalls.filter(c=>c[0]==='drawImage'&&String(c[1]).endsWith('props_r1_c1.png')&&c[2]<tx+tw+8&&c[2]+c[4]>tx-8&&c[3]<ty+th+8&&c[3]+c[5]>ty-8);
-   if(o.id==='neon_num1')assert(lamps.length,'R748: the lamp at (12.4,18.6) is drawn near num1 tag, so the check looks at it');
+   /* R807: the crossing lamps moved up to 17.85 and no longer sit beside num1's tag; every lamp on screen is checked */
+   const [,tx,ty,tw,th]=tag,lamps=r.canvasCalls.filter(c=>c[0]==='drawImage'&&String(c[1]).endsWith('props_r1_c1.png'));
+   if(o.id==='neon_num1')assert(lamps.length,'R748: a street lamp is drawn on the screen with num1, so the check looks at it');
    for(const l of lamps){const file=root+'/'+l[1],b=fs.readFileSync(file),pw=b.readUInt32BE(16),ph=b.readUInt32BE(20),{data}=pngPixels(file);let near=Infinity;
     for(let y=0;y<ph;y++)for(let x=0;x<pw;x++){if(data[(y*pw+x)*4+3]<=40)continue;const sx=l[2]+(x+.5)*l[4]/pw,sy=l[3]+(y+.5)*l[5]/ph,dx=Math.max(tx-sx,0,sx-tx-tw),dy=Math.max(ty-sy,0,sy-ty-th);near=Math.min(near,Math.hypot(dx,dy));}
     assert(near>=8,'R748: '+o.id+' tag stays 8px or more clear of the lamp at '+l[2]+','+l[3]+' (nearest lamp pixel '+near.toFixed(1)+'px)');}}}
