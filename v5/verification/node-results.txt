@@ -295,6 +295,7 @@ R200: 塔のセーブたんまつの名札が、うえへ・したへ の札に�
 R202: 町の電柱の絵の右にあった黒い点を消し、絵がこわれて見えないようにした PASS
 R785: 学校の屋上の手すりと家のアンテナに残った紫を、読み込む時に灰色にした PASS
 R809: ゴミ箱の口の中に残った紫を、読み込む時に灰色にした PASS
+R810: BUG KING の王冠の左の縁に残った紫を、読み込む時に灰色にした PASS
 R792: 自販機の足元に残った紫を、読み込む時に灰色にした PASS
 R227: ネオンの えきの下に出ていた紫の線を消した PASS
 R739: 塔のフロッピーの山の下の灰色の線を消し、山を影の上に下ろした PASS
@@ -587,5 +588,5 @@ og-share: tools/test_playables_v5.cjs passes: no OutGame file, x.com, clipboard,
 og-share: tools/outgame_copy.cjs lists every sentence in the table and the OGP text PASS
 og-title-brand: logo.png is an RGBA PNG, its four corners are transparent, and no opaque magenta pixel remains PASS
 og-title-brand: the title <h1> is an <img alt="RYOSEIWORLD"> PASS
-og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 70ms) PASS
+og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 93ms) PASS
 og-zero-reload: ch4.js の clearDone:'zero' により、ゼロに勝った直後のリロードでも町のカード→THE END→エピローグ→タイトルまで再生され、終わったセーブは再生しない PASS
