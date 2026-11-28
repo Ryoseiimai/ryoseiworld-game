@@ -2912,7 +2912,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  // R785: the school's roof railing and the home's antenna tip kept magenta key colour and read as a purple line on the map (mobile-49). Loading turns it grey; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
-  assert.deepEqual(GREY_TOP,{'buildings:0_2':.34,'buildings:0_0':.09},'only the school and the home pictures are greyed');
+  assert.deepEqual(GREY_TOP,{'buildings:0_2':.34,'buildings:0_0':.09,'props:3_2':.47},'only the school, the home and the waste bin pictures are greyed');
   assert(html.includes('clearBelow(name,key,entry);greyTop(name,key,entry);'),'the loader greys them after loading');
   const r=await runtime();const sc=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='school');assert(sc&&sc.kind==='buildings'&&sc.frame===2,'the school uses buildings frame 2 (row 0, col 2)');
   const magenta=(d,w,h,upTo)=>{let n=0;for(let i=0;i<Math.floor(h*upTo)*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=270&&x[0]<=340&&x[1]>.25&&x[2]<=.85)n++;}return n;};
@@ -2922,6 +2922,19 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    assert.equal(greyMagenta(d,w,h,upTo),before,f+': every magenta pixel at the top is greyed');assert.equal(magenta(d,w,h,upTo),0,f+': no magenta is left at the top');
    assert(below.equals(d.subarray(Math.floor(h*upTo)*w*4)),f+': the lower part is unchanged');}}
  result.push('R785: 学校の屋上の手すりと家のアンテナに残った紫を、読み込む時に灰色にした PASS');
+ // R809: the waste bin (props 3_2) showed a pink row of key colour inside its mouth in the rooms and shops (mobile-26/27/28/31). Loading greys the top part; the teal bin and its legs stay.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
+  const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
+  assert.equal(GREY_TOP['props:3_2'],.47,'the waste bin is greyed down to its mouth');
+  const r=await runtime(),bins=[];for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const o of m.objects||[])if(o.kind==='props'&&o.frame===14)bins.push(id+':'+o.id);
+  assert(bins.length>=5,'the waste bin (props 14 = row 3, col 2) stands in the room, the shops and ミナモ: '+bins.join(','));
+  const magenta=(d,w,from,to)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=270&&x[0]<=340&&x[1]>.25&&x[2]<=.85)n++;}return n;};
+  const file=path.join(root,'assets','props','props_r3_c2.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+  const cut=Math.floor(h*.47),before=magenta(d,w,0,cut),below=Buffer.from(d.subarray(cut*w*4));assert(before>=300,'the bin mouth had magenta: '+before);
+  assert(magenta(d,w,Math.floor(h*.29),Math.floor(h*.46))>=250,'the magenta sits inside the mouth (rows 73-113)');
+  assert.equal(greyMagenta(d,w,h,.47),before,'every magenta pixel in the mouth is greyed');assert.equal(magenta(d,w,0,cut),0,'no magenta is left in the mouth');
+  assert(below.equals(d.subarray(cut*w*4)),'the body and legs are unchanged');}
+ result.push('R809: ゴミ箱の口の中に残った紫を、読み込む時に灰色にした PASS');
  // R792: the vending machine (the first enemy) had a purple smear of key colour under its feet and cans (mobile-48). Loading greys the bottom part; the red machine, red can and blue can keep their colours.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOTTOM,greyMagenta,hueOf}=new Function(src+'return {GREY_BOTTOM,greyMagenta,hueOf};')();
