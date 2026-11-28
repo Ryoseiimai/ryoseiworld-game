@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T15:49:35.972Z",
-  "branch": "claude/autodev-20261122-0021-R674",
-  "task": "R674 塔の階で目標の帯の地が暗い床に溶けて文字だけ浮いていたので、紺の地と青い縁を付けた",
-  "summary": "塔の階で、目標の帯に紺の地と青い縁を付けた\n塔では縁が付き、部屋と外では今のままだとテストで確かめた\n前と後のスクショを docs/shots/R674 に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1184/mobile-02-mode-select.jpg",
-   "shots/1184/mobile-19-custom-og-credit-card.jpg",
-   "shots/1184/mobile-34-chapter-1-play.jpg",
-   "shots/1184/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9e88264",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44920299974"
- },
- {
   "at": "2026-11-21T16:38:23.951Z",
   "branch": "claude/autodev-20261122-0121-R675",
   "task": "R675 全章のスクショを確認役に見せ、挙がった5つを確かめたが、どれも仕様どおりだったので直さなかった（ネオンの砂嵐の帯は R168 の一瞬の演出、ボス前の浮かぶ文字は R16 の演出、BUG KING は STORY_V4 の名前、ドラッグの札は R502、上の札は R532 で決めた高さ）",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "d7299e6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46182475566"
+ },
+ {
+  "at": "2026-11-28T20:05:10.746Z",
+  "branch": "claude/autodev-20261129-0421-R811",
+  "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
+  "summary": "部屋と店のゴミ箱の足元に、草が描かれていた\n絵を読む時に、足元の緑と茶色だけを消し、青緑の足は残した\n草が残らず足が欠けない試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1416/mobile-02-mode-select.jpg",
+   "shots/1416/mobile-19-custom-og-credit-card.jpg",
+   "shots/1416/mobile-34-chapter-1-play.jpg",
+   "shots/1416/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e3732eb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46182920620"
  }
 ]
