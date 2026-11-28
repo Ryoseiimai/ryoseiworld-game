@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T17:48:36.743Z",
-  "branch": "claude/autodev-20261122-0221-R676",
-  "task": "R676 全章のスクショを確認役に見せ、一番大きい「電気屋の奥だけ着いた時に奥の壁が見えず床が浮いて見える」を次の件に分けた（部屋の高さ17を14にすると10を超えるテストの位置が変わり、1回に収まらないため）",
-  "summary": "全章のスクショを撮り、確認役に気になる所を5つ挙げさせた\n一番大きいのは、電気屋の奥だけ着いた時に奥の壁が見えず床が浮いて見える所\n部屋の高さを他の部屋と同じ14にすると10を超えるテストが動くので、R677 に分けた",
-  "result": "pass",
-  "shots": [
-   "shots/1187/mobile-02-mode-select.jpg",
-   "shots/1187/mobile-19-custom-og-credit-card.jpg",
-   "shots/1187/mobile-34-chapter-1-play.jpg",
-   "shots/1187/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "c6625ca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44930461137"
- },
- {
   "at": "2026-11-21T18:31:27.280Z",
   "branch": "claude/autodev-20261122-0321-R677",
   "task": "R677 電気屋の奥を他の部屋と同じ高さ14にし、着いた時に奥の壁が見えるようにする",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "6cb6b01",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46188110769"
+ },
+ {
+  "at": "2026-11-28T21:49:04.376Z",
+  "branch": "claude/autodev-20261129-0621-R813",
+  "task": "R813 ボス戦の BUG KING の王冠の左に紫の抜き残りが縦の線に見えていたので、コマンド戦と同じ枠で灰色にした",
+  "summary": "ボス戦の BUG KING の王冠の左に、紫の縦の線が残っていた\nボス戦も絵を読む時に、コマンド戦と同じ枠で紫を灰色にした\n灰色の色がコマンド戦と同じになる試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1420/mobile-02-mode-select.jpg",
+   "shots/1420/mobile-19-custom-og-credit-card.jpg",
+   "shots/1420/mobile-34-chapter-1-play.jpg",
+   "shots/1420/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0b63cd8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46192648100"
  }
 ]
