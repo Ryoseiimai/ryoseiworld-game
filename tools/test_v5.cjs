@@ -4714,6 +4714,13 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   const lamps=m.objects.filter(o=>o.id.startsWith('neon_light')&&o.x>10&&o.x<20);assert.equal(lamps.length,4,'R807: four lamps by the crossing');
   for(const l of lamps){assert.equal(m.tiles[Math.floor(l.y)][Math.floor(l.x)],'+','R807: '+l.id+' stands on a sidewalk tile ('+l.x+','+l.y+')');assert(l.y-Math.floor(l.y)<=0.9,'R807: '+l.id+' foot keeps inside the sidewalk row');}}
  result.push('R807: ネオンシティの交差点の街灯4本は、足が歩道の上に立つ PASS');
+ // R808: the win shot in the smoke run waited 1.5s (+0.35s inside shot()) while win() leaves the battle 1.9s after the win, so the phone shot showed the field with one letter 「B」 (mobile-52).
+ {const sm=fs.readFileSync(path.join(__dirname,'smoke_v5.cjs'),'utf8'),wait=Number((sm.match(/call\('debugWin'\); await sleep\((\d+)\)/)||[])[1]),inShot=Number((sm.match(/const shot = async \(name, note\) => \{\s*await sleep\((\d+)\)/)||[])[1]);
+  const back=Number((html.match(/function win\(\)\{[\s\S]*?later\(\(\)=>\{g\.battle=null;screen\('field'\);[\s\S]*?\},(\d+)\);\}/)||[])[1]);
+  assert(wait>0&&inShot>0&&back>0,'R808: found the smoke win wait ('+wait+'), the shot wait ('+inShot+') and the return to the field ('+back+')');
+  assert(wait+inShot+500<=back,'R808: the win shot comes at least 0.5s before the battle screen closes ('+(wait+inShot)+'ms vs '+back+'ms)');
+  assert(/the win shot came after the battle screen closed/.test(sm),'R808: the smoke run fails if the win shot misses the battle screen');}
+ result.push('R808: 戦いに勝った時のスクショを、戦いの画面が閉じる前に撮る PASS');
  // R732: the store was 13 rows while the other rooms are 14, so its floor ended higher and a dark band sat under it (mobile-27).
  {const r=await runtime();const M=r.g.GAME_DATA.maps,st=M.store,door=st.portals[0],town=M.town.objects.find(o=>o.enter==='store');
   for(const id of ['room','electric','minamo_library','minamo_friend'])assert.equal(st.h,M[id].h,'R732: the store is as tall as '+id);

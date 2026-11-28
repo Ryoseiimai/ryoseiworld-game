@@ -358,7 +358,12 @@ async function runViewport(browser, url, vp, errors, shots) {
           const hpCard = await page.evaluate(() => { const c = document.getElementById('word-card'), t = document.getElementById('word-title');
             return c && !c.hidden && t && /HP/.test(t.textContent) ? t.textContent.trim() : ''; });
           if (hpCard) errors.push({ kind: 'scene', viewport: vp.name, message: tag(`battle ${b.type}: the HP word card from the tutorial shows again after the tutorial: ${hpCard}`) });
-          if (await has('debugWin')) { await call('debugWin'); await sleep(1500); await shot('battle-' + b.type + '-win'); await settle(); }
+          // R808: win() goes back to the field 1.9s after the win (v5/index.html win()); the shot waited 1.5s, so on the phone run it landed
+          // after the switch and showed the field with an empty dialogue box holding one letter 「B」 (mobile-52). The win text is shown at once,
+          // so the shot now comes 0.8s after the win, and the run fails if the battle screen is already gone by then.
+          if (await has('debugWin')) { await call('debugWin'); await sleep(800); const ws = await state();
+            if (ws.screen !== 'battle') errors.push({ kind: 'scene', viewport: vp.name, message: tag(`battle ${b.type}: the win shot came after the battle screen closed (screen=${ws.screen})`) });
+            await shot('battle-' + b.type + '-win'); await settle(); }
         } catch (e) { errors.push({ kind: 'scene', viewport: vp.name, message: tag(`battle ${b.type}: ${e.message}`) }); }
       }
     } else skip('battles', 'no __v5.debugStartBattle');
