@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T07:40:15.443Z",
-  "branch": "claude/autodev-20261121-1621-R664",
-  "task": "R664 友達の家のラグを届いた絵のしましまのラグに差し替え、低い机とビーズクッションを足した",
-  "summary": "友達の家のラグを、届いた絵のしましまのラグに差し替えた\n友達の家に、低い机とビーズクッションを足した。本だなの絵は実在のロボットに似たおもちゃがあるので使わなかった\n前と後のスクショを docs/shots/R664 に置き、テストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1171/mobile-02-mode-select.jpg",
-   "shots/1171/mobile-19-custom-og-credit-card.jpg",
-   "shots/1171/mobile-34-chapter-1-play.jpg",
-   "shots/1171/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "2480806",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44880401668"
- },
- {
   "at": "2026-11-21T08:48:05.470Z",
   "branch": "claude/autodev-20261121-1721-R667",
   "task": "R667 図書館に自分の部屋と同じ青い丸ラグがあり寝室に見えていたので、ラグを外して受付の机と雑誌の棚を置き、検索の機械とラグの絵を絵係に頼んだ",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "49808e8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46145982191"
+ },
+ {
+  "at": "2026-11-28T13:47:06.575Z",
+  "branch": "claude/autodev-20261128-2221-R805",
+  "task": "R805 スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいたので、帯にぼかしをかけないようにした",
+  "summary": "スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいた\n縦長のときは背景にぼかしをかけず、帯を舞台の下の端まで伸ばした\nぼかしが無いことと帯の位置を確かめる試験を足した（手元の全試験は通った）",
+  "result": "pass",
+  "shots": [
+   "shots/1404/mobile-02-mode-select.jpg",
+   "shots/1404/mobile-19-custom-og-credit-card.jpg",
+   "shots/1404/mobile-34-chapter-1-play.jpg",
+   "shots/1404/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "547976f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46150474405"
  }
 ]
