@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T14:44:32.582Z",
-  "branch": "claude/autodev-20261121-2321-R673",
-  "task": "R673 届いた修理の机を電気屋の奥に置く",
-  "summary": "届いた修理の机の絵を、電気屋の奥の右の空いた所に置いた\n入口とボス・サーバーへの道から離れていることをテストで確かめた\n前と後のスクショを docs/shots/R673 に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1183/mobile-02-mode-select.jpg",
-   "shots/1183/mobile-19-custom-og-credit-card.jpg",
-   "shots/1183/mobile-34-chapter-1-play.jpg",
-   "shots/1183/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3e1be0d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44914484091"
- },
- {
   "at": "2026-11-21T15:49:35.972Z",
   "branch": "claude/autodev-20261122-0021-R674",
   "task": "R674 塔の階で目標の帯の地が暗い床に溶けて文字だけ浮いていたので、紺の地と青い縁を付けた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "cb35bed",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46177023233"
+ },
+ {
+  "at": "2026-11-28T19:52:06.943Z",
+  "branch": "claude/autodev-20261129-0421-R811",
+  "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
+  "summary": "部屋と店のゴミ箱の足元に、草が描かれていた\n絵を読む時に、足元の緑と茶色だけを消し、青緑の足は残した\n草が残らず足が欠けない試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1415/mobile-02-mode-select.jpg",
+   "shots/1415/mobile-19-custom-og-credit-card.jpg",
+   "shots/1415/mobile-34-chapter-1-play.jpg",
+   "shots/1415/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d7299e6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46182475566"
  }
 ]
