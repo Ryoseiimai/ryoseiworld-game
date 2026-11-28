@@ -4707,6 +4707,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   for(let x=3;x<=14;x+=0.25)assert(!r.g.debugBlocked(x*48,35*48),'R723: the walk east from the friend door along the lowest open row (y 35) is open at x '+x);}
  result.push('R723: ミナモ町に着いた時、南の空いた草地に花壇を2つ置き、家・木・街灯・お母さんにかからず、友達の家から東への道はふさがらない PASS');
  result.push('R806: ミナモ町の南の右の花壇は、歩道にはみ出さず草の上で終わる PASS');
+ // R807: the four lamps by the ネオンシティ crossing stood with their feet on the purple city tiles under the sidewalk rows (desktop-32/37/38).
+ {const r=await runtime();const m=r.g.GAME_DATA.maps.neon;
+  const lamps=m.objects.filter(o=>o.id.startsWith('neon_light')&&o.x>10&&o.x<20);assert.equal(lamps.length,4,'R807: four lamps by the crossing');
+  for(const l of lamps){assert.equal(m.tiles[Math.floor(l.y)][Math.floor(l.x)],'+','R807: '+l.id+' stands on a sidewalk tile ('+l.x+','+l.y+')');assert(l.y-Math.floor(l.y)<=0.9,'R807: '+l.id+' foot keeps inside the sidewalk row');}}
+ result.push('R807: ネオンシティの交差点の街灯4本は、足が歩道の上に立つ PASS');
  // R732: the store was 13 rows while the other rooms are 14, so its floor ended higher and a dark band sat under it (mobile-27).
  {const r=await runtime();const M=r.g.GAME_DATA.maps,st=M.store,door=st.portals[0],town=M.town.objects.find(o=>o.enter==='store');
   for(const id of ['room','electric','minamo_library','minamo_friend'])assert.equal(st.h,M[id].h,'R732: the store is as tall as '+id);

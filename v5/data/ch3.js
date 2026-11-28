@@ -36,7 +36,9 @@ maps.neon={name:'ネオンシティ',short:'ネオンシティ',w:30,h:36,outsid
  // R239: the welcome board was the town's wooden park board, out of place on ネオン's purple paving (mobile-23); it is now the glowing city signboard.
  object('neon_sign','station_sign',3,11.4,14.2,82,96,{dialogue:'neonSign'}),
  prop('neon_bench',4,21.8,22.6,90),prop('neon_bench2',4,10.6,31.6,90),
- ...props('neon_light',5,120,[[12.4,18.6],[17.6,18.6],[12.4,29.6],[17.6,29.6],[2.4,20.6],[27.6,20.6],[2.4,30.6],[27.6,30.6]]),
+ // R807: the four lamps by the crossing stood at y 18.6/29.6, their stone feet on the purple city tiles under the sidewalk rows (17 and 28), so they read as poles
+ // planted off the walk (desktop-32/37/38). At 17.85/28.85 each foot stands on the sidewalk and the head still reaches over the road like the ミナモ bus stop.
+ ...props('neon_light',5,120,[[12.4,17.85],[17.6,17.85],[12.4,28.85],[17.6,28.85],[2.4,20.6],[27.6,20.6],[2.4,30.6],[27.6,30.6]]),
  ...props('neon_tree',0,120,[[1.4,13.4,1],[28.6,13.4],[1.4,24.4],[28.6,24.4,1]]),
  // R709: on arrival (view x 9.38 to 20.63) the paving right of the station was bare while the sign stood on its left, so a planted tree fills it.
  // At 19.6 its crown (about 44px each side) ends 5px inside the arrival view and starts 7px right of the view after the first step left (to x 18.5, R704),
