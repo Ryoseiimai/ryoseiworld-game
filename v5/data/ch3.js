@@ -39,21 +39,22 @@ maps.neon={name:'ネオンシティ',short:'ネオンシティ',w:30,h:36,outsid
  // R807: the four lamps by the crossing stood at y 18.6/29.6, their stone feet on the purple city tiles under the sidewalk rows (17 and 28), so they read as poles
  // planted off the walk (desktop-32/37/38). At 17.85/28.85 each foot stands on the sidewalk and the head still reaches over the road like the ミナモ bus stop.
  ...props('neon_light',5,120,[[12.4,17.85],[17.6,17.85],[12.4,28.85],[17.6,28.85],[2.4,20.6],[27.6,20.6],[2.4,30.6],[27.6,30.6]]),
- ...props('neon_tree',0,120,[[1.4,13.4,1],[28.6,13.4],[1.4,24.4],[28.6,24.4,1]]),
+ ...props('neon_tree',0,120,[[1.4,13.4,1],[28.6,13.4],[1.4,24.4],[28.6,24.4,1]],{bare:true}),
  // R709: on arrival (view x 9.38 to 20.63) the paving right of the station was bare while the sign stood on its left, so a planted tree fills it.
  // At 19.6 its crown (about 44px each side) ends 5px inside the arrival view and starts 7px right of the view after the first step left (to x 18.5, R704),
  // so no thin cut sliver shows. It stands above the row-13.6 walk east to the ranking tower.
- prop('neon_tree_station',0,19.6,12.2,120),
+ prop('neon_tree_station',0,19.6,12.2,120,{bare:true}),
  // R724: with the tree right of the station (R709), the paving left of the station above the welcome board was the one bare corner on arrival.
  // A second planted tree mirrors it at 10.4: its crown (about 45px each side) stays inside the arrival view (from x 9.38) and ends left of the
  // view after the first step right (from x 11.5), and its foot stands above the board and the row-13.6 walk west to the cafe.
- prop('neon_tree_station_w',0,10.4,11,120),
+ prop('neon_tree_station_w',0,10.4,11,120,{bare:true}),
  // R726: the wide plaza between the station (row 12) and the cloud gate (row 4.6) was bare purple paving, seen on the walk up to the net cafe,
  // the ranking tower and the gate. A pair of planted trees fills it at row 8, outside the station's sides (x 12.4..17.6), each clear of the near
  // building (the cafe ends at x 7.4, the ranking tower starts at x 22.6) and off the paths up the two sides, so the walk to the gate stays open.
  // R727: at 8.7/21.3 a 10px slice of each crown (about 45px each side) stuck into the arrival view (x 9.375 to 20.625) at both screen edges.
  // At 8.4/21.6 each crown ends about 2px outside that view and still clears the cafe (ends x 7.39) and the ranking tower (starts x 22.62).
- ...props('neon_tree_plaza',0,120,[[8.4,8],[21.6,8]]),
+ // R814: the ネオン trees stand on the purple paving, so they are drawn without their grass patch (bare, see bareFrame).
+ ...props('neon_tree_plaza',0,120,[[8.4,8],[21.6,8]],{bare:true}),
  ...props('neon_edge',2,100,Array.from({length:14},(_,i)=>[1.2+i*2.1,1.9]),{collider:false}),
  // R69: num1/num2 stand 1.8 tiles off the street lights at x 12.4/17.6, so the numbers never sit on a lamp.
  // R84: each number says what it counts (rank, likes, followers; SPEC_V5_CH234.md), so the bare 86い/3204 no longer puzzle.

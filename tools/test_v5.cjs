@@ -2961,6 +2961,22 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert.equal(count(10,40),wood,'the wood keeps its colour');assert.equal(count(160,200),iron,'the green iron keeps its colour');
   for(let i=3,k=0;i<d.length;i+=4,k++)if(d[i]!==alpha[k])assert.fail('the outline of the bench is unchanged');}
  result.push('R812: 公園のベンチの脚に残った紫を、読み込む時に灰色にした PASS');
+ // R814: the ネオン trees stood on a round grass patch on the purple paving (desktop-32, mobile-32). bare:true draws them without it; the town and ミナモ trees keep their grass.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const BARE_FROM=[^\n]*\n/)[0];
+  const {BARE_FROM,bareGrassPixels,hueOf}=new Function(src+'return {BARE_FROM,bareGrassPixels,hueOf};')();
+  assert(html.includes('||o.bare&&bareFrame(o.kind,o.frame,o.flip)||o.roof!=null&&roofFrame('),'the field draws a bare tree with bareFrame');
+  const r=await runtime(),trees=[];for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const o of m.objects||[])if(o.kind==='props'&&o.frame<=1&&/tree/.test(o.id))trees.push([id,o]);
+  const neon=trees.filter(([id])=>id==='neon'),rest=trees.filter(([id])=>id!=='neon');
+  assert(neon.length>=8&&neon.every(([,o])=>o.bare===true),'every ネオン tree is bare: '+neon.map(([,o])=>o.id+'='+o.bare).join(','));
+  assert(rest.length>=10&&rest.every(([,o])=>!o.bare),'the town and ミナモ trees keep their grass');
+  for(const f of ['props_r0_c0.png','props_r0_c1.png']){const file=path.join(root,'assets','props',f),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+   const count=(lo,hi,from,to=h)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=lo&&x[0]<=hi)n++;}return n;};
+   const cut=Math.floor(h*BARE_FROM),grass=count(50,175,cut),trunk=count(0,49,cut),above=Buffer.from(d.subarray(0,cut*w*4));
+   assert(grass>=500,f+' has a grass patch at the foot: '+grass);assert.equal(count(50,175,Math.floor(h*.7),cut)>0,true,f+': the crown above the cut is green');
+   assert.equal(bareGrassPixels(d,w,h),grass,f+': every grass pixel is cleared');assert.equal(count(50,175,cut),0,f+': no grass is left');
+   assert.equal(count(0,49,cut),trunk,f+': the brown trunk and roots stay');assert(trunk>=100,f+': the trunk reaches the foot: '+trunk);
+   assert(above.equals(d.subarray(0,cut*w*4)),f+': the crown and trunk above the cut are unchanged');}}
+ result.push('R814: ネオンの木の足元の草を消し、町とミナモの木は草を残した PASS');
  // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
