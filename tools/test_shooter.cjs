@@ -1732,6 +1732,23 @@ async function browserAdapterChecks() {
   }
   const keep = new Uint8ClampedArray([4, 176, 227, 255, 57, 237, 254, 255, 216, 255, 255, 255, 9, 4, 6, 255, 5, 0, 2, 255]);
   check('R803: 水色の光と黒に近い縁は消さない', sim.clearMagenta(keep) === 0);
+  // R813: the boss fight loads bugking itself, so R810's grey box in v5/index.html never reached it (a pink line left of the crown in desktop-44).
+  const bk = sim.keyStripe().bugking, html = fs.readFileSync(path.join(__dirname, '..', 'v5', 'index.html'), 'utf8');
+  const box810 = html.match(/'bugking:0_0':\[([^\]]*)\]/)[1].split(',').map(Number);
+  check('R813: ボス戦の BUG KING（1行目）にも R810 と同じ枠をかける', bk && bk.row === 0 && JSON.stringify(bk.box) === JSON.stringify(box810), [bk, box810]);
+  const hue = (r, g, b) => { r /= 255; g /= 255; b /= 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn, l = (mx + mn) / 2; if (!d) return null; const h = (mx === r ? ((g - b) / d + 6) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4) * 60; return [h, d / (1 - Math.abs(2 * l - 1)), l]; };
+  for (let c = 0; c < 3; c++) {
+    const im = png(path.join(__dirname, '..', 'v5', 'assets', 'bugking', 'bugking_r0_c' + c + '.png')), was = im.d.slice();
+    const c0 = Math.floor(im.w * bk.box[0]), c1 = Math.floor(im.w * bk.box[1]), r0 = Math.floor(im.h * bk.box[2]), r1 = Math.floor(im.h * bk.box[3]);
+    const pinkIn = d => { let n = 0; for (let y = r0; y < r1; y++) for (let x = c0; x < c1; x++) { const i = (y * im.w + x) * 4; if (d[i + 3] < 16) continue; const q = hue(d[i], d[i + 1], d[i + 2]); if (q && q[0] >= 270 && q[0] <= bk.box[4] && q[1] > 0.25 && q[2] <= bk.box[5]) n++; } return n; };
+    const before = pinkIn(was), n = sim.greyBox(im.d, im.w, im.h, bk.box);
+    let outside = 0, alpha = 0;
+    for (let i = 0; i < was.length; i += 4) { const x = (i >> 2) % im.w, y = (i >> 2) / im.w | 0; if (was[i + 3] !== im.d[i + 3]) alpha++; if ((x < c0 || x >= c1 || y < r0 || y >= r1) && (was[i] !== im.d[i] || was[i + 1] !== im.d[i + 1] || was[i + 2] !== im.d[i + 2])) outside++; }
+    const ref = was.slice(), gm = new Function(html.match(/function hueOf[^\n]*\n/)[0] + html.match(/function greyMagenta[^\n]*\n/)[0] + 'return greyMagenta;')();
+    gm(ref, im.w, im.h, bk.box[3], bk.box[2], 270, bk.box[0], bk.box[1], bk.box[4], bk.box[5]);
+    check('R813: bugking_r0_c' + c + ' はコマンド戦（index.html の greyMagenta）と同じ色になる', Buffer.from(ref).equals(Buffer.from(im.d)));
+    check('R813: bugking_r0_c' + c + ' の王冠の左の紫が灰色になり、枠の外と形は変わらない', before >= 100 && n === before && pinkIn(im.d) === 0 && outside === 0 && alpha === 0, [before, n, outside, alpha]);
+  }
 })();
 
 browserAdapterChecks().then(()=>{

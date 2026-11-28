@@ -1299,7 +1299,7 @@
 
   var SIM = {
     W: W, H: H, BOSS_FLASH_GAP: BOSS_FLASH_GAP, FIRE_INTERVAL: FIRE_INTERVAL, RAPID_INTERVAL: RAPID_INTERVAL, PLAY_T: PLAY_T, PLAY_B: PLAY_B, CHARGE_FULL: CHARGE_FULL, BARRIER_BACK: BARRIER_BACK, SHOW_TIME: SHOW_TIME, SHOW_COOLDOWN: SHOW_COOLDOWN,
-    clearMagenta: clearMagenta, keyStripe: keyStripe,
+    clearMagenta: clearMagenta, keyStripe: keyStripe, greyBox: greyBox,
     BOSSES: BOSSES, WEAPONS: WEAPONS, weaponLabel: weaponLabel, DEFAULT_VOICES: DEFAULT_VOICES, normalizeWeapons: normalizeWeapons, normalizeOptions: normalizeOptions,
     hitboxes: hitboxes, MUSIC: MUSIC, beatInfo: beatInfo, pressBeat: pressBeat, setCombo: setCombo, setStage: setStage, result: result,
     createWorld: createWorld, step: step, skillMode: skillMode, dmgMult: dmgMult, dens: dens, gap: gap, wallLabels: wallLabels, BUBBLE_POP_X: BUBBLE_POP_X, hurt: hurt, win: win, winHold: winHold,
@@ -1359,7 +1359,24 @@
   // R803: the riding frames (ryosei row 1, 198x252) have a cut-off stripe of magenta key colour on rows 244-246 (242-246 at its thickest), below the deck and wheels;
   // in every boss fight it showed as a purple line above the cyan hover light. Magenta and blue-violet pixels (hue 240-340, saturation over .25, lightness .15-.85)
   // from row 241 (96% of the height) down are made clear on a copy; the cyan glow and the wheels in those rows stay.
-  function keyStripe() { return { ryosei: { row: 1, from: 0.96 } }; }  // a function, so the Node tests (which stop above) can read it
+  // R813: the boss fight loads bugking itself, so R810's grey box (v5/index.html GREY_BOX) never reached it and the magenta strip down the left edge of the crown
+  // (columns 92-106, rows 32-77 of 349x288) showed as a pink line in every BUG KING fight (desktop-44). Row 0 (the idle frames) gets the same box:
+  // [left, right, top, bottom, highest hue, highest lightness]; magenta-ish pixels there turn grey of the same lightness, the sparks and the right side stay.
+  function keyStripe() { return { ryosei: { row: 1, from: 0.96 }, bugking: { row: 0, box: [0.264, 0.304, 0.112, 0.27, 355, 0.93] } }; }  // a function, so the Node tests (which stop above) can read it
+  // Greys magenta-ish pixels (hue 270 to box[4], saturation over .25, lightness up to box[5]) inside the box of a w x h RGBA array (in place); returns how many changed.
+  function greyBox(d, w, h, box) {
+    var n = 0, c0 = Math.floor(w * box[0]), c1 = Math.floor(w * box[1]), r0 = Math.floor(h * box[2]), r1 = Math.floor(h * box[3]);
+    for (var y = r0; y < r1; y++) for (var x = c0; x < c1; x++) {
+      var i = (y * w + x) * 4;
+      if (d[i + 3] < 16) continue;
+      var r = d[i] / 255, gg = d[i + 1] / 255, b = d[i + 2] / 255, mx = Math.max(r, gg, b), mn = Math.min(r, gg, b), l = (mx + mn) / 2, dd = mx - mn;
+      if (!dd) continue;
+      var s = dd / (1 - Math.abs(2 * l - 1)), hu = mx === r ? 60 * (((gg - b) / dd + 6) % 6) : mx === gg ? 60 * ((b - r) / dd + 2) : 60 * ((r - gg) / dd + 4);
+      if (hu < 270 || hu > box[4] || s <= 0.25 || l > box[5]) continue;
+      d[i] = d[i + 1] = d[i + 2] = Math.round(l * 255); n++;
+    }
+    return n;
+  }
   // Makes magenta-ish pixels clear in an RGBA array (in place) and returns how many changed.
   function clearMagenta(d) {
     var n = 0;
@@ -1382,6 +1399,7 @@
       var c = document.createElement('canvas'); c.width = w; c.height = h;
       var g = c.getContext('2d', { willReadFrequently: true });
       g.drawImage(img, 0, 0);
+      if (plan.box) { var all = g.getImageData(0, 0, w, h); greyBox(all.data, w, h, plan.box); g.putImageData(all, 0, 0); return c; }
       var y0 = Math.floor(h * plan.from), im = g.getImageData(0, y0, w, h - y0);
       clearMagenta(im.data);
       g.putImageData(im, 0, y0);
