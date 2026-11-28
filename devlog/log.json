@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T18:31:27.280Z",
-  "branch": "claude/autodev-20261122-0321-R677",
-  "task": "R677 電気屋の奥を他の部屋と同じ高さ14にし、着いた時に奥の壁が見えるようにする",
-  "summary": "全章のスクショを撮り、確認役に気になる所を5つ挙げさせた\n一番大きいのは、電気屋の奥だけ着いた時に奥の壁が見えず床が浮いて見える所\n部屋の高さを他の部屋と同じ14にすると10を超えるテストが動くので、R677 に分けた",
-  "result": "fail",
-  "shots": [
-   "shots/1188/mobile-02-mode-select.jpg",
-   "shots/1188/mobile-19-custom-og-credit-card.jpg",
-   "shots/1188/mobile-34-chapter-1-play.jpg",
-   "shots/1188/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "534c662",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44935335043"
- },
- {
   "at": "2026-11-21T18:50:39.961Z",
   "branch": "claude/autodev-20261122-0321-R677",
   "task": "R677 電気屋の奥を他の部屋と同じ高さ14にし、着いた時に奥の壁が見えるようにする",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "0b63cd8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46192648100"
+ },
+ {
+  "at": "2026-11-28T22:52:22.959Z",
+  "branch": "claude/autodev-20261129-0721-R814",
+  "task": "R814 ネオンシティの紫の石の床に立つ木の足元に草の丸が見えていたので、ネオンの木だけ草を消して描くようにした。確認役が一番に挙げた章カードの後ろの背景は R815 に回した",
+  "summary": "ネオンシティの紫の石の床に立つ木の足元に、草の丸が見えていた\nネオンの木だけ、描く時に足元の緑を消した。町とミナモの木は草を残した\n草が消え幹が残る試験を足した。前と後のスクショは手元で比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1421/mobile-02-mode-select.jpg",
+   "shots/1421/mobile-19-custom-og-credit-card.jpg",
+   "shots/1421/mobile-34-chapter-1-play.jpg",
+   "shots/1421/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a3dbaaf",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46197950675"
  }
 ]
