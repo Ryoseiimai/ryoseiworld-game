@@ -2978,7 +2978,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    assert(above.equals(d.subarray(0,cut*w*4)),f+': the crown and trunk above the cut are unchanged');}}
  result.push('R814: ネオンの木の足元の草を消し、町とミナモの木は草を残した PASS');
  // R816: after the grass went, loose brown specks of soil stayed round the ネオン tree roots (mobile-32) and the shadow sat below the roots. bareSpecks clears every loose speck except pink petals and returns the lowest root row for the shadow.
- {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const BARE_FROM=[^\n]*\n/)[0]+html.match(/function barePetal[^\n]*\n/)[0]+html.match(/function bareSpecks[\s\S]*?return \{cleared,low\};\}\n/)[0];
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const BARE_FROM=[^\n]*\n/)[0]+html.match(/const BARE_PETAL=[^\n]*\n/)[0]+html.match(/function bareSpecks[\s\S]*?return \{cleared,low\};\}\n/)[0];
   const {BARE_FROM,bareGrassPixels,bareSpecks,hueOf}=new Function(src+'return {BARE_FROM,bareGrassPixels,bareSpecks,hueOf};')();
   assert(html.includes('sp=bareSpecks(im.data,f.w,f.h)'),'bareFrame clears the loose specks');
   assert(html.includes("else if(o.bare&&bareFrame(o.kind,o.frame,o.flip)){const bf=bareFrame(o.kind,o.frame,o.flip)"),'a bare tree draws its own shadow');
@@ -2986,15 +2986,16 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   for(const f of ['props_r0_c0.png','props_r0_c1.png']){const file=path.join(root,'assets','props',f),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
    bareGrassPixels(d,w,h);const top=Math.floor(h*BARE_FROM),on=(x,y)=>d[(y*w+x)*4+3]>=16;
    const opaque=()=>{let n=0;for(let y=top;y<h;y++)for(let x=0;x<w;x++)n+=on(x,y);return n;};const before=opaque(),crown=Buffer.from(d.subarray(0,top*w*4));
-   const r=bareSpecks(d,w,h);assert(r.cleared>0,f+': some loose specks were cleared');assert.equal(opaque(),before-r.cleared,f+': only the cleared count went');
+   const specks=f==='props_r0_c0.png'?[[68,226],[163,226],[84,235],[170,222]]:[];/* the soil specks seen left and right of the roots in mobile-32 */for(const [x,y] of specks)assert(on(x,y),f+': a speck is there before at '+x+','+y);
+   const r=bareSpecks(d,w,h);for(const [x,y] of specks)assert(!on(x,y),f+': the speck at '+x+','+y+' is cleared');assert(r.cleared>0,f+': some loose specks were cleared');assert.equal(opaque(),before-r.cleared,f+': only the cleared count went');
    assert(crown.equals(d.subarray(0,top*w*4)),f+': nothing above the cut changes');
    // every pixel left below the cut joins the trunk or is part of a pink petal
    const seen=new Uint8Array(w*h),grow=(x0,y0)=>{const st=[[x0,y0]],out=[];seen[y0*w+x0]=1;while(st.length){const [x,y]=st.pop();out.push([x,y]);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const nx=x+dx,ny=y+dy;if(nx<0||nx>=w||ny<top||ny>=h||seen[ny*w+nx]||!on(nx,ny))continue;seen[ny*w+nx]=1;st.push([nx,ny]);}}return out;};
    let trunk=0;for(let x=0;x<w;x++)if(on(x,top)&&!seen[top*w+x]&&(on(x,top-1)||x>0&&on(x-1,top-1)||x<w-1&&on(x+1,top-1)))trunk+=grow(x,top).length;
    assert(trunk>=300,f+': the trunk and roots stay: '+trunk);let low=top-1;for(let y=top;y<h;y++)for(let x=0;x<w;x++)if(seen[y*w+x])low=Math.max(low,y);assert.equal(r.low,low,f+': low is the lowest root row');
    assert(h-1-r.low>=8&&h-1-r.low<=30,f+': the roots end above the frame bottom, so the shadow moves up: '+(h-1-r.low));
-   let petals=0;for(let y=top;y<h;y++)for(let x=0;x<w;x++){if(seen[y*w+x]||!on(x,y))continue;const blob=grow(x,y);let rr=0,gg=0,bb=0;for(const [px,py] of blob){const i=(py*w+px)*4;rr+=d[i];gg+=d[i+1];bb+=d[i+2];}const n=blob.length*255,x2=hueOf(rr/n,gg/n,bb/n);assert(x2&&x2[0]>=290&&x2[2]>=.6,f+': a loose blob left at '+x+','+y+' is a pink petal');petals++;}
-   if(f==='props_r0_c0.png')assert.equal(petals,0,'the green tree keeps no loose specks');else assert(petals>=4,'the pink tree keeps its fallen petals: '+petals);}}
+   let petals=0;for(let y=top;y<h;y++)for(let x=0;x<w;x++){if(seen[y*w+x]||!on(x,y))continue;const blob=grow(x,y);let rr=0,gg=0,bb=0;for(const [px,py] of blob){const i=(py*w+px)*4;rr+=d[i];gg+=d[i+1];bb+=d[i+2];}const n=blob.length*255,x2=hueOf(rr/n,gg/n,bb/n);assert(blob.length>=10&&x2&&(x2[0]>=290||x2[0]<=10)&&x2[1]>=.2,f+': a loose blob left at '+x+','+y+' is a pink petal');petals++;}
+   if(f==='props_r0_c0.png')assert.equal(petals,0,'the green tree keeps no loose specks');else assert(petals>=9,'the pink tree keeps its fallen petals, the dark rose ones too: '+petals);}}
  result.push('R816: ネオンの木の根もとに残った土の粒を消し、影を根の下に寄せた PASS');
  // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
