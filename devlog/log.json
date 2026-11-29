@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T01:52:08.472Z",
-  "branch": "claude/autodev-20261122-1020-R684",
-  "task": "R684 町に着いた時、ちずの看板と電柱が画面の右端で半分切れていたので、看板を西へ動かし、ポストを北西の芝生へ移した",
-  "summary": "全章のスクショを確認役に見せ、町に着いた画面で右端が切れる看板を直す所に選んだ\nちずの看板を x12 から10.4へ、電柱を11.4へ、ポストを北西の芝生へ動かした\n看板とポストが着いた画面に全部入ることと、カラスへの道が空いていることのテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1200/mobile-02-mode-select.jpg",
-   "shots/1200/mobile-19-custom-og-credit-card.jpg",
-   "shots/1200/mobile-34-chapter-1-play.jpg",
-   "shots/1200/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7b33e40",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44972722904"
- },
- {
   "at": "2026-11-22T02:56:34.120Z",
   "branch": "claude/autodev-20261122-1121-R685",
   "task": "R685 塔1階は下への床が無く左上と左下が空いて間延びしていたので、左上にデータの柱、左下に壊れたテレビを置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "fe32f08",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46213483292"
+ },
+ {
+  "at": "2026-11-29T02:45:10.980Z",
+  "branch": "claude/autodev-20261129-1121-R818",
+  "task": "R818 ネオンシティの画面の下の帯が、町にない灰色で読み込み前に見えていたので、端の行で一番多い色でぬるようにした",
+  "summary": "ネオンシティの画面の下の帯が、町にない灰色で塗られていた\n帯の色を端の行の平均から、端の行で一番多い色に変え、紫の床の色になった\n帯の色の決め方を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
+  "result": "pass",
+  "shots": [
+   "shots/1434/mobile-02-mode-select.jpg",
+   "shots/1434/mobile-19-custom-og-credit-card.jpg",
+   "shots/1434/mobile-34-chapter-1-play.jpg",
+   "shots/1434/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e3eb1d5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46216426681"
  }
 ]
