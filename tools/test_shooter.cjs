@@ -1709,6 +1709,13 @@ async function browserAdapterChecks() {
   check('R796: 白い光の間は0.25秒', sim.BOSS_FLASH_GAP === 0.25);
 })();
 
+// R821: on a hit the pale カテイノジジョウ turned solid white (square-46). Its white and bright copies are dimmer; the other bosses keep theirs.
+(() => {
+  const B = sim.BOSSES, k = sim.bossHitLight(B.kateino), d = sim.bossHitLight(B.bugking);
+  check('R821: カテイノジジョウは当たった時の白と明るさを弱めるが、光は残す', k[0] >= 0.25 && k[0] <= 0.45 && k[1] >= 0.15 && k[1] <= 0.25, k);
+  check('R821: ほかのボスの当たった時の光は前のまま', d[0] === 0.6 && d[1] === 0.55 && ['hikaku', 'zero'].every(id => sim.bossHitLight(B[id]).join() === '0.6,0.55'), d);
+})();
+
 // R803: the riding frames had a cut-off magenta stripe of key colour on rows 244-246 (a purple line under the scooter in every boss fight).
 // The real PNGs are decoded here; after clearMagenta on the rows the shooter cleans, no magenta remains there, and the cyan glow stays.
 (() => {

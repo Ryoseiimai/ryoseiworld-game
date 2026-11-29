@@ -283,7 +283,7 @@
     },
     kateino: {
       name: 'カテイノジジョウ', sheet: 'kateino', bg: 'bg_minamo', hp: 620, x: 400, drawH: 212, bodyR: 84, bodyDY: 6, feet: 0.42, feetGlow: true,
-      moveA: 120, moveF: 0.45, color: '#ffc27a',
+      moveA: 120, moveF: 0.45, color: '#ffc27a', hitLight: [0.4, 0.22],
       lines: { intro: ['カテイノジジョウ', 'しょうらい\nどうするの？'],
         bursts: { 75: '…ほんとは\nしんぱいなだけ', 50: 'あの子 なにか\nつくってるの?', 25: 'ちょっと みせて', 0: '…すごいじゃない' },
         // R400: the first hint names the button (「プレイテスト」 at the bottom right), not 「とくぎ」, so players know what to press before hint2 at 16 s.
@@ -1033,6 +1033,9 @@
   }
 
   var BOSS_FLASH_GAP = 0.25;
+  // R821: the white copy (0.6) and the bright 'lighter' copy (0.55) on a hit turned the pale cream カテイノジジョウ into a solid white block
+  // with no windows, door or clock left (square-46). A boss can set hitLight [white, bright] to dim both; the others keep 0.6 and 0.55.
+  function bossHitLight(d) { return (d && d.hitLight) || [0.6, 0.55]; }
   function damageBoss(w, dmg, s, crown) {
     var b = w.b;
     b.hp = Math.max(0, b.hp - dmg);
@@ -1298,7 +1301,7 @@
   }
 
   var SIM = {
-    W: W, H: H, BOSS_FLASH_GAP: BOSS_FLASH_GAP, FIRE_INTERVAL: FIRE_INTERVAL, RAPID_INTERVAL: RAPID_INTERVAL, PLAY_T: PLAY_T, PLAY_B: PLAY_B, CHARGE_FULL: CHARGE_FULL, BARRIER_BACK: BARRIER_BACK, SHOW_TIME: SHOW_TIME, SHOW_COOLDOWN: SHOW_COOLDOWN,
+    W: W, H: H, BOSS_FLASH_GAP: BOSS_FLASH_GAP, bossHitLight: bossHitLight, FIRE_INTERVAL: FIRE_INTERVAL, RAPID_INTERVAL: RAPID_INTERVAL, PLAY_T: PLAY_T, PLAY_B: PLAY_B, CHARGE_FULL: CHARGE_FULL, BARRIER_BACK: BARRIER_BACK, SHOW_TIME: SHOW_TIME, SHOW_COOLDOWN: SHOW_COOLDOWN,
     clearMagenta: clearMagenta, keyStripe: keyStripe, greyBox: greyBox,
     BOSSES: BOSSES, WEAPONS: WEAPONS, weaponLabel: weaponLabel, DEFAULT_VOICES: DEFAULT_VOICES, normalizeWeapons: normalizeWeapons, normalizeOptions: normalizeOptions,
     hitboxes: hitboxes, MUSIC: MUSIC, beatInfo: beatInfo, pressBeat: pressBeat, setCombo: setCombo, setStage: setStage, result: result,
@@ -2311,13 +2314,13 @@
     }
     ctx.save(); ctx.translate(bx, b.y); ctx.scale(bsq.sx, bsq.sy); ctx.translate(-bx, -b.y);
     drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, false, d.name);
-    var wimg = b.whiteT > 0 && whiteOf(frameImg(S, d.sheet, f[0], f[1]));
+    var wimg = b.whiteT > 0 && whiteOf(frameImg(S, d.sheet, f[0], f[1])), hl = bossHitLight(d);
     if (wimg) {
       var ws = h / wimg.height, ww = wimg.width * ws;
-      ctx.globalAlpha = 0.6; ctx.drawImage(wimg, bx - ww / 2, b.y - h / 2, ww, h); ctx.globalAlpha = 1;
+      ctx.globalAlpha = hl[0]; ctx.drawImage(wimg, bx - ww / 2, b.y - h / 2, ww, h); ctx.globalAlpha = 1;
     }
     if (b.flash > 0.05) {
-      ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = b.flash * 0.55;
+      ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = b.flash * hl[1];
       drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, false);
       ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     }
