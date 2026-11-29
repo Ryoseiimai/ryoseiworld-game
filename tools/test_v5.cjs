@@ -3385,6 +3385,8 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const rows=faces([{kind:'npc',x:3,foot:500,w:50,h:70},{kind:'numberperson',x:6,foot:700,w:50,h:70},{kind:'buildings',x:5,foot:600,w:200,h:200},{kind:'npc',x:30,foot:400,w:50,h:70},{kind:'hero',x:4,foot:450,w:50,h:70}]);
   assert.equal(rows.length,2,'only people on screen count '+JSON.stringify(rows));
   assert(rows[0][0]<=330-6&&rows[0][1]>=330+30,'the face of a person (top 330) is inside its row '+rows[0]);
+  // R820: a wandering enemy's head is kept clear too (the band crossed the crow in mobile-09).
+  {const er=faces([{kind:'enemies',x:5,foot:500,w:56,h:68},{kind:'enemies',x:30,foot:500,w:56,h:68}]);assert.equal(er.length,1,'an enemy on screen counts as a face '+JSON.stringify(er));assert(er[0][0]<=332-6&&er[0][1]>=332+30,'the enemy head (top 332) is inside its row '+er[0]);}
   const mk=faceRows=>new Function('g','camera','TILE','H','dimensions','BIG','hudTop','fieldSignRects','fieldFaceRows',src('noiseRow')+'\nreturn noiseRow;')({y:1400},{y:0},48,960,o=>({w:o.w,h:o.h}),()=>false,190,[],faceRows);
   let shown=0;for(let k=0;k<300;k++){const a=240+Math.random()*400,fr=[[a,a+41]];const y=mk(fr)(null);if(y===-999)continue;shown++;assert(y+22<a||y-22>a+41,'not across a face '+[y,a]);}
   assert(shown>200,'the band still shows beside the faces '+shown);}
