@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T00:39:59.255Z",
-  "branch": "claude/autodev-20261122-0921-R683",
-  "task": "R683 ミナモにバスで着いた時、ともだちの いえが画面の左端で半分切れていたので、家を西へ動かし、元の場所に桜の木を置いた",
-  "summary": "全章のスクショを見て、ミナモに着いた時に左端で半分切れる友達の家を直す所に選んだ\n友達の家を西へ3マス動かし、元の場所に桜の木を置いて、出口の着地も家の前に合わせた\n着いた時の画面で建物が端で切れないことと、家と木が重ならないことのテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1199/mobile-02-mode-select.jpg",
-   "shots/1199/mobile-19-custom-og-credit-card.jpg",
-   "shots/1199/mobile-34-chapter-1-play.jpg",
-   "shots/1199/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "8153535",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44966928950"
- },
- {
   "at": "2026-11-22T01:52:08.472Z",
   "branch": "claude/autodev-20261122-1020-R684",
   "task": "R684 町に着いた時、ちずの看板と電柱が画面の右端で半分切れていたので、看板を西へ動かし、ポストを北西の芝生へ移した",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "6f98778",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46212303881"
+ },
+ {
+  "at": "2026-11-29T02:06:21.471Z",
+  "branch": "claude/autodev-20261129-1021-R817",
+  "task": "R817 ネオンシティの看板の石の台のまわりに緑の草と土が残り、紫の床の上で浮いて見えていたので、絵を読む時に草と土を消した",
+  "summary": "ネオンシティの看板の石の台のまわりに、緑の草と土が残っていた\n絵を読む時に、台の幅の外と草と土の色だけを消すようにした\n台の白いふちと石が残り、草が消えたことを確かめる試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1432/mobile-02-mode-select.jpg",
+   "shots/1432/mobile-19-custom-og-credit-card.jpg",
+   "shots/1432/mobile-34-chapter-1-play.jpg",
+   "shots/1432/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fe32f08",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46213483292"
  }
 ]
