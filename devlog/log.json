@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T21:42:11.959Z",
-  "branch": "claude/autodev-20261122-0621-R680",
-  "task": "R680 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、主人公が町の人に重なるのを一番大きい所に選んだ\nキックボードに乗っている間は、人の横で止まる幅を36pxから44pxにした\n止まる位置と話しかけられることを確かめるテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1193/mobile-02-mode-select.jpg",
-   "shots/1193/mobile-19-custom-og-credit-card.jpg",
-   "shots/1193/mobile-34-chapter-1-play.jpg",
-   "shots/1193/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "04f9126",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44952128856"
- },
- {
   "at": "2026-11-21T21:51:35.476Z",
   "branch": "claude/autodev-20261122-0621-R680",
   "task": "R680 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "befa5f3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46203203316"
+ },
+ {
+  "at": "2026-11-29T00:34:38.304Z",
+  "branch": "claude/autodev-20261129-0921-R816",
+  "task": "R816 遊んで一番気になる所を1つ直す",
+  "summary": "章の札と THE END の後ろは、家が札の下に隠れて帯と格子だけに見えていた\n札の画面だけ地面を札の上まで上げ、家と店を札の上に描いた\n家が札の上に出て横にはみ出さない試験を足し、前と後のスクショを比べた",
+  "result": "pass",
+  "shots": [
+   "shots/1425/mobile-02-mode-select.jpg",
+   "shots/1425/mobile-19-custom-og-credit-card.jpg",
+   "shots/1425/mobile-34-chapter-1-play.jpg",
+   "shots/1425/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "46d7e2f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46206236494"
  }
 ]
