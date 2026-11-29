@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T06:46:20.954Z",
-  "branch": "claude/autodev-20261122-1521-R689",
-  "task": "R689 電気屋の奥でサーバーの棚がテレビの山の右の画面に重なっていたので、サーバーを1マス東へ動かした",
-  "summary": "全章のスクショを見て、電気屋の奥でサーバーの棚がテレビの山に重なる所を直す所に選んだ\nサーバーを1マス東へ動かし、テレビの山との間を11pxあけた。修理の机とも重ならない\n二つが重ならないことと、サーバーに下から話しかけられることをテストにした",
-  "result": "pass",
-  "shots": [
-   "shots/1207/mobile-02-mode-select.jpg",
-   "shots/1207/mobile-19-custom-og-credit-card.jpg",
-   "shots/1207/mobile-34-chapter-1-play.jpg",
-   "shots/1207/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "1917908",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44994445181"
- },
- {
   "at": "2026-11-22T07:43:47.921Z",
   "branch": "claude/autodev-20261122-1621-R690",
   "task": "R690 全章のスクショから、町の家の東でカラスの敵が電柱の上に重なり一つの黒い塊に見える所を選んだが、決まりのテストとぶつかるので次の件に分けた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "8a73412",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46225670548"
+ },
+ {
+  "at": "2026-11-29T05:42:08.021Z",
+  "branch": "claude/autodev-20261129-1421-R822",
+  "task": "R822 全章のスクショから確認役が5つ挙げたので確かめた。外の「話す」ボタンが地図に乗るのは R789 で確かめた形、戦いのソラの札が光から離れているのは R596 で光と札の間を空けた形、メニューの下の「▼ 続き」は R798 で決めた形、ランク86位の人の灰色の顔は R797 で確かめた数字の人の絵、プロローグのベッドは画面の中に収まっていたので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、見まちがいだったので直さなかった\nBUG KING の横の赤い点は1から2画素の火花で、体の絵の一部なので残した",
+  "result": "pass",
+  "shots": [
+   "shots/1440/mobile-02-mode-select.jpg",
+   "shots/1440/mobile-19-custom-og-credit-card.jpg",
+   "shots/1440/mobile-34-chapter-1-play.jpg",
+   "shots/1440/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c77f9fc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46229332687"
  }
 ]
