@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T22:01:46.825Z",
-  "branch": "claude/autodev-20261122-0621-R680",
-  "task": "R680 コンビニの右下の床が空いていて店に何も無いように見えたので、お菓子の棚とごみ箱を出口への道をふさがずに置いた",
-  "summary": "全章のスクショを確認役に見せ、コンビニの右下の床が空いているのを一番大きい所に選んだ\n冷蔵庫の下にお菓子の棚、出口の右にごみ箱を置き、棚は調べられるようにした\n棚とごみ箱が出口への道をふさがないことを確かめるテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1195/mobile-02-mode-select.jpg",
-   "shots/1195/mobile-19-custom-og-credit-card.jpg",
-   "shots/1195/mobile-34-chapter-1-play.jpg",
-   "shots/1195/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "6f42785",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44952954049"
- },
- {
   "at": "2026-11-21T22:50:30.324Z",
   "branch": "claude/autodev-20261122-0721-R681",
   "task": "R681 自分の部屋の下の床が空いていて間延びして見えたので、左下に鉢植え、右下にごみ箱を階段と出口の札をふさがずに置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "dc918f2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46207042246"
+ },
+ {
+  "at": "2026-11-29T00:56:51.999Z",
+  "branch": "claude/autodev-20261129-0921-R816",
+  "task": "R816 ネオンシティの木の根もとに、草を消した後の土の粒が点々と残り、影も根から離れていたので、粒を消して影を根の下に寄せた",
+  "summary": "ネオンシティの木の根もとに、草を消した後の茶色の粒が点々と残っていた\n幹につながらない粒を消し、ピンクの花びらだけを残すようにした\n影を根のいちばん下に寄せ、粒が消えたことと影の位置を確かめる試験を足した",
+  "result": "pass",
+  "shots": [
+   "shots/1429/mobile-02-mode-select.jpg",
+   "shots/1429/mobile-19-custom-og-credit-card.jpg",
+   "shots/1429/mobile-34-chapter-1-play.jpg",
+   "shots/1429/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "7f411be",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46207468425"
  }
 ]
