@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T05:44:03.863Z",
-  "branch": "claude/autodev-20261122-1421-R688",
-  "task": "R688 町に着いた時、公園の桜の木が画面の右端で半分切れていたので、置き場所が無い木を砂場の横から外した",
-  "summary": "全章のスクショを確認役に見せ、町の公園の桜の木が着いた時の画面の右端で半分切れる所を直す所に選んだ\n砂場と歩道の間には木を画面の内か外に収める場所が無いので、桜の木を外した\nどの木も着いた時の画面の端で切れないこと、砂場のふちに立たないことのテストにした",
-  "result": "pass",
-  "shots": [
-   "shots/1205/mobile-02-mode-select.jpg",
-   "shots/1205/mobile-19-custom-og-credit-card.jpg",
-   "shots/1205/mobile-34-chapter-1-play.jpg",
-   "shots/1205/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7441cbd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44990007427"
- },
- {
   "at": "2026-11-22T06:46:20.954Z",
   "branch": "claude/autodev-20261122-1521-R689",
   "task": "R689 電気屋の奥でサーバーの棚がテレビの山の右の画面に重なっていたので、サーバーを1マス東へ動かした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "1ff74fd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46224936860"
+ },
+ {
+  "at": "2026-11-29T04:51:52.260Z",
+  "branch": "claude/autodev-20261129-1321-R821",
+  "task": "R821 カテイノジジョウが弾に当たった時に白い四角だけに見えていたので、当たった時の白と明るい重ねを弱め、窓と扉と時計が見えるようにした",
+  "summary": "カテイノジジョウが弾に当たった時、白い四角だけに見えていた\nこのボスだけ当たった時の白と明るい重ねを弱め、窓と扉と時計が見えるようにした\n光の強さを確かめる試験を足し、手元の試験と全章の画面撮りが通った",
+  "result": "pass",
+  "shots": [
+   "shots/1439/mobile-02-mode-select.jpg",
+   "shots/1439/mobile-19-custom-og-credit-card.jpg",
+   "shots/1439/mobile-34-chapter-1-play.jpg",
+   "shots/1439/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "8a73412",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46225670548"
  }
 ]
