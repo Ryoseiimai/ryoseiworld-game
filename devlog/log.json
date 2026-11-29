@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T05:13:26.036Z",
-  "branch": "claude/autodev-20261122-1321-R687",
-  "task": "R687 町の公園のおじいさんが「公園」の看板の左の柱に寄りかかって見えていたので、看板とベンチを東へ少し動かして24px離した",
-  "summary": "全章のスクショを確認役に見せ、町の公園のおじいさんが看板の柱にくっつく所を直す所に選んだ\n看板とベンチを0.18マス東へ動かし、おじいさんと左の柱の間を16pxから24pxにした\n柱から24px離れること、右の柱が砂場の縁にかからないことのテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1204/mobile-02-mode-select.jpg",
-   "shots/1204/mobile-19-custom-og-credit-card.jpg",
-   "shots/1204/mobile-34-chapter-1-play.jpg",
-   "shots/1204/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "f391e50",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44987451234"
- },
- {
   "at": "2026-11-22T05:44:03.863Z",
   "branch": "claude/autodev-20261122-1421-R688",
   "task": "R688 町に着いた時、公園の桜の木が画面の右端で半分切れていたので、置き場所が無い木を砂場の横から外した",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "a9ae06e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46221272191"
+ },
+ {
+  "at": "2026-11-29T04:41:27.835Z",
+  "branch": "claude/autodev-20261129-1321-R821",
+  "task": "R821 遊んで一番気になる所を1つ直す",
+  "summary": "町のノイズの帯が、歩くカラスの頭を横切っていた\n帯がよける行に画面の敵の上半分を足し、カラスの頭に帯がかからなくなった\n敵の行を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
+  "result": "pass",
+  "shots": [
+   "shots/1438/mobile-02-mode-select.jpg",
+   "shots/1438/mobile-19-custom-og-credit-card.jpg",
+   "shots/1438/mobile-34-chapter-1-play.jpg",
+   "shots/1438/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1ff74fd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46224936860"
  }
 ]
