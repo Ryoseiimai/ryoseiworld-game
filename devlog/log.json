@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T05:04:30.787Z",
-  "branch": "claude/autodev-20261122-1321-R687",
-  "task": "R687 町の公園のおじいさんが「公園」の看板の左の柱に寄りかかって見えていたので、看板とベンチを東へ少し動かして24px離した",
-  "summary": "全章のスクショを確認役に見せ、町の公園のおじいさんが看板の柱にくっつく所を直す所に選んだ\n看板とベンチを0.18マス東へ動かし、おじいさんと左の柱の間を16pxから24pxにした\n柱から24px離れること、右の柱が砂場の縁にかからないことのテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1203/mobile-02-mode-select.jpg",
-   "shots/1203/mobile-19-custom-og-credit-card.jpg",
-   "shots/1203/mobile-34-chapter-1-play.jpg",
-   "shots/1203/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d37722e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44987105069"
- },
- {
   "at": "2026-11-22T05:13:26.036Z",
   "branch": "claude/autodev-20261122-1321-R687",
   "task": "R687 町の公園のおじいさんが「公園」の看板の左の柱に寄りかかって見えていたので、看板とベンチを東へ少し動かして24px離した",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "fbb3988",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46220504954"
+ },
+ {
+  "at": "2026-11-29T03:49:28.791Z",
+  "branch": "claude/autodev-20261129-1221-R820",
+  "task": "R820 ヒダマリちょうのノイズの帯が歩くカラスの頭を横切っていたので、画面の敵の頭も人の顔と同じように帯がよけるようにした",
+  "summary": "町のノイズの帯が、歩くカラスの頭を横切っていた\n帯がよける行に画面の敵の上半分を足し、カラスの頭に帯がかからなくなった\n敵の行を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
+  "result": "pass",
+  "shots": [
+   "shots/1437/mobile-02-mode-select.jpg",
+   "shots/1437/mobile-19-custom-og-credit-card.jpg",
+   "shots/1437/mobile-34-chapter-1-play.jpg",
+   "shots/1437/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a9ae06e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46221272191"
  }
 ]
