@@ -2959,8 +2959,14 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const solid=(from,to)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4)if(d[i+3]>=16)n++;return n;};
   const cut=Math.floor(h*.80),grass=count(55,160,cut,h),blue=count(200,250,0,cut),above=Buffer.from(d.subarray(0,cut*w*4));
   assert(grass>=800,'the sign stood on grass: '+grass);assert(blue>=5000,'the panel is blue: '+blue);
-  const cleared=clearBasePixels(d,w,h,CLEAR_BASE['station_sign:1_1']);assert(cleared>=grass,'every grass pixel is cleared: '+cleared);
-  assert.equal(count(55,160,cut,h,.3),0,'no grass is left round the base');assert.equal(count(0,60,cut,h,.3),0,'no brown dirt or pink flower is left round the base');
+  const P=CLEAR_BASE['station_sign:1_1'],xl=Math.round(w*P.xl),xr=Math.round(w*P.xr),yb=Math.round(h*P.yb);
+  const rim=()=>{let n=0;for(let y=cut;y<=yb;y++)for(let x=xl;x<=xr;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(!q||(q[2]>P.lmax||q[1]<.3)&&!(q[0]>=55&&q[0]<=160&&q[1]>=.3))n++;}return n;};
+  const rimBefore=rim();assert(rimBefore>=6000,'the grey stone and its light rim fill the base: '+rimBefore);
+  const cleared=clearBasePixels(d,w,h,P);assert(cleared>=grass,'every grass pixel is cleared: '+cleared);
+  assert.equal(rim(),rimBefore,'the grey stone, its light rim and the dark outline inside the base are all kept');
+  let darkGreen=0,under=0;for(let y=cut;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;if(y>yb)under++;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(q&&q[0]>=55&&q[0]<=160&&q[1]>=.3)darkGreen++;}
+  assert.equal(darkGreen,0,'no green is left, dark outlines of the tufts included');assert.equal(under,0,'nothing is left under the base');
+  assert.equal(count(55,160,cut,h,.3),0,'no grass is left round the base');{let dirt=0;for(let i=cut*w*4;i<d.length;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&(x[0]<=60||x[0]>=320)&&x[1]>=.3&&x[2]>=.2&&x[2]<=P.lmax)dirt++;}assert.equal(dirt,0,'no brown dirt or pink flower is left round the base');}
   assert(solid(cut,Math.floor(h*.95))>=8000,'the stone base and the post are kept: '+solid(cut,Math.floor(h*.95)));
   let outside=0;for(let y=cut;y<h;y++)for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>=16&&(x<Math.round(w*106/362)||x>Math.round(w*260/362)))outside++;assert.equal(outside,0,'nothing is left beside the base');
   assert(above.equals(d.subarray(0,cut*w*4)),'the panel above the base is unchanged');}
