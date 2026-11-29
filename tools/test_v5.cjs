@@ -4415,6 +4415,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(!/bctx\.drawImage\(canvas,0,H-6,W,6,0,bot,bw,bh-bot\)/.test(bd),'R566: the bottom rows are no longer stretched down the band');
   assert(/getImageData\(0,y,bw,1\)/.test(band)&&/fillRect\(0,y,bw,h\)/.test(band),'R566: the band is filled with the average of the edge row');}
  result.push('R566: 縦長のスマホで画面の上下の帯を、端の行の平均の1色でうめた PASS');
+ // R818: the band takes the most common colour of the edge row, not the average, so a purple floor with a grey road does not give a grey band.
+ {const band=(html.match(/function backdropBand\([^\n]*/)||[''])[0];
+  assert(/>>4/.test(band)&&/c\.n>best\.n/.test(band)&&/best\.r\/best\.n/.test(band),'R818: the band colour is the biggest colour group of the edge row');
+  assert(!/r\/n\)\}/.test(band),'R818: the band is no longer the plain average');}
+ result.push('R818: 画面の上下の帯の色を、端の行で一番多い色にした PASS');
  // R580: while a window is open, the backdrop (bands and side blur) gets the same dark cover as the stage, so the bands do not stay bright khaki.
  {const bd=(html.match(/function drawBackdrop\(\)\{[^\n]*/)||[''])[0],dim=(html.match(/const MODAL_DIM='(#[0-9a-f]{8})'/)||[])[1],css=(html.match(/\.modal\{[^}]*background:(#[0-9a-f]{8})/)||[])[1];
   assert(dim&&dim===css,'R580: the backdrop cover is the same colour as the window cover '+dim+' '+css);
