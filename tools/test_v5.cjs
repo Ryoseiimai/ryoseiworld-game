@@ -2947,6 +2947,24 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(clearGrassPixels(d,w,h,.82,110)>=grass,'every grass pixel is cleared');assert.equal(count(0,110,cut,h),0,'no grass is left under the bin');
   assert.equal(count(140,220,cut,h),teal,'the teal legs are kept');assert(above.equals(d.subarray(0,cut*w*4)),'the bin above the grass is unchanged');}
  result.push('R811: ゴミ箱の足元の草を、読み込む時に消した PASS');
+ // R817: the neon signboard (station_sign 1_1) stood on tufts of grass and dirt that showed on the purple pavement (mobile-32). Loading clears them; the stone base, the post and the panel stay.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const CLEAR_BASE=[^\n]*\nfunction clearBasePixels[^\n]*\n/)[0];
+  const {CLEAR_BASE,clearBasePixels,hueOf}=new Function(src+'return {CLEAR_BASE,clearBasePixels,hueOf};')();
+  assert.deepEqual(Object.keys(CLEAR_BASE),['station_sign:1_1'],'only the neon signboard has its base cleared');
+  assert(html.includes('clearGrass(name,key,entry);clearBase(name,key,entry);'),'the loader clears the base after the grass');
+  const r=await runtime(),signs=[];for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const o of m.objects||[])if(o.kind==='station_sign'&&o.frame===3)signs.push(id+':'+o.id);
+  assert.deepEqual(signs,['neon:neon_sign'],'frame 3 (row 1, col 1) is only the neon signboard: '+signs.join(','));
+  const file=path.join(root,'assets','station_sign','station_sign_r1_c1.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+  const count=(lo,hi,from,to,smin=.4)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4){if(d[i+3]<16)continue;const x=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(x&&x[0]>=lo&&x[0]<=hi&&x[1]>=smin&&x[2]>=.2)n++;}return n;};
+  const solid=(from,to)=>{let n=0;for(let i=from*w*4;i<to*w*4;i+=4)if(d[i+3]>=16)n++;return n;};
+  const cut=Math.floor(h*.80),grass=count(55,160,cut,h),blue=count(200,250,0,cut),above=Buffer.from(d.subarray(0,cut*w*4));
+  assert(grass>=800,'the sign stood on grass: '+grass);assert(blue>=5000,'the panel is blue: '+blue);
+  const cleared=clearBasePixels(d,w,h,CLEAR_BASE['station_sign:1_1']);assert(cleared>=grass,'every grass pixel is cleared: '+cleared);
+  assert.equal(count(55,160,cut,h,.3),0,'no grass is left round the base');assert.equal(count(0,60,cut,h,.3),0,'no brown dirt or pink flower is left round the base');
+  assert(solid(cut,Math.floor(h*.95))>=8000,'the stone base and the post are kept: '+solid(cut,Math.floor(h*.95)));
+  let outside=0;for(let y=cut;y<h;y++)for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>=16&&(x<Math.round(w*106/362)||x>Math.round(w*260/362)))outside++;assert.equal(outside,0,'nothing is left beside the base');
+  assert(above.equals(d.subarray(0,cut*w*4)),'the panel above the base is unchanged');}
+ result.push('R817: ネオンの看板の台の足元の草と土を、読み込む時に消した PASS');
  // R812: the park bench (props 1_0) had magenta key colour round and under its iron legs in the town park and ミナモ (square-25, desktop-25). Loading greys every such pixel; the wood and the green iron stay.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_TOP,greyMagenta,hueOf}=new Function(src+'return {GREY_TOP,greyMagenta,hueOf};')();
