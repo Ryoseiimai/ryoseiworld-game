@@ -4420,6 +4420,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(/>>4/.test(band)&&/c\.n>best\.n/.test(band)&&/best\.r\/best\.n/.test(band),'R818: the band colour is the biggest colour group of the edge row');
   assert(!/r\/n\)\}/.test(band),'R818: the band is no longer the plain average');}
  result.push('R818: 画面の上下の帯の色を、端の行で一番多い色にした PASS');
+ // R819: the tower floor's light line is a dim blue, not the bright #3c7bbf grid.
+ {const m=html.match(/const TOWER_SEAM_LIGHT='#([0-9a-f]{6})'/);assert(m,'R819: tower seam colour found');
+  const v=parseInt(m[1],16),lum=((v>>16)*299+((v>>8)&255)*587+(v&255)*114)/1000;assert(lum<70,'R819: the tower seam is dim, not a bright grid: '+lum);
+  assert(!html.includes("'#3c7bbf'"),'R819: the bright grid colour is gone');}
+ result.push('R819: 塔の床の方眼の明るい線を、暗い青にした PASS');
  // R580: while a window is open, the backdrop (bands and side blur) gets the same dark cover as the stage, so the bands do not stay bright khaki.
  {const bd=(html.match(/function drawBackdrop\(\)\{[^\n]*/)||[''])[0],dim=(html.match(/const MODAL_DIM='(#[0-9a-f]{8})'/)||[])[1],css=(html.match(/\.modal\{[^}]*background:(#[0-9a-f]{8})/)||[])[1];
   assert(dim&&dim===css,'R580: the backdrop cover is the same colour as the window cover '+dim+' '+css);
