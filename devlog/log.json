@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T07:58:27.215Z",
-  "branch": "claude/autodev-20261122-1644-R692",
-  "task": "R692 町に着いた時、池の下の花だんが画面の下の端で先だけ見えていたので外した",
-  "summary": "町に着いた時、池の下の花だんが画面の下の端で先だけ見えていたので外した\n花だんが着いた時の画面で半分切れないことをテストにした\n手元のテストは513件すべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1209/mobile-02-mode-select.jpg",
-   "shots/1209/mobile-19-custom-og-credit-card.jpg",
-   "shots/1209/mobile-34-chapter-1-play.jpg",
-   "shots/1209/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d2306b0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44999934053"
- },
- {
   "at": "2026-11-22T08:42:57.295Z",
   "branch": "claude/autodev-20261122-1721-R693",
   "task": "R693 ミナモに着いた時、公園の砂場の端が地名の札の下で左の端に少し見えていたので、砂場を西へ2マス動かした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "b236862",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47110026990"
+ },
+ {
+  "at": "2026-12-03T16:02:00.090Z",
+  "branch": "claude/autodev-20261204-0041-R824",
+  "task": "R824 全章のスクショから確認役が5つ挙げたので確かめた。章の札の上の家と店は R815 で札の上に描いた形、タイトルの木の奥の家は R571・R801 で残した形、ネオンの着いた画面の広さは R704・R709 で決めた並び、砂嵐の帯は R168 の演出、友達の家の子の頭の横の守護霊は SPEC_V6 の「人のそばに浮く」形なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、仕様どおりの演出だったので直さなかった\n直す所が見つからない回が3回続いた（R822〜R824）",
+  "result": "pass",
+  "shots": [
+   "shots/1449/mobile-02-mode-select.jpg",
+   "shots/1449/mobile-19-custom-og-credit-card.jpg",
+   "shots/1449/mobile-34-chapter-1-play.jpg",
+   "shots/1449/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2b34790",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47143543764"
  }
 ]
