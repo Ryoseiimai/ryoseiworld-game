@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T07:43:47.921Z",
-  "branch": "claude/autodev-20261122-1621-R690",
-  "task": "R690 全章のスクショから、町の家の東でカラスの敵が電柱の上に重なり一つの黒い塊に見える所を選んだが、決まりのテストとぶつかるので次の件に分けた",
-  "summary": "全章のスクショを確認役に見せ、町の家の東でカラスの敵が電柱の上に重なる所を選んだ\n電柱を歩道へ移すと重なりは消えるが、決まりのテスト（R272）が落ちるので元に戻した\n直し方を決めてもらう行（R691）を ROADMAP に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1208/mobile-02-mode-select.jpg",
-   "shots/1208/mobile-19-custom-og-credit-card.jpg",
-   "shots/1208/mobile-34-chapter-1-play.jpg",
-   "shots/1208/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "17bdd5c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/44998813957"
- },
- {
   "at": "2026-11-22T07:58:27.215Z",
   "branch": "claude/autodev-20261122-1644-R692",
   "task": "R692 町に着いた時、池の下の花だんが画面の下の端で先だけ見えていたので外した",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "c77f9fc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46229332687"
+ },
+ {
+  "at": "2026-12-03T13:05:15.150Z",
+  "branch": "claude/autodev-20261203-2141-R823",
+  "task": "R823 全章のスクショから確認役が5つ挙げたので確かめた。字が小さく見えるのは縮めた画面で撮ったため（R623・R779 で確かめた）、カラス戦の窓は R768 の「窓から来た」の場面、メニューが2つだけなのは確かめ用に作った窓、部屋の「← 外へ」は R528 で階段の横に立てた札、2章の左端で家が切れるのは地図をカメラが追う途中なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、確かめ用の画面だったので直さなかった\n鍵のブランチ（ryw-lock）へは今回の指示で push できないので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1448/mobile-02-mode-select.jpg",
+   "shots/1448/mobile-19-custom-og-credit-card.jpg",
+   "shots/1448/mobile-34-chapter-1-play.jpg",
+   "shots/1448/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b236862",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47110026990"
  }
 ]
