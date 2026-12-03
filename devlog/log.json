@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T08:42:57.295Z",
-  "branch": "claude/autodev-20261122-1721-R693",
-  "task": "R693 ミナモに着いた時、公園の砂場の端が地名の札の下で左の端に少し見えていたので、砂場を西へ2マス動かした",
-  "summary": "ミナモに着いた時、公園の砂場の端が地名の札の下で左の端に見えていたので、砂場を西へ2マス動かした\n砂場が着いた時の画面より西で終わることをテストにした\n手元のテストはすべて通った（失敗0件）",
-  "result": "pass",
-  "shots": [
-   "shots/1211/mobile-02-mode-select.jpg",
-   "shots/1211/mobile-19-custom-og-credit-card.jpg",
-   "shots/1211/mobile-34-chapter-1-play.jpg",
-   "shots/1211/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4834fae",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45003287947"
- },
- {
   "at": "2026-11-22T09:58:13.824Z",
   "branch": "claude/autodev-20261122-1841-R694",
   "task": "R694 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "2b34790",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47143543764"
+ },
+ {
+  "at": "2026-12-03T18:59:20.062Z",
+  "branch": "claude/autodev-20261204-0341-R825",
+  "task": "R825 全章のスクショから確認役が4つ挙げたので確かめた。終わりの札の「GoogleのLyria」と「Xで投稿」は R473 で決めた音楽の出どころと投稿のボタン、ネオンの左上で切れる木は R727 で外へ寄せた広場の木、道の端で切れる敵は地図をカメラが追う途中、カテイノジジョウの横の電卓と白い輪は戦いの弾なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を4つ挙げた\n4つとも前の件で決めた形か、戦いの弾などの演出だったので直さなかった\n直す所が見つからない回が4回続いた（R822〜R825）",
+  "result": "pass",
+  "shots": [
+   "shots/1450/mobile-02-mode-select.jpg",
+   "shots/1450/mobile-19-custom-og-credit-card.jpg",
+   "shots/1450/mobile-34-chapter-1-play.jpg",
+   "shots/1450/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "cbccd8e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47178004538"
  }
 ]
