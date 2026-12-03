@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T09:58:13.824Z",
-  "branch": "claude/autodev-20261122-1841-R694",
-  "task": "R694 遊んで一番気になる所を1つ直す",
-  "summary": "ミナモに着いた時、公園の砂場の端が地名の札の下で左の端に見えていたので、砂場を西へ2マス動かした\n砂場が着いた時の画面より西で終わることをテストにした\n手元のテストはすべて通った（失敗0件）",
-  "result": "pass",
-  "shots": [
-   "shots/1212/mobile-02-mode-select.jpg",
-   "shots/1212/mobile-19-custom-og-credit-card.jpg",
-   "shots/1212/mobile-34-chapter-1-play.jpg",
-   "shots/1212/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "18a0bec",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45009345418"
- },
- {
   "at": "2026-11-22T10:10:10.979Z",
   "branch": "claude/autodev-20261122-1841-R694",
   "task": "R694 塔1階の「外へ」の札が床のまん中に浮いて見えたので、床の一番下の段へ動かした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "cbccd8e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47178004538"
+ },
+ {
+  "at": "2026-12-03T22:04:35.133Z",
+  "branch": "claude/autodev-20261204-0641-R826",
+  "task": "R826 全章のスクショから確認役が5つ挙げたので確かめた。家の前の主人公は塀より手前の道に立ち、重なる順も正しい。チャレンジの記録の0と実績の数のちがいは確かめ用の状態、タイトル左端の主人公は横切る途中、「BUG KING を静めた」の空きは英字の後の空きなので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた（どれも小）\n家の前の主人公は塀の手前に立っていて、ほかは確かめ用の状態か演出だったので直さなかった\n直す所が見つからない回が5回続いた（R822〜R826）",
+  "result": "pass",
+  "shots": [
+   "shots/1452/mobile-02-mode-select.jpg",
+   "shots/1452/mobile-19-custom-og-credit-card.jpg",
+   "shots/1452/mobile-34-chapter-1-play.jpg",
+   "shots/1452/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e6bef73",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47211606642"
  }
 ]
