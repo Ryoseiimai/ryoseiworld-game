@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T10:10:10.979Z",
-  "branch": "claude/autodev-20261122-1841-R694",
-  "task": "R694 塔1階の「外へ」の札が床のまん中に浮いて見えたので、床の一番下の段へ動かした",
-  "summary": "塔1階の「外へ」の札が床のまん中に浮いて見えたので、一番下の段へ動かした\n札が一番下の段にあり、そこから外へ出られることをテストにした\n手元のテストと全章のスクショ確認はすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1213/mobile-02-mode-select.jpg",
-   "shots/1213/mobile-19-custom-og-credit-card.jpg",
-   "shots/1213/mobile-34-chapter-1-play.jpg",
-   "shots/1213/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e018020",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45009882903"
- },
- {
   "at": "2026-11-22T10:38:55.137Z",
   "branch": "claude/autodev-20261122-1921-R696",
   "task": "R696 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "e6bef73",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47211606642"
+ },
+ {
+  "at": "2026-12-04T03:32:24.398Z",
+  "branch": "claude/autodev-20261204-0941-R827",
+  "task": "R827 全章のスクショから確認役が3つ挙げたので確かめた。召喚の間に敵の絵が消えるのは R564 で敵が仲間の後ろに透けないようにした形、コンビニの店員の横の灰色の霊は R197・R245 で頭の外の床へずらした守護霊、勝った後の灰色のボタンは R563 で地を濃くした形なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を3つ挙げた（大は無し）\n召喚中に敵が消える・店員の横の霊・勝った後の灰色のボタンは、前の件で決めた形だったので直さなかった\n直す所が見つからない回が6回続いた（R822〜R827）",
+  "result": "pass",
+  "shots": [
+   "shots/1454/mobile-02-mode-select.jpg",
+   "shots/1454/mobile-19-custom-og-credit-card.jpg",
+   "shots/1454/mobile-34-chapter-1-play.jpg",
+   "shots/1454/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2c0f4f0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47258539175"
  }
 ]
