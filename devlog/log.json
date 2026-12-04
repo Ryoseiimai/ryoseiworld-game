@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T21:45:56.996Z",
-  "branch": "claude/autodev-20261123-0621-R709",
-  "task": "R709 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役が見て、気になる所を4つ挙げた\n戦闘のソラの名札は24pxで描いていて、決まりどおりだった\nランクの人の顔なし・話すボタン・塔の目標の枠は直す所ではないので、変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1233/mobile-02-mode-select.jpg",
-   "shots/1233/mobile-19-custom-og-credit-card.jpg",
-   "shots/1233/mobile-34-chapter-1-play.jpg",
-   "shots/1233/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "98d8f05",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45073023093"
- },
- {
   "at": "2026-11-22T21:47:30.374Z",
   "branch": "claude/autodev-20261123-0621-R709",
   "task": "R709 ネオンに着いた時、駅の右の床が空いて間延びしていたので、着いた画面に収まり1歩左では端に出ない所へ木を1本置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "c34a961",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47368010744"
+ },
+ {
+  "at": "2026-12-04T16:53:05.315Z",
+  "branch": "claude/autodev-20261205-0121-R838",
+  "task": "R838 遊んで一番気になる所を1つ直す",
+  "summary": "スマホの一休みメニューの「戻る」が隠れていたので、窓の外を押すと閉じるようにした（R837）\nクイズ・物語の選択・店は外を押しても閉じない。smoke に外を押して閉じる確かめを足した\n呼び名が3つ・BUG KING の英字は設計書どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1474/mobile-02-mode-select.jpg",
+   "shots/1474/mobile-19-custom-og-credit-card.jpg",
+   "shots/1474/mobile-34-chapter-1-play.jpg",
+   "shots/1474/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a17da73",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47378434639"
  }
 ]
