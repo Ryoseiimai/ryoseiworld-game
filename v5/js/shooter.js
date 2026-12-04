@@ -300,7 +300,7 @@
     },
     hikaku: {
       name: 'ヒカクマオウ', sheet: 'hikaku', bg: 'bg_neon', hp: 370, x: 392, drawH: 224, bodyR: 67, bodyDY: 22,
-      crown: [-6, -78, 32], moveA: 180, moveF: 0.6, color: '#ffd94a',
+      crown: [-6, -78, 32], moveA: 180, moveF: 0.6, color: '#ffd94a', hitLight: [0.4, 0.22],
       lines: { intro: ['ヒカクマオウ', 'おなじ としで\nもう しゃちょう'],
         bursts: { 75: 'きのうの じぶんより\nすすんでる', 50: 'くらべる あいては\nきのうの じぶん', 25: 'はやさは ひとそれぞれ', 0: '…じぶんの はやさで いい' },
         hint: ['ソラ', 'すうじに あたると よわる。\nみどりの「じぶんの ペース」で もどる'],
@@ -1035,6 +1035,7 @@
   var BOSS_FLASH_GAP = 0.25;
   // R821: the white copy (0.6) and the bright 'lighter' copy (0.55) on a hit turned the pale cream カテイノジジョウ into a solid white block
   // with no windows, door or clock left (square-46). A boss can set hitLight [white, bright] to dim both; the others keep 0.6 and 0.55.
+  // R830: the gold-and-red ヒカクマオウ washed out to cream on hit the same way (square-48), so it uses the same dim light.
   function bossHitLight(d) { return (d && d.hitLight) || [0.6, 0.55]; }
   function damageBoss(w, dmg, s, crown) {
     var b = w.b;
