@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T23:52:25.005Z",
-  "branch": "claude/autodev-20261123-0821-R711",
-  "task": "R711 コンビニの雑誌の棚の下から入口の左までの床が空いて間延びしていたので、左下の角に鉢植えを置いた",
-  "summary": "コンビニの左下で雑誌の棚の下の床が空いていたので、鉢植えを1つ置いた\n鉢植えは左の壁と棚にかからず、入口から外への道もふさがない\nそのことをテストに足し、全章のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1239/mobile-02-mode-select.jpg",
-   "shots/1239/mobile-19-custom-og-credit-card.jpg",
-   "shots/1239/mobile-34-chapter-1-play.jpg",
-   "shots/1239/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "cb2b2d8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45084703650"
- },
- {
   "at": "2026-11-23T00:01:38.814Z",
   "branch": "claude/autodev-20261123-0821-R711",
   "task": "R711 コンビニの雑誌の棚の下から入口の左までの床が空いて間延びしていたので、左下の角に鉢植えを置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "b04108b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47411214573"
+ },
+ {
+  "at": "2026-12-04T21:00:55.390Z",
+  "branch": "claude/autodev-20261205-0521-R841",
+  "task": "R841 スマホの戦いで、画面の下の帯が波の線の灰色に時々変わり、上の青とちがって見えていたので、戦いの間は帯を戦いの地の色で塗るようにした。召喚で画面が暗い間は前の塗り方のまま。確認役が挙げた砂場の横の家・塔の下り口・街灯の上のクモ・カラス戦の窓の枠は今回は見送った",
+  "summary": "スマホの戦いで、下の帯が時々灰色に変わる所を直した（R841）\n戦いの間は、上下の帯を戦いの地の色で塗るようにした\n召喚で画面が暗い間は、帯も前と同じく暗くなるようにした",
+  "result": "pass",
+  "shots": [
+   "shots/1480/mobile-02-mode-select.jpg",
+   "shots/1480/mobile-19-custom-og-credit-card.jpg",
+   "shots/1480/mobile-34-chapter-1-play.jpg",
+   "shots/1480/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b6b5ba0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47422542717"
  }
 ]
