@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T00:01:38.814Z",
-  "branch": "claude/autodev-20261123-0821-R711",
-  "task": "R711 コンビニの雑誌の棚の下から入口の左までの床が空いて間延びしていたので、左下の角に鉢植えを置いた",
-  "summary": "コンビニの左下で雑誌の棚の下の床が空いていたので、鉢植えを1つ置いた\n鉢植えは左の壁と棚にかからず、入口から外への道もふさがない\nそのことをテストに足し、全章のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1240/mobile-02-mode-select.jpg",
-   "shots/1240/mobile-19-custom-og-credit-card.jpg",
-   "shots/1240/mobile-34-chapter-1-play.jpg",
-   "shots/1240/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3465ea9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45085181183"
- },
- {
   "at": "2026-11-23T00:42:39.981Z",
   "branch": "claude/autodev-20261123-0921-R712",
   "task": "R712 友達の家のラグの下の床が空いて間延びしていたので、左下に本棚、右下にごみ箱を出口への道をふさがずに置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "b6b5ba0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47422542717"
+ },
+ {
+  "at": "2026-12-04T21:44:06.101Z",
+  "branch": "claude/autodev-20261205-0621-R842",
+  "task": "R842 カテイノジジョウ戦の右下の「プレイテスト」の字が上の縁に寄り、下の金色の棒との間だけ空いて窮屈に見えたので、行の高さを24pxにして字を少し下げ、上と下の空きを約4pxずつにした。ネオンシティの置物の少なさ・町の灰色の守護霊・章カードの「続く」の行・タイトルで端から出てくる主人公は、これまでの直しと作りの意図どおりなので見送った",
+  "summary": "カテイノジジョウ戦の「プレイテスト」の字が上の縁に寄っていたので下げた（R842）\n字の上と金色の棒の間を約4pxずつにし、ほかのとくぎ名も同じ形になった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1481/mobile-02-mode-select.jpg",
+   "shots/1481/mobile-19-custom-og-credit-card.jpg",
+   "shots/1481/mobile-34-chapter-1-play.jpg",
+   "shots/1481/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fa0fcf0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47429712091"
  }
 ]
