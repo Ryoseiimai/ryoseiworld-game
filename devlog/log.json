@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T11:46:06.390Z",
-  "branch": "claude/autodev-20261122-2022-R697",
-  "task": "R697 町の公園の砂場の子が砂場の枠の上に立って見えたので、4分の1マス下の砂の上へ動かした",
-  "summary": "町の公園で、ゲームの子が砂場の木の枠の上に立って見えたので、4分の1マス下の砂の上へ動かした\n子の足が枠より下の砂にあることをテストにした。髪どめから1.6マス、話すボタンから12px以上はそのまま\n手元のテストと全章のスクショ確認はすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1216/mobile-02-mode-select.jpg",
-   "shots/1216/mobile-19-custom-og-credit-card.jpg",
-   "shots/1216/mobile-34-chapter-1-play.jpg",
-   "shots/1216/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "93db932",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45018132859"
- },
- {
   "at": "2026-11-22T12:45:45.799Z",
   "branch": "claude/autodev-20261122-2121-R698",
   "task": "R698 図書館の時計が検索の機械の真上にくっついて見えたので、壁の高い所へ上げた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "92d1745",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47275379043"
+ },
+ {
+  "at": "2026-12-04T06:53:46.818Z",
+  "branch": "claude/autodev-20261204-1521-R830",
+  "task": "R830 ヒカクマオウが弾に当たった時に金と赤が抜けてクリーム色に見えていたので、カテイノジジョウと同じく当たった時の白と明るい重ねを弱めた",
+  "summary": "全章を画面撮りし、確認役が1つ挙げた（ヒカクマオウが当たると白く抜ける）\nヒカクマオウの当たった時の光を、カテイノジジョウと同じ弱さにした\n前と後のスクショ（square-48）で金と赤が見えることを確かめ、確認を1つ足した",
+  "result": "pass",
+  "shots": [
+   "shots/1457/mobile-02-mode-select.jpg",
+   "shots/1457/mobile-19-custom-og-credit-card.jpg",
+   "shots/1457/mobile-34-chapter-1-play.jpg",
+   "shots/1457/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d24842d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47283548308"
  }
 ]
