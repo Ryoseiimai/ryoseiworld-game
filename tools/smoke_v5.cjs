@@ -269,6 +269,14 @@ async function runViewport(browser, url, vp, errors, shots) {
           await shot('menu-top');
           if (mt && mt.over && !mt.more) errors.push({ kind: 'layout', viewport: vp.name, message: tag('field menu: buttons run past the window, but no "▼ 続き" bar shows') });
           if (mt && mt.cut.length) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`field menu: the button "${mt.cut[0]}" is cut at the bottom of the window`) });
+          // R837: 「戻る」 sits below 「▼ 続き」 on a phone, so tapping the dark area outside the panel must close the field menu.
+          const spot = await page.evaluate(() => { const m = document.getElementById('modal'), pn = document.querySelector('#modal > .panel'); if (!m || !pn) return null;
+            const a = m.getBoundingClientRect(), p = pn.getBoundingClientRect(); return p.top - a.top > 20 ? { x: Math.round(a.left + a.width / 2), y: Math.round(a.top + (p.top - a.top) / 2) } : null; });
+          if (spot) {
+            await page.mouse.click(spot.x, spot.y); await sleep(300);
+            if (!(await page.evaluate(() => document.getElementById('modal').hidden))) errors.push({ kind: 'flow', viewport: vp.name, message: tag('field menu: tapping the dark area outside the panel did not close it') });
+            else { await menuBtn.click({ timeout: 3000 }); await sleep(300); }
+          }
           const opened = await page.evaluate(() => { const b = [...document.querySelectorAll('#modal-buttons button')].find(x => x.textContent === 'きずな'); if (!b) return false; b.click(); return true; });
           await sleep(300);
           if (opened) {
