@@ -1366,7 +1366,10 @@
   // R813: the boss fight loads bugking itself, so R810's grey box (v5/index.html GREY_BOX) never reached it and the magenta strip down the left edge of the crown
   // (columns 92-106, rows 32-77 of 349x288) showed as a pink line in every BUG KING fight (desktop-44). Row 0 (the idle frames) gets the same box:
   // [left, right, top, bottom, highest hue, highest lightness]; magenta-ish pixels there turn grey of the same lightness, the sparks and the right side stay.
-  function keyStripe() { return { ryosei: { row: 1, from: 0.96 }, bugking: { row: 0, box: [0.264, 0.304, 0.112, 0.27, 355, 0.93] } }; }  // a function, so the Node tests (which stop above) can read it
+  // R832: the standing frame at the start of the fight (ryosei row 0) and the hurt, lose and win frames (row 3) have the same magenta key colour under the shoes and
+  // at the scooter's front post as the command battles (R831, v5/index.html GREY_BOX 'ryosei:0_0'); the boss fight loads ryosei itself, so it showed as purple specks
+  // at the feet in the first moment of every boss fight. boxRows greys those rows with R831's box; the riding row 1 keeps R803's cleaning.
+  function keyStripe() { return { ryosei: { row: 1, from: 0.96, boxRows: { 0: [0, 1, 0.83, 1, 330, 0.85], 3: [0, 1, 0.83, 1, 330, 0.85] } }, bugking: { row: 0, box: [0.264, 0.304, 0.112, 0.27, 355, 0.93] } }; }  // a function, so the Node tests (which stop above) can read it
   // Greys magenta-ish pixels (hue 270 to box[4], saturation over .25, lightness up to box[5]) inside the box of a w x h RGBA array (in place); returns how many changed.
   function greyBox(d, w, h, box) {
     var n = 0, c0 = Math.floor(w * box[0]), c1 = Math.floor(w * box[1]), r0 = Math.floor(h * box[2]), r1 = Math.floor(h * box[3]);
@@ -1397,13 +1400,14 @@
   }
   function clearKeyStripe(name, row, img) {
     var plan = keyStripe()[name];
-    if (!plan || plan.row !== row || !hasDOM) return img;
+    var box = plan && (plan.boxRows && plan.boxRows[row] || plan.row === row && plan.box);
+    if (!plan || (plan.row !== row && !box) || !hasDOM) return img;
     try {
       var w = img.naturalWidth || img.width, h = img.naturalHeight || img.height;
       var c = document.createElement('canvas'); c.width = w; c.height = h;
       var g = c.getContext('2d', { willReadFrequently: true });
       g.drawImage(img, 0, 0);
-      if (plan.box) { var all = g.getImageData(0, 0, w, h); greyBox(all.data, w, h, plan.box); g.putImageData(all, 0, 0); return c; }
+      if (box) { var all = g.getImageData(0, 0, w, h); greyBox(all.data, w, h, box); g.putImageData(all, 0, 0); return c; }
       var y0 = Math.floor(h * plan.from), im = g.getImageData(0, y0, w, h - y0);
       clearMagenta(im.data);
       g.putImageData(im, 0, y0);

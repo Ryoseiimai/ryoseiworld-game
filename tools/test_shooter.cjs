@@ -1761,6 +1761,20 @@ async function browserAdapterChecks() {
     check('R813: bugking_r0_c' + c + ' はコマンド戦（index.html の greyMagenta）と同じ色になる', Buffer.from(ref).equals(Buffer.from(im.d)));
     check('R813: bugking_r0_c' + c + ' の王冠の左の紫が灰色になり、枠の外と形は変わらない', before >= 100 && n === before && pinkIn(im.d) === 0 && outside === 0 && alpha === 0, [before, n, outside, alpha]);
   }
+  // R832: the boss fight loads ryosei itself, so R831's grey box (v5/index.html GREY_BOX 'ryosei:0_0') never reached the standing frame at the start or the hurt/lose/win frames.
+  const rp = sim.keyStripe().ryosei, box831 = html.match(/'ryosei:0_0':\[([^\]]*)\]/)[1].split(',').map(Number);
+  check('R832: ボス戦の主人公の1行目と4行目にも R831 と同じ枠をかけ、2行目は R803 のまま', rp.boxRows && JSON.stringify(rp.boxRows[0]) === JSON.stringify(box831) && JSON.stringify(rp.boxRows[3]) === JSON.stringify(box831) && !rp.boxRows[1] && rp.row === 1, [rp, box831]);
+  const gm832 = new Function(html.match(/function hueOf[^\n]*\n/)[0] + html.match(/function greyMagenta[^\n]*\n/)[0] + 'return greyMagenta;')();
+  for (const r of [0, 3]) for (let c = 0; c < 4; c++) {
+    const b = rp.boxRows[r], im = png(path.join(__dirname, '..', 'v5', 'assets', 'ryosei', 'ryosei_r' + r + '_c' + c + '.png')), was = im.d.slice(), y0 = Math.floor(im.h * b[2]);
+    const pinkLow = d => { let n = 0; for (let i = y0 * im.w * 4; i < d.length; i += 4) { if (d[i + 3] < 16) continue; const q = hue(d[i], d[i + 1], d[i + 2]); if (q && q[0] >= 270 && q[0] <= b[4] && q[1] > 0.25 && q[2] <= b[5]) n++; } return n; };
+    const before = pinkLow(was), n = sim.greyBox(im.d, im.w, im.h, b);
+    let above = 0, alpha = 0, warm = 0;
+    for (let i = 0; i < was.length; i += 4) { if (was[i + 3] !== im.d[i + 3]) alpha++; if ((i >> 2) / im.w < y0 && (was[i] !== im.d[i] || was[i + 1] !== im.d[i + 1] || was[i + 2] !== im.d[i + 2])) above++; const q = hue(was[i], was[i + 1], was[i + 2]); if (was[i + 3] > 15 && q && q[0] < 60 && q[1] > 0.5 && (was[i] !== im.d[i] || was[i + 1] !== im.d[i + 1])) warm++; }
+    const ref = was.slice(); gm832(ref, im.w, im.h, b[3], b[2], 270, b[0], b[1], b[4], b[5]);
+    check('R832: ryosei_r' + r + '_c' + c + ' はコマンド戦（index.html の greyMagenta）と同じ色になる', Buffer.from(ref).equals(Buffer.from(im.d)));
+    check('R832: ryosei_r' + r + '_c' + c + ' の靴の下の紫が灰色になり、上の部分と形と靴のオレンジは変わらない', before >= 40 && n === before && pinkLow(im.d) === 0 && above === 0 && alpha === 0 && warm === 0, [before, n, above, alpha, warm]);
+  }
 })();
 
 browserAdapterChecks().then(()=>{
