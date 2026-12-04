@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T19:33:46.941Z",
-  "branch": "claude/autodev-20261123-0421-R707",
-  "task": "R707 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショで、設定とメニューの窓が夜空だけの上に浮いて見えた\n確かめ用の入口をフィールドの上で開くようにし、テストを1つ足した\n他の4つは確かめた。札は24px、ボスの台詞の名前はR557の決まり、家の影は絵の通り",
-  "result": "pass",
-  "shots": [
-   "shots/1228/mobile-02-mode-select.jpg",
-   "shots/1228/mobile-19-custom-og-credit-card.jpg",
-   "shots/1228/mobile-34-chapter-1-play.jpg",
-   "shots/1228/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "c68f75d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45060327411"
- },
- {
   "at": "2026-11-22T19:58:08.453Z",
   "branch": "claude/autodev-20261123-0421-R707",
   "task": "R707 コンビニのレジ台の影が台の前の床に離れて落ち、台が浮いて見えたので、影を台の下に沿わせた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "e56adb4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47334580347"
+ },
+ {
+  "at": "2026-12-04T12:50:42.744Z",
+  "branch": "claude/autodev-20261204-2121-R835",
+  "task": "R835 全章のスクショから確認役が5つ挙げたので確かめた。戦いのソラの札は24pxの字（カタカナの形で小さく見える）、ヒダマリの砂嵐の帯はボスを倒すまで流れる作り、実績だけのメニューは確かめ用の窓、話すボタンと歩くタイトルの主人公は動く途中なので、どれも直さなかった",
+  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R835）\n戦いのソラの札は24pxの字で、砂嵐の帯はボスを倒すまでの作りどおり\n実績だけのメニューは確かめ用の窓なので、どれも直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1468/mobile-02-mode-select.jpg",
+   "shots/1468/mobile-19-custom-og-credit-card.jpg",
+   "shots/1468/mobile-34-chapter-1-play.jpg",
+   "shots/1468/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "8a99441",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47334835817"
  }
 ]
