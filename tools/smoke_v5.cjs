@@ -272,6 +272,12 @@ async function runViewport(browser, url, vp, errors, shots) {
           const backSeen = await page.evaluate(() => { const pn = document.querySelector('#modal > .panel'), b = [...document.querySelectorAll('#modal-buttons > button')].find(x => x.textContent === '戻る' || x.textContent === 'もどる'); if (!pn || !b) return null;
             const p = pn.getBoundingClientRect(), r = b.getBoundingClientRect(); return r.top >= p.top - 1 && r.bottom <= p.bottom + 1 && r.left >= p.left - 1 && r.right <= p.right + 1; });
           if (backSeen === false) errors.push({ kind: 'layout', viewport: vp.name, message: tag('field menu: 「戻る」 does not show without scrolling') });
+          // R838: in the two-column menu, the down arrow goes to the button below (the same column), not to the one on the right.
+          const nav = await page.evaluate(() => { const bs = [...document.querySelectorAll('#modal-buttons > button')], a = document.activeElement; return bs.length > 2 && document.getElementById('modal-buttons').classList.contains('two') && bs.indexOf(a) === 0 ? a.offsetLeft : null; });
+          if (nav !== null) { await page.keyboard.press('ArrowDown'); await sleep(150);
+            const moved = await page.evaluate(x => { const a = document.activeElement, bs = [...document.querySelectorAll('#modal-buttons > button')]; return { same: a.offsetLeft === x, down: a.offsetTop > bs[0].offsetTop, text: a.textContent }; }, nav);
+            if (!moved.same || !moved.down) errors.push({ kind: 'flow', viewport: vp.name, message: tag(`field menu: the down arrow went to 「${moved.text}」, not the button below`) });
+            await page.keyboard.press('ArrowUp'); await sleep(150); }
           if (mt && mt.cut.length) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`field menu: the button "${mt.cut[0]}" is cut at the bottom of the window`) });
           // R837: 「戻る」 sits below 「▼ 続き」 on a phone, so tapping the dark area outside the panel must close the field menu.
           const spot = await page.evaluate(() => { const m = document.getElementById('modal'), pn = document.querySelector('#modal > .panel'); if (!m || !pn) return null;
