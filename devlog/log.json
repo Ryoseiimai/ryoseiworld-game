@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T13:44:10.302Z",
-  "branch": "claude/autodev-20261122-2221-R699",
-  "task": "R699 友達の家で友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした",
-  "summary": "友達の家で、友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした\n足がラグの房より上にあり、ラグの上から話しかけられることをテストにした\n手元のテストはすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1218/mobile-02-mode-select.jpg",
-   "shots/1218/mobile-19-custom-og-credit-card.jpg",
-   "shots/1218/mobile-34-chapter-1-play.jpg",
-   "shots/1218/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "0f36763",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45028111135"
- },
- {
   "at": "2026-11-22T13:54:02.070Z",
   "branch": "claude/autodev-20261122-2221-R699",
   "task": "R699 友達の家で友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした",
@@ -2968,5 +2953,20 @@
   "shots": [],
   "sha": "a3317c1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47284321667"
+ },
+ {
+  "at": "2026-12-04T07:34:19.075Z",
+  "branch": "claude/autodev-20261204-1541-R830",
+  "task": "R830 ヒカクマオウが弾に当たった時に金と赤が抜けてクリーム色に見えていたので、カテイノジジョウと同じく当たった時の白と明るい重ねを弱めた",
+  "summary": "同じ R830 を2本の枝が作り、後の枝が main とぶつかった\n後の枝に main を取りこみ、先に合流した R830 の記録を残した\n後の枝の「どれも直さなかった」は先の枝の直しと重なるので行を足さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1459/mobile-02-mode-select.jpg",
+   "shots/1459/mobile-19-custom-og-credit-card.jpg",
+   "shots/1459/mobile-34-chapter-1-play.jpg",
+   "shots/1459/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bff7182",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47288851702"
  }
 ]
