@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T00:42:39.981Z",
-  "branch": "claude/autodev-20261123-0921-R712",
-  "task": "R712 友達の家のラグの下の床が空いて間延びしていたので、左下に本棚、右下にごみ箱を出口への道をふさがずに置いた",
-  "summary": "友達の家のラグの下の床が空いていたので、左下に本棚、右下にごみ箱を置いた\n2つは壁とラグにかからず、入口から外への道もふさがない\nそのことをテストに足し、友達の家のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1241/mobile-02-mode-select.jpg",
-   "shots/1241/mobile-19-custom-og-credit-card.jpg",
-   "shots/1241/mobile-34-chapter-1-play.jpg",
-   "shots/1241/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3020289",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45089418709"
- },
- {
   "at": "2026-11-23T00:57:58.795Z",
   "branch": "claude/autodev-20261123-0943-R713",
   "task": "R713 塔1階は左下に壊れたテレビが入った後、ラックの下の右下だけ床が空いていたので、右下にフロッピーの山を置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "fa0fcf0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47429712091"
+ },
+ {
+  "at": "2026-12-04T22:33:20.286Z",
+  "branch": "claude/autodev-20261205-0721-R843",
+  "task": "R843 遊んで一番気になる所を1つ直す",
+  "summary": "カテイノジジョウ戦の「プレイテスト」の字が上の縁に寄っていたので下げた（R842）\n字の上と金色の棒の間を約4pxずつにし、ほかのとくぎ名も同じ形になった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1482/mobile-02-mode-select.jpg",
+   "shots/1482/mobile-19-custom-og-credit-card.jpg",
+   "shots/1482/mobile-34-chapter-1-play.jpg",
+   "shots/1482/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "96f8ed4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47437404627"
  }
 ]
