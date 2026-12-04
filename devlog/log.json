@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T20:39:52.608Z",
-  "branch": "claude/autodev-20261123-0521-R708",
-  "task": "R708 全章のスクショから確認役が4つ挙げたので確かめた。戦闘のソラの名札は24pxで描いていて決まりどおり、ネオンのランクの人の顔が無いのはボスの前の決まり（R38）、話すボタンと塔の目標の枠は何も隠していないので、どれも直さなかった",
-  "summary": "全章のスクショを確認役が見て、気になる所を4つ挙げた\n戦闘のソラの名札は24pxで描いていて、決まりどおりだった\nランクの人の顔なし・話すボタン・塔の目標の枠は直す所ではないので、変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1231/mobile-02-mode-select.jpg",
-   "shots/1231/mobile-19-custom-og-credit-card.jpg",
-   "shots/1231/mobile-34-chapter-1-play.jpg",
-   "shots/1231/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e294a9f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45066803446"
- },
- {
   "at": "2026-11-22T21:34:17.847Z",
   "branch": "claude/autodev-20261123-0621-R709",
   "task": "R709 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "cf9fae8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47344334588"
+ },
+ {
+  "at": "2026-12-04T15:41:50.461Z",
+  "branch": "claude/autodev-20261205-0021-R837",
+  "task": "R837 遊んで一番気になる所を1つ直す",
+  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R836）\nボスの出だしの台詞のひらがなは物語の台詞なので、STORYの調子のままにした\n地図の下の帯は R640 の判断待ちで、ほかは作りどおりなので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1472/mobile-02-mode-select.jpg",
+   "shots/1472/mobile-19-custom-og-credit-card.jpg",
+   "shots/1472/mobile-34-chapter-1-play.jpg",
+   "shots/1472/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "807ed06",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47365705342"
  }
 ]
