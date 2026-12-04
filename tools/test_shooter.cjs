@@ -823,6 +823,11 @@ async function browserAdapterChecks() {
    // R598: プレイテスト ran into the 20px corners and the gold bar lay on the bottom border; the corner is 14px or less, the bar stays 3px+ above the edge and 8px+ in from each side.
    {const gi=(css.match(/\.rs-skill i\{([^}]*)\}/)||[])[1]||'',rad=n(sk,'border-radius');
     check('R598: とくぎのボタンの角は14px以下で、金色の棒は縁から離れる',rad>0&&rad<=14&&n(gi,'left')>=8&&n(gi,'bottom')>=3&&/max-width:calc\(100% - (\d+)px\)/.test(gi)&&+gi.match(/max-width:calc\(100% - (\d+)px\)/)[1]>=2*n(gi,'left'),{rad,gi});}
+   // R842: a 26px line moved 4px up put the ink of プレイテスト 2.5px under the top border but 6px over the bar. A 24px line moved 2px up leaves about 4px on each side.
+   {const sp=(css.match(/\.rs-skill span\{([^}]*)\}/)||[])[1]||'',gi=(css.match(/\.rs-skill i\{([^}]*)\}/)||[])[1]||'',lh=+((sk.match(/line-height:([\d.]+)/)||[])[1]),
+     up=+((sp.match(/top:-(\d+)px/)||[])[1]||0),bw=+((sk.match(/border:(\d+)px/)||[])[1]),pad=+((sk.match(/padding:(\d+)px/)||[])[1]),
+     inner=n(sk,'height')-2*bw,line=24*lh,lineTop=pad+(inner-2*pad-line)/2-up,barTop=inner-n(gi,'bottom')-n(gi,'height'),above=lineTop,below=barTop-(lineTop+line);
+    check('R842: とくぎの字の行は上の縁から3px以上はなれ、金色の棒との間とほぼ同じ（差2px以内）',lh>0&&bw>0&&above>=3&&below>=3&&Math.abs(above-below)<=2,{above,below,sk,sp,gi});}
    {const src=require('fs').readFileSync(require('path').join(__dirname,'../v5/js/shooter.js'),'utf8');check('R598: ゲージの幅は内側の溝（100% - 24px）に合わせて伸びる',/btnGauge\.style\.width = 'calc\(\(100% - 24px\) \* '/.test(src));}
    // R132: a skill button that cannot be used yet (こえ 2/5, フク やすみ) keeps its words readable: no fading of the whole button, only a dark plate.
    {const off=(css.match(/\.rs-skill\.rs-off\{([^}]*)\}/)||[])[1]||'';check('R132: 押せない時のとくぎのボタンは全体を薄くせず、字が読める',off&&!/opacity/.test(off)&&/color:#e6dfc4/.test(off)&&/background:#0f2030/.test(off),off);}}

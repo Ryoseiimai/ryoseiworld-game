@@ -1658,11 +1658,13 @@
       // That is as far as it can go: the skill starts 8px under the play area (R135, 834) and keeps 44px for its words and gauge (R95), 16px gap (R375), and the beat stays 56px tall for a thumb (R135).
       // R375: the skill button sat 8px above the beat button, so a fast tap on the beat's top edge could hit the skill; now 16px apart.
       // R598: with a 20px corner the ends of プレイテスト ran into the curve, so the corner is 14px now (the words keep 8px+ from it).
-      '.ryw-shooter .rs-skill{position:absolute;left:338px;top:834px;width:180px;height:44px;min-height:0;border-radius:14px;border:3px solid #9fd8e6;background:#17324a;color:#fff6d8;font-size:24px;font-weight:700;line-height:1.1;padding:1px 3px;box-shadow:0 5px 0 #0b1a27;overflow:hidden;touch-action:none}' +
+      '.ryw-shooter .rs-skill{position:absolute;left:338px;top:834px;width:180px;height:44px;min-height:0;border-radius:14px;border:3px solid #9fd8e6;background:#17324a;color:#fff6d8;font-size:24px;font-weight:700;line-height:1;padding:1px 3px;box-shadow:0 5px 0 #0b1a27;overflow:hidden;touch-action:none}' +
       // R155: index.html fades every disabled button to .45, so in the boss intro the beat button looked broken; it keeps its word on a dark plate (like R132).
       '.ryw-shooter .rs-beat{position:absolute;left:338px;top:894px;width:180px;height:56px;min-height:0;padding:0;line-height:1;border:3px solid #9fd8e6;border-radius:20px;background:#17324a;color:#fff6d8;font-size:32px;font-weight:700;touch-action:none}.ryw-shooter .rs-beat.rs-lit{background:#65511f;border-color:#fff0b0;box-shadow:0 0 18px #ffd76b}.ryw-shooter .rs-beat:disabled{opacity:1;background:#0f2030;border-color:#4f6f7c;color:#e6dfc4;box-shadow:0 5px 0 #08121b}' +
-      // R598: the words go 4px up, so the gold bar under them reads as a gauge, not an underline.
-      '.ryw-shooter .rs-skill span{display:block;white-space:nowrap;position:relative;top:-4px;z-index:1}' +
+      // R598: the words go up, so the gold bar under them reads as a gauge, not an underline.
+      // R842: with a 26px line moved 4px up, the ink of プレイテスト started 2.5px under the top border but 6px over the bar, so it looked pushed up.
+      // The line is 24px now and goes 2px up: about 4.5px above the ink, 4px between the ink and the bar, 3px under the bar.
+      '.ryw-shooter .rs-skill span{display:block;white-space:nowrap;position:relative;top:-2px;z-index:1}' +
       '.ryw-shooter .rs-skill .rs-top{display:none}' +
       // R598: the gold bar ran along the bottom edge and cut the gold border of a ready button; it now sits 3px up and 12px in from each side.
       '.ryw-shooter .rs-skill i{position:absolute;left:12px;bottom:3px;height:3px;width:0;max-width:calc(100% - 24px);border-radius:2px;background:#ffd76b;z-index:0}' +
