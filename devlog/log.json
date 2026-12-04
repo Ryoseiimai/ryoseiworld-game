@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T23:01:51.954Z",
-  "branch": "claude/autodev-20261123-0721-R710",
-  "task": "R710 電気屋の奥で作業台とソファの下から入口までの床が空いて間延びしていたので、右下の角に段ボールの山を置いた",
-  "summary": "電気屋の奥で、作業台とソファの下の床が空いていたので段ボールの山を置いた\n段ボールは右の壁と作業台にかからず、入口から外への道もふさがない\nそのことをテストに足し、全章のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1237/mobile-02-mode-select.jpg",
-   "shots/1237/mobile-19-custom-og-credit-card.jpg",
-   "shots/1237/mobile-34-chapter-1-play.jpg",
-   "shots/1237/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e1ef2cc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45079863549"
- },
- {
   "at": "2026-11-22T23:38:25.467Z",
   "branch": "claude/autodev-20261123-0821-R711",
   "task": "R711 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "d15bf58",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47398893838"
+ },
+ {
+  "at": "2026-12-04T19:38:42.743Z",
+  "branch": "claude/autodev-20261205-0421-R840",
+  "task": "R840 遊んで一番気になる所を1つ直す",
+  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R839）\nミナモの右の帯は縦の道、ランクの札の小ささは R640 の判断待ちだった\nヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1478/mobile-02-mode-select.jpg",
+   "shots/1478/mobile-19-custom-og-credit-card.jpg",
+   "shots/1478/mobile-34-chapter-1-play.jpg",
+   "shots/1478/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "94e60df",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47408616014"
  }
 ]
