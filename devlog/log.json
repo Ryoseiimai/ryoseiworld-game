@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T17:09:04.692Z",
-  "branch": "claude/autodev-20261123-0121-R704",
-  "task": "R704 ネオンで最初に1歩動いた画面の左端に、ネットカフェとセルフィーひろばの端が細く見えていたので、2つを西へ動かした",
-  "summary": "全章のスクショを確認役に見せ、ネオンの左端に建物の切れ端が見える所を選んだ\nネットカフェとセルフィーひろばを西へ動かし、カフェからの戻り先も合わせた\n2つが最初の画面の外にあり、角の木から離れていることを見るテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1224/mobile-02-mode-select.jpg",
-   "shots/1224/mobile-19-custom-og-credit-card.jpg",
-   "shots/1224/mobile-34-chapter-1-play.jpg",
-   "shots/1224/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3806e5f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45046823232"
- },
- {
   "at": "2026-11-22T17:37:48.836Z",
   "branch": "claude/autodev-20261123-0221-R705",
   "task": "R705 全章のスクショから確認役が5つ挙げたので確かめた。2章で1歩動いた後に友達の家が左端で切れるのは歩いた長さで毎回変わるスクロール、道の上の街灯は台詞の窓で足元が隠れただけで歩道に立つ、主人公と虫の位置は動いている途中、話すボタンは R688 などで見た所なので、どれも直さなかった",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "5e455a6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47308989392"
+ },
+ {
+  "at": "2026-12-04T10:41:26.357Z",
+  "branch": "claude/autodev-20261204-1921-R834",
+  "task": "R834 遊んで一番気になる所を1つ直す",
+  "summary": "ボス戦の始めと、やられ・負け・勝ちの主人公の靴の下の紫を灰色にした（R832、自動確認に通った）\n全章のスクショで確認役が挙げた白い帯と章の札の上の絵を見た。どちらも作りどおりで直さなかった（R833）\n鍵の枝は R493 のとおり push できず使わなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1465/mobile-02-mode-select.jpg",
+   "shots/1465/mobile-19-custom-og-credit-card.jpg",
+   "shots/1465/mobile-34-chapter-1-play.jpg",
+   "shots/1465/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ffbc4e9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316244309"
  }
 ]
