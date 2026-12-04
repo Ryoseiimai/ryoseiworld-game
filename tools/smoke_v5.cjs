@@ -268,6 +268,10 @@ async function runViewport(browser, url, vp, errors, shots) {
             return { over, more: !!m, cut }; });
           await shot('menu-top');
           if (mt && mt.over && !mt.more) errors.push({ kind: 'layout', viewport: vp.name, message: tag('field menu: buttons run past the window, but no "▼ 続き" bar shows') });
+          // R838: the field menu sets short buttons two in a row, so 「戻る」 shows inside the window without scrolling.
+          const backSeen = await page.evaluate(() => { const pn = document.querySelector('#modal > .panel'), b = [...document.querySelectorAll('#modal-buttons > button')].find(x => x.textContent === '戻る' || x.textContent === 'もどる'); if (!pn || !b) return null;
+            const p = pn.getBoundingClientRect(), r = b.getBoundingClientRect(); return r.top >= p.top - 1 && r.bottom <= p.bottom + 1 && r.left >= p.left - 1 && r.right <= p.right + 1; });
+          if (backSeen === false) errors.push({ kind: 'layout', viewport: vp.name, message: tag('field menu: 「戻る」 does not show without scrolling') });
           if (mt && mt.cut.length) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`field menu: the button "${mt.cut[0]}" is cut at the bottom of the window`) });
           // R837: 「戻る」 sits below 「▼ 続き」 on a phone, so tapping the dark area outside the panel must close the field menu.
           const spot = await page.evaluate(() => { const m = document.getElementById('modal'), pn = document.querySelector('#modal > .panel'); if (!m || !pn) return null;
