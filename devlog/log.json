@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T00:57:58.795Z",
-  "branch": "claude/autodev-20261123-0943-R713",
-  "task": "R713 塔1階は左下に壊れたテレビが入った後、ラックの下の右下だけ床が空いていたので、右下にフロッピーの山を置いた",
-  "summary": "塔1階の右下の床が空いていたので、フロッピーの山を置いた\n山は左下の壊れたテレビと同じ高さで、敵の通り道と外への道をふさがない\nそのことをテストに足し、塔1階のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1242/mobile-02-mode-select.jpg",
-   "shots/1242/mobile-19-custom-og-credit-card.jpg",
-   "shots/1242/mobile-34-chapter-1-play.jpg",
-   "shots/1242/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7d83c1d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45090907373"
- },
- {
   "at": "2026-11-23T01:32:14.350Z",
   "branch": "claude/autodev-20261123-1021-R714",
   "task": "R714 電気屋の奥は右下に段ボールが入った後、ソファの下の左下だけ床が空いていたので、左下に工具のワゴンを置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "96f8ed4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47437404627"
+ },
+ {
+  "at": "2026-12-04T22:48:47.768Z",
+  "branch": "claude/autodev-20261205-0721-R843",
+  "task": "R843 遊んで一番気になる所を1つ直す",
+  "summary": "カテイノジジョウ戦の「プレイテスト」の字が上の縁に寄っていたので下げた（R842）\n字の上と金色の棒の間を約4pxずつにし、ほかのとくぎ名も同じ形になった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1483/mobile-02-mode-select.jpg",
+   "shots/1483/mobile-19-custom-og-credit-card.jpg",
+   "shots/1483/mobile-34-chapter-1-play.jpg",
+   "shots/1483/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1a48363",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47440033397"
  }
 ]
