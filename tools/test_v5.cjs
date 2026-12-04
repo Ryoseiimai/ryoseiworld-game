@@ -3484,6 +3484,16 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(t.y<=sign.y-sign.h/48-0.5,'R724: the tree foot stands above the welcome board');assert(t.y<m.spawn[1]-1,'R724: the tree stands above the arrival row');
   g.debugWarp('neon',m.spawn[0],m.spawn[1]);for(let x=m.spawn[0];x>=7;x-=0.25)assert(!g.debugBlocked(x*48,m.spawn[1]*48),'R724: the walk west along the arrival row is open at x '+x);}
  result.push('R724: ネオンに着いた時、駅の左の看板の上の床に木が立ち、駅と看板にかからず、カフェへの道はふさがらない PASS');
+ // R840: the paving right of the south road was bare on arrival; a vending machine stands there, inside the arrival view, above the 話す button row,
+ // clear of the lamp at (17.6,17.85) and of the vacuum's sidewalk walk at x 16.4, and the vacuum's walk stays open.
+ {const g=(await runtime()).g;const m=g.GAME_DATA.maps.neon,by=id=>m.objects.find(o=>o.id===id),v=by('neon_vending');
+  assert(v&&v.kind==='props'&&v.frame===3,'R840: the vending machine on the neon paving is found');const half=v.w/96;
+  assert(v.x-half>=17&&v.x+half<=20.6,'R840: the vending machine stands on the paving right of the south road, inside the arrival view');
+  assert(v.y>=18.5&&v.y<=20,'R840: the vending machine foot stands on the paving below the sidewalk row 17, above the 話す button row');
+  assert(v.x-half>17.6+0.5,'R840: the vending machine stands clear of the lamp');
+  const nz3=m.enemies.find(e=>e.id==='nz3');assert(v.x-half>nz3.x+0.5,'R840: the vending machine stands clear of the vacuum walk');
+  g.debugWarp('neon',16.4,17.4);for(let y=17.4;y<=20;y+=0.25)assert(!g.debugBlocked(16.4*48,y*48),'R840: the vacuum sidewalk stays open at y '+y);}
+ result.push('R840: ネオンに着いた時、南の道の右の空いた床に自販機が立ち、街灯と掃除機の通り道にかからない PASS');
  // R726: the plaza between the station and the cloud gate was bare; a pair of trees fills it at row 8, outside the station's sides, each clear of the
  // near building (the cafe and the ranking tower), off the two side paths, and the walk up the middle to the gate stays open.
  {const g=(await runtime()).g;const m=g.GAME_DATA.maps.neon,by=id=>m.objects.find(o=>o.id===id);

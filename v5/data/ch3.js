@@ -55,6 +55,10 @@ maps.neon={name:'ネオンシティ',short:'ネオンシティ',w:30,h:36,outsid
  // At 8.4/21.6 each crown ends about 2px outside that view and still clears the cafe (ends x 7.39) and the ranking tower (starts x 22.62).
  // R814: the ネオン trees stand on the purple paving, so they are drawn without their grass patch (bare, see bareFrame).
  ...props('neon_tree_plaza',0,120,[[8.4,8],[21.6,8]],{bare:true}),
+ // R840: on arrival the paving right of the south road (x 17..20.6, rows 18..20) was bare purple squares, so the lower half of the view
+ // read as unfinished (desktop-32, mobile-32). A vending machine stands there: its foot (row 19.5) stays above the 話す button (from about row 20.2),
+ // and its sides (about 0.7 tile each way) keep clear of the vacuum's sidewalk (x 16.4) and the lamp at (17.6,17.85).
+ prop('neon_vending',3,19.4,19.5,70),
  ...props('neon_edge',2,100,Array.from({length:14},(_,i)=>[1.2+i*2.1,1.9]),{collider:false}),
  // R69: num1/num2 stand 1.8 tiles off the street lights at x 12.4/17.6, so the numbers never sit on a lamp.
  // R84: each number says what it counts (rank, likes, followers; SPEC_V5_CH234.md), so the bare 86い/3204 no longer puzzle.
