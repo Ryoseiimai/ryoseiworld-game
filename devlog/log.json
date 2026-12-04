@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T23:38:25.467Z",
-  "branch": "claude/autodev-20261123-0821-R711",
-  "task": "R711 遊んで一番気になる所を1つ直す",
-  "summary": "電気屋の奥で、作業台とソファの下の床が空いていたので段ボールの山を置いた\n段ボールは右の壁と作業台にかからず、入口から外への道もふさがない\nそのことをテストに足し、全章のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1238/mobile-02-mode-select.jpg",
-   "shots/1238/mobile-19-custom-og-credit-card.jpg",
-   "shots/1238/mobile-34-chapter-1-play.jpg",
-   "shots/1238/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "fdccc6d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45083452835"
- },
- {
   "at": "2026-11-22T23:52:25.005Z",
   "branch": "claude/autodev-20261123-0821-R711",
   "task": "R711 コンビニの雑誌の棚の下から入口の左までの床が空いて間延びしていたので、左下の角に鉢植えを置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "94e60df",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47408616014"
+ },
+ {
+  "at": "2026-12-04T19:54:23.412Z",
+  "branch": "claude/autodev-20261205-0421-R840",
+  "task": "R840 ネオンシティに着いた時、南の道の右の床が紫のマスだけで作りかけに見えていたので、自販機を置いた。確認役が挙げた塔の下り口・タイトルの屋根・話すボタン・ミナモの看板は R646・R801・R789・R505 で確かめた形",
+  "summary": "ネオンシティの南の道の右の空いた床に自販機を置いた（R840）\n確認役が挙げた残り4つは、前の件で確かめた作りどおりの形だった\n自販機が街灯と掃除機の通り道にかからないことをテストに足した",
+  "result": "pass",
+  "shots": [
+   "shots/1479/mobile-02-mode-select.jpg",
+   "shots/1479/mobile-19-custom-og-credit-card.jpg",
+   "shots/1479/mobile-34-chapter-1-play.jpg",
+   "shots/1479/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b04108b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47411214573"
  }
 ]
