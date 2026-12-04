@@ -3406,6 +3406,19 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   let shown=0;for(let k=0;k<300;k++){const a=240+Math.random()*400,fr=[[a,a+41]];const y=mk(fr)(null);if(y===-999)continue;shown++;assert(y+22<a||y-22>a+41,'not across a face '+[y,a]);}
   assert(shown>200,'the band still shows beside the faces '+shown);}
  result.push('R578: 町のノイズの帯が、画面にいる人の顔の上を横切らない PASS');
+ // R843: the band ran through a gray spirit beside a person (desktop-36). The rows of every spirit drawn this frame are added to fieldFaceRows before the band picks its row.
+ {assert(/drawSpirits\(drawables\);fieldFaceRows\.push\(\.\.\.spiritRows\(\)\);/.test(html),'the spirits drawn this frame add their rows to the kept rows');
+  const sr=html.match(/function spiritRows\(\)[^\n]*/);assert(sr,'spiritRows exists');
+  const rowsOf=(list,camY)=>new Function('spiritsDrawn','camera',sr[0]+'\nreturn spiritRows();')(list,{x:0,y:camY});
+  const rs=rowsOf([{x:200,y:700},{x:300,y:500}],200);assert.equal(rs.length,2,'one row per spirit');
+  assert(rs[0][0]<=500-54&&rs[0][1]>=500+14,'the gray halo (54px above the foot to 14px below, on screen y 500) is inside its row '+rs[0]);
+  assert(rs[1][0]<=300-68&&rs[1][1]>=300+28,'the glow (68px above to 28px below) is inside its row '+rs[1]);
+  assert.deepEqual(rowsOf([],0),[],'no spirits, no rows');
+  const src=n=>html.match(new RegExp('function '+n+'\\([^\\n]*'))[0];
+  const mk=fr=>new Function('g','camera','TILE','H','dimensions','BIG','hudTop','fieldSignRects','fieldFaceRows',src('noiseRow')+'\nreturn noiseRow;')({y:1400},{y:0},48,960,o=>({w:o.w,h:o.h}),()=>false,190,[],fr);
+  let shown=0;for(let k=0;k<300;k++){const sy=320+Math.random()*360,fr=rowsOf([{x:100,y:sy}],0);const y=mk(fr)(null);if(y===-999)continue;shown++;assert(y+22<sy-54||y-22>sy+14,'the band does not cross the spirit halo '+[y,sy]);}
+  assert(shown>200,'the band still shows beside a spirit '+shown);}
+ result.push('R843: 町のノイズの帯が、人のそばの灰色の守護霊の上を横切らない PASS');
  // R534: after a win the enemy fades to 40%, and its ground shadow under it fades the same way (it stayed full and showed through the machine).
  {const m=html.match(/function drawBattle\(\)\{[^\n]*?ellipse\(270,ep\.bot-5-fl\[0\]\*es,fl\[1\]\*es,fl\[2\]\*es,(`[^`]*`)\);ctx\.globalAlpha=seen;sprite\(/);assert(m,'the enemy shadow is drawn right before the fade');
   const col=(calm,hide=0)=>new Function('calm','hide','return '+m[1])(calm,hide),alpha=s=>Number(/rgba\(14,28,44,([0-9.]+)\)/.exec(s)[1]);
