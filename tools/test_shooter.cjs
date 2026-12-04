@@ -1713,7 +1713,12 @@ async function browserAdapterChecks() {
 (() => {
   const B = sim.BOSSES, k = sim.bossHitLight(B.kateino), d = sim.bossHitLight(B.bugking);
   check('R821: カテイノジジョウは当たった時の白と明るさを弱めるが、光は残す', k[0] >= 0.25 && k[0] <= 0.45 && k[1] >= 0.15 && k[1] <= 0.25, k);
-  check('R821: ほかのボスの当たった時の光は前のまま', d[0] === 0.6 && d[1] === 0.55 && ['hikaku', 'zero'].every(id => sim.bossHitLight(B[id]).join() === '0.6,0.55'), d);
+  check('R821: ほかのボスの当たった時の光は前のまま', d[0] === 0.6 && d[1] === 0.55 && sim.bossHitLight(B.zero).join() === '0.6,0.55', d);
+})();
+// R830: the gold-and-red ヒカクマオウ washed out to cream on a hit (square-48), so it uses the same dim light as カテイノジジョウ.
+(() => {
+  const h = sim.bossHitLight(sim.BOSSES.hikaku);
+  check('R830: ヒカクマオウも当たった時の白と明るさを弱めるが、光は残す', h[0] >= 0.25 && h[0] <= 0.45 && h[1] >= 0.15 && h[1] <= 0.25, h);
 })();
 
 // R803: the riding frames had a cut-off magenta stripe of key colour on rows 244-246 (a purple line under the scooter in every boss fight).

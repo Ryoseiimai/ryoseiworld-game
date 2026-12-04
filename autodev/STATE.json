@@ -4,7 +4,7 @@
     "id": "R830",
     "branch": "claude/autodev-20261204-1541-R830",
     "attempts": 1,
-    "conflicts": 0,
+    "conflicts": 1,
     "retriggers": 0,
     "started_at": "2026-12-04T15:41:17+09:00"
   },
@@ -307,7 +307,7 @@
       "id": "R829",
       "branch": "claude/autodev-20261204-1421-R829",
       "result": "pass",
-      "at": "2026-12-04T15:41:17+09:00"
+      "at": "2026-12-04T15:21:35+09:00"
     }
   ],
   "blocked": []
