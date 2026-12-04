@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T21:34:17.847Z",
-  "branch": "claude/autodev-20261123-0621-R709",
-  "task": "R709 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役が見て、気になる所を4つ挙げた\n戦闘のソラの名札は24pxで描いていて、決まりどおりだった\nランクの人の顔なし・話すボタン・塔の目標の枠は直す所ではないので、変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1232/mobile-02-mode-select.jpg",
-   "shots/1232/mobile-19-custom-og-credit-card.jpg",
-   "shots/1232/mobile-34-chapter-1-play.jpg",
-   "shots/1232/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b462969",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45071928751"
- },
- {
   "at": "2026-11-22T21:45:56.996Z",
   "branch": "claude/autodev-20261123-0621-R709",
   "task": "R709 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "807ed06",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47365705342"
+ },
+ {
+  "at": "2026-12-04T15:53:43.870Z",
+  "branch": "claude/autodev-20261205-0021-R837",
+  "task": "R837 スマホで一休みメニューを開くと「戻る」が「▼ 続き」の下に隠れ、閉じ方が分からなかったので、窓の外の暗い所を押すとメニューと、そこから開いた窓が閉じるようにした。クイズや物語の選択や店は閉じない。仲間の呼び名が3つあるのと BUG KING の英字は設計書の言葉どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
+  "summary": "スマホの一休みメニューの「戻る」が隠れていたので、窓の外を押すと閉じるようにした（R837）\nクイズ・物語の選択・店は外を押しても閉じない。smoke に外を押して閉じる確かめを足した\n呼び名が3つ・BUG KING の英字は設計書どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1473/mobile-02-mode-select.jpg",
+   "shots/1473/mobile-19-custom-og-credit-card.jpg",
+   "shots/1473/mobile-34-chapter-1-play.jpg",
+   "shots/1473/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c34a961",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47368010744"
  }
 ]
