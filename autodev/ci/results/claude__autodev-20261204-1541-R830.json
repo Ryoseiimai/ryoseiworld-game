@@ -1,0 +1,22 @@
+{
+  "branch": "claude/autodev-20261204-1541-R830",
+  "sha": "a3317c13547886cc5cce891f5860fe8bf8e1456c",
+  "result": "conflict",
+  "checks": {
+    "fence": "pass",
+    "merge": "conflict",
+    "test_v5": "skipped",
+    "smoke": "skipped"
+  },
+  "errors": [
+    "merge: main と衝突した。main を取り込んでから直して push し直す",
+    "merge: 衝突 autodev/ROADMAP.md",
+    "merge: 衝突 autodev/STATE.json",
+    "merge: 衝突 autodev/last_run.md"
+  ],
+  "shots": [],
+  "at": "2026-12-04T06:55:42.582Z",
+  "merged_sha": null,
+  "tested_base": "a90e665a89cbe8f0bc29270ac3ade83ae8e774c0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47284321667"
+}

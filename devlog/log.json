@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T12:45:45.799Z",
-  "branch": "claude/autodev-20261122-2121-R698",
-  "task": "R698 図書館の時計が検索の機械の真上にくっついて見えたので、壁の高い所へ上げた",
-  "summary": "図書館の時計が検索の機械の真上にくっついて見えたので、壁の高い所へ上げた\n時計の下と機械の上の間が12px以上あき、時計が壁の中に収まることをテストにした\n手元のテストと全章のスクショ確認はすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1217/mobile-02-mode-select.jpg",
-   "shots/1217/mobile-19-custom-og-credit-card.jpg",
-   "shots/1217/mobile-34-chapter-1-play.jpg",
-   "shots/1217/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "29fe472",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45023139357"
- },
- {
   "at": "2026-11-22T13:44:10.302Z",
   "branch": "claude/autodev-20261122-2221-R699",
   "task": "R699 友達の家で友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした",
@@ -2973,5 +2958,15 @@
   ],
   "sha": "d24842d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47283548308"
+ },
+ {
+  "at": "2026-12-04T06:55:42.582Z",
+  "branch": "claude/autodev-20261204-1541-R830",
+  "task": "R830 全章のスクショから確認役が5つ挙げたので確かめた。実績の数が画面で違うのは撮影の場面ごとに保存の状態が進むため（数える関数は1つ）、ボス戦の始めに文字が重なるのは R158・R172 で見直し R173 で判断待ちの件、ヒカクマオウが白っぽいのは弾が当たった時の光、カテイノジジョウの台詞の改行は台詞の中の改行どおり、タイトルの左端の木は R571・R801 で残した形なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた（確信は低から中）\n実績の数・ボス戦の始めの文字・ボスの白い光などで、どれも直さなかった\n直す所が見つからない回が9回続いた（R822〜R830）",
+  "result": "conflict",
+  "shots": [],
+  "sha": "a3317c1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47284321667"
  }
 ]
