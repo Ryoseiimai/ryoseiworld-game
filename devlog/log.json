@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T21:58:26.014Z",
-  "branch": "claude/autodev-20261123-0621-R709",
-  "task": "R709 ネオンに着いた時、駅の右の床が空いて間延びしていたので、着いた画面に収まり1歩左では端に出ない所へ木を1本置いた",
-  "summary": "ネオンに着いた画面で、駅の右の床が空いていたので木を1本置いた\n木は着いた画面に収まり、1歩左へ動いた画面の端には切れて出ない\n東のランキングタワーへの道がふさがらないことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1235/mobile-02-mode-select.jpg",
-   "shots/1235/mobile-19-custom-og-credit-card.jpg",
-   "shots/1235/mobile-34-chapter-1-play.jpg",
-   "shots/1235/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9a29f32",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45074167340"
- },
- {
   "at": "2026-11-22T23:01:51.954Z",
   "branch": "claude/autodev-20261123-0721-R710",
   "task": "R710 電気屋の奥で作業台とソファの下から入口までの床が空いて間延びしていたので、右下の角に段ボールの山を置いた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "c6da264",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47381197359"
+ },
+ {
+  "at": "2026-12-04T18:43:44.788Z",
+  "branch": "claude/autodev-20261205-0321-R839",
+  "task": "R839 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの右の暗い帯は縦の道（地図の x14〜15）、ランクの札は24pxの字がスマホで縮んだもので R640 の判断待ち、章カードの後ろは R815 で直した形、タイトルの下の空きと話すボタンは作りどおり。ヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作り（SPEC_V7_MANABU.md の4.1）なので、どれも直さなかった",
+  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R839）\nミナモの右の帯は縦の道、ランクの札の小ささは R640 の判断待ちだった\nヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1476/mobile-02-mode-select.jpg",
+   "shots/1476/mobile-19-custom-og-credit-card.jpg",
+   "shots/1476/mobile-34-chapter-1-play.jpg",
+   "shots/1476/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d15bf58",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47398893838"
  }
 ]
