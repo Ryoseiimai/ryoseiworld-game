@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T18:50:28.411Z",
-  "branch": "claude/autodev-20261123-0322-R706",
-  "task": "R706 全章のスクショで設定とメニューの窓がロゴも町も無い夜空の上に浮いて見えた。確かめ用の入口が前のクレジットの札の上で開いていたので、遊ぶ時と同じフィールドの上で開くようにした。ほかの4つ（戦闘の家の影・24pxに満たないと見えた札・ボスの台詞の名前・ミナモの砂場）は確かめて直さなかった",
-  "summary": "全章のスクショで、設定とメニューの窓が夜空だけの上に浮いて見えた\n確かめ用の入口をフィールドの上で開くようにし、テストを1つ足した\n他の4つは確かめた。札は24px、ボスの台詞の名前はR557の決まり、家の影は絵の通り",
-  "result": "pass",
-  "shots": [
-   "shots/1227/mobile-02-mode-select.jpg",
-   "shots/1227/mobile-19-custom-og-credit-card.jpg",
-   "shots/1227/mobile-34-chapter-1-play.jpg",
-   "shots/1227/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "20695d3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45056454326"
- },
- {
   "at": "2026-11-22T19:33:46.941Z",
   "branch": "claude/autodev-20261123-0421-R707",
   "task": "R707 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "f548591",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316393294"
+ },
+ {
+  "at": "2026-12-04T12:39:50.572Z",
+  "branch": "claude/autodev-20261204-2121-R835",
+  "task": "R835 遊んで一番気になる所を1つ直す",
+  "summary": "全章のスクショを確認役に見せ、文字の重なりや紫の残りが無いことを確かめた（R834）\nカテイノジジョウ戦の上の木の帯は迫る壁の作りどおりで、直さなかった\n鍵の枝は R493 のとおり push できず使わなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1467/mobile-02-mode-select.jpg",
+   "shots/1467/mobile-19-custom-og-credit-card.jpg",
+   "shots/1467/mobile-34-chapter-1-play.jpg",
+   "shots/1467/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e56adb4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47334580347"
  }
 ]
