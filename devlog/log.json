@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T17:37:48.836Z",
-  "branch": "claude/autodev-20261123-0221-R705",
-  "task": "R705 全章のスクショから確認役が5つ挙げたので確かめた。2章で1歩動いた後に友達の家が左端で切れるのは歩いた長さで毎回変わるスクロール、道の上の街灯は台詞の窓で足元が隠れただけで歩道に立つ、主人公と虫の位置は動いている途中、話すボタンは R688 などで見た所なので、どれも直さなかった",
-  "summary": "全章のスクショを撮り、確認役に気になる所を5つ挙げさせた\n1件ずつ確かめたが、街灯は歩道に立ち、家が切れるのは歩いた長さで変わるので直さなかった\n見た目の直しが見つからない回が R613〜R615 に続いてまた出た。R616 の答え待ち",
-  "result": "pass",
-  "shots": [
-   "shots/1225/mobile-02-mode-select.jpg",
-   "shots/1225/mobile-19-custom-og-credit-card.jpg",
-   "shots/1225/mobile-34-chapter-1-play.jpg",
-   "shots/1225/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "204e9fe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45049592187"
- },
- {
   "at": "2026-11-22T18:50:28.411Z",
   "branch": "claude/autodev-20261123-0322-R706",
   "task": "R706 全章のスクショで設定とメニューの窓がロゴも町も無い夜空の上に浮いて見えた。確かめ用の入口が前のクレジットの札の上で開いていたので、遊ぶ時と同じフィールドの上で開くようにした。ほかの4つ（戦闘の家の影・24pxに満たないと見えた札・ボスの台詞の名前・ミナモの砂場）は確かめて直さなかった",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "ffbc4e9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316244309"
+ },
+ {
+  "at": "2026-12-04T10:52:09.923Z",
+  "branch": "claude/autodev-20261204-1921-R834",
+  "task": "R834 全章のスクショから確認役が2つ挙げたので確かめた。カテイノジジョウ戦の上の木の帯は上下から迫る壁（shooter.js の gap と wall）で「壁が固く」の札どおりの作り、ネオンの右上で切れる木は地図の端なので、どれも直さなかった",
+  "summary": "全章のスクショを確認役に見せ、文字の重なりや紫の残りが無いことを確かめた（R834）\nカテイノジジョウ戦の上の木の帯は迫る壁の作りどおりで、直さなかった\n鍵の枝は R493 のとおり push できず使わなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1466/mobile-02-mode-select.jpg",
+   "shots/1466/mobile-19-custom-og-credit-card.jpg",
+   "shots/1466/mobile-34-chapter-1-play.jpg",
+   "shots/1466/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f548591",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316393294"
  }
 ]
