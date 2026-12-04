@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T10:38:55.137Z",
-  "branch": "claude/autodev-20261122-1921-R696",
-  "task": "R696 遊んで一番気になる所を1つ直す",
-  "summary": "塔1階の「外へ」の札が床のまん中に浮いて見えたので、一番下の段へ動かした\n札が一番下の段にあり、そこから外へ出られることをテストにした\n手元のテストと全章のスクショ確認はすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1214/mobile-02-mode-select.jpg",
-   "shots/1214/mobile-19-custom-og-credit-card.jpg",
-   "shots/1214/mobile-34-chapter-1-play.jpg",
-   "shots/1214/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "43c38c7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45012621042"
- },
- {
   "at": "2026-11-22T10:49:10.549Z",
   "branch": "claude/autodev-20261122-1921-R696",
   "task": "R696 図書館の返却のワゴンが読書のラグの右の端に半分乗っていたので、受付の机の下へ動かした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "2c0f4f0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47258539175"
+ },
+ {
+  "at": "2026-12-04T04:00:42.782Z",
+  "branch": "claude/autodev-20261204-1241-R828",
+  "task": "R828 全章のスクショから確認役が5つ挙げたので確かめた。ボタンが2つのメニューは撮影用に作った窓、ボス戦の始めにボスがいないのは登場の途中、16px ほどの文字は 540x960 の24px を390幅に縮めた大きさ、スマホの地図の下が切れて見えるのは画面の外のぼかしの背景、町の「話す」ボタンは砂場の角にかかるだけなので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた（大は無し）\n撮影用のメニュー・ボスの登場の途中・画面の外の背景などで、どれも直さなかった\n直す所が見つからない回が7回続いた（R822〜R828）",
+  "result": "pass",
+  "shots": [
+   "shots/1455/mobile-02-mode-select.jpg",
+   "shots/1455/mobile-19-custom-og-credit-card.jpg",
+   "shots/1455/mobile-34-chapter-1-play.jpg",
+   "shots/1455/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "52aa4af",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47262017242"
  }
 ]
