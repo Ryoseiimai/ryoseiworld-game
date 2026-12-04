@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T10:49:10.549Z",
-  "branch": "claude/autodev-20261122-1921-R696",
-  "task": "R696 図書館の返却のワゴンが読書のラグの右の端に半分乗っていたので、受付の机の下へ動かした",
-  "summary": "図書館の返却のワゴンが読書のラグの右の端に半分乗っていたので、受付の机の下へ動かした\nワゴンがほかの物に重ならず、机のそばにあり、壁から離れていることをテストにした\n手元のテストと全章のスクショ確認はすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1215/mobile-02-mode-select.jpg",
-   "shots/1215/mobile-19-custom-og-credit-card.jpg",
-   "shots/1215/mobile-34-chapter-1-play.jpg",
-   "shots/1215/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "62e8b9a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45013506360"
- },
- {
   "at": "2026-11-22T11:46:06.390Z",
   "branch": "claude/autodev-20261122-2022-R697",
   "task": "R697 町の公園の砂場の子が砂場の枠の上に立って見えたので、4分の1マス下の砂の上へ動かした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "52aa4af",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47262017242"
+ },
+ {
+  "at": "2026-12-04T05:48:12.327Z",
+  "branch": "claude/autodev-20261204-1421-R829",
+  "task": "R829 全章のスクショから確認役が4つ挙げたので確かめた。召喚中に主人公が透けるのは召喚の演出、会話の窓の下に暗い地図が見えるのは窓の下の余白、ミナモの「公園」の看板はカメラが左へ動くとベンチが見える位置、正方形の画面で操作の札がボスの裾に触れるのは動く途中なので、どれも直さなかった",
+  "summary": "全章を画面撮りし、確認役が気になる所を4つ挙げた（どれも確信は低い）\n召喚の演出・窓の下の余白・カメラの途中などで、どれも直さなかった\n直す所が見つからない回が8回続いた（R822〜R829）",
+  "result": "pass",
+  "shots": [
+   "shots/1456/mobile-02-mode-select.jpg",
+   "shots/1456/mobile-19-custom-og-credit-card.jpg",
+   "shots/1456/mobile-34-chapter-1-play.jpg",
+   "shots/1456/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "92d1745",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47275379043"
  }
 ]
