@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-22T13:54:02.070Z",
-  "branch": "claude/autodev-20261122-2221-R699",
-  "task": "R699 友達の家で友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした",
-  "summary": "友達の家で、友達の足がラグの上の房に乗って見えたので、少し北の床の上へ動かした\n足がラグの房より上にあり、ラグの上から話しかけられることをテストにした\n手元のテストはすべて通った",
-  "result": "pass",
-  "shots": [
-   "shots/1219/mobile-02-mode-select.jpg",
-   "shots/1219/mobile-19-custom-og-credit-card.jpg",
-   "shots/1219/mobile-34-chapter-1-play.jpg",
-   "shots/1219/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3694137",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45028594651"
- },
- {
   "at": "2026-11-22T14:50:50.429Z",
   "branch": "claude/autodev-20261122-2322-R700",
   "task": "R700 全章のスクショから、ネオンに着いた時にミオが歩道の東の端から車道へ約14pxはみ出す所を選んだが、決まりのテストどうしがぶつかるので次の件に分けた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "bff7182",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47288851702"
+ },
+ {
+  "at": "2026-12-04T08:52:04.482Z",
+  "branch": "claude/autodev-20261204-1721-R831",
+  "task": "R831 コマンド戦の主人公の靴の下とキックボードの柱に紫の抜き残りが点々と見えていたので、絵を読む時にその紫を灰色にした",
+  "summary": "コマンド戦の主人公の靴の下に紫の点が見えていたので、読み込む時に灰色にした\n確認役が挙げた窓の枠は R768 の形、桜の縁と「公園」の看板と英字の後の空きは小さいので直さなかった\nシューティングの始めの一瞬は別に読み込むので紫が残る。鍵の枝は R493 のとおり push できず使わなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1460/mobile-02-mode-select.jpg",
+   "shots/1460/mobile-19-custom-og-credit-card.jpg",
+   "shots/1460/mobile-34-chapter-1-play.jpg",
+   "shots/1460/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "75b1bda",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47299767563"
  }
 ]
