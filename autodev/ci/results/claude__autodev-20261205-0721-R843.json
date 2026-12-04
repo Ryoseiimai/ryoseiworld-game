@@ -1,28 +1,22 @@
 {
   "branch": "claude/autodev-20261205-0721-R843",
-  "sha": "14f429ab1a226b52669ce0a2620bb51bfd32849e",
-  "result": "fail",
+  "sha": "48591ef2353a6011cbaf0c081b1d70f19b848b3d",
+  "result": "pass",
   "checks": {
-    "fence": "fail",
-    "merge": "skipped",
-    "test_v5": "skipped",
-    "smoke": "skipped"
+    "fence": "pass",
+    "merge": "ff",
+    "test_v5": "pass",
+    "smoke": "pass"
   },
-  "errors": [
-    "fence: autodev/ci/results/claude__autodev-20261205-0721-R843.json は自動確認だけが書く",
-    "fence: devlog/log.json は自動確認だけが書く",
-    "fence: devlog/shots/1427/mobile-02-mode-select.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1427/mobile-19-custom-og-credit-card.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1427/mobile-34-chapter-1-play.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1427/mobile-51-battle-bugking.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1482/mobile-02-mode-select.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1482/mobile-19-custom-og-credit-card.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1482/mobile-34-chapter-1-play.jpg は自動確認だけが書く",
-    "fence: devlog/shots/1482/mobile-51-battle-bugking.jpg は自動確認だけが書く"
+  "errors": [],
+  "shots": [
+    "devlog/shots/1485/mobile-02-mode-select.jpg",
+    "devlog/shots/1485/mobile-19-custom-og-credit-card.jpg",
+    "devlog/shots/1485/mobile-34-chapter-1-play.jpg",
+    "devlog/shots/1485/mobile-51-battle-bugking.jpg"
   ],
-  "shots": [],
-  "at": "2026-12-04T22:49:56.082Z",
-  "merged_sha": null,
-  "tested_base": "47fd38200a5d73257e6da8727c993383c5ef7658",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47441405270"
+  "at": "2026-12-04T23:37:44.889Z",
+  "merged_sha": "48591ef2353a6011cbaf0c081b1d70f19b848b3d",
+  "tested_base": "21c5b4f241533c543a2fadf543db401c845834de",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47446747662"
 }

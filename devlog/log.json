@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T01:42:32.622Z",
-  "branch": "claude/autodev-20261123-1021-R714",
-  "task": "R714 電気屋の奥は右下に段ボールが入った後、ソファの下の左下だけ床が空いていたので、左下に工具のワゴンを置いた",
-  "summary": "電気屋の奥のソファの下の左下が空いていたので、工具のワゴンを置いた\nワゴンは右下の段ボールと同じ高さで、修理屋さんと外への道をふさがない\nそのことをテストに足し、電気屋の奥のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1246/mobile-02-mode-select.jpg",
-   "shots/1246/mobile-19-custom-og-credit-card.jpg",
-   "shots/1246/mobile-34-chapter-1-play.jpg",
-   "shots/1246/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b677bcd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45094925970"
- },
- {
   "at": "2026-11-23T02:50:59.180Z",
   "branch": "claude/autodev-20261123-1121-R715",
   "task": "R715 塔2階は下の3段の床が空いて間延びしていたので、左下に管、右下にラックを置いた",
@@ -2968,5 +2953,20 @@
   "shots": [],
   "sha": "14f429a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47441405270"
+ },
+ {
+  "at": "2026-12-04T23:37:44.889Z",
+  "branch": "claude/autodev-20261205-0721-R843",
+  "task": "R843 町のノイズの帯が、人のそばの灰色の守護霊の上を横切って絵が裂けたように見えていたので、その回に描いた守護霊の高さも帯が避けるようにした。確認役が挙げた塔の床の下の紺の帯・戦いの「ソラ」の札・章カードの「続く」の行は今回は見送った",
+  "summary": "R843 の枝に最新の main を取りこみ、自動確認の記録の食いちがいをなくした\n守護霊を避けるノイズの帯の直しは、前の回のまま変えていない\n前と後のスクショは、前の回と同じく自動確認のスクショに任せた",
+  "result": "pass",
+  "shots": [
+   "shots/1485/mobile-02-mode-select.jpg",
+   "shots/1485/mobile-19-custom-og-credit-card.jpg",
+   "shots/1485/mobile-34-chapter-1-play.jpg",
+   "shots/1485/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "48591ef",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47446747662"
  }
 ]
