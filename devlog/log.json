@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-22T21:47:30.374Z",
-  "branch": "claude/autodev-20261123-0621-R709",
-  "task": "R709 ネオンに着いた時、駅の右の床が空いて間延びしていたので、着いた画面に収まり1歩左では端に出ない所へ木を1本置いた",
-  "summary": "ネオンに着いた画面で、駅の右の床が空いていたので木を1本置いた\n木は着いた画面に収まり、1歩左へ動いた画面の端には切れて出ない\n東のランキングタワーへの道がふさがらないことをテストに足した",
-  "result": "fail",
-  "shots": [],
-  "sha": "032d35d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45073560377"
- },
- {
   "at": "2026-11-22T21:58:26.014Z",
   "branch": "claude/autodev-20261123-0621-R709",
   "task": "R709 ネオンに着いた時、駅の右の床が空いて間延びしていたので、着いた画面に収まり1歩左では端に出ない所へ木を1本置いた",
@@ -2968,5 +2958,20 @@
   ],
   "sha": "a17da73",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47378434639"
+ },
+ {
+  "at": "2026-12-04T17:04:59.090Z",
+  "branch": "claude/autodev-20261205-0121-R838",
+  "task": "R838 スマホの一休みメニューで13個のボタンのうち7つしか見えず、設定と戻るが隠れていたので、短いボタンを2列に並べて全部が見えるようにした。矢印の上下は同じ列の上下へ動く。ヒカクマオウ戦の始めに用語の札が出ないのと、カラスの右の窓の枠は今回は見送った",
+  "summary": "一休みメニューのボタンを2列にし、スマホでも13個すべてと戻るが見えるようにした（R838）\n長い名前のボタンは1行全部を使う。矢印の上下は同じ列の上下へ動くようにした\nsmoke に、戻るが窓の中に見えることと、下の矢印で真下へ動くことの確かめを足した",
+  "result": "pass",
+  "shots": [
+   "shots/1475/mobile-02-mode-select.jpg",
+   "shots/1475/mobile-19-custom-og-credit-card.jpg",
+   "shots/1475/mobile-34-chapter-1-play.jpg",
+   "shots/1475/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c6da264",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47381197359"
  }
 ]
