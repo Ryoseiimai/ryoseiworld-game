@@ -4447,6 +4447,12 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(/>>4/.test(band)&&/c\.n>best\.n/.test(band)&&/best\.r\/best\.n/.test(band),'R818: the band colour is the biggest colour group of the edge row');
   assert(!/r\/n\)\}/.test(band),'R818: the band is no longer the plain average');}
  result.push('R818: 画面の上下の帯の色を、端の行で一番多い色にした PASS');
+ // R841: in a battle the band takes the battle's base colour, so the wave lines in the last rows do not turn it grey now and then.
+ {const band=(html.match(/function backdropBand\([^\n]*/)||[''])[0],bc=(html.match(/function battleBandColor\(\)\{[^\n]*/)||[''])[0];
+  assert(/bc=battleBandColor\(\);if\(bc\)\{bctx\.fillStyle=bc;bctx\.fillRect\(0,y,bw,h\);return;\}/.test(band),'R841: a battle band is filled with the battle colour first');
+  assert(/g\.screen!=='battle'/.test(bc)&&/g\.battle\.cast\)return ''/.test(bc)&&/GAME_DATA\.enemies\[g\.battle\.type\]/.test(bc)&&/color\[0\]/.test(bc),'R841: the battle colour is the enemy base colour, only on the battle screen');
+  assert(/rect\(0,0,W,H,def\.color\[0\]\)/.test(html),'R841: the battle screen is filled with the same base colour');}
+ result.push('R841: 戦いの間、画面の下の帯が波の灰色に変わらず、戦いの地の色のままになる PASS');
  // R819: the tower floor's light line is a dim blue, not the bright #3c7bbf grid.
  {const m=html.match(/const TOWER_SEAM_LIGHT='#([0-9a-f]{6})'/);assert(m,'R819: tower seam colour found');
   const v=parseInt(m[1],16),lum=((v>>16)*299+((v>>8)&255)*587+(v&255)*114)/1000;assert(lum<70,'R819: the tower seam is dim, not a bright grid: '+lum);
