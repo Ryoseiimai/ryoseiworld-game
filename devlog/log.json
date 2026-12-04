@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T02:50:59.180Z",
-  "branch": "claude/autodev-20261123-1121-R715",
-  "task": "R715 塔2階は下の3段の床が空いて間延びしていたので、左下に管、右下にラックを置いた",
-  "summary": "塔2階の下の3段の床が空いていたので、左下に管、右下にラックを置いた\n2つは出発の列と、むげんローディングの通り道をふさがない\nそのことをテストに足し、塔2階のスクショで前と後を見比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1247/mobile-02-mode-select.jpg",
-   "shots/1247/mobile-19-custom-og-credit-card.jpg",
-   "shots/1247/mobile-34-chapter-1-play.jpg",
-   "shots/1247/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4efdcad",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45101613925"
- },
- {
   "at": "2026-11-23T03:01:14.512Z",
   "branch": "claude/autodev-20261123-1121-R715",
   "task": "R715 塔2階は下の3段の床が空いて間延びしていたので、左下にラック、右下に管を置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "48591ef",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47446747662"
+ },
+ {
+  "at": "2026-12-04T23:49:22.779Z",
+  "branch": "claude/autodev-20261205-0838-R844",
+  "task": "R844 遊んで一番気になる所を1つ直す",
+  "summary": "R843 の枝に最新の main を取りこみ、自動確認の記録の食いちがいをなくした\n守護霊を避けるノイズの帯の直しは、前の回のまま変えていない\n前と後のスクショは、前の回と同じく自動確認のスクショに任せた",
+  "result": "pass",
+  "shots": [
+   "shots/1486/mobile-02-mode-select.jpg",
+   "shots/1486/mobile-19-custom-og-credit-card.jpg",
+   "shots/1486/mobile-34-chapter-1-play.jpg",
+   "shots/1486/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "db1bbc0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47448371810"
  }
 ]
