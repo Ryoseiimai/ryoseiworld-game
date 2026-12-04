@@ -3024,7 +3024,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  // R810: BUG KING's battle frames (bugking 0_0..0_2) showed a pink strip of key colour down the left edge of the crown (mobile-51). Loading greys only that box; the rest of the picture stays.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
-  assert.deepEqual(Object.keys(GREY_BOX).sort(),['bugking:0_0','bugking:0_1','bugking:0_2'],'only the three BUG KING battle frames are greyed in a box');
+  assert.deepEqual(Object.keys(GREY_BOX).sort(),['bugking:0_0','bugking:0_1','bugking:0_2','ryosei:0_0','ryosei:0_1','ryosei:0_2','ryosei:0_3'],'only the three BUG KING battle frames and the four command-battle hero frames (R831) are greyed in a box');
   assert(/box=GREY_BOX\[id\]/.test(html)&&html.includes('greyMagenta(im.data,c.width,c.height,box[3],box[2],270,box[0],box[1],box[4],box[5])')&&GREY_BOX['bugking:0_0'][4]===355,'the loader greys the box');
   const r=await runtime(),bk=r.g.GAME_DATA.enemies.bugking;assert(bk.art==='bugking'&&bk.animCols===3,'BUG KING battles use bugking frames 0-2 (row 0)');
   const magenta=(d,w,x0,x1,y0,y1,hi=355,maxL=.93)=>{let n=0;for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(q&&q[0]>=270&&q[0]<=hi&&q[1]>.25&&q[2]<=maxL)n++;}return n;};
@@ -3040,6 +3040,21 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    let changed=0;for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i]!==keep[i]||d[i+1]!==keep[i+1]||d[i+2]!==keep[i+2]||d[i+3]!==keep[i+3]){changed++;assert(x>=c0&&x<c1&&y>=r0&&y<r1,'frame '+c+': only the box changes ('+x+','+y+')');}}
    assert.equal(changed,before,'frame '+c+': only the magenta pixels change');}}
  result.push('R810: BUG KING の王冠の左の縁に残った紫を、読み込む時に灰色にした PASS');
+ // R831: the hero in command battles (ryosei 0_0..0_3) showed purple specks of key colour round the shoe soles (mobile-49/50/52). Loading greys magenta below 83% of the height; the shoes keep their colours.
+ {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
+  const {GREY_BOX,greyMagenta,hueOf}=new Function(src+'return {GREY_BOX,greyMagenta,hueOf};')();
+  assert(/sprite\('ryosei',Math\.floor\(gameTime\/180\)%4,96/.test(html),'command battles draw the hero from ryosei frames 0-3 (row 0)');
+  const vivid=(d,w,y0,y1)=>{let n=0;for(let y=y0;y<y1;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(q&&q[0]>=270&&q[0]<=330&&q[1]>.5&&q[2]>=.25&&q[2]<=.75)n++;}return n;};
+  const kind=(d,w,y0,y1,lo,hi)=>{let n=0;for(let y=y0;y<y1;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i+3]<16)continue;const q=hueOf(d[i]/255,d[i+1]/255,d[i+2]/255);if(q&&q[0]>=lo&&q[0]<=hi&&q[1]>.25)n++;}return n;};
+  for(let c=0;c<4;c++){const [l,rt,t,bt,hi,ml]=GREY_BOX['ryosei:0_'+c];const file=path.join(root,'assets','ryosei','ryosei_r0_c'+c+'.png'),b=fs.readFileSync(file),w=b.readUInt32BE(16),h=b.readUInt32BE(20);decoded.delete(file);const d=Buffer.from(pngPixels(file).data);decoded.delete(file);
+   const r0=Math.floor(h*t);assert(r0>=200&&r0<=215,'frame '+c+': the box starts at the shoes, below the shorts and socks: '+r0);
+   assert(vivid(d,w,r0,h)>=4,'frame '+c+': the shoe soles had vivid magenta: '+vivid(d,w,r0,h));
+   const keep=Buffer.from(d),navy=kind(d,w,r0,h,200,250),orange=kind(d,w,r0,h,10,45);
+   greyMagenta(d,w,h,bt,t,270,l,rt,hi,ml);
+   assert.equal(vivid(d,w,0,h)-vivid(keep,w,0,r0),0,'frame '+c+': no vivid magenta is left at the shoes');
+   assert.equal(kind(d,w,r0,h,200,250),navy,'frame '+c+': the navy of the shoes stays');assert.equal(kind(d,w,r0,h,10,45),orange,'frame '+c+': the orange of the shoes stays');
+   for(let i=0;i<d.length;i+=4)if(d[i]!==keep[i]||d[i+1]!==keep[i+1]||d[i+2]!==keep[i+2]){assert((i>>2)/w>=r0,'frame '+c+': only the shoe rows change');assert.equal(d[i+3],keep[i+3],'frame '+c+': no pixel turns clear');}}}
+ result.push('R831: 戦いの主人公の靴の裏に残った紫を、読み込む時に灰色にした PASS');
  // R792: the vending machine (the first enemy) had a purple smear of key colour under its feet and cans (mobile-48). Loading greys the bottom part; the red machine, red can and blue can keep their colours.
  {const src=html.match(/function hueOf[^\n]*\n/)[0]+html.match(/const GREY_TOP=[^\n]*\nfunction greyMagenta[^\n]*\n/)[0];
   const {GREY_BOTTOM,greyMagenta,hueOf}=new Function(src+'return {GREY_BOTTOM,greyMagenta,hueOf};')();
