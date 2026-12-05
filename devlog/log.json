@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T05:47:06.799Z",
-  "branch": "claude/autodev-20261124-1421-R744",
-  "task": "R744 呼び出しの間に敵の体力の帯がうすい灰色になり倒したように見えていたので、敵の札はうすくしないようにした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n呼び出しの間、敵の札をうすくしないようにし、体力の帯を金色のままにした\n敵の札が呼び出しの間にうすくならないことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1293/mobile-02-mode-select.jpg",
-   "shots/1293/mobile-19-custom-og-credit-card.jpg",
-   "shots/1293/mobile-34-chapter-1-play.jpg",
-   "shots/1293/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7a14586",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45334300719"
- },
- {
   "at": "2026-11-24T06:53:38.918Z",
   "branch": "claude/autodev-20261124-1522-R745",
   "task": "R745 部屋と塔で「話す」ボタンが床の下端の線にまたがっていたので、線の下の暗い帯に下げた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "007a645",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47573006220"
+ },
+ {
+  "at": "2026-12-05T22:38:15.116Z",
+  "branch": "claude/autodev-20261206-0721-R878",
+  "task": "R878 全章のスクショ156枚を通し、確認役がスマホのタイトルから外の画面までの24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。タイトルとメニューで実績の数がちがうのは確かめ用の保存のちがい（R862）なので直さなかった",
+  "summary": "全章のスクショ156枚を通し、手元のテストも通った\n確認役がスマホの24枚とパソコンの12枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1529/mobile-02-mode-select.jpg",
+   "shots/1529/mobile-19-custom-og-credit-card.jpg",
+   "shots/1529/mobile-34-chapter-1-play.jpg",
+   "shots/1529/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2e4fa88",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47577181672"
  }
 ]
