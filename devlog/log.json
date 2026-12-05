@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T00:56:59.598Z",
-  "branch": "claude/autodev-20261124-0922-R740",
-  "task": "R740 コマンド戦の背景の家並みが敵の足元より手前に出て薄い四角に見えていたので、敵の奥に立たせた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\nコマンド戦の背景の家並みの地面を、敵の足元より少し奥に上げた\n家並みが敵のまわりの薄い四角に見えず、遠くの町に見えるようにした",
-  "result": "pass",
-  "shots": [
-   "shots/1286/mobile-02-mode-select.jpg",
-   "shots/1286/mobile-19-custom-og-credit-card.jpg",
-   "shots/1286/mobile-34-chapter-1-play.jpg",
-   "shots/1286/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3327585",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45299680411"
- },
- {
   "at": "2026-11-24T01:45:56.921Z",
   "branch": "claude/autodev-20261124-1021-R741",
   "task": "R741 コマンド戦の主人公の影が細くて見えず、敵の横で浮いて見えていたので、影を大きくした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "04bdb39",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47560886739"
+ },
+ {
+  "at": "2026-12-05T20:01:17.609Z",
+  "branch": "claude/autodev-20261206-0450-R873",
+  "task": "R873 全章のスクショを確認役がパソコンのタイトルから地図までの32枚で見たが、新しい不具合は無かった。章の札の上の家とコンビニは R833・R868 で決めた共通の絵、大人モードの「きずな」は R352 で名前を変えない言葉と決めた物、ネオンの街灯の柱は R807 で足を歩道に乗せた形なので直さなかった",
+  "summary": "確認役がパソコンのタイトルから地図までの32枚を見た\n文字はコードで24px以上で、重なりや切れは無かった\n挙がった3つは前の回で決めた作りどおりで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1524/mobile-02-mode-select.jpg",
+   "shots/1524/mobile-19-custom-og-credit-card.jpg",
+   "shots/1524/mobile-34-chapter-1-play.jpg",
+   "shots/1524/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "aae9287",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47562081179"
  }
 ]
