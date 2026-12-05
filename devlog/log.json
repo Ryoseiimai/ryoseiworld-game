@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T13:53:04.913Z",
-  "branch": "claude/autodev-20261123-2221-R729",
-  "task": "R729 友達の家だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "友達の家だけ床が13行で、ほかの部屋より下が短かった\n14行にして、入口と本棚とゴミ箱を1行下げた\n部屋の高さと入口の位置を調べる確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1266/mobile-02-mode-select.jpg",
-   "shots/1266/mobile-19-custom-og-credit-card.jpg",
-   "shots/1266/mobile-34-chapter-1-play.jpg",
-   "shots/1266/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4729fb5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45186596608"
- },
- {
   "at": "2026-11-23T14:02:57.175Z",
   "branch": "claude/autodev-20261123-2221-R729",
   "task": "R729 友達の家だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "308a8d4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47506816809"
+ },
+ {
+  "at": "2026-12-05T10:38:28.384Z",
+  "branch": "claude/autodev-20261205-1921-R857",
+  "task": "R857 全章のスクショ156枚を通し、確認役がパソコンの52枚を見た。挙がった4つを確かめた。クリア後のメニューに「チャレンジ」が無いのは確かめ用の窓で実績の行だけを出す作り、ボスの上の札とコンボは24pxの字、ボスの台詞のひらがなは物語のトーン、章の札の「続く」の行は R630 で確かめた形なので、どれも直さなかった",
+  "summary": "全章を通してスクショを156枚撮った。エラーは無く、手元の test_v5 も全部通った\n確認役がパソコンの52枚を見て4つ挙げた。どれも前に決めた作りか、字の大きさは決まりどおりだった\n鍵の枝へは push しない決まりのまま進めた（R493 の件）",
+  "result": "pass",
+  "shots": [
+   "shots/1504/mobile-02-mode-select.jpg",
+   "shots/1504/mobile-19-custom-og-credit-card.jpg",
+   "shots/1504/mobile-34-chapter-1-play.jpg",
+   "shots/1504/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1fa225e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47509516517"
  }
 ]
