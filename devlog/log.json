@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T05:56:53.214Z",
-  "branch": "claude/autodev-20261123-1443-R720",
-  "task": "R720 電気屋の奥の何も無い壁に時計をかけようとしたが、R677 のテストが部屋の物すべてを奥の壁より下に置かせるので、次の件に分けた",
-  "summary": "電気屋の奥の何も無い壁に時計をかけようとした\n前からあるテストが部屋の物すべてを壁より下に置かせるので、時計は入れなかった\nテストをゆるめてよいかを、司令塔に決めてもらう行を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1256/mobile-02-mode-select.jpg",
-   "shots/1256/mobile-19-custom-og-credit-card.jpg",
-   "shots/1256/mobile-34-chapter-1-play.jpg",
-   "shots/1256/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "4777776",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45120035555"
- },
- {
   "at": "2026-11-23T06:47:55.253Z",
   "branch": "claude/autodev-20261123-1521-R722",
   "task": "R722 コンビニは左下に鉢植えがあるのに右下の床だけ空いていたので、右下に在庫の段ボールを置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "5685218",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47473355362"
+ },
+ {
+  "at": "2026-12-05T03:52:38.089Z",
+  "branch": "claude/autodev-20261205-1241-R849",
+  "task": "R849 遊んで一番気になる所を1つ直す",
+  "summary": "R848 で全章を通して撮り、確認役がスクショを見た\n新しい不具合は無かった。「話す」ボタンが外のマップに重なるのは作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1494/mobile-02-mode-select.jpg",
+   "shots/1494/mobile-19-custom-og-credit-card.jpg",
+   "shots/1494/mobile-34-chapter-1-play.jpg",
+   "shots/1494/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d50a7ec",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47474682872"
  }
 ]
