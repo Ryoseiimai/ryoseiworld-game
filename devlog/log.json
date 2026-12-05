@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T04:52:45.162Z",
-  "branch": "claude/autodev-20261123-1336-R718",
-  "task": "R718 友達の家の壁だけ何も無く、自分の部屋と図書館にある時計が無かったので、ソファの上の高い所へ時計をかけた",
-  "summary": "友達の家の壁だけ何も無かったので、ソファの上に自分の部屋と同じ時計をかけた\n時計は壁の中に収め、ソファとテレビから離し、歩く道をふさがない\n確認役が挙げた時計の高さのずれを直し、テストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1254/mobile-02-mode-select.jpg",
-   "shots/1254/mobile-19-custom-og-credit-card.jpg",
-   "shots/1254/mobile-34-chapter-1-play.jpg",
-   "shots/1254/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "789bf3d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45113526120"
- },
- {
   "at": "2026-11-23T05:43:23.054Z",
   "branch": "claude/autodev-20261123-1421-R719",
   "task": "R719 コンビニの奥の壁だけ何も無く、ほかの部屋にある時計が無かったので、おかしの棚の上の高い所へ時計をかけた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "cb23d66",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47461559596"
+ },
+ {
+  "at": "2026-12-05T02:39:49.842Z",
+  "branch": "claude/autodev-20261205-1121-R847",
+  "task": "R847 全章のスクショ64枚を確認役が見たが、新しい不具合は無かった。札の後ろの木、ミナモの砂場の壁、主人公と守護霊の並びも作りどおりだった",
+  "summary": "R847 で全章を通して撮り、確認役がスクショ64枚を見た\n新しい不具合は無かった。札の後ろの木と砂場の壁は作りどおり\nコードは変えなかった。見た目の直しは出尽くしている",
+  "result": "pass",
+  "shots": [
+   "shots/1492/mobile-02-mode-select.jpg",
+   "shots/1492/mobile-19-custom-og-credit-card.jpg",
+   "shots/1492/mobile-34-chapter-1-play.jpg",
+   "shots/1492/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b799f71",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47467761270"
  }
 ]
