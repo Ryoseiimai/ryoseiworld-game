@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T10:37:29.286Z",
-  "branch": "claude/autodev-20261123-1842-R725",
-  "task": "R725 町に着いた時、カラスのノイズが右の電柱の変圧器に重なって電柱の一部に見えたので、カラスの通り道とポストを少し左へ寄せた",
-  "summary": "ネオンの駅とくもの もんの間の広場に木を2本立てた枝が、main と衝突していた\n同じ番号 R725 の別の件が先に合流していたので、こちらを R726 に付け直した\n両方の変更を残して衝突を解き、手元のテストをかけ直した",
-  "result": "pass",
-  "shots": [
-   "shots/1263/mobile-02-mode-select.jpg",
-   "shots/1263/mobile-19-custom-og-credit-card.jpg",
-   "shots/1263/mobile-34-chapter-1-play.jpg",
-   "shots/1263/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "066abba",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45155956594"
- },
- {
   "at": "2026-11-23T11:52:25.503Z",
   "branch": "claude/autodev-20261123-2021-R727",
   "task": "R727 ネオンシティに着いた時、広場の木の冠が画面の左右の端に細く切れて見えたので、2本とも少し外へ寄せた",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "7481135",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47504391470"
+ },
+ {
+  "at": "2026-12-05T09:54:27.514Z",
+  "branch": "claude/autodev-20261205-1838-R855",
+  "task": "R855 全章のスクショを確認役がパソコンと正方形の画面の104枚で見たが、新しい不具合は無かった。正方形だけに出たザラザラの帯は、外マップで時々出るノイズの演出だった",
+  "summary": "R854 で撮った156枚を使った（その後 v5 と tools は変わっていない）\n確認役がパソコンと正方形の画面の104枚を見た。新しい不具合は無かった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1501/mobile-02-mode-select.jpg",
+   "shots/1501/mobile-19-custom-og-credit-card.jpg",
+   "shots/1501/mobile-34-chapter-1-play.jpg",
+   "shots/1501/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3bf5577",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47505872613"
  }
 ]
