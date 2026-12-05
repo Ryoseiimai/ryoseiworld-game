@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T08:35:06.326Z",
-  "branch": "claude/autodev-20261123-1721-R724",
-  "task": "R724 遊んで一番気になる所を1つ直す",
-  "summary": "ミナモ町に着いた時、南の草地が空いていたので花壇を2つ置いた\n花壇は歩ける行より下に置き、友達の家から東への道はふさがない\n家・桜・木・街灯・お母さんにかからないことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1259/mobile-02-mode-select.jpg",
-   "shots/1259/mobile-19-custom-og-credit-card.jpg",
-   "shots/1259/mobile-34-chapter-1-play.jpg",
-   "shots/1259/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "5d84885",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45138516282"
- },
- {
   "at": "2026-11-23T08:44:53.394Z",
   "branch": "claude/autodev-20261123-1721-R724",
   "task": "R724 ネオンシティに着いた時、駅の右には木があるのに左の看板の上の床だけ空いていたので、左にも木を立てた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "a0fae24",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47478879596"
+ },
+ {
+  "at": "2026-12-05T07:11:32.414Z",
+  "branch": "claude/autodev-20261205-1556-R851",
+  "task": "R851 自動確認の test_v5 を約1分速くした（R593 の分ける件）。絵の足元の帯を列ごとに調べ、R178 の町の掃引を R191 の掃引と1回にまとめた。確かめる中身は減らしていない",
+  "summary": "自動確認の test_v5 を手元で4分47秒から3分46秒に縮めた\n絵の足元の帯を列ごとに調べ、R178 の町の掃引を R191 とまとめた\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1497/mobile-02-mode-select.jpg",
+   "shots/1497/mobile-19-custom-og-credit-card.jpg",
+   "shots/1497/mobile-34-chapter-1-play.jpg",
+   "shots/1497/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "92c6493",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47491963037"
  }
 ]
