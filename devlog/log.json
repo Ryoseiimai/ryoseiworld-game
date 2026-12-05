@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T05:43:23.054Z",
-  "branch": "claude/autodev-20261123-1421-R719",
-  "task": "R719 コンビニの奥の壁だけ何も無く、ほかの部屋にある時計が無かったので、おかしの棚の上の高い所へ時計をかけた",
-  "summary": "コンビニの奥の壁だけ何も無かったので、おかしの棚の上に時計をかけた\n時計は壁の中に収め、レジと店員から離し、歩く道をふさがない\n同時に動かないための印を今回は置けなかった（前の回は終わっていた）",
-  "result": "pass",
-  "shots": [
-   "shots/1255/mobile-02-mode-select.jpg",
-   "shots/1255/mobile-19-custom-og-credit-card.jpg",
-   "shots/1255/mobile-34-chapter-1-play.jpg",
-   "shots/1255/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "f17697f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45118470525"
- },
- {
   "at": "2026-11-23T05:56:53.214Z",
   "branch": "claude/autodev-20261123-1443-R720",
   "task": "R720 電気屋の奥の何も無い壁に時計をかけようとしたが、R677 のテストが部屋の物すべてを奥の壁より下に置かせるので、次の件に分けた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "b799f71",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47467761270"
+ },
+ {
+  "at": "2026-12-05T03:40:39.738Z",
+  "branch": "claude/autodev-20261205-1221-R848",
+  "task": "R848 全章のスクショを確認役が見たが、新しい不具合は無かった。外のマップで右下の「話す」ボタンが絵に重なるのは、画面の上に置く操作ボタンの作りなので直さなかった",
+  "summary": "R848 で全章を通して撮り、確認役がスクショを見た\n新しい不具合は無かった。「話す」ボタンが外のマップに重なるのは作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1493/mobile-02-mode-select.jpg",
+   "shots/1493/mobile-19-custom-og-credit-card.jpg",
+   "shots/1493/mobile-34-chapter-1-play.jpg",
+   "shots/1493/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5685218",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47473355362"
  }
 ]
