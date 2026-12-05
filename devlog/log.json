@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T08:03:43.934Z",
-  "branch": "claude/autodev-20261123-1621-R723",
-  "task": "R723 ミナモ町に着いた時、桜の下と木と街灯の間の南の草地が空いて間延びしていたので、花壇を2つ置いた",
-  "summary": "ミナモ町に着いた時、南の草地が空いていたので花壇を2つ置いた\n花壇は歩ける行より下に置き、友達の家から東への道はふさがない\n家・桜・木・街灯・お母さんにかからないことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1258/mobile-02-mode-select.jpg",
-   "shots/1258/mobile-19-custom-og-credit-card.jpg",
-   "shots/1258/mobile-34-chapter-1-play.jpg",
-   "shots/1258/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "faaba31",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45134432049"
- },
- {
   "at": "2026-11-23T08:35:06.326Z",
   "branch": "claude/autodev-20261123-1721-R724",
   "task": "R724 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "9820e16",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47475229565"
+ },
+ {
+  "at": "2026-12-05T04:42:26.724Z",
+  "branch": "claude/autodev-20261205-1321-R850",
+  "task": "R850 全章のスクショ156枚を通し、確認役がスマホの分を見たが、新しい不具合は無かった",
+  "summary": "R850 で全章を通して撮り、確認役がスマホのスクショを見た\n新しい不具合は無かった。手元のテストとスモークは全部通った\n4回続けて何も見つからないので、同じ見直しはこの回で止めた",
+  "result": "pass",
+  "shots": [
+   "shots/1496/mobile-02-mode-select.jpg",
+   "shots/1496/mobile-19-custom-og-credit-card.jpg",
+   "shots/1496/mobile-34-chapter-1-play.jpg",
+   "shots/1496/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a0fae24",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47478879596"
  }
 ]
