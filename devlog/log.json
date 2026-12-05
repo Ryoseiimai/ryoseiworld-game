@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T06:47:55.253Z",
-  "branch": "claude/autodev-20261123-1521-R722",
-  "task": "R722 コンビニは左下に鉢植えがあるのに右下の床だけ空いていたので、右下に在庫の段ボールを置いた",
-  "summary": "コンビニの右下の空いた床に、在庫の段ボールの山を置いた\nゲーム機の棚の絵は実在の物に似るので使わない決まりに従い、段ボールにした\n壁・棚・ごみ箱にかからず、出口への道が空くことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1257/mobile-02-mode-select.jpg",
-   "shots/1257/mobile-19-custom-og-credit-card.jpg",
-   "shots/1257/mobile-34-chapter-1-play.jpg",
-   "shots/1257/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b281b54",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45125433949"
- },
- {
   "at": "2026-11-23T08:03:43.934Z",
   "branch": "claude/autodev-20261123-1621-R723",
   "task": "R723 ミナモ町に着いた時、桜の下と木と街灯の間の南の草地が空いて間延びしていたので、花壇を2つ置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "d50a7ec",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47474682872"
+ },
+ {
+  "at": "2026-12-05T04:03:26.051Z",
+  "branch": "claude/autodev-20261205-1241-R849",
+  "task": "R849 全章のスクショ52枚を確認役が見たが、新しい不具合は無かった。勝った後にボタンが薄くなるのは、少し待つと戦いが自動で閉じる作りなので直さなかった",
+  "summary": "R849 で全章を通して撮り、確認役がスマホのスクショ52枚を見た\n新しい不具合は無かった。勝った後にボタンが薄いのは、戦いが自動で閉じる作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1495/mobile-02-mode-select.jpg",
+   "shots/1495/mobile-19-custom-og-credit-card.jpg",
+   "shots/1495/mobile-34-chapter-1-play.jpg",
+   "shots/1495/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9820e16",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47475229565"
  }
 ]
