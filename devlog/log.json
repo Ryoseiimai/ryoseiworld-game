@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T14:02:57.175Z",
-  "branch": "claude/autodev-20261123-2221-R729",
-  "task": "R729 友達の家だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "友達の家だけ床が13行で、ほかの部屋より下が短かった\n14行にして、入口と本棚とゴミ箱を1行下げた\n部屋の高さと入口の位置を調べる確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1267/mobile-02-mode-select.jpg",
-   "shots/1267/mobile-19-custom-og-credit-card.jpg",
-   "shots/1267/mobile-34-chapter-1-play.jpg",
-   "shots/1267/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e297657",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45187451004"
- },
- {
   "at": "2026-11-23T14:33:30.666Z",
   "branch": "claude/autodev-20261123-2321-R730",
   "task": "R730 カプセルホテルの下半分の床が空いていたので、ソファと自販機とごみ箱を置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "1fa225e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47509516517"
+ },
+ {
+  "at": "2026-12-05T11:37:19.565Z",
+  "branch": "claude/autodev-20261205-2021-R858",
+  "task": "R858 全章のスクショ156枚を通し、確認役が正方形の画面の52枚を見た。挙がった3つを確かめた。タイトルと窓で実績の数がちがうのは、タイトルを撮った後にチャレンジで実績が増える確かめ用の順（R826）、ランクの札の人の灰色の顔は作りの意図（R837）、タイトル左端の主人公は横切る途中なので、どれも直さなかった",
+  "summary": "全章を通してスクショを156枚撮った。エラーは無く、手元の test_v5 も全部通った\n確認役が正方形の画面の52枚を見て3つ挙げた。どれも前に確かめた作りだった\n鍵の枝へは push しない決まりのまま進めた（R493 の件）",
+  "result": "pass",
+  "shots": [
+   "shots/1506/mobile-02-mode-select.jpg",
+   "shots/1506/mobile-19-custom-og-credit-card.jpg",
+   "shots/1506/mobile-34-chapter-1-play.jpg",
+   "shots/1506/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "93981be",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47514599890"
  }
 ]
