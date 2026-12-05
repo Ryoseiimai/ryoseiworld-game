@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T11:52:25.503Z",
-  "branch": "claude/autodev-20261123-2021-R727",
-  "task": "R727 ネオンシティに着いた時、広場の木の冠が画面の左右の端に細く切れて見えたので、2本とも少し外へ寄せた",
-  "summary": "ネオンシティに着いた画面の左右の端に、広場の木の冠が細く切れて出ていた\n広場の木2本を外へ寄せ、冠が着いた画面の外に収まるようにした\n冠が着いた画面に入らないことを調べる確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1264/mobile-02-mode-select.jpg",
-   "shots/1264/mobile-19-custom-og-credit-card.jpg",
-   "shots/1264/mobile-34-chapter-1-play.jpg",
-   "shots/1264/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "a8b06e7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45167267145"
- },
- {
   "at": "2026-11-23T12:50:53.361Z",
   "branch": "claude/autodev-20261123-2121-R728",
   "task": "R728 ボス戦の最初の台詞に、話し手の名前の札を付ける",
@@ -2973,5 +2958,15 @@
   ],
   "sha": "3bf5577",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47505872613"
+ },
+ {
+  "at": "2026-12-05T09:55:58.512Z",
+  "branch": "claude/autodev-20261205-1841-R855",
+  "task": "R855 全章のスクショ156枚を通し、確認役がスマホの52枚を見た。挙がった2つを確かめた。最初の戦いの「0になると倒れる」は R467 で決めたHPの説明で主人公にも使う言葉、ミナモの右の暗い帯は R839 で確かめた縦の道なので、どれも直さなかった",
+  "summary": "全章を通してスクショを156枚撮った。エラーは無く、手元の test_v5 も全部通った\n確認役がスマホの52枚を見て2つ挙げた。どちらも前に決めた作りなので直さなかった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
+  "result": "conflict",
+  "shots": [],
+  "sha": "00c3fa1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47506365689"
  }
 ]
