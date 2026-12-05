@@ -44,6 +44,16 @@ function pngPixels(file){
  decoded.set(file,{data});return {data};
 }
 
+// R851: scanAlpha() finds the band's left and right edges column by column (it stops at the first opaque column from each side) instead of reading every pixel of the band; the band and top stay the same as the full row-by-row scan on the shipped PNGs.
+{const src=(html.match(/function scanAlpha\(img,entry\)\{.*/)||[''])[0];assert(src,'scanAlpha() is in index.html');assert(src.includes('col=x=>{for(let y=from;y<=bottom;y++)'),'scanAlpha reads the band column by column');
+ const files=['props','interior','buildings','npc','npc2','neon','summons'].flatMap(d=>fs.existsSync(path.join(root,'assets',d))?fs.readdirSync(path.join(root,'assets',d)).filter(f=>/\.png$/.test(f)).slice(0,12).map(f=>path.join(root,'assets',d,f)):[]);let checked=0;
+ for(const file of files){const b=fs.readFileSync(file);if(b[24]!==8||b[25]!==6)continue;const w=b.readUInt32BE(16),h=b.readUInt32BE(20),data=pngPixels(file).data;
+  const scan=new Function('document',src+'\nreturn scanAlpha;')({createElement:()=>({getContext:()=>({drawImage(){},getImageData:()=>({data})})})});const entry={};scan({naturalWidth:w,naturalHeight:h},entry);
+  const solid=(x,y)=>data[(y*w+x)*4+3]>80;let bottom=-1,top=-1;for(let y=h-1;y>=0&&bottom<0;y--)for(let x=0;x<w;x++)if(solid(x,y)){bottom=y;break;}for(let y=0;y<h&&top<0;y++)for(let x=0;x<w;x++)if(solid(x,y)){top=y;break;}
+  let left=w,right=0;const from=Math.max(0,bottom-Math.max(8,Math.floor(h*.16)));for(let y=from;y<=bottom;y++)for(let x=0;x<w;x++)if(solid(x,y)){left=Math.min(left,x);right=Math.max(right,x);}
+  const want={};if(bottom>=0&&right>=left)want.band={left:left/w,right:(right+1)/w,top:from/h,bottom:(bottom+1)/h};if(top>=0)want.top=top/h;assert.deepEqual(entry,want,'scanAlpha gives the same band as the full scan: '+path.relative(root,file));checked++;}
+ assert(checked>=30,'scanAlpha was compared on '+checked+' PNGs');}
+result.push('R851: 絵の足元の帯を列ごとに調べても、全部の点を調べた時と同じ帯になる PASS');
 async function runtime({saved=new Map(),missing=false,brokenStorage=false,seed=7,sdk=false,holdLoad=false,loadError=false,rawSave='',holdSave=false,initialPause=false,missingFiles=[],omitWords=false,omitProto=false,omitOutGame=false,search='',capacitor=null,musicLedger,musicDurations={}}={}) {
   const sources=[];const listeners = {}, els = new Map(), draws=[], imageLog=[], imageAlpha=[], imageX=[], requests=[], canvasCalls=[], windowListeners={}, calls=[], saves=[], audio=[];
   const host={enabled:false}; let resolveLoad, rejectLoad, resolveSave;
@@ -2570,14 +2580,6 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const town=r.g.GAME_DATA.maps.town;r.g.debugWarp('town',town.spawn[0],town.spawn[1]);r.tick(16);assert(!btn.classes.has('edge'),'outside the button keeps its full height');
   assert(/edge\+10\+TALK_EDGE_H<=H-8/.test(html)&&/gap=Math\.min\(TALK_EDGE_GAP,H-8-TALK_EDGE_H-edge\)/.test(html),'the button keeps 8px or more above the stage bottom');}
  result.push('R745: 部屋と塔で「話す」ボタンが床の下端の線にまたがらず、線の下の暗い帯に収まる PASS');
- // R178: once lifted, the talk button also keeps off street lights, signals, poles and vending machines when a step without them is there (mobile-16: a lamp post ran through it).
- {const r=await runtime();r.tick();r.click('start-btn');r.button('おとなモード');while(r.g.dialogue)r.dialogue();if(r.g.screen==='battle')r.g.debugWin();while(r.g.dialogue)r.dialogue();
-  const btn=r.els.get('talk-btn');btn.offsetWidth=142;btn.offsetHeight=80;const TALL=/(^|_)(light|signal|pole|post|machine)\d*$/;let lifted=0,onProp=0;
-  for(const map of ['neon','town'])for(let x=2;x<=26;x+=2)for(let y=4;y<=36;y+=2){r.g.debugWarp(map,x,y);for(let i=0;i<40;i++)r.tick(16);const n=Number(((btn.style.translate||'').match(/^0 (-?\d+)px$/)||[])[1]);if(!n)continue;lifted++;
-   const cam=r.g.camera,x1=cam.x+540-22,x0=x1-142,y1=cam.y+960-24+n,y0=y1-80;
-   if(r.g.GAME_DATA.maps[map].objects.some(o=>o.kind==='props'&&TALL.test(o.id)&&o.x*48+o.w*.3>x0&&o.x*48-o.w*.3<x1&&o.y*48>y0&&o.y*48-o.h*.8<y1))onProp++;}
-  assert(lifted>0,'the button still steps up somewhere');assert(onProp*10<=lifted,'a lifted button rarely sits on a lamp post or other tall prop: '+onProp+' / '+lifted);}
- result.push('R178: ずれた「はなす」ボタンが、街灯・信号・電柱・じはんきの上にもなるべく乗らない PASS');
  // R188: at the start of chapter 3 (mobile-29) the only step with no margin around it was free of lamps, yet the button went to a step on a lamp; a step clear of things and lamps now wins.
  {const r=await runtime();r.tick();r.click('start-btn');r.button('おとなモード');while(r.g.dialogue)r.dialogue();if(r.g.screen==='battle')r.g.debugWin();while(r.g.dialogue)r.dialogue();
   const btn=r.els.get('talk-btn');btn.offsetWidth=142;btn.offsetHeight=80;const TALL=/(^|_)(light|signal|pole|post|machine)\d*$/;
@@ -2669,13 +2671,17 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  result.push('R250: 召喚の名前の札が、ことばのカードの12px下にある PASS');
  // R191: in ヒダマリちょう (mobile-16) every lamp-free step had a person, so the button still went onto a lamp; a step on a tall prop is now never taken, and the button stays down, see-through.
  {const r=await runtime();r.tick();r.click('start-btn');r.button('おとなモード');while(r.g.dialogue)r.dialogue();if(r.g.screen==='battle')r.g.debugWin();while(r.g.dialogue)r.dialogue();
-  const btn=r.els.get('talk-btn');btn.offsetWidth=142;btn.offsetHeight=80;const TALL=/(^|_)(light|signal|pole|post|machine)\d*$/;let lifted=0;const onProp=[];
+  const btn=r.els.get('talk-btn');btn.offsetWidth=142;btn.offsetHeight=80;const TALL=/(^|_)(light|signal|pole|post|machine)\d*$/;let lifted=0,lifted178=0,onProp178=0;const onProp=[];
   for(const map of ['neon','town','minamo'])for(let x=2;x<=26;x+=2)for(let y=4;y<=36;y+=2){if(!r.g.GAME_DATA.maps[map])continue;r.g.debugWarp(map,x,y);for(let i=0;i<40;i++)r.tick(16);const n=Number(((btn.style.translate||'').match(/^0 (-?\d+)px$/)||[])[1]);if(!n)continue;lifted++;
    const cam=r.g.camera,x1=cam.x+540-22,x0=x1-142,y1=cam.y+960-24+n,y0=y1-80;
+   // R851: R178 swept the same neon and town steps (same runtime start, 40 ticks each) in its own runtime; its count is now kept here so the walk is done once.
+   if(map!=='minamo'){lifted178++;if(r.g.GAME_DATA.maps[map].objects.some(o=>o.kind==='props'&&TALL.test(o.id)&&o.x*48+o.w*.3>x0&&o.x*48-o.w*.3<x1&&o.y*48>y0&&o.y*48-o.h*.8<y1))onProp178++;}
    const o=r.g.GAME_DATA.maps[map].objects.find(o=>o.kind==='props'&&TALL.test(o.id)&&o.x*48+o.w*.3>x0&&o.x*48-o.w*.3<x1&&o.y*48>y0&&o.y*48-o.h*.9<y1);if(o)onProp.push([map,x,y,n,o.id].join(':'));}
+  assert(lifted178>0,'R178: the button still steps up somewhere in neon and town');assert(onProp178*10<=lifted178,'R178: a lifted button rarely sits on a lamp post or other tall prop: '+onProp178+' / '+lifted178);
   assert(lifted>0,'the button still steps up somewhere');assert.deepEqual(onProp.slice(0,5),[],'a lifted button never sits on a lamp post or other tall prop ('+onProp.length+' / '+lifted+')');
   r.g.debugWarp('town',15,18);for(let i=0;i<40;i++)r.tick(16);assert.equal(btn.style.translate||'','','at the crossing of mobile-16 the button stays down instead of going onto the lamp');assert(btn.classes.has('behind'),'and its plate is see-through over the person there (R107)');}
  result.push('R191: ずれた「はなす」ボタンが街灯・信号・電柱・じはんきの上に乗らない（乗るなら下のまま透ける） PASS');
+ result.push('R178: ずれた「はなす」ボタンが、街灯・信号・電柱・じはんきの上にもなるべく乗らない PASS');
  // R189: arriving in ミナモ (mobile-27-chapter-2-play) the hero stood squeezed between the bus stop sign and a street lamp; every spawn now keeps a tall prop at least a tile away, on a free spot.
  {const r=await runtime();r.tick();const TALL=/(^|_)(light|signal|pole|post|machine|bus|sign)\d*$/,close=[];
   const stops=[];JSON.stringify(r.g.GAME_DATA.events,(k,v)=>{if(v&&Array.isArray(v.stops))for(const s of v.stops)if(s.at)stops.push([s.map,...s.at]);return v;});
