@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T23:38:40.280Z",
-  "branch": "claude/autodev-20261124-0821-R739",
-  "task": "R739 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n縦長の画面の上下の帯を半分の暗さにするのをやめ、地面との境目を消した\n帯が暗くならないことの確認を tools/test_v5.cjs に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1284/mobile-02-mode-select.jpg",
-   "shots/1284/mobile-19-custom-og-credit-card.jpg",
-   "shots/1284/mobile-34-chapter-1-play.jpg",
-   "shots/1284/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "372d7fc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45289099818"
- },
- {
   "at": "2026-11-24T00:08:38.050Z",
   "branch": "claude/autodev-20261124-0821-R739",
   "task": "R739 塔のフロッピーの山の下に灰色の線が出て、山が影から浮いていたので、線を消して山を床に下ろした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "77a4472",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47556217938"
+ },
+ {
+  "at": "2026-12-05T19:37:34.780Z",
+  "branch": "claude/autodev-20261206-0421-R871",
+  "task": "R871 全章のスクショ156枚を通し、確認役が正方形の画面の52枚を見たが、新しい不具合は無かった。町に残る灰色のノイズは確認用に飛ばした状態（R789）、タイトル左端の主人公は横切る途中（R826）、ミナモで窓の裏に人が隠れるのは主人公の位置で決まる見え方なので直さなかった",
+  "summary": "全章を通してスクショを撮り、確認役が正方形の画面の52枚を見た\n挙がった4つは前の回で決めた作りの意図どおりで、ゲームは変えていない\n鍵の枝へ書きこむ許可が出なかったので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1522/mobile-02-mode-select.jpg",
+   "shots/1522/mobile-19-custom-og-credit-card.jpg",
+   "shots/1522/mobile-34-chapter-1-play.jpg",
+   "shots/1522/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2f6f10e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47559808935"
  }
 ]
