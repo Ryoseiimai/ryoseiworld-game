@@ -4265,10 +4265,10 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
  // R319: the menu title and its talk/save and pause buttons stayed in hiragana in adult mode; they read in kanji there now, and kids mode keeps them.
  {const r=await runtime();r.tick();r.start('adult');r.tick(3000);r.g.debugWin();r.tick(2000);r.dialogue();r.tick(300);const ai=r.g.state.aiName;
   const labels=()=>[...r.els.get('modal-buttons').children].map(b=>b.textContent);
-  r.click('menu-btn');assert.equal(r.els.get('modal-title').textContent,ai+'と一休み','R319: adult menu title');assert(labels().includes(ai+'に話す・セーブ')&&labels().includes('一休み'),'R319: adult menu buttons '+labels().join('/'));
+  r.click('menu-btn');assert.equal(r.els.get('modal-title').textContent,'メニュー','R866: adult menu title matches the メニュー button');assert(/id="menu-btn">メニュー</.test(require('node:fs').readFileSync(require('node:path').join(__dirname,'..','v5','index.html'),'utf8')),'R866: menu button');assert(labels().includes(ai+'に話す・セーブ')&&labels().includes('一休み'),'R319: adult menu buttons '+labels().join('/'));
   r.button('一休み');assert(r.g.paused,'R319: 一休み pauses');r.click('resume-btn');
-  r.g.state.mode='kids';r.click('menu-btn');assert.equal(r.els.get('modal-title').textContent,ai+'と ひとやすみ','R319: kids menu title');assert(labels().includes(ai+'に はなす・セーブ')&&labels().includes('ひとやすみ'),'R319: kids menu buttons '+labels().join('/'));}
- result.push('R319: メニューの題と「話す・セーブ」「一休み」が、おとなモードでは漢字まじりになる PASS');
+  r.g.state.mode='kids';r.click('menu-btn');assert.equal(r.els.get('modal-title').textContent,'メニュー','R866: kids menu title matches the メニュー button');assert(labels().includes(ai+'に はなす・セーブ')&&labels().includes('ひとやすみ'),'R319: kids menu buttons '+labels().join('/'));}
+ result.push('R319: メニューの「話す・セーブ」「一休み」が、おとなモードでは漢字まじりになる。R866: 題は両モードとも「メニュー」 PASS');
  // R321: every menu's back button read 「もどる」 under kanji in adult mode; it reads 「戻る」 there now, and kids mode keeps 「もどる」.
  {const r=await runtime();r.tick();r.start('adult');r.tick(3000);r.g.debugWin();r.tick(2000);r.dialogue();r.tick(300);
   const labels=()=>[...r.els.get('modal-buttons').children].map(b=>b.textContent);
