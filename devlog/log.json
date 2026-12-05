@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T21:56:52.148Z",
-  "branch": "claude/autodev-20261124-0622-R737",
-  "task": "R737 ヒカクマオウ戦のソラのひとことで、何が戻るか分かるよう「1段戻る」にした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\nヒカクマオウ戦のソラの大人向けのひとことを「緑の『自分のペース』で1段戻る」にした\n拾った時の知らせと同じ「1段」を使い、その確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1282/mobile-02-mode-select.jpg",
-   "shots/1282/mobile-19-custom-og-credit-card.jpg",
-   "shots/1282/mobile-34-chapter-1-play.jpg",
-   "shots/1282/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "1c2edf9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45272639132"
- },
- {
   "at": "2026-11-23T22:53:09.883Z",
   "branch": "claude/autodev-20261124-0721-R738",
   "task": "R738 縦長の画面で上下の帯が半分の暗さになり地面との境目が見えていたので、帯を暗くしないようにした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "0f6194d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47553240183"
+ },
+ {
+  "at": "2026-12-05T18:39:38.539Z",
+  "branch": "claude/autodev-20261206-0321-R869",
+  "task": "R869 全章のスクショ156枚を通し、確認役が8つの地図の24枚を3つの画面で見たが、新しい不具合は無かった。町の話すボタンが砂場に少しかぶるのは透ける作り、ミナモのバス停は町の飾りなので直さなかった",
+  "summary": "全章を通してスクショを撮り、確認役が8つの地図の24枚を見た\n挙がった3つは小さく、ボタンが透ける作りなどで作りどおりだった\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1519/mobile-02-mode-select.jpg",
+   "shots/1519/mobile-19-custom-og-credit-card.jpg",
+   "shots/1519/mobile-34-chapter-1-play.jpg",
+   "shots/1519/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "104953a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47553911243"
  }
 ]
