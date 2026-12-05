@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T14:46:04.927Z",
-  "branch": "claude/autodev-20261123-2321-R730",
-  "task": "R730 カプセルホテルの下半分の床が空いていたので、ソファと自販機とごみ箱を置いた",
-  "summary": "カプセルホテルは3つのベッドの下の床に鉢植えしか無かった\nソファと自販機とごみ箱を、出口への道をふさがずに置いた\n自販機を調べると台詞が出るようにし、置き場所の確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1270/mobile-02-mode-select.jpg",
-   "shots/1270/mobile-19-custom-og-credit-card.jpg",
-   "shots/1270/mobile-34-chapter-1-play.jpg",
-   "shots/1270/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "34298b8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45195215949"
- },
- {
   "at": "2026-11-23T16:05:42.700Z",
   "branch": "claude/autodev-20261124-0021-R731",
   "task": "R731 電気屋の奥は右上の床だけ何も無かったので、ほかの部屋と同じ鉢植えを置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "22785d5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47515634462"
+ },
+ {
+  "at": "2026-12-05T12:36:18.381Z",
+  "branch": "claude/autodev-20261205-2121-R860",
+  "task": "R860 全章のスクショ156枚を通し、確認役がパソコンの52枚を見たが、新しい不具合は無かった。クイズの外れの答えは別の言葉の意味を混ぜる作り、「電池」の字は24pxなので直さなかった",
+  "summary": "R860 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がパソコンの52枚を見た。新しい不具合は無かった\n挙がった3つは低い確信度で、どれも作りどおりだった",
+  "result": "pass",
+  "shots": [
+   "shots/1508/mobile-02-mode-select.jpg",
+   "shots/1508/mobile-19-custom-og-credit-card.jpg",
+   "shots/1508/mobile-34-chapter-1-play.jpg",
+   "shots/1508/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4a8e984",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47519814044"
  }
 ]
