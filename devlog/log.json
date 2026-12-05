@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T04:58:44.395Z",
-  "branch": "claude/autodev-20261124-1321-R743",
-  "task": "R743 きずなと武器の画面で〔〕の見出しが本文と同じ白で一続きに見えていたので、見出しを金色にした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\nきずなと武器の画面で、〔〕の見出しと名前を金色にして本文と分けた\nこどもモードの空白のある名前も、見出し全体が金色になるようにした",
-  "result": "pass",
-  "shots": [
-   "shots/1292/mobile-02-mode-select.jpg",
-   "shots/1292/mobile-19-custom-og-credit-card.jpg",
-   "shots/1292/mobile-34-chapter-1-play.jpg",
-   "shots/1292/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e5c610c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45328649802"
- },
- {
   "at": "2026-11-24T05:47:06.799Z",
   "branch": "claude/autodev-20261124-1421-R744",
   "task": "R744 呼び出しの間に敵の体力の帯がうすい灰色になり倒したように見えていたので、敵の札はうすくしないようにした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "ef2efbc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47571722207"
+ },
+ {
+  "at": "2026-12-05T21:54:25.081Z",
+  "branch": "claude/autodev-20261206-0645-R877",
+  "task": "R877 確認役がパソコンの地図と章の18枚と正方形の画面の外の画面24枚を見たが、新しい不具合は無かった。スクショは R876 と同じ通し（ゲームは変えていない）を使った。戦いの「デバッグ！HPが戻った」は R535 で決めた文、クレジットの作った人の欄は作りなので直さなかった",
+  "summary": "確認役がパソコンの地図と章の18枚を見た\n確認役が正方形の画面の外の画面24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1528/mobile-02-mode-select.jpg",
+   "shots/1528/mobile-19-custom-og-credit-card.jpg",
+   "shots/1528/mobile-34-chapter-1-play.jpg",
+   "shots/1528/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "007a645",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47573006220"
  }
 ]
