@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T17:40:55.088Z",
-  "branch": "claude/autodev-20261124-0222-R733",
-  "task": "R733 塔の4つの階だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "塔の4つの階が13行で、床の下に暗い帯が出ていたのを選んだ\n4つの階を、ほかの部屋と同じ14行にした\n着く所・ワープ先・外への札・下の段の物を1行下げ、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1276/mobile-02-mode-select.jpg",
-   "shots/1276/mobile-19-custom-og-credit-card.jpg",
-   "shots/1276/mobile-34-chapter-1-play.jpg",
-   "shots/1276/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "730832d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45228084346"
- },
- {
   "at": "2026-11-23T18:36:33.192Z",
   "branch": "claude/autodev-20261124-0322-R734",
   "task": "R734 ネットカフェだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "2d617a0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47530921891"
+ },
+ {
+  "at": "2026-12-05T15:35:58.947Z",
+  "branch": "claude/autodev-20261206-0021-R864",
+  "task": "R864 全章のスクショ156枚を通し、確認役が戦い・ボス・マップの54枚を3つの画面で見たが、新しい不具合は無かった。町の電柱が上の帯の下で切れるのは地図が帯の下へ続く作りなので直さなかった",
+  "summary": "R864 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役が戦い・ボス・マップの54枚を3つの画面で見た。新しい不具合は無かった\n町の電柱が上の帯の下で切れるのは、地図が帯の下へ続く作りなので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1513/mobile-02-mode-select.jpg",
+   "shots/1513/mobile-19-custom-og-credit-card.jpg",
+   "shots/1513/mobile-34-chapter-1-play.jpg",
+   "shots/1513/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e5138a9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47536338601"
  }
 ]
