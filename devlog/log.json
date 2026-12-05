@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T12:50:53.361Z",
-  "branch": "claude/autodev-20261123-2121-R728",
-  "task": "R728 ボス戦の最初の台詞に、話し手の名前の札を付ける",
-  "summary": "ボス戦の最初の台詞に、話し手の名前の札が無かった\n最初の台詞だけ、ソラの台詞と同じ金色の札を出すようにした\n途中の台詞は今までどおり札を出さず、両方の確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1265/mobile-02-mode-select.jpg",
-   "shots/1265/mobile-19-custom-og-credit-card.jpg",
-   "shots/1265/mobile-34-chapter-1-play.jpg",
-   "shots/1265/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "fc791f6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45176223781"
- },
- {
   "at": "2026-11-23T13:53:04.913Z",
   "branch": "claude/autodev-20261123-2221-R729",
   "task": "R729 友達の家だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   "shots": [],
   "sha": "00c3fa1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47506365689"
+ },
+ {
+  "at": "2026-12-05T10:05:41.136Z",
+  "branch": "claude/autodev-20261205-1841-R855",
+  "task": "R855 全章のスクショを確認役がパソコンと正方形の画面の104枚で見たが、新しい不具合は無かった。正方形だけに出たザラザラの帯は、外マップで時々出るノイズの演出だった",
+  "summary": "全章を通してスクショを156枚撮った。エラーは無く、手元の test_v5 も全部通った\n確認役がスマホの52枚を見て2つ挙げた。どちらも前に決めた作りなので直さなかった\n同じ時刻に別の回が R855 を終えていたので、こちらは R856 に番号を変えた",
+  "result": "pass",
+  "shots": [
+   "shots/1503/mobile-02-mode-select.jpg",
+   "shots/1503/mobile-19-custom-og-credit-card.jpg",
+   "shots/1503/mobile-34-chapter-1-play.jpg",
+   "shots/1503/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "308a8d4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47506816809"
  }
 ]
