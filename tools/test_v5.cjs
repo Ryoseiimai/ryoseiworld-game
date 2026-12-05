@@ -54,6 +54,13 @@ function pngPixels(file){
   const want={};if(bottom>=0&&right>=left)want.band={left:left/w,right:(right+1)/w,top:from/h,bottom:(bottom+1)/h};if(top>=0)want.top=top/h;assert.deepEqual(entry,want,'scanAlpha gives the same band as the full scan: '+path.relative(root,file));checked++;}
  assert(checked>=30,'scanAlpha was compared on '+checked+' PNGs');}
 result.push('R851: 絵の足元の帯を列ごとに調べても、全部の点を調べた時と同じ帯になる PASS');
+// R852: frameFor() reuses the 'row_col' names it made once, and the battle waves use a sin/cos table per x and per row; both give the same frames and the same wave heights as before.
+{const fk=(html.match(/const FRAME_KEYS=\[\];function frameKey\(cols,index\)\{.*/)||[''])[0];assert(fk,'frameKey() is in index.html');const frameKey=new Function(fk+'\nreturn frameKey;')();
+ for(const cols of [1,2,3,4,5,6,8])for(const i of [0,1,2,3,5,7,8,11,15,23,24,63,'3','10',1.5,undefined])assert.equal(frameKey(cols,i),Math.floor(i/cols)+'_'+i%cols,'frameKey gives the old name for '+cols+'/'+i);
+ const b=(html.match(/function drawBattle\(\)\{.*/)||[''])[0];assert(b.includes('yy=y+(WAVE_SIN[i]*ca+WAVE_COS[i]*sa)*17'),'the battle waves use the sin/cos table');assert(/const WAVE_SIN=\[\],WAVE_COS=\[\];for\(let x=0;x<=W;x\+=12\)\{WAVE_SIN\.push\(Math\.sin\(x\/75\)\);WAVE_COS\.push\(Math\.cos\(x\/75\)\);\}/.test(html),'the table holds sin and cos of x/75 for every 12px');
+ let worst=0;for(const t of [0,16,1234.5,98765,3600000])for(let y=0;y<960+24;y+=12){const a=t/650+y/60,sa=Math.sin(a),ca=Math.cos(a);for(let x=0;x<=540;x+=12)worst=Math.max(worst,Math.abs((Math.sin(x/75)*ca+Math.cos(x/75)*sa)*17-Math.sin(x/75+t/650+y/60)*17));}
+ assert(worst<1e-6,'the waves stay where they were (largest gap '+worst+'px)');}
+result.push('R852: フレームの名前と戦いの波の高さが、速くした後も前と同じ PASS');
 async function runtime({saved=new Map(),missing=false,brokenStorage=false,seed=7,sdk=false,holdLoad=false,loadError=false,rawSave='',holdSave=false,initialPause=false,missingFiles=[],omitWords=false,omitProto=false,omitOutGame=false,search='',capacitor=null,musicLedger,musicDurations={}}={}) {
   const sources=[];const listeners = {}, els = new Map(), draws=[], imageLog=[], imageAlpha=[], imageX=[], requests=[], canvasCalls=[], windowListeners={}, calls=[], saves=[], audio=[];
   const host={enabled:false}; let resolveLoad, rejectLoad, resolveSave;
