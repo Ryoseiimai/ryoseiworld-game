@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T07:10:15.312Z",
-  "branch": "claude/autodev-20261124-1522-R745",
-  "task": "R745 部屋と塔で「話す」ボタンが床の下端の線にまたがっていたので、線の下の暗い帯に下げた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n部屋と塔で「話す」ボタンを少し低くし、床の下端の線の下に下げた\n部屋でボタンが線の下に収まり、外では元のままなことをテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1295/mobile-02-mode-select.jpg",
-   "shots/1295/mobile-19-custom-og-credit-card.jpg",
-   "shots/1295/mobile-34-chapter-1-play.jpg",
-   "shots/1295/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "24981a3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45343408151"
- },
- {
   "at": "2026-11-24T08:09:34.182Z",
   "branch": "claude/autodev-20261124-1622-R746",
   "task": "R746 スマホで舞台の下端に暗い1pxの線が全画面で出ていたので、舞台の暗い地を3px内側に置いて線を消した",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "bbd2b6b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47578200812"
+ },
+ {
+  "at": "2026-12-05T23:35:43.691Z",
+  "branch": "claude/autodev-20261206-0821-R880",
+  "task": "R880 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからメニューまでの17枚を見たが、新しい不具合は無かった。灰色のノイズ・横切る途中の主人公・実績の数の差・話すボタンのかぶりは R860〜R879 で見送った物なので直さなかった",
+  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役が正方形の画面のタイトルからメニューまでの17枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1531/mobile-02-mode-select.jpg",
+   "shots/1531/mobile-19-custom-og-credit-card.jpg",
+   "shots/1531/mobile-34-chapter-1-play.jpg",
+   "shots/1531/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0f2544c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47582474089"
  }
 ]
