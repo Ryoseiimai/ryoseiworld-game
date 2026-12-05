@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T00:08:38.050Z",
-  "branch": "claude/autodev-20261124-0821-R739",
-  "task": "R739 塔のフロッピーの山の下に灰色の線が出て、山が影から浮いていたので、線を消して山を床に下ろした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n塔のフロッピーの山の絵の下にあった灰色の線を、読み込む時に消した\n山が影から約19px浮いていたので床まで下ろし、確認を tools/test_v5.cjs に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1285/mobile-02-mode-select.jpg",
-   "shots/1285/mobile-19-custom-og-credit-card.jpg",
-   "shots/1285/mobile-34-chapter-1-play.jpg",
-   "shots/1285/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9363ae1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45292861683"
- },
- {
   "at": "2026-11-24T00:56:59.598Z",
   "branch": "claude/autodev-20261124-0922-R740",
   "task": "R740 コマンド戦の背景の家並みが敵の足元より手前に出て薄い四角に見えていたので、敵の奥に立たせた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "2f6f10e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47559808935"
+ },
+ {
+  "at": "2026-12-05T19:48:59.165Z",
+  "branch": "claude/autodev-20261206-0437-R872",
+  "task": "R872 全章のスクショを確認役がパソコンとスマホの章・ボス・戦いの40枚で見たが、新しい不具合は無かった。ボス戦のソラの漢字の文は大人モードのひとこと、戦いのソラの札はコードで24pxでスマホの縮みは R640 の件、眠る敵の顔は R647 の作り、BUG KING は物語の名前なので直さなかった",
+  "summary": "確認役がパソコンとスマホの章・ボス・戦いの40枚を見た\n戦いのソラの札はコードで24pxで、スマホで小さく見えるのは R640 の件\nほかに挙がった物も前の回で決めた作りどおりで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1523/mobile-02-mode-select.jpg",
+   "shots/1523/mobile-19-custom-og-credit-card.jpg",
+   "shots/1523/mobile-34-chapter-1-play.jpg",
+   "shots/1523/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "04bdb39",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47560886739"
  }
 ]
