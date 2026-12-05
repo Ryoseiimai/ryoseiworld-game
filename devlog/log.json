@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T01:55:10.547Z",
-  "branch": "claude/autodev-20261124-1021-R741",
-  "task": "R741 コマンド戦の主人公の影が細くて見えず、敵の横で浮いて見えていたので、影を大きくした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\nコマンド戦の主人公の影を、横46・縦10に大きくした\n主人公の車輪の下に影が見え、敵の横で浮いて見えなくなった",
-  "result": "pass",
-  "shots": [
-   "shots/1289/mobile-02-mode-select.jpg",
-   "shots/1289/mobile-19-custom-og-credit-card.jpg",
-   "shots/1289/mobile-34-chapter-1-play.jpg",
-   "shots/1289/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b158c0a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45306511043"
- },
- {
   "at": "2026-11-24T04:12:27.147Z",
   "branch": "claude/autodev-20261124-1221-R742",
   "task": "R742 町の「話す」ボタンが公園の砂場に暗い板のように乗っていたので、砂場が透けて見えるようにした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "abd3668",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47565516579"
+ },
+ {
+  "at": "2026-12-05T20:48:07.725Z",
+  "branch": "claude/autodev-20261206-0536-R875",
+  "task": "R875 確認役が正方形の画面の地図・章・ボス・戦いの28枚を見たが、新しい不具合は無かった。スクショは同じ回の全章の通し（ゲームは変えていない）を使った。ボスの登場前の場面でビートが暗いのは押せない作りなので直さなかった",
+  "summary": "確認役が正方形の画面の地図・ボス・戦いの28枚を見た\n新しい不具合は無く、ゲームは変えていない\nスクショは同じ回の通しを使った（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1526/mobile-02-mode-select.jpg",
+   "shots/1526/mobile-19-custom-og-credit-card.jpg",
+   "shots/1526/mobile-34-chapter-1-play.jpg",
+   "shots/1526/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "65605a0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47566603500"
  }
 ]
