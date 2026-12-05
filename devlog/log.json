@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T08:44:53.394Z",
-  "branch": "claude/autodev-20261123-1721-R724",
-  "task": "R724 ネオンシティに着いた時、駅の右には木があるのに左の看板の上の床だけ空いていたので、左にも木を立てた",
-  "summary": "ネオンシティに着いた時、駅の左の看板の上が空いていたので木を立てた\n木は着いた画面の中に収まり、駅と看板にかからず、カフェへの道はふさがない\nそのことをテストに足し、手元のテストとブラウザの確認は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1260/mobile-02-mode-select.jpg",
-   "shots/1260/mobile-19-custom-og-credit-card.jpg",
-   "shots/1260/mobile-34-chapter-1-play.jpg",
-   "shots/1260/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9d24165",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45139163601"
- },
- {
   "at": "2026-11-23T10:00:44.815Z",
   "branch": "claude/autodev-20261123-1821-R725",
   "task": "R725 町に着いた時、カラスのノイズが右の電柱の変圧器に重なって電柱の一部に見えたので、カラスの通り道とポストを少し左へ寄せた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "92c6493",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47491963037"
+ },
+ {
+  "at": "2026-12-05T07:51:58.371Z",
+  "branch": "claude/autodev-20261205-1621-R852",
+  "task": "R852 自動確認の test_v5 を手元で約2分55秒から約2分20秒に縮めた（R593 の分ける件の続き）。フレームの名前を使い回し、戦いの波の高さを表で出すようにした。絵と確かめる項目は変えていない",
+  "summary": "自動確認の test_v5 を手元で約2分55秒から約2分20秒に縮めた\nフレームの名前を使い回し、戦いの波を sin と cos の表で出すようにした\n前と同じ名前と波の高さになることを確かめるテストを足した",
+  "result": "pass",
+  "shots": [
+   "shots/1498/mobile-02-mode-select.jpg",
+   "shots/1498/mobile-19-custom-og-credit-card.jpg",
+   "shots/1498/mobile-34-chapter-1-play.jpg",
+   "shots/1498/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0d77dc1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47495329667"
  }
 ]
