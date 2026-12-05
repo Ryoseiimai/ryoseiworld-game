@@ -455,7 +455,7 @@ R517: 呼び出した仲間の絵は名前の札の下から12px空けて始ま�
 R518: 章の札とおしまいの札で、金色の「次へ」「次の章へ」を下の「シェアする」「アニメを見る」の段と同じ幅にする PASS
 R317: 1章の交番・コンビニ・でんきや・王様・バス停の案内が、おとなモードでは漢字まじりになる PASS
 R318: 2章から4章の図書館・検索・公園・スタジアム・塔の案内が、おとなモードでは漢字まじりになる PASS
-R319: メニューの題と「話す・セーブ」「一休み」が、おとなモードでは漢字まじりになる PASS
+R319: メニューの「話す・セーブ」「一休み」が、おとなモードでは漢字まじりになる。R866: 題は両モードとも「メニュー」 PASS
 R321: メニューの「もどる」が、おとなモードでは「戻る」になる PASS
 R322: デバッグモードとチャレンジの「はじめる」が、おとなモードでは「始める」になる PASS
 R323: デバッグモードの「ひらく」「たしかめる」が、おとなモードでは漢字になる PASS
@@ -602,5 +602,5 @@ og-share: tools/test_playables_v5.cjs passes: no OutGame file, x.com, clipboard,
 og-share: tools/outgame_copy.cjs lists every sentence in the table and the OGP text PASS
 og-title-brand: logo.png is an RGBA PNG, its four corners are transparent, and no opaque magenta pixel remains PASS
 og-title-brand: the title <h1> is an <img alt="RYOSEIWORLD"> PASS
-og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 120ms) PASS
+og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 132ms) PASS
 og-zero-reload: ch4.js の clearDone:'zero' により、ゼロに勝った直後のリロードでも町のカード→THE END→エピローグ→タイトルまで再生され、終わったセーブは再生しない PASS
