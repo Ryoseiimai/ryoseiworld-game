@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T14:33:30.666Z",
-  "branch": "claude/autodev-20261123-2321-R730",
-  "task": "R730 カプセルホテルの下半分の床が空いていたので、ソファと自販機とごみ箱を置いた",
-  "summary": "カプセルホテルは3つのベッドの下の床に鉢植えしか無かった\nソファと自販機とごみ箱を、出口への道をふさがずに置いた\n自販機を調べると台詞が出るようにし、置き場所の確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1268/mobile-02-mode-select.jpg",
-   "shots/1268/mobile-19-custom-og-credit-card.jpg",
-   "shots/1268/mobile-34-chapter-1-play.jpg",
-   "shots/1268/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "75bf7c8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45193823370"
- },
- {
   "at": "2026-11-23T14:46:04.927Z",
   "branch": "claude/autodev-20261123-2321-R730",
   "task": "R730 カプセルホテルの下半分の床が空いていたので、ソファと自販機とごみ箱を置いた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "93981be",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47514599890"
+ },
+ {
+  "at": "2026-12-05T11:49:43.509Z",
+  "branch": "claude/autodev-20261205-2038-R859",
+  "task": "R859 全章のスクショを確認役がスマホの52枚で見たが、新しい不具合は無かった。章の札の上で家とコンビニの足元が札の縁に付くのは、R833 で確かめた形なので直さなかった",
+  "summary": "R858 で全章を通してスクショを156枚撮った。エラーは無く、test_v5 も全部通った\nR858 は正方形の52枚、R859 はスマホの52枚を確認役が見た。新しい不具合は無かった\n鍵の枝へは push しない決まりのまま進めた（R493 の件）",
+  "result": "pass",
+  "shots": [
+   "shots/1507/mobile-02-mode-select.jpg",
+   "shots/1507/mobile-19-custom-og-credit-card.jpg",
+   "shots/1507/mobile-34-chapter-1-play.jpg",
+   "shots/1507/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "22785d5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47515634462"
  }
 ]
