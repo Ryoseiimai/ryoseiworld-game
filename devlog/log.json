@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T20:46:47.277Z",
-  "branch": "claude/autodev-20261124-0522-R736",
-  "task": "R736 スタジアムだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "スタジアムが13行で、床の下に暗い帯が出ていたのを選んだ\nスタジアムを、ほかの部屋と同じ14行にした\n着く所と外への札を1行下げ、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1281/mobile-02-mode-select.jpg",
-   "shots/1281/mobile-19-custom-og-credit-card.jpg",
-   "shots/1281/mobile-34-chapter-1-play.jpg",
-   "shots/1281/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e735efe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45259478161"
- },
- {
   "at": "2026-11-23T21:56:52.148Z",
   "branch": "claude/autodev-20261124-0622-R737",
   "task": "R737 ヒカクマオウ戦のソラのひとことで、何が戻るか分かるよう「1段戻る」にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "858cf9c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47549430254"
+ },
+ {
+  "at": "2026-12-05T18:30:40.650Z",
+  "branch": "claude/autodev-20261206-0321-R869",
+  "task": "R869 遊んで一番気になる所を1つ直す",
+  "summary": "R867 に続けて、確認役がパソコンの画面の52枚を見た\n挙がった2つは、デバッグの項目と章の札の絵で、作りどおりだった\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1518/mobile-02-mode-select.jpg",
+   "shots/1518/mobile-19-custom-og-credit-card.jpg",
+   "shots/1518/mobile-34-chapter-1-play.jpg",
+   "shots/1518/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0f6194d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47553240183"
  }
 ]
