@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T10:00:44.815Z",
-  "branch": "claude/autodev-20261123-1821-R725",
-  "task": "R725 町に着いた時、カラスのノイズが右の電柱の変圧器に重なって電柱の一部に見えたので、カラスの通り道とポストを少し左へ寄せた",
-  "summary": "町に着いた時、カラスのノイズが電柱の変圧器に重なっていたので、通り道を左へ寄せた\nポストも少し左へ寄せ、カラスがポストと電柱の間を通るようにし、テストを足した\n手元のテストとブラウザの確認は通った。電柱は R272 のテストのため残した",
-  "result": "pass",
-  "shots": [
-   "shots/1261/mobile-02-mode-select.jpg",
-   "shots/1261/mobile-19-custom-og-credit-card.jpg",
-   "shots/1261/mobile-34-chapter-1-play.jpg",
-   "shots/1261/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "a5ce140",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45150577359"
- },
- {
   "at": "2026-11-23T10:03:49.388Z",
   "branch": "claude/autodev-20261123-1842-R725",
   "task": "R725 ネオンシティの駅とくもの もんの間の広場が何も無い紫の床で間延びしていたので、両側に木を2本立てた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "0d77dc1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47495329667"
+ },
+ {
+  "at": "2026-12-05T08:38:23.913Z",
+  "branch": "claude/autodev-20261205-1721-R853",
+  "task": "R853 全章のスクショ156枚を通し、確認役がパソコンと正方形の画面の分を見たが、新しい不具合は無かった",
+  "summary": "全章を通してスクショを156枚撮った。エラーは無かった\n確認役がパソコンと正方形の画面の104枚を見た。新しい不具合は無かった\n一番小さく見える札も540x960の基準で約24pxあった",
+  "result": "pass",
+  "shots": [
+   "shots/1499/mobile-02-mode-select.jpg",
+   "shots/1499/mobile-19-custom-og-credit-card.jpg",
+   "shots/1499/mobile-34-chapter-1-play.jpg",
+   "shots/1499/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b97b372",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47499250470"
  }
 ]
