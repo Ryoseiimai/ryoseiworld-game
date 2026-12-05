@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T16:51:10.652Z",
-  "branch": "claude/autodev-20261124-0121-R732",
-  "task": "R732 コンビニだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "全章のスクショを確認役に見せ、コンビニの床の下の暗い帯を選んだ\nコンビニを13行から、ほかの部屋と同じ14行にした\n出口・出る所・ごみ箱・鉢植え・箱を1行下げ、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1273/mobile-02-mode-select.jpg",
-   "shots/1273/mobile-19-custom-og-credit-card.jpg",
-   "shots/1273/mobile-34-chapter-1-play.jpg",
-   "shots/1273/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "a743107",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45218381041"
- },
- {
   "at": "2026-11-23T17:30:30.197Z",
   "branch": "claude/autodev-20261124-0222-R733",
   "task": "R733 塔の4つの階だけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "37b99f7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47520888089"
+ },
+ {
+  "at": "2026-12-05T13:36:22.368Z",
+  "branch": "claude/autodev-20261205-2221-R862",
+  "task": "R862 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。町の灰色のもやは人のそばの守護霊、タイトルのアニメのボタンの有無は確かめ用の保存のちがいなので直さなかった",
+  "summary": "R862 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がスマホの52枚を見た。新しい不具合は無かった\n鍵のブランチへの push は許されなかったので、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1510/mobile-02-mode-select.jpg",
+   "shots/1510/mobile-19-custom-og-credit-card.jpg",
+   "shots/1510/mobile-34-chapter-1-play.jpg",
+   "shots/1510/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "94c1f7b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47525114889"
  }
 ]
