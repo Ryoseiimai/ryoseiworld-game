@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T19:38:53.985Z",
-  "branch": "claude/autodev-20261124-0422-R735",
-  "task": "R735 カプセルホテルだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "カプセルホテルが13行で、床の下に暗い帯が出ていたのを選んだ\nカプセルホテルを、ほかの部屋と同じ14行にした\n着く所と外への札を1行下げ、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1279/mobile-02-mode-select.jpg",
-   "shots/1279/mobile-19-custom-og-credit-card.jpg",
-   "shots/1279/mobile-34-chapter-1-play.jpg",
-   "shots/1279/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "8c9b2ee",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45249037546"
- },
- {
   "at": "2026-11-23T20:34:54.867Z",
   "branch": "claude/autodev-20261124-0522-R736",
   "task": "R736 スタジアムだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "f0237b6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47543737376"
+ },
+ {
+  "at": "2026-12-05T17:39:17.776Z",
+  "branch": "claude/autodev-20261206-0221-R867",
+  "task": "R867 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。実績の「言葉を10個集めた」は大人向けの漢字書きで「集めた言葉」とそろう形、きずなの文の空きは改行、ボスの「緑の自分のペース」は後で出る物の説明なので直さなかった",
+  "summary": "全章のスクショ156枚を撮り、確認役がスマホの52枚を見た\n挙がった3つは、漢字書き・改行・先の説明で、作りどおりだった\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1516/mobile-02-mode-select.jpg",
+   "shots/1516/mobile-19-custom-og-credit-card.jpg",
+   "shots/1516/mobile-34-chapter-1-play.jpg",
+   "shots/1516/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d17e3ca",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47548104814"
  }
 ]
