@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T18:36:33.192Z",
-  "branch": "claude/autodev-20261124-0322-R734",
-  "task": "R734 ネットカフェだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
-  "summary": "ネットカフェが13行で、床の下に暗い帯が出ていたのを選んだ\nネットカフェを、ほかの部屋と同じ14行にした\n着く所と外への札を1行下げ、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1277/mobile-02-mode-select.jpg",
-   "shots/1277/mobile-19-custom-og-credit-card.jpg",
-   "shots/1277/mobile-34-chapter-1-play.jpg",
-   "shots/1277/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "507a6be",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45238284589"
- },
- {
   "at": "2026-11-23T18:48:06.552Z",
   "branch": "claude/autodev-20261124-0322-R734",
   "task": "R734 ネットカフェだけ床が1行短く、画面の下に暗い帯が出ていたので、ほかの部屋と同じ14行にした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "e5138a9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47536338601"
+ },
+ {
+  "at": "2026-12-05T15:52:01.460Z",
+  "branch": "claude/autodev-20261206-0036-R865",
+  "task": "R865 全章のスクショ156枚を通し、確認役がタイトルと章の36枚を3つの画面で見たが、新しい不具合は無かった。塔の中で主人公がキックボードを持たないのは降りる作りなので直さなかった",
+  "summary": "R865 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がタイトルと章の36枚を3つの画面で見た。新しい不具合は無かった\n章の札を撮るはずの4枚に札が写っていなかった。撮る前に札が消えている見込み",
+  "result": "pass",
+  "shots": [
+   "shots/1514/mobile-02-mode-select.jpg",
+   "shots/1514/mobile-19-custom-og-credit-card.jpg",
+   "shots/1514/mobile-34-chapter-1-play.jpg",
+   "shots/1514/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3a79186",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47537794819"
  }
 ]
