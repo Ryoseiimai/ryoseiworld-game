@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-23T22:53:09.883Z",
-  "branch": "claude/autodev-20261124-0721-R738",
-  "task": "R738 縦長の画面で上下の帯が半分の暗さになり地面との境目が見えていたので、帯を暗くしないようにした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n縦長の画面の上下の帯を半分の暗さにするのをやめ、地面との境目を消した\n帯が暗くならないことの確認を tools/test_v5.cjs に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1283/mobile-02-mode-select.jpg",
-   "shots/1283/mobile-19-custom-og-credit-card.jpg",
-   "shots/1283/mobile-34-chapter-1-play.jpg",
-   "shots/1283/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e51a2cd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45282116929"
- },
- {
   "at": "2026-11-23T23:38:40.280Z",
   "branch": "claude/autodev-20261124-0821-R739",
   "task": "R739 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "104953a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47553911243"
+ },
+ {
+  "at": "2026-12-05T18:59:54.855Z",
+  "branch": "claude/autodev-20261206-0341-R870",
+  "task": "R870 全章のスクショ156枚を通し、確認役がスマホの遊び場面と戦いなど36枚を見たが、新しい不具合は無かった。シェアの窓のメニューにチャレンジが無いのは確かめ用の仮のメニューなので直さなかった",
+  "summary": "全章を通してスクショを撮り、確認役がスマホと戦いの36枚を見た\n文字の重なりや言葉の不統一は無く、ゲームは変えていない\n鍵の枝へ書きこむ許可が出なかったので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1520/mobile-02-mode-select.jpg",
+   "shots/1520/mobile-19-custom-og-credit-card.jpg",
+   "shots/1520/mobile-34-chapter-1-play.jpg",
+   "shots/1520/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "77a4472",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47556217938"
  }
 ]
