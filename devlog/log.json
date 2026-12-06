@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T10:39:09.756Z",
-  "branch": "claude/autodev-20261124-1921-R749",
-  "task": "R749 遊んで一番気になる所を1つ直す",
-  "summary": "ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していた\nその人（ランク 86位）を17px下げ、名札と街灯の間を約9pxにした\n4人のかずの人の名札が街灯から8px以上離れるかを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1302/mobile-02-mode-select.jpg",
-   "shots/1302/mobile-19-custom-og-credit-card.jpg",
-   "shots/1302/mobile-34-chapter-1-play.jpg",
-   "shots/1302/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "9492a41",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45375252455"
- },
- {
   "at": "2026-11-24T10:49:35.818Z",
   "branch": "claude/autodev-20261124-1921-R749",
   "task": "R749 ネオンの駅とネットカフェの影が建物の約40px下に離れて床に浮いていたので、建物の下の端に付けた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "d6faea7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47600172979"
+ },
+ {
+  "at": "2026-12-06T03:38:44.346Z",
+  "branch": "claude/autodev-20261206-1221-R887",
+  "task": "R887 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚と正方形の画面の外の画面9枚を見たが、新しい不具合は無かった。章の始めに札が写らないのは debugStartChapter で地図へ直に飛ぶ撮り方、実績の「言葉を10個集めた（未達成）」は R862・R867 の確かめ用の保存なので直さなかった",
+  "summary": "全章のスクショ156枚を通した（エラーは0件）\n確認役がスマホの地図と章と正方形の画面の外の画面の25枚を見た\n挙がった2つは撮り方と確かめ用の保存の作りで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1539/mobile-02-mode-select.jpg",
+   "shots/1539/mobile-19-custom-og-credit-card.jpg",
+   "shots/1539/mobile-34-chapter-1-play.jpg",
+   "shots/1539/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ba3cda5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47603417775"
  }
 ]
