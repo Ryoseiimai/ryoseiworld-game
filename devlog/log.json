@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T09:56:02.749Z",
-  "branch": "claude/autodev-20261124-1821-R748",
-  "task": "R748 ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していたので、その人を17px下げた",
-  "summary": "ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していた\nその人（ランク 86位）を17px下げ、名札と街灯の間を約9pxにした\n4人のかずの人の名札が街灯から8px以上離れるかを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1300/mobile-02-mode-select.jpg",
-   "shots/1300/mobile-19-custom-og-credit-card.jpg",
-   "shots/1300/mobile-34-chapter-1-play.jpg",
-   "shots/1300/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "2491be7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45368266979"
- },
- {
   "at": "2026-11-24T10:06:04.508Z",
   "branch": "claude/autodev-20261124-1821-R748",
   "task": "R748 ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していたので、その人を17px下げた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "1eb7333",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47598262224"
+ },
+ {
+  "at": "2026-12-06T02:47:53.109Z",
+  "branch": "claude/autodev-20261206-1138-R885",
+  "task": "R885 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの外の画面9枚を見たが、新しい不具合は無かった。スクショは R884 と同じ通し（ゲームは変えていない）を使った。ボス戦の補足と戦いの札が小さいのは R640・R872 の件なので直さなかった",
+  "summary": "R884 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がスマホのメニュー・ボス・戦いとパソコンの外の画面の21枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は決まりで止めた",
+  "result": "pass",
+  "shots": [
+   "shots/1537/mobile-02-mode-select.jpg",
+   "shots/1537/mobile-19-custom-og-credit-card.jpg",
+   "shots/1537/mobile-34-chapter-1-play.jpg",
+   "shots/1537/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c89d2db",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47599311290"
  }
 ]
