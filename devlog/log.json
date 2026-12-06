@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T10:15:35.639Z",
-  "branch": "claude/autodev-20261126-1841-R757",
-  "task": "R757 会話窓の下に地図の切れ端が帯のように見えていたので、窓が開いている間は下に暗い帯を敷いた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n会話窓の下に池の縁や砂場の枠が帯のように見えていたので、窓が開いている間は下に暗い帯を敷いた\n暗い帯が窓の下を覆いきることを調べるテストを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1325/mobile-02-mode-select.jpg",
-   "shots/1325/mobile-19-custom-og-credit-card.jpg",
-   "shots/1325/mobile-34-chapter-1-play.jpg",
-   "shots/1325/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "83e3297",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45798101458"
- },
- {
   "at": "2026-11-26T13:00:20.794Z",
   "branch": "claude/autodev-20261126-2141-R758",
   "task": "R758 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,15 @@
   ],
   "sha": "2483f17",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47634526243"
+ },
+ {
+  "at": "2026-12-06T09:54:28.971Z",
+  "branch": "claude/autodev-20261206-1841-R901",
+  "task": "R901 全章のスクショ156枚を通し、確認役がスマホのカスタム場面11枚とメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。呼び出しの場面で敵の絵が消えるのは召喚獣が前に出る演出、タイトルのキックボードが左端で切れるのは入ってくる途中の一枚、ボス戦の案内が2つ並ぶのは重なっていないので直さなかった",
+  "summary": "確認役がスマホのカスタム場面11枚とメニュー・ボス・戦いの12枚を見た\n不具合は無く、小さな3点は演出の途中か作りどおりなので直さなかった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
+  "result": "conflict",
+  "shots": [],
+  "sha": "d0e5664",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47634984263"
  }
 ]
