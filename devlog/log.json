@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T22:16:25.842Z",
-  "branch": "claude/autodev-20261127-0641-R764",
-  "task": "R764 塔2階の「↓ 下へ」の札が下の扇風機に付いて名札に見えていたので、扇風機と3階の金庫を少し下げた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n会話窓の左右にのぞく生け垣の切れ端を、窓の下の暗い帯を広げて隠した\n前と後は mobile-09 で比べた。手元の test_v5 と smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1342/mobile-02-mode-select.jpg",
-   "shots/1342/mobile-19-custom-og-credit-card.jpg",
-   "shots/1342/mobile-34-chapter-1-play.jpg",
-   "shots/1342/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b410263",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45902606577"
- },
- {
   "at": "2026-11-26T22:54:41.748Z",
   "branch": "claude/autodev-20261127-0721-R766",
   "task": "R766 会話窓が出ている間、町のノイズの帯が窓の上の端に重なり窓が破れて見えたので、帯を窓の上から離した",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "d3eacd6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47674539327"
+ },
+ {
+  "at": "2026-12-06T18:37:36.932Z",
+  "branch": "claude/autodev-20261207-0321-R914",
+  "task": "R914 全章のスクショ156枚を通し、確認役がスマホのタイトルから外の画面までの24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。タイトル左下で主人公が端で切れるのは走って入る途中の一枚、Lyria と X の文字は R473・R825 で決めた物なので直さなかった",
+  "summary": "全章のスクショ156枚を撮り、自動の通しは合格した\n確認役がスマホのタイトルから外の画面24枚とパソコンの戦い12枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1572/mobile-02-mode-select.jpg",
+   "shots/1572/mobile-19-custom-og-credit-card.jpg",
+   "shots/1572/mobile-34-chapter-1-play.jpg",
+   "shots/1572/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0a73187",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47685378434"
  }
 ]
