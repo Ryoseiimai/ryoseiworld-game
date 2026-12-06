@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T23:50:34.789Z",
-  "branch": "claude/autodev-20261127-0822-R767",
-  "task": "R767 部屋の壁の時計の下に床の丸い影があり、壁の前に浮いて見えたので、壁に掛けた物には床の影を付けないようにした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n部屋と店の壁の時計から、床の丸い影を消した\n前と後は部屋のスクショで比べた。手元の test_v5 と smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1344/mobile-02-mode-select.jpg",
-   "shots/1344/mobile-19-custom-og-credit-card.jpg",
-   "shots/1344/mobile-34-chapter-1-play.jpg",
-   "shots/1344/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "0824ad1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45912110471"
- },
- {
   "at": "2026-11-27T00:43:37.152Z",
   "branch": "claude/autodev-20261127-0921-R768",
   "task": "R768 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "3185962",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47686680214"
+ },
+ {
+  "at": "2026-12-06T20:37:01.614Z",
+  "branch": "claude/autodev-20261207-0521-R916",
+  "task": "R916 全章のスクショ157枚を通し、確認役がスマホの地図と章16枚と正方形の画面のタイトルから外の画面24枚を見たが、新しい不具合は無かった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通し、自動の確かめは合格した\n確認役がスマホの地図と章16枚と正方形のタイトルから外の画面24枚を見た\n新しい不具合は無かった。鍵の枝への push は止められたので鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1575/mobile-02-mode-select.jpg",
+   "shots/1575/mobile-19-custom-og-credit-card.jpg",
+   "shots/1575/mobile-34-chapter-1-play.jpg",
+   "shots/1575/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "84a8035",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47697799899"
  }
 ]
