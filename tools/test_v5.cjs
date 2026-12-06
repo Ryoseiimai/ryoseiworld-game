@@ -5034,10 +5034,10 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(html.includes("label(p.plate?(px>p.x?'←':'→'):'↓'"),'R895: the plate beside the stairs draws its arrow toward the exit');
   for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const p of (m.portals||[]).filter(p=>p.plate&&p.sign)){n++;
    const st=m.objects.find(o=>o.id==='stairs'&&Math.abs(o.x-p.x)<=1&&Math.abs(o.y-p.y)<=1.5);assert(st,'R895: the plate on '+id+' belongs to a stairs exit');
-   const [px,py]=p.plate,l=px*48-26,rr=l+([...p.sign].length*24+58),sl=st.x*48-st.w/2,sr=st.x*48+st.w/2,cy=py*48;
+   const [px,py]=p.plate,l=px*48-26,rr=l+Math.max(...[p.sign,{'そとへ':'外へ','うえへ':'上へ','したへ':'下へ'}[p.sign]||p.sign].map(t=>[...t].length*24+58))/* both mode words (R343) */,sl=st.x*48-st.w/2,sr=st.x*48+st.w/2,cy=py*48;
    if(px>p.x){assert(l>=sr&&l-sr<=48,'R895: the ← plate on '+id+' starts just right of the stairs (gap '+(l-sr)+'px)');}
    else{assert(rr<=sl&&sl-rr<=48,'R895: the → plate on '+id+' ends just left of the stairs (gap '+(sl-rr)+'px)');}
-   assert(cy>=st.y*48-st.h&&cy<=st.y*48,'R895: the plate on '+id+' is level with its stairs');}
+   assert(cy>=st.y*48-st.h&&cy<=st.y*48,'R895: the plate on '+id+' is level with its stairs');assert(Math.abs(cy-p.y*48)<=48,'R895: the plate on '+id+' sits within one tile of the exit height');}
   assert(n>=1,'R895: the own room has a plate beside its stairs');}
  result.push('R895: 自分の部屋の「← 外へ」の札は階段の右横にあり、矢印が階段を指す PASS');
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
