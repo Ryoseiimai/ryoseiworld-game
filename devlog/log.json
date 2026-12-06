@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T19:10:54.362Z",
-  "branch": "claude/autodev-20261127-0342-R760",
-  "task": "R760 公園の砂場が平らな色の四角で、空の枠に見えていたので、砂に粒と小さな山を描いた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を7つ挙げさせた\nソラの名札を光に近づけたが、R596 の決まり（光と5px空ける）に反するので元に戻した\n残りの6つも前の件で決めた作りどおりか確かめ用の場面だったので、直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1332/mobile-02-mode-select.jpg",
-   "shots/1332/mobile-19-custom-og-credit-card.jpg",
-   "shots/1332/mobile-34-chapter-1-play.jpg",
-   "shots/1332/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "680c5d7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45880295032"
- },
- {
   "at": "2026-11-26T19:39:45.294Z",
   "branch": "claude/autodev-20261127-0421-R762",
   "task": "R762",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "4772aca",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47644889397"
+ },
+ {
+  "at": "2026-12-06T12:41:47.880Z",
+  "branch": "claude/autodev-20261206-2121-R906",
+  "task": "R906 全章のスクショ156枚を通し、確認役が正方形の画面の地図と章の16枚とスマホのタイトルから始まりの4枚を見たが、新しい不具合は無かった。スマホのタイトルの下が平らな地面だけなのは縦長の画面で地面を広げる作り（R580）、3章の駅の丸屋根を横切る帯は R168 のノイズの帯なので直さなかった",
+  "summary": "R906 で全章のスクショ156枚を撮り、確認役が正方形の地図と章を見た\nスマホのタイトルから始まりの4枚も見たが、新しい不具合は無かった\nスマホのタイトルの下の地面は作りどおりなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1564/mobile-02-mode-select.jpg",
+   "shots/1564/mobile-19-custom-og-credit-card.jpg",
+   "shots/1564/mobile-34-chapter-1-play.jpg",
+   "shots/1564/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ffab43b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47649750492"
  }
 ]
