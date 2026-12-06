@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T10:06:04.508Z",
-  "branch": "claude/autodev-20261124-1821-R748",
-  "task": "R748 ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していたので、その人を17px下げた",
-  "summary": "ネオンでかずの人に話しかける時、名札が街灯の石の足を隠していた\nその人（ランク 86位）を17px下げ、名札と街灯の間を約9pxにした\n4人のかずの人の名札が街灯から8px以上離れるかを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1301/mobile-02-mode-select.jpg",
-   "shots/1301/mobile-19-custom-og-credit-card.jpg",
-   "shots/1301/mobile-34-chapter-1-play.jpg",
-   "shots/1301/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "99480fe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45369125376"
- },
- {
   "at": "2026-11-24T10:39:09.756Z",
   "branch": "claude/autodev-20261124-1921-R749",
   "task": "R749 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "c89d2db",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47599311290"
+ },
+ {
+  "at": "2026-12-06T02:58:15.054Z",
+  "branch": "claude/autodev-20261206-1148-R886",
+  "task": "R886 確認役がパソコンの地図と章の16枚と正方形の画面のタイトルから始まりの4枚を見たが、新しい不具合は無かった。スクショは R884 と同じ通し（ゲームは変えていない）を使った。ミナモの横の白い帯はノイズを静める話の帯（R175・R784）、最初の戦いで HP が30/60なのは回復の呼び出しを教えるためにコードで30にしている作りなので直さなかった",
+  "summary": "R884 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がパソコンの地図と章と正方形の画面の始まりの20枚を見た\n挙がった白い帯と HP 30/60 は作りどおりで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1538/mobile-02-mode-select.jpg",
+   "shots/1538/mobile-19-custom-og-credit-card.jpg",
+   "shots/1538/mobile-34-chapter-1-play.jpg",
+   "shots/1538/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d6faea7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47600172979"
  }
 ]
