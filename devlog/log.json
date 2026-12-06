@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T10:49:35.818Z",
-  "branch": "claude/autodev-20261124-1921-R749",
-  "task": "R749 ネオンの駅とネットカフェの影が建物の約40px下に離れて床に浮いていたので、建物の下の端に付けた",
-  "summary": "ネオンの駅とネットカフェの影が、建物の約40px下に離れていた\n2つの絵の下の余白に合わせ、影を建物の下の端に移した\nネオンの建物すべての影が絵の下の端から6px以内かを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1303/mobile-02-mode-select.jpg",
-   "shots/1303/mobile-19-custom-og-credit-card.jpg",
-   "shots/1303/mobile-34-chapter-1-play.jpg",
-   "shots/1303/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "24291d0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45376794511"
- },
- {
   "at": "2026-11-24T11:03:12.219Z",
   "branch": "claude/autodev-20261124-1921-R749",
   "task": "R749 ネオンの駅とネットカフェの影が建物の約40px下に離れて床に浮いていたので、建物の下の端に付けた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "ba3cda5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47603417775"
+ },
+ {
+  "at": "2026-12-06T03:49:23.680Z",
+  "branch": "claude/autodev-20261206-1239-R888",
+  "task": "R888 確認役がパソコンと正方形の画面のカスタム場面22枚を見たが、新しい不具合は無かった。スクショは R887 と同じ通し（ゲームは変えていない）を使った。きずなの場面で HP が30と60に分かれるのは直前の召喚の場面の練習の戦い（R886）の続きの状態、♥3から「次は♥5」は bondHint のごほうびの表どおりなので直さなかった",
+  "summary": "R887 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がパソコンと正方形の画面のカスタム場面の22枚を見た\n挙がった HP の差と♥5の案内は作りどおりで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1540/mobile-02-mode-select.jpg",
+   "shots/1540/mobile-19-custom-og-credit-card.jpg",
+   "shots/1540/mobile-34-chapter-1-play.jpg",
+   "shots/1540/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9726642",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47604475652"
  }
 ]
