@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-26T21:56:38.687Z",
-  "branch": "claude/autodev-20261127-0641-R764",
-  "task": "R764 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\nカテイノジジョウの足元に、BUG KING と同じ光を暖かい色で足した\n前と後は mobile-45 で比べた。手元の test_v5・smoke・test_shooter は通った",
-  "result": "conflict",
-  "shots": [],
-  "sha": "a5d213d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45900942715"
- },
- {
   "at": "2026-11-26T22:03:34.905Z",
   "branch": "claude/autodev-20261127-0641-R764",
   "task": "R764 会話窓の左右に町の生け垣の切れ端がのぞいていたので、窓の下の暗い帯を窓の上の端まで広げた",
@@ -2963,5 +2953,20 @@
   ],
   "sha": "cab3a3a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47668583254"
+ },
+ {
+  "at": "2026-12-06T16:39:43.960Z",
+  "branch": "claude/autodev-20261207-0121-R912",
+  "task": "R912 全章のスクショ157枚を通し、確認役がパソコンの地図と章の16枚と正方形の画面の外の画面9枚を見たが、新しい不具合は無かった。外の画面の「アニメを見る」は撮影用の場面だけ入れる作り（遊ぶ時は links.anime が空なので出ない）、コンビニの青と赤の帯は名前もロゴも無い仮の店の絵なので直さなかった",
+  "summary": "全章のスクショ157枚を通し、手元のテストも通った\n確認役がパソコンの地図と章16枚と正方形の外の画面9枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1570/mobile-02-mode-select.jpg",
+   "shots/1570/mobile-19-custom-og-credit-card.jpg",
+   "shots/1570/mobile-34-chapter-1-play.jpg",
+   "shots/1570/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b014802",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47673486203"
  }
 ]
