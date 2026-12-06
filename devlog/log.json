@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T13:00:20.794Z",
-  "branch": "claude/autodev-20261126-2141-R758",
-  "task": "R758 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n会話窓の下に池の縁や砂場の枠が帯のように見えていたので、窓が開いている間は下に暗い帯を敷いた\n暗い帯が窓の下を覆いきることを調べるテストを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1327/mobile-02-mode-select.jpg",
-   "shots/1327/mobile-19-custom-og-credit-card.jpg",
-   "shots/1327/mobile-34-chapter-1-play.jpg",
-   "shots/1327/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "cb4c30a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45823176066"
- },
- {
   "at": "2026-11-26T13:10:26.971Z",
   "branch": "claude/autodev-20261126-2141-R758",
   "task": "R758 部屋の中の戦いで窓が壁も無く宙に浮いた四角に見えていたので、カーテンと窓の台を付けた",
@@ -2963,5 +2948,20 @@
   "shots": [],
   "sha": "d0e5664",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47634984263"
+ },
+ {
+  "at": "2026-12-06T10:29:42.552Z",
+  "branch": "claude/autodev-20261206-1841-R901",
+  "task": "R901 確認役がパソコンのカスタム場面11枚とスマホのカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R900 と同じ通し（ゲームは変えていない）を使った。窓の上の端が後ろの暗くした目標の札にかぶるのは窓を重ねて出す作りなので直さなかった",
+  "summary": "同じ件（R901）を2本の枝で同時に作っていた。先の枝は合流済みなので、後の枝は main に合わせた\n同時に動かない鍵の枝（claude/ryw-lock）は名前が claude/autodev- で始まらないので、今回は鍵を取らなかった\n次: ROADMAP の次の件か、くりかえしの点検をする",
+  "result": "pass",
+  "shots": [
+   "shots/1558/mobile-02-mode-select.jpg",
+   "shots/1558/mobile-19-custom-og-credit-card.jpg",
+   "shots/1558/mobile-34-chapter-1-play.jpg",
+   "shots/1558/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bfeda38",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47638023437"
  }
 ]
