@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T19:39:45.294Z",
-  "branch": "claude/autodev-20261127-0421-R762",
-  "task": "R762",
-  "summary": "全章のスクショを確認役に見せ、気になる所を7つ挙げさせた\nソラの名札を光に近づけたが、R596 の決まり（光と5px空ける）に反するので元に戻した\n残りの6つも前の件で決めた作りどおりか確かめ用の場面だったので、直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1334/mobile-02-mode-select.jpg",
-   "shots/1334/mobile-19-custom-og-credit-card.jpg",
-   "shots/1334/mobile-34-chapter-1-play.jpg",
-   "shots/1334/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "0215864",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45883934245"
- },
- {
   "at": "2026-11-26T19:49:52.893Z",
   "branch": "claude/autodev-20261127-0421-R762",
   "task": "R762 町の池の縁が角の四角いベージュの帯で、額縁の絵に見えていたので、角を段で丸め石の継ぎ目を入れた",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "ffab43b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47649750492"
+ },
+ {
+  "at": "2026-12-06T12:55:01.851Z",
+  "branch": "claude/autodev-20261206-2142-R907",
+  "task": "R907 確認役がパソコンのカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R906 と同じ通し（ゲームは変えていない）を使った。召喚の間に敵の絵が消えるのは castHide の作り、話すボタンが帽子の子に重なるのは透ける作り（behind）なので直さなかった",
+  "summary": "R906 で確認役が正方形の地図とスマホのタイトルを見た\nR907 で確認役がパソコンのカスタム場面と外の画面20枚を見た\n2件とも新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1565/mobile-02-mode-select.jpg",
+   "shots/1565/mobile-19-custom-og-credit-card.jpg",
+   "shots/1565/mobile-34-chapter-1-play.jpg",
+   "shots/1565/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9066db2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47650977700"
  }
 ]
