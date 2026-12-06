@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T13:10:26.971Z",
-  "branch": "claude/autodev-20261126-2141-R758",
-  "task": "R758 部屋の中の戦いで窓が壁も無く宙に浮いた四角に見えていたので、カーテンと窓の台を付けた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n部屋の戦いの窓が宙に浮いて見えたので、上の棒・両わきのカーテン・下の窓の台を描いた\n棒・カーテン・窓の台があることを調べるテストを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1328/mobile-02-mode-select.jpg",
-   "shots/1328/mobile-19-custom-og-credit-card.jpg",
-   "shots/1328/mobile-34-chapter-1-play.jpg",
-   "shots/1328/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "53d127a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45824223985"
- },
- {
   "at": "2026-11-26T15:52:23.231Z",
   "branch": "claude/autodev-20261127-0042-R759",
   "task": "R759 遊んで一番気になる所を1つ直す",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "bfeda38",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47638023437"
+ },
+ {
+  "at": "2026-12-06T10:43:03.782Z",
+  "branch": "claude/autodev-20261206-1930-R902",
+  "task": "R902 全章のスクショ157枚を通し、確認役がパソコンのボスと戦いの10枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。動き方の札がボス戦のたびに出るのは R502・R621 で決めた動くと消える作りなので直さなかった",
+  "summary": "前の回の2本目の枝（R901）を main に合わせ、自動確認に通した\n確認役がパソコンのボス戦と戦い10枚とスマホのカスタム場面11枚を見た。新しい不具合は無かった\n動き方の札がボス戦のたびに出るのは R502 と R621 で決めた作りなので、直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1559/mobile-02-mode-select.jpg",
+   "shots/1559/mobile-19-custom-og-credit-card.jpg",
+   "shots/1559/mobile-34-chapter-1-play.jpg",
+   "shots/1559/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0c6754b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47639154494"
  }
 ]
