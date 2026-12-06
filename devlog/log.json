@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T12:14:08.846Z",
-  "branch": "claude/autodev-20261124-2022-R750",
-  "task": "R750 外の戦いの背景の家並みが、主人公とソラの後ろで消し残りの四角に見えたので、明かりの窓を描いて家の形を濃くした",
-  "summary": "外の戦いの背景の家並みが、主人公とソラの後ろで消し残りの四角に見えていた\n家ごとに小さな明かりの窓を描き、家の濃さを0.22から0.34にして遠くの町に見せた\n外の家並みに窓と濃さがあることを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1308/mobile-02-mode-select.jpg",
-   "shots/1308/mobile-19-custom-og-credit-card.jpg",
-   "shots/1308/mobile-34-chapter-1-play.jpg",
-   "shots/1308/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d56c4a1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45388772312"
- },
- {
   "at": "2026-11-24T12:51:50.976Z",
   "branch": "claude/autodev-20261124-2121-R751",
   "task": "R751 縦の道の真ん中の白線が道の中心から24px左にずれていたので、道の真ん中に描くようにした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "f476fc0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47610099407"
+ },
+ {
+  "at": "2026-12-06T05:36:40.169Z",
+  "branch": "claude/autodev-20261206-1421-R892",
+  "task": "R892 全章のスクショ156枚を通し、確認役がパソコンのカスタム場面11枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。選んだ答えの後ろの「。」は選択肢のボタンと同じ言葉を出す作り、修理屋さんが〔友〕なのは ch1.js のデータどおり、記録の場面の目標の札は場面の用意のしかたなので直さなかった",
+  "summary": "全章のスクショ156枚を通した（エラーは0件）\n確認役がパソコンのカスタム場面とスマホの地図と章の27枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1544/mobile-02-mode-select.jpg",
+   "shots/1544/mobile-19-custom-og-credit-card.jpg",
+   "shots/1544/mobile-34-chapter-1-play.jpg",
+   "shots/1544/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5766f8b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47613213553"
  }
 ]
