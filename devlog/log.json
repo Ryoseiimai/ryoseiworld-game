@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T11:53:46.160Z",
-  "branch": "claude/autodev-20261124-2022-R750",
-  "task": "R750 外の戦いの背景の家並みが、主人公とソラの後ろで消し残りの四角に見えたので、明かりの窓を描いて家の形を濃くした",
-  "summary": "外の戦いの背景の家並みが、主人公とソラの後ろで消し残りの四角に見えていた\n家ごとに小さな明かりの窓を描き、家の濃さを0.22から0.34にして遠くの町に見せた\n外の家並みに窓と濃さがあることを、確認に入れた",
-  "result": "pass",
-  "shots": [
-   "shots/1306/mobile-02-mode-select.jpg",
-   "shots/1306/mobile-19-custom-og-credit-card.jpg",
-   "shots/1306/mobile-34-chapter-1-play.jpg",
-   "shots/1306/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "616e2b7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45386831121"
- },
- {
   "at": "2026-11-24T12:03:48.164Z",
   "branch": "claude/autodev-20261124-2022-R750",
   "task": "R750 外の戦いの背景の家並みが、主人公とソラの後ろで消し残りの四角に見えたので、明かりの窓を描いて家の形を濃くした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "8fe9c13",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47608274112"
+ },
+ {
+  "at": "2026-12-06T04:48:05.901Z",
+  "branch": "claude/autodev-20261206-1338-R890",
+  "task": "R890 確認役がスマホのカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R889 と同じ通し（ゲームは変えていない）を使った。ソラの札とボス戦の補足が小さいのは R640・R872 の件なので直さなかった",
+  "summary": "R889 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がスマホのカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1542/mobile-02-mode-select.jpg",
+   "shots/1542/mobile-19-custom-og-credit-card.jpg",
+   "shots/1542/mobile-34-chapter-1-play.jpg",
+   "shots/1542/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "551a813",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47609282167"
  }
 ]
