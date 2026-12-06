@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T20:45:11.768Z",
-  "branch": "claude/autodev-20261127-0521-R763",
-  "task": "R763 ミナモのボス戦でカテイノジジョウの黒い影が暗い石垣に沈み、壁に貼り付いて見えたので、足元に暖かい色の光を足した",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\nカテイノジジョウの足元に、BUG KING と同じ光を暖かい色で足した\n前と後は mobile-45 で比べた。手元の smoke と test_shooter は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1337/mobile-02-mode-select.jpg",
-   "shots/1337/mobile-19-custom-og-credit-card.jpg",
-   "shots/1337/mobile-34-chapter-1-play.jpg",
-   "shots/1337/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "947dda8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45892087145"
- },
- {
   "at": "2026-11-26T20:55:15.759Z",
   "branch": "claude/autodev-20261127-0521-R763",
   "task": "R763 ミナモのボス戦でカテイノジジョウの黒い影が暗い石垣に沈み、壁に貼り付いて見えたので、足元に暖かい色の光を足した",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "b2f8a5b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47655086967"
+ },
+ {
+  "at": "2026-12-06T14:39:09.035Z",
+  "branch": "claude/autodev-20261206-2321-R909",
+  "task": "R909 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ネオンの縦の道が地図の下で切れるのは R879 で決めた地図の端、勝った後の画面のボタンが灰色なのは1.9秒で地図に戻る作りなので直さなかった",
+  "summary": "全章のスクショ157枚を撮り、確認役が28枚を見た\nスマホの地図と章、正方形のメニューとボスと戦いを見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1567/mobile-02-mode-select.jpg",
+   "shots/1567/mobile-19-custom-og-credit-card.jpg",
+   "shots/1567/mobile-34-chapter-1-play.jpg",
+   "shots/1567/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a975ca2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47661040929"
  }
 ]
