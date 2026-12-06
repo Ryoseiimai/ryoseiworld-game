@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T18:56:27.765Z",
-  "branch": "claude/autodev-20261127-0322-R760",
-  "task": "R760 公園の砂場が平らな色の四角で、空の枠に見えていたので、砂に粒と小さな山を描いた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を挙げさせた\n公園の砂場が空の枠に見えていたので、砂に粒と小さな山を描いた\n砂の粒が枠の内側に収まり、同じ並びがくり返さないことを調べるテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1331/mobile-02-mode-select.jpg",
-   "shots/1331/mobile-19-custom-og-credit-card.jpg",
-   "shots/1331/mobile-34-chapter-1-play.jpg",
-   "shots/1331/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "0d352ca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45878554291"
- },
- {
   "at": "2026-11-26T19:10:54.362Z",
   "branch": "claude/autodev-20261127-0342-R760",
   "task": "R760 公園の砂場が平らな色の四角で、空の枠に見えていたので、砂に粒と小さな山を描いた",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "d31f905",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47643926431"
+ },
+ {
+  "at": "2026-12-06T11:48:56.370Z",
+  "branch": "claude/autodev-20261206-2038-R905",
+  "task": "R905 パソコンの部屋の画面の上の端の細い暗い帯を確かめた。壁の上の飾りの縁（v5/index.html の ground で描く高さ8pxの帯）で、作りどおりなのでゲームは変えなかった",
+  "summary": "R904 で全章のスクショを撮り、確認役がスマホの戦いとパソコンの始まりを見た\nR905 で部屋の上の端の暗い帯を確かめた。壁の上の飾りの縁で、作りどおりだった\n2件ともゲームは変えていない。新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1563/mobile-02-mode-select.jpg",
+   "shots/1563/mobile-19-custom-og-credit-card.jpg",
+   "shots/1563/mobile-34-chapter-1-play.jpg",
+   "shots/1563/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4772aca",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47644889397"
  }
 ]
