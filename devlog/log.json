@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T01:37:39.430Z",
-  "branch": "claude/autodev-20261127-1021-R769",
-  "task": "R769 全章のスクショから確認役が5つ挙げたので確かめた。ヒカクマオウに足元の影が無いのは R241 で浮くボスと決めた形、ネオンの掃除機は歩道の上にいる、町の「話す」ボタンの位置は R177 からの作り、ミナモの端の家と砂場は画面の端で切れているだけ、ザコ戦の主人公が手前に低く立つのは R137・R618 の作りなので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n5つとも、前の件で決めた作りどおりか、画面の端で切れているだけと確かめた\n今回は直す所が無かったので、コードは変えなかった。手元の smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1347/mobile-02-mode-select.jpg",
-   "shots/1347/mobile-19-custom-og-credit-card.jpg",
-   "shots/1347/mobile-34-chapter-1-play.jpg",
-   "shots/1347/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "f4fa74c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45922709195"
- },
- {
   "at": "2026-11-27T01:50:12.428Z",
   "branch": "claude/autodev-20261127-1021-R769",
   "task": "R769 全章のスクショから確認役が5つ挙げたので確かめた。ヒカクマオウに足元の影が無いのは R241 で浮くボスと決めた形、ネオンの掃除機は歩道の上にいる、町の「話す」ボタンの位置は R177 からの作り、ミナモの端の家と砂場は画面の端で切れているだけ、ザコ戦の主人公が手前に低く立つのは R137・R618 の作りなので、どれも直さなかった",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "409103c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47705305475"
+ },
+ {
+  "at": "2026-12-06T22:00:33.814Z",
+  "branch": "claude/autodev-20261207-0649-R919",
+  "task": "R919 確認役がパソコンのタイトルから外の画面24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R917 と同じ通し（ゲームは変えていない）を使った。実績の「言葉を10個集めた（未達成）」は実績の名前に印を付ける作り（R419）、3章の数字の人の灰色の顔は数ばかり気にする人の絵なので直さなかった",
+  "summary": "確認役がパソコンのタイトルから外の画面24枚を見た\n確認役が正方形の画面の地図と章16枚を見た\n新しい不具合は無かった。実績の「未達成」の書き方は R419 で決めた物なので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1578/mobile-02-mode-select.jpg",
+   "shots/1578/mobile-19-custom-og-credit-card.jpg",
+   "shots/1578/mobile-34-chapter-1-play.jpg",
+   "shots/1578/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "af8d6d9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47706422252"
  }
 ]
