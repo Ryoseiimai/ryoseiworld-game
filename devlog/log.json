@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T15:52:23.231Z",
-  "branch": "claude/autodev-20261127-0042-R759",
-  "task": "R759 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n部屋の戦いの窓が宙に浮いて見えたので、上の棒・両わきのカーテン・下の窓の台を描いた\n棒・カーテン・窓の台があることを調べるテストを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1329/mobile-02-mode-select.jpg",
-   "shots/1329/mobile-19-custom-og-credit-card.jpg",
-   "shots/1329/mobile-34-chapter-1-play.jpg",
-   "shots/1329/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3204ebe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45851744544"
- },
- {
   "at": "2026-11-26T16:11:42.140Z",
   "branch": "claude/autodev-20261127-0042-R759",
   "task": "R759 外の戦いで、ぼかしに家が消えても窓だけ点々と浮いていたので、窓をぼかしに合わせて薄くした",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "0c6754b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47639154494"
+ },
+ {
+  "at": "2026-12-06T10:53:14.650Z",
+  "branch": "claude/autodev-20261206-1943-R903",
+  "task": "R903 確認役が正方形の画面の外の画面9枚とパソコンの地図8枚を見たが、新しい不具合は無かった。スクショは R902 と同じ通し（ゲームは変えていない）を使った。部屋の札の「← 外へ」は R528、交差点の街灯は R807 で決めた形なので直さなかった",
+  "summary": "前の回の2本目の枝（R901）を main に合わせ、R902 と R903 で全章のスクショを確認役が見た\nR903 は正方形の画面の外の画面9枚とパソコンの地図8枚を見た。新しい不具合は無かった\n同時に動かない鍵の枝は claude/autodev- で始まらないので、今回は鍵を取らなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1561/mobile-02-mode-select.jpg",
+   "shots/1561/mobile-19-custom-og-credit-card.jpg",
+   "shots/1561/mobile-34-chapter-1-play.jpg",
+   "shots/1561/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c77566d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47640072425"
  }
 ]
