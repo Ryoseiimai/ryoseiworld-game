@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T21:55:08.978Z",
-  "branch": "claude/autodev-20261127-0621-R764",
-  "task": "R764 塔2階の「↓ 下へ」の札が下の扇風機に付いて名札に見えていたので、扇風機と3階の金庫を少し下げた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n塔2階の扇風機と3階の金庫を下げ、「↓ 下へ」の札との間を空けた\n札の下に物が12px以上空くかを test_v5 に足した。手元の test_v5・smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1339/mobile-02-mode-select.jpg",
-   "shots/1339/mobile-19-custom-og-credit-card.jpg",
-   "shots/1339/mobile-34-chapter-1-play.jpg",
-   "shots/1339/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "fbbb141",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45900260958"
- },
- {
   "at": "2026-11-26T21:56:38.687Z",
   "branch": "claude/autodev-20261127-0641-R764",
   "task": "R764 遊んで一番気になる所を1つ直す",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "44597e3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47667522534"
+ },
+ {
+  "at": "2026-12-06T15:53:12.740Z",
+  "branch": "claude/autodev-20261207-0041-R911",
+  "task": "R911 確認役が正方形の画面のカスタム場面11枚とスマホの外の画面9枚を見たが、新しい不具合は無かった。スクショは R910 と同じ通し（ゲームは変えていない）を使った。正方形のタイトルにアニメの行が無いのは links.anime が空の間は隠す作り、スマホの上下の暗い帯は画面の縦横比をそろえる余白なので直さなかった",
+  "summary": "確認役が正方形のカスタム場面11枚とスマホの外の画面9枚を見た\nスクショは R910 と同じ通しを使い、ゲームは変えていない\n新しい不具合は無かった。鍵の枝への push は止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1569/mobile-02-mode-select.jpg",
+   "shots/1569/mobile-19-custom-og-credit-card.jpg",
+   "shots/1569/mobile-34-chapter-1-play.jpg",
+   "shots/1569/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "cab3a3a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47668583254"
  }
 ]
