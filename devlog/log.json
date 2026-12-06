@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T22:54:41.748Z",
-  "branch": "claude/autodev-20261127-0721-R766",
-  "task": "R766 会話窓が出ている間、町のノイズの帯が窓の上の端に重なり窓が破れて見えたので、帯を窓の上から離した",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n会話窓が出ている間、ノイズの帯を窓の上から24px以上離した\n前と後は会話中の町のスクショで比べた。手元の test_v5 と smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1343/mobile-02-mode-select.jpg",
-   "shots/1343/mobile-19-custom-og-credit-card.jpg",
-   "shots/1343/mobile-34-chapter-1-play.jpg",
-   "shots/1343/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "266889f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45906466406"
- },
- {
   "at": "2026-11-26T23:50:34.789Z",
   "branch": "claude/autodev-20261127-0822-R767",
   "task": "R767 部屋の壁の時計の下に床の丸い影があり、壁の前に浮いて見えたので、壁に掛けた物には床の影を付けないようにした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "0a73187",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47685378434"
+ },
+ {
+  "at": "2026-12-06T18:50:26.606Z",
+  "branch": "claude/autodev-20261207-0338-R915",
+  "task": "R915 確認役がパソコンのタイトルから外の画面24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R914 と同じ通し（ゲームは変えていない）を使った。2章の終わりの札が電車なのは帰りに電車に乗る ch2.js の流れ（R443）、外の画面のメニューが実績と戻るだけなのは R884 の確かめ用の場面なので直さなかった",
+  "summary": "確認役がパソコンのタイトルから外の画面24枚と正方形の地図と章16枚を見た\nスクショは R914 と同じ通しを使い、ゲームは変えていない\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1573/mobile-02-mode-select.jpg",
+   "shots/1573/mobile-19-custom-og-credit-card.jpg",
+   "shots/1573/mobile-34-chapter-1-play.jpg",
+   "shots/1573/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3185962",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47686680214"
  }
 ]
