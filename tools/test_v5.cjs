@@ -5028,6 +5028,18 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(r.g.GAME_DATA.dialogue.capsuleVending.every(l=>l[1].split('\n').length<=3),'R730: each line of the drink machine fits in three rows');
   r.g.debugWarp('neon_capsule',sx,door.y-0.6);r.key('ArrowDown');for(let i=0;i<120&&r.g.map==='neon_capsule';i++)r.tick(16);r.key('ArrowDown',true);r.tick(16);assert.equal(r.g.map,'neon','R730: walking down from above the door leaves for the city');}
  result.push('R730: カプセルホテルの下の空いた床に、ソファと自販機とごみ箱を出口への道をふさがずに置く PASS');
+ // R895: a stairs exit's plate set beside the stairs (plate) draws ← when it is right of the exit and → when left (drawField).
+ // Each such plate stands just beside its stairs picture, on the side its arrow points from, level with the stairs, and not over them.
+ {const r=await runtime();r.tick();let n=0;
+  assert(html.includes("label(p.plate?(px>p.x?'←':'→'):'↓'"),'R895: the plate beside the stairs draws its arrow toward the exit');
+  for(const [id,m] of Object.entries(r.g.GAME_DATA.maps))for(const p of (m.portals||[]).filter(p=>p.plate&&p.sign)){n++;
+   const st=m.objects.find(o=>o.id==='stairs'&&Math.abs(o.x-p.x)<=1&&Math.abs(o.y-p.y)<=1.5);assert(st,'R895: the plate on '+id+' belongs to a stairs exit');
+   const [px,py]=p.plate,l=px*48-26,rr=l+([...p.sign].length*24+58),sl=st.x*48-st.w/2,sr=st.x*48+st.w/2,cy=py*48;
+   if(px>p.x){assert(l>=sr&&l-sr<=48,'R895: the ← plate on '+id+' starts just right of the stairs (gap '+(l-sr)+'px)');}
+   else{assert(rr<=sl&&sl-rr<=48,'R895: the → plate on '+id+' ends just left of the stairs (gap '+(sl-rr)+'px)');}
+   assert(cy>=st.y*48-st.h&&cy<=st.y*48,'R895: the plate on '+id+' is level with its stairs');}
+  assert(n>=1,'R895: the own room has a plate beside its stairs');}
+ result.push('R895: 自分の部屋の「← 外へ」の札は階段の右横にあり、矢印が階段を指す PASS');
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
