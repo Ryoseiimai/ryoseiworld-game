@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T17:53:22.716Z",
-  "branch": "claude/autodev-20261125-0221-R755",
-  "task": "R755 部屋の中の戦いで窓が薄い枠だけになり消し残りの四角に見えていたので、ガラスに夜空の色を入れ枠を濃くした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n部屋の中の戦いの窓が薄い枠だけで四角の消し残りに見えたので、ガラスに色を入れて枠を濃くした\n直した前と後のスクショを v5/verification に置き、テストを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1318/mobile-02-mode-select.jpg",
-   "shots/1318/mobile-19-custom-og-credit-card.jpg",
-   "shots/1318/mobile-34-chapter-1-play.jpg",
-   "shots/1318/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "54b610e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45451664235"
- },
- {
   "at": "2026-11-24T19:06:15.505Z",
   "branch": "claude/autodev-20261125-0322-R756",
   "task": "R756 塔の上へ・下への台の奥の柱が壁の下の線に刺さって見えていたので、台を床の上に下げた",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "b79136c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47629141015"
+ },
+ {
+  "at": "2026-12-06T09:39:30.969Z",
+  "branch": "claude/autodev-20261206-1821-R900",
+  "task": "R900 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ミナモの縦の道が地図の下で切れるのは R839・R879 で決めた地図の端なので直さなかった",
+  "summary": "確認役がスマホの地図と章16枚と正方形の画面の戦いなど12枚を見て、不具合は無いと答えた\nミナモの道が地図の下で切れるのは決めた地図の端なので直さなかった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1555/mobile-02-mode-select.jpg",
+   "shots/1555/mobile-19-custom-og-credit-card.jpg",
+   "shots/1555/mobile-34-chapter-1-play.jpg",
+   "shots/1555/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bb4a956",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47633471204"
  }
 ]
