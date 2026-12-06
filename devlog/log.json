@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-26T19:49:52.893Z",
-  "branch": "claude/autodev-20261127-0421-R762",
-  "task": "R762 町の池の縁が角の四角いベージュの帯で、額縁の絵に見えていたので、角を段で丸め石の継ぎ目を入れた",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n町の池の縁の角を段で丸め、縁に石の継ぎ目を入れた\n手元の test_v5 と smoke は通った。前と後は desktop-25 で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1335/mobile-02-mode-select.jpg",
-   "shots/1335/mobile-19-custom-og-credit-card.jpg",
-   "shots/1335/mobile-34-chapter-1-play.jpg",
-   "shots/1335/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "5718890",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45884654827"
- },
- {
   "at": "2026-11-26T20:45:11.768Z",
   "branch": "claude/autodev-20261127-0521-R763",
   "task": "R763 ミナモのボス戦でカテイノジジョウの黒い影が暗い石垣に沈み、壁に貼り付いて見えたので、足元に暖かい色の光を足した",
@@ -2963,5 +2948,20 @@
   ],
   "sha": "9066db2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47650977700"
+ },
+ {
+  "at": "2026-12-06T13:37:54.567Z",
+  "branch": "claude/autodev-20261206-2221-R908",
+  "task": "R908 全章のスクショ157枚を通し、確認役が正方形のタイトルとカスタム場面15枚とパソコンの章と目次10枚を見たが、新しい不具合は無かった。章の画面に章カードが無いのは章を直に始めて撮る作り（カードは og-chapter-card で撮る）、正方形のタイトルの「続きは第4章」は保存の進みを読む作りなので直さなかった",
+  "summary": "全章のスクショ157枚を撮り、確認役が25枚を見た\n正方形のタイトルとカスタム場面、パソコンの章と目次を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1566/mobile-02-mode-select.jpg",
+   "shots/1566/mobile-19-custom-og-credit-card.jpg",
+   "shots/1566/mobile-34-chapter-1-play.jpg",
+   "shots/1566/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b2f8a5b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47655086967"
  }
 ]
