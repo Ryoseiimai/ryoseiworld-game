@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T14:53:20.821Z",
-  "branch": "claude/autodev-20261124-2321-R753",
-  "task": "R753 横の道の真ん中の白線が、2マスの道で中心から24px上にずれていたので、道の真ん中に描くようにした",
-  "summary": "ミナモとネオンの横の道の白線が、道の中心より24px上に描かれていた\n白線を、道の高さの真ん中に描くようにした（縦の道の直しと同じ形）\n横の白線が道の真ん中にあることを確認に入れ、古い位置の確認を直した",
-  "result": "pass",
-  "shots": [
-   "shots/1313/mobile-02-mode-select.jpg",
-   "shots/1313/mobile-19-custom-og-credit-card.jpg",
-   "shots/1313/mobile-34-chapter-1-play.jpg",
-   "shots/1313/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "1f6929f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45416759651"
- },
- {
   "at": "2026-11-24T15:32:34.520Z",
   "branch": "claude/autodev-20261125-0021-R754",
   "task": "R754 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "38be032",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47617801678"
+ },
+ {
+  "at": "2026-12-06T06:41:31.987Z",
+  "branch": "claude/autodev-20261206-1521-R895",
+  "task": "R895 自分の部屋の出口札「← 外へ」は階段の右横にあり、矢印は階段を指していて合っていたので、ゲームは変えず向きを確かめるテストを足した",
+  "summary": "自分の部屋を撮り、出口札の矢印が階段を指すと確かめた\n札の向きと階段との位置を確かめるテストを足した\nゲームは変えないので、直した後のスクショは無い",
+  "result": "pass",
+  "shots": [
+   "shots/1550/mobile-02-mode-select.jpg",
+   "shots/1550/mobile-19-custom-og-credit-card.jpg",
+   "shots/1550/mobile-34-chapter-1-play.jpg",
+   "shots/1550/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1f6f6ae",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47618122608"
  }
 ]
