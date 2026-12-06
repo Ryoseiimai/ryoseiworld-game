@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T15:32:34.520Z",
-  "branch": "claude/autodev-20261125-0021-R754",
-  "task": "R754 遊んで一番気になる所を1つ直す",
-  "summary": "ミナモとネオンの横の道の白線が、道の中心より24px上に描かれていた\n白線を、道の高さの真ん中に描くようにした（縦の道の直しと同じ形）\n横の白線が道の真ん中にあることを確認に入れ、古い位置の確認を直した",
-  "result": "pass",
-  "shots": [
-   "shots/1314/mobile-02-mode-select.jpg",
-   "shots/1314/mobile-19-custom-og-credit-card.jpg",
-   "shots/1314/mobile-34-chapter-1-play.jpg",
-   "shots/1314/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3e52647",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45424729380"
- },
- {
   "at": "2026-11-24T15:52:16.419Z",
   "branch": "claude/autodev-20261125-0021-R754",
   "task": "R754 遊んで一番気になる所を1つ直す",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "1f6f6ae",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47618122608"
+ },
+ {
+  "at": "2026-12-06T07:37:16.657Z",
+  "branch": "claude/autodev-20261206-1621-R896",
+  "task": "R896 確認役が正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。4章の目標の帯のふちが青いのは塔の中の色、話すボタンが砂場に重なるのは画面に固定したボタンの作りなので直さなかった",
+  "summary": "全章を通してスクショ157枚を撮った（smoke は合格）\n確認役が正方形の画面の地図と章の16枚を見て、不具合は無いと答えた\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1551/mobile-02-mode-select.jpg",
+   "shots/1551/mobile-19-custom-og-credit-card.jpg",
+   "shots/1551/mobile-34-chapter-1-play.jpg",
+   "shots/1551/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0bc7d20",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47622983746"
  }
 ]
