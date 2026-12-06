@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T08:09:34.182Z",
-  "branch": "claude/autodev-20261124-1622-R746",
-  "task": "R746 スマホで舞台の下端に暗い1pxの線が全画面で出ていたので、舞台の暗い地を3px内側に置いて線を消した",
-  "summary": "スマホの全画面で、舞台の下端に暗い1pxの線が出ていたのを見つけた\n舞台の暗い地の色を3px内側に置き、下端の行は絵と帯の色だけが混ざるようにした\nスマホのタイトルで下端の行が4px上の歩道と同じ色かを、確認に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1296/mobile-02-mode-select.jpg",
-   "shots/1296/mobile-19-custom-og-credit-card.jpg",
-   "shots/1296/mobile-34-chapter-1-play.jpg",
-   "shots/1296/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "3b4a58e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45351520953"
- },
- {
   "at": "2026-11-24T08:18:55.122Z",
   "branch": "claude/autodev-20261124-1622-R746",
   "task": "R746 スマホで舞台の下端に暗い1pxの線が全画面で出ていたので、舞台の暗い地を3px内側に置いて線を消した",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "0f2544c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47582474089"
+ },
+ {
+  "at": "2026-12-06T00:57:28.481Z",
+  "branch": "claude/autodev-20261206-0941-R881",
+  "task": "R881 全章のスクショ156枚を通し、確認役がスマホのメニューとボスの8枚とパソコンのカスタム場面の11枚を見たが、新しい不具合は無かった。一番小さい文字は約23.4pxで、24pxの境目に近い（ゲームは変えていない）",
+  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役がスマホのメニューとボス、パソコンのカスタム場面の19枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は決まりで止めた",
+  "result": "pass",
+  "shots": [
+   "shots/1532/mobile-02-mode-select.jpg",
+   "shots/1532/mobile-19-custom-og-credit-card.jpg",
+   "shots/1532/mobile-34-chapter-1-play.jpg",
+   "shots/1532/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a300fdc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47589687688"
  }
 ]
