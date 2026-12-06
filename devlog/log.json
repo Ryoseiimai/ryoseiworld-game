@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-24T15:52:16.419Z",
-  "branch": "claude/autodev-20261125-0021-R754",
-  "task": "R754 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n上の2つは、前に決めた形を守るテストとぶつかるので直さなかった\n残りの3つも、決めた形か大きな直しなので、今回は何も変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1315/mobile-02-mode-select.jpg",
-   "shots/1315/mobile-19-custom-og-credit-card.jpg",
-   "shots/1315/mobile-34-chapter-1-play.jpg",
-   "shots/1315/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "1863d93",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45428748173"
- },
- {
   "at": "2026-11-24T16:56:34.707Z",
   "branch": "claude/autodev-20261125-0122-R754",
   "task": "R754 倒した自販機の寝息の z が本体の右上の角に重なっていたので、絵の右の端より外から出るようにした",
@@ -2968,5 +2953,20 @@
   ],
   "sha": "0bc7d20",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47622983746"
+ },
+ {
+  "at": "2026-12-06T07:49:12.967Z",
+  "branch": "claude/autodev-20261206-1637-R897",
+  "task": "R897 確認役がパソコンのメニューと戦いの12枚を見たが、新しい不具合は無かった。BUG KING がコマンド式の戦いで出るのは確認用の台本が作る場面（遊ぶ時はシューティング）、英字の名前の後の空白は作りどおりなので直さなかった",
+  "summary": "確認役がパソコンのメニューと戦いの12枚を見て、不具合は無いと答えた\nスクショは R896 と同じ通し（ゲームは変えていない）を使った\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1552/mobile-02-mode-select.jpg",
+   "shots/1552/mobile-19-custom-og-credit-card.jpg",
+   "shots/1552/mobile-34-chapter-1-play.jpg",
+   "shots/1552/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f9e9969",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47624018931"
  }
 ]
