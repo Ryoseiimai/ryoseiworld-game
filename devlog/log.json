@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T02:04:29.761Z",
-  "branch": "claude/autodev-20261128-1021-R794",
-  "task": "R794 続きの案内があるタイトルで、主人公の車輪が「始めから」の6px上を走りボタンに乗って見えたので、主人公を10px上げた",
-  "summary": "2回目以降のタイトルで、主人公がボタンの上を走って見えていた\n主人公の足元を10px上げ、車輪とボタンの間を16px以上にした。テストも足した\n街灯の前を通る時に約2px奥でも手前に描かれるが、小さいので直さなかった。鍵のブランチへの push は許可されず、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1387/mobile-02-mode-select.jpg",
-   "shots/1387/mobile-19-custom-og-credit-card.jpg",
-   "shots/1387/mobile-34-chapter-1-play.jpg",
-   "shots/1387/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d083ebc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46095420252"
- },
- {
   "at": "2026-11-28T02:53:40.087Z",
   "branch": "claude/autodev-20261128-1121-R795",
   "task": "R795 部屋と塔で「話す」ボタンが床のふちの線の2px下にあり、線にくっついて見えたので、ボタンを4px下げて6px離した",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "5ae448d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47890945284"
+ },
+ {
+  "at": "2026-12-07T20:00:12.563Z",
+  "branch": "claude/autodev-20261208-0421-R952",
+  "task": "R952 全章のスクショ157枚を通し、確認役が正方形の画面の章8枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R691・R695・R701・R907・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通し、自動の確認は全部通った\n確認役が正方形の画面の章8枚とスマホのカスタム場面11枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1616/mobile-02-mode-select.jpg",
+   "shots/1616/mobile-19-custom-og-credit-card.jpg",
+   "shots/1616/mobile-34-chapter-1-play.jpg",
+   "shots/1616/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "084ad3f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47904213943"
  }
 ]
