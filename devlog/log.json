@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T00:51:06.197Z",
-  "branch": "claude/autodev-20261128-0921-R793",
-  "task": "R793 コマンド戦の BUG KING の横の足が影の上に浮いて見えていたので、影を少し上げて広げ、どの足も影に乗るようにした",
-  "summary": "コマンド戦の BUG KING の横の足が、影の楕円より上に浮いて見えていた\nBUG KING だけ影を12上げ、横130・縦32に広げた。ほかの敵の影は前のまま\n足が上下に揺れても、言葉の札で小さくなっても、足が影に乗ることをテストに足した。鍵のブランチへの push は許可されず、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1386/mobile-02-mode-select.jpg",
-   "shots/1386/mobile-19-custom-og-credit-card.jpg",
-   "shots/1386/mobile-34-chapter-1-play.jpg",
-   "shots/1386/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "03782b4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46089172269"
- },
- {
   "at": "2026-11-28T02:04:29.761Z",
   "branch": "claude/autodev-20261128-1021-R794",
   "task": "R794 続きの案内があるタイトルで、主人公の車輪が「始めから」の6px上を走りボタンに乗って見えたので、主人公を10px上げた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "9ff1d44",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47882608267"
+ },
+ {
+  "at": "2026-12-07T18:41:40.911Z",
+  "branch": "claude/autodev-20261208-0321-R951",
+  "task": "R951 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルから外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R924・R926・R931・R941 など）だった",
+  "summary": "全章のスクショ157枚を通し、自動の確認は全部通った\n確認役がパソコンのメニューと戦い12枚とスマホの24枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1615/mobile-02-mode-select.jpg",
+   "shots/1615/mobile-19-custom-og-credit-card.jpg",
+   "shots/1615/mobile-34-chapter-1-play.jpg",
+   "shots/1615/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5ae448d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47890945284"
  }
 ]
