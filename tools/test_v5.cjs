@@ -622,7 +622,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   r.click('menu-btn');r.button('きずな');assert.equal(r.g.modal,'bonds');assert(copy().includes('はなしかけて'),copy());fits(copy());r.button('もどる');assert.equal(r.g.modal,'menu');r.button('もどる');
   r.g.debugWarp('town',4.5,26.3);st.dir=3;r.tick(16);r.click('talk-btn');while(r.g.dialogue)r.dialogue();if(r.g.modal==='event'){r.tick(400);r.button('やめておく');}while(r.g.dialogue)r.dialogue();r.tick(300);assert([...st.met].includes('mother'),'talking to mother meets her');
   r.click('menu-btn');r.button('きずな');let c=copy();assert(c.includes('〔家〕おかあさん　♡♡♡♡♡\n守護霊 ナオスライム\nつぎ ♥2で おこづかい'),c);assert(!c.includes('いもうと'),'sister not met yet');fits(c);r.button('もどる');r.button('もどる');
-  r.g.debugBond('mother',3);r.g.debugBond('sister',1);r.click('menu-btn');r.button('きずな');c=copy();assert(c.includes('♥♥♥♡♡\n守護霊 ナオスライム\nつぎ ♥5で あたらしい ぶき'),c);assert(c.includes('〔家〕いもうと　　♥♡♡♡♡\n守護霊 うさぎ\nつぎ ♥2で おこづかい'),'R376: hearts line up under おかあさん '+c);fits(c);r.button('もどる');
+  r.g.debugBond('mother',3);r.g.debugBond('sister',1);r.click('menu-btn');r.button('きずな');c=copy();assert(c.includes('♥♥♥♡♡\n守護霊 ナオスライム\nつぎ ♥5で あたらしい ぶき'),c);assert(c.includes('〔家〕いもうと　　♥♡♡♡♡\n守護霊 うさぎ\nつぎ ♥2で へそくり'),'R376: hearts line up under おかあさん '+c);fits(c);r.button('もどる');
   D.bonds.r36={name:'テストの ひと',kind:'love',spirit:15,rewards:{1:{money:5}}};r.g.debugBond('r36',5);r.button('きずな');c=copy();assert(c.includes('〔恋〕テストの ひと　♥♥♥♥♥\n守護霊 きんぎょ\nごほうびは ぜんぶ もらった'),c);fits(c);D.bonds.r106={name:'ながい なまえの ともだち',kind:'friend',spirit:15,rewards:{}};r.g.debugBond('r106',2);r.button('もどる');r.button('きずな');c=copy();assert(c.includes('〔友〕ながい なまえの ともだち\n♥♥♡♡♡'),'R106: a long name keeps its hearts on the next row '+c);delete D.bonds.r106;delete D.bonds.r36;delete st.bonds.r36;r.button('もどる');
   r.button('ぶき');assert.equal(r.g.modal,'weapons');c=copy();assert(c.startsWith('〔フク・ショット〕\nまっすぐ みぎへ うつ'),c);assert(!c.includes('〔if バリア〕'));assert(c.includes('\n\nもっていない ぶきが あと 7つ。\nきずなで もらえる。'),c);assert(!c.includes('ふえる'),'R436');fits(c);
   for(const w of Object.keys(D.weapons))r.g.debugGiveWeapon(w);r.button('もどる');r.button('ぶき');c=copy();assert(c.includes('ぜんぶ そろった'),c);for(const w of Object.values(D.weapons)){assert(w.desc,w.name+' desc');assert(c.includes(w.name));}fits(c);r.button('もどる');r.button('もどる');
@@ -1986,6 +1986,13 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   r.g.state.weapons.push('onigiri');r.tick(300);r.click('menu-btn');r.button('きずな');c=r.els.get('modal-copy').textContent;
   assert(c.includes(adult?'次は♥5でお小遣い':'つぎ ♥5で おこづかい'),mode+' R412 owned weapon falls back to money '+c);}
  result.push('R412: きずなの画面の次のごほうびを「武器の力」から「新しい武器」にした PASS');
+ // R936: the sister is younger than the hero, so she gives へそくり, not お小遣い, in the hint and the reward line. The mother keeps お小遣い.
+ for(const mode of ['adult','kids']){const adult=mode==='adult',r=await runtime();r.tick();r.start(mode);r.tick(1000);r.g.debugWin();r.tick(2100);while(r.g.dialogue)r.dialogue();r.g.debugWarp('town',8,27);r.tick(300);
+  r.g.debugBond('mother',1);r.g.debugBond('sister',1);r.tick(300);r.click('menu-btn');r.button('きずな');let c=r.els.get('modal-copy').textContent;
+  assert(c.includes(adult?'次は♥2でへそくり':'つぎ ♥2で へそくり'),mode+' R936 sister hint '+c);assert(c.includes(adult?'次は♥2でお小遣い':'つぎ ♥2で おこづかい'),mode+' R936 mother keeps お小遣い '+c);r.button(adult?'戻る':'もどる');r.button(adult?'戻る':'もどる');
+  r.g.debugBond('sister',0);const all=[];r.g.debugEvent([{bond:'sister',n:2}]);while(r.g.dialogue){all.push(...r.g.dialogue.lines.map(l=>l[1]));r.click('dialogue');}
+  const text=all.join('\n');assert(text.includes(adult?'へそくりを\n50円もらった。':'へそくりを\n50えん もらった。'),mode+' R936 sister reward line '+text);assert(!text.includes('お小遣い')&&!text.includes('おこづかい'),mode+' R936 no pocket money from the sister '+text);}
+ result.push('R936: 妹のきずなのごほうびのお金を「お小遣い」から「へそくり」にした（12歳の主人公が年下の妹からお小遣いをもらう形だった） PASS');
  result.push('R410: おとなモードの章クリアの札は「ネオンシティへ」のように、名前と「へ」の間を空けない PASS');
  result.push('R350: おとなモードの章クリアの札を「第2章」「続く」「次の章へ」にし、町のカードは「直った町」「次へ」、エピローグのボタンは「送る」にした。こどもモードは かなのまま PASS');
  // R376: the hearts of the きずな list started where each name ended; one-row names are now padded so the hearts start in one column (ASCII counts half).
@@ -2374,7 +2381,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const D=r.g.GAME_DATA,st=r.g.state,wide=t=>[...t].reduce((n,c)=>n+(c.charCodeAt(0)<127?.5:1),0),copy=()=>r.els.get('modal-copy').textContent,fits=t=>{for(const row of t.split('\n'))assert(wide(row)<=17,'menu row fits '+row);};
   r.click('menu-btn');r.button('きずな');let c=copy();assert(c.includes('話しかけて'),c);fits(c);r.button('もどる');r.button('もどる');
   r.g.debugBond('mother',3);r.g.debugBond('sister',1);D.bonds.r122={name:'テストの ひと',kind:'love',spirit:15,rewards:{1:{money:5}}};r.g.debugBond('r122',5);D.bonds.r122b={name:'テストの とも',kind:'friend',spirit:15,rewards:{3:{money:5}}};r.g.debugBond('r122b',1);
-  r.tick(300);r.click('menu-btn');r.button('きずな');c=copy();assert(c.includes('次は♥5で新しい武器')&&c.includes('次は♥2でお小遣い')&&c.includes('次は♥3でお礼のお金')&&c.includes('ごほうびは全部もらった'),c);fits(c);
+  r.tick(300);r.click('menu-btn');r.button('きずな');c=copy();assert(c.includes('次は♥5で新しい武器')&&c.includes('次は♥2でへそくり')&&c.includes('次は♥3でお礼のお金')&&c.includes('ごほうびは全部もらった'),c);fits(c);
   // R475: おとなの守護霊の行は「守護霊：ナオスライム」。半角の空きで名前の一部に見えていた
   assert(c.includes('守護霊：ナオスライム')&&!c.includes('守護霊 '),'R475: '+c);r.button('もどる');r.button('もどる');
   st.mode='kids';r.tick(300);r.click('menu-btn');r.button('きずな');c=copy();assert(c.includes('守護霊 ナオスライム')&&c.includes('つぎ ♥5で あたらしい ぶき')&&c.includes('つぎ ♥3で おれいの おかね')&&c.includes('ごほうびは ぜんぶ もらった'),c);fits(c);

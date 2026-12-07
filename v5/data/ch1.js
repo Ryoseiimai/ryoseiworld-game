@@ -158,7 +158,7 @@ items:{firstgame:{name:'はじめて つくった ゲーム',key:true,desc:'し�
 // Guardian spirits of people without bonds (SPEC_V6.md 1): a spirits frame (0-15) or a summon. R24: the hacker's spirit is now her サーバークジラ (recruited in chapter 3 at bond 3).
 spirits:{grandpa:7,worker:1,student:2,police:4,grandma:14,delivery:8,shrine:10,musician:11},
 bonds:{mother:{name:'おかあさん',adultName:'お母さん',kind:'family',spirit:'nao',likes:['rice'],rewards:{2:{money:100},3:{weapon:'barrier'},5:{weapon:'onigiri',money:200}}},
- sister:{name:'いもうと',adultName:'妹',kind:'family',spirit:0,likes:['drink'],rewards:{2:{money:50},4:{money:100}}},
+ sister:{name:'いもうと',adultName:'妹',kind:'family',moneyWord:['へそくり','へそくり'],spirit:0,likes:['drink'],rewards:{2:{money:50},4:{money:100}}},
  repair:{name:'しゅうりやさん',adultName:'修理屋さん',kind:'friend',spirit:'code',likes:['drink'],rewards:{2:{money:100},3:{weapon:'rapid'}}},
  kid:{name:'ゲームの こ',adultName:'ゲームの子',kind:'friend',spirit:15,likes:['rice'],rewards:{2:{money:60},3:{weapon:'twin'}}},
  hacker:{name:'ハッカーさん',kind:'friend',spirit:'whale',likes:['drink'],rewards:{2:{money:120},3:{weapon:'rainbow'}}},
