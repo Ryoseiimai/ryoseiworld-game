@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T06:53:48.312Z",
-  "branch": "claude/autodev-20261128-1521-R799",
-  "task": "R799 ナオスライムを呼んだ時、水色の四角3つが最後に横一列に並び、スライムの足元を隠していたので、上へ散りながら薄くして消すようにした",
-  "summary": "ナオスライムを呼ぶと、水色の四角3つが足元に横一列で残って見えた\n四角を上へ散らしながら薄くし、0.9秒で消えるようにした\n確認役が挙げた残り4つ（電柱と札、ゲージ、Zzz、タイトルの主人公）は次に回した",
-  "result": "pass",
-  "shots": [
-   "shots/1393/mobile-02-mode-select.jpg",
-   "shots/1393/mobile-19-custom-og-credit-card.jpg",
-   "shots/1393/mobile-34-chapter-1-play.jpg",
-   "shots/1393/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f02ed71",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46117902440"
- },
- {
   "at": "2026-11-28T07:50:44.498Z",
   "branch": "claude/autodev-20261128-1621-R800",
   "task": "R800 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "5ef750d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47923543647"
+ },
+ {
+  "at": "2026-12-07T22:38:16.552Z",
+  "branch": "claude/autodev-20261208-0721-R957",
+  "task": "R957 全章のスクショ157枚を通し、確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。満タンでも「デバッグ！HPが戻った」と出る文は R535 で決めた文、ほかの気になる所も今までに決めた作り（R175・R503・R528・R564 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を撮り、手元のテストも通った\n確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1621/mobile-02-mode-select.jpg",
+   "shots/1621/mobile-19-custom-og-credit-card.jpg",
+   "shots/1621/mobile-34-chapter-1-play.jpg",
+   "shots/1621/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a54d899",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47934306561"
  }
 ]
