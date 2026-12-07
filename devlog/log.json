@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T08:35:30.697Z",
-  "branch": "claude/autodev-20261128-1722-R801",
-  "task": "R801 遊んで一番気になる所を1つ直す",
-  "summary": "町の電柱が目標の札の下で切れ、変圧器と腕の切れ端が残っていた\n札の下は柱だけを描き、腕と変圧器は描かないようにした\n確認役が挙げたタイトルの建物とソラの名札は次に回した",
-  "result": "pass",
-  "shots": [
-   "shots/1397/mobile-02-mode-select.jpg",
-   "shots/1397/mobile-19-custom-og-credit-card.jpg",
-   "shots/1397/mobile-34-chapter-1-play.jpg",
-   "shots/1397/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4739d07",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46125725147"
- },
- {
   "at": "2026-11-28T08:49:58.318Z",
   "branch": "claude/autodev-20261128-1722-R801",
   "task": "R801 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "a56711b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47944847779"
+ },
+ {
+  "at": "2026-12-07T23:51:31.519Z",
+  "branch": "claude/autodev-20261208-0839-R961",
+  "task": "R961 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R960 と同じ通し（ゲームは変えていない）を使った。メニューのデバッグモードは R868、ボスの後半の「ドラッグで動く」は R846、地図の下で道が切れるのは R879・R900・R909、「▼続き」の空きは R798 で決めた作りなので直さなかった",
+  "summary": "R960 と同じ通しのスクショを使った\n確認役がパソコンのメニュー・ボス・戦いとスマホの地図と章の28枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1625/mobile-02-mode-select.jpg",
+   "shots/1625/mobile-19-custom-og-credit-card.jpg",
+   "shots/1625/mobile-34-chapter-1-play.jpg",
+   "shots/1625/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "933192f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47946731526"
  }
 ]
