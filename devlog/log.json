@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T08:56:38.481Z",
-  "branch": "claude/autodev-20261127-1721-R777",
-  "task": "R777 BUG KING の横に広がった足が平らな光の輪の上に浮いて見えていたので、光を床の円にして全部の足が乗るようにした",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\nBUG KING の足元の光を平らな輪から床の円にし、横の足も光に乗せた\n横の足が円の内側にあることを確かめるテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1362/mobile-02-mode-select.jpg",
-   "shots/1362/mobile-19-custom-og-credit-card.jpg",
-   "shots/1362/mobile-34-chapter-1-play.jpg",
-   "shots/1362/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "8c86088",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45968271929"
- },
- {
   "at": "2026-11-27T09:42:40.902Z",
   "branch": "claude/autodev-20261127-1822-R778",
   "task": "R778 全章のスクショから確認役が5つ挙げたので確かめた。主人公が学校の左上の角に重なるのは試しの場面の立ち位置（町の 5,5）で、主人公は学校の奥の草の上に立ち絵の順も正しい。「話す」ボタンと下の暗い帯は画面の作り、カテイノジジョウの横のカレンダーは攻撃の弾、戦闘の主人公と敵の床の高さは奥と手前の並び、部屋の灰色の精霊は人の横に浮く仕組みなので、どれも直さなかった。ヒカクマオウの足元に光を足す案は、R241 で宙に浮く形と決めてテストもあるので見送った",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "ae97f02",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47763927953"
+ },
+ {
+  "at": "2026-12-07T06:47:12.255Z",
+  "branch": "claude/autodev-20261207-1536-R932",
+  "task": "R932 確認役がスマホの地図と章16枚と正方形の画面のカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R931 と同じ通し（ゲームは変えていない）を使った。クイズの不正解の答えが画面ごとに違うのは撮った時に選んだ答えが違うだけなので直さなかった",
+  "summary": "R931 と同じスクショの通しを使い、ゲームは変えなかった\n確認役がスマホの地図と章16枚と正方形の画面20枚を見た\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1592/mobile-02-mode-select.jpg",
+   "shots/1592/mobile-19-custom-og-credit-card.jpg",
+   "shots/1592/mobile-34-chapter-1-play.jpg",
+   "shots/1592/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d86dcfd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47765312054"
  }
 ]
