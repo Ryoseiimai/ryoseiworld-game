@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T17:42:52.538Z",
-  "branch": "claude/autodev-20261128-0221-R786",
-  "task": "R786 全章のスクショから確認役が5つ挙げたので確かめた。戦闘の空の窓枠は R780 で決めた「窓から来た」の絵、BUG KING の床の光は R777 で足した形、章の終わりの札の後ろに木が無いのは R570 で決めてテストもある形、ソラの名札の位置は R512・R596 のテストが光との間と HP の欄との間を決めている。カテイノジジョウの足元が石垣にかかって見える件は、ボスの高さを変えると弾よけの遊びが変わるので、今回は直さなかった",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n5つとも、前の件で決めてテストもある形か、遊びが変わる件だったので直さなかった\n手元の確認（test_v5 と smoke_v5）はどちらも通った",
-  "result": "pass",
-  "shots": [
-   "shots/1375/mobile-02-mode-select.jpg",
-   "shots/1375/mobile-19-custom-og-credit-card.jpg",
-   "shots/1375/mobile-34-chapter-1-play.jpg",
-   "shots/1375/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "866bd93",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46042673066"
- },
- {
   "at": "2026-11-27T18:57:06.475Z",
   "branch": "claude/autodev-20261128-0321-R787",
   "task": "R787 タイトルの月が右上の「アニメを見る」ボタンの18px横まで来て窮屈に見えていたので、月を22px左へ動かした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "5502448",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47820389542"
+ },
+ {
+  "at": "2026-12-07T12:49:09.922Z",
+  "branch": "claude/autodev-20261207-2138-R942",
+  "task": "R942 確認役がスマホのタイトルから外の画面の24枚と正方形の画面の章とメニュー10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。ボスの名前の「BUG KING」が英字なのは1章の台詞と同じ名前なので、「守護霊」と「呼び出す」の言い分けはきずなと戦いの作り（R475・R372）なので直さなかった",
+  "summary": "確認役がスマホの24枚と正方形の画面の10枚を見た\n挙がった5件はどれも今までに決めた作りだった\n新しい不具合は無かったので、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1605/mobile-02-mode-select.jpg",
+   "shots/1605/mobile-19-custom-og-credit-card.jpg",
+   "shots/1605/mobile-34-chapter-1-play.jpg",
+   "shots/1605/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "57035f4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47822444586"
  }
 ]
