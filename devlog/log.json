@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T23:59:15.286Z",
-  "branch": "claude/autodev-20261128-0821-R792",
-  "task": "R792 最初に戦う自販機の足元に紫の抜き残りが点々と見えていたので、読み込む時に灰色にした",
-  "summary": "最初に戦う自販機の足元と缶の下に、紫の抜き残りが点々と見えていた\n読み込む時に、絵の下の15%にある紫だけを同じ明るさの灰色にし、赤と青の缶の色は残した\n85%より上の紫は本体の汚れの色で画面では目立たないので残した。前と後のスクショは自動確認の撮る分に任せた",
-  "result": "pass",
-  "shots": [
-   "shots/1385/mobile-02-mode-select.jpg",
-   "shots/1385/mobile-19-custom-og-credit-card.jpg",
-   "shots/1385/mobile-34-chapter-1-play.jpg",
-   "shots/1385/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "03d6962",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46084516213"
- },
- {
   "at": "2026-11-28T00:51:06.197Z",
   "branch": "claude/autodev-20261128-0921-R793",
   "task": "R793 コマンド戦の BUG KING の横の足が影の上に浮いて見えていたので、影を少し上げて広げ、どの足も影に乗るようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "f0298ab",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47880198291"
+ },
+ {
+  "at": "2026-12-07T17:54:05.239Z",
+  "branch": "claude/autodev-20261208-0244-R950",
+  "task": "R950 確認役がスマホの地図と章16枚とパソコンのカスタム場面11枚を見たが、新しい不具合は無かった。スクショは R949 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R900・R906・R907・R914・R923・R932・R934 など）だった",
+  "summary": "確認役がスマホの地図と章16枚とパソコンのカスタム場面11枚を見た\nスクショは R949 と同じ通しを使い、手元の確認は全部通っていた\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1614/mobile-02-mode-select.jpg",
+   "shots/1614/mobile-19-custom-og-credit-card.jpg",
+   "shots/1614/mobile-34-chapter-1-play.jpg",
+   "shots/1614/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9ff1d44",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47882608267"
  }
 ]
