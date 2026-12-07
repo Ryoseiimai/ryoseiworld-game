@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T20:44:49.657Z",
-  "branch": "claude/autodev-20261128-0521-R789",
-  "task": "R789 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの公園とミナモの看板の近さは R505 で決めた12pxの間、話すボタンの下に砂場が透けるのはボタンの形、ネオンの町の下の人と章2の家が画面の端にかかるのは主人公の位置で決まる見え方、地図の札の柱は画面の右端から約20px離れていた。町に残る灰色のノイズは確認用に飛ばした状態のためで、今回は直さなかった",
-  "summary": "全章を通したスクショ153枚を確認役が見て、気になる所を5つ挙げた\n看板の間・話すボタン・画面の端の人や家は、前の回の決めや見え方どおりと確かめた\n直すほどの所が無かったので、コードは変えず、手元のテストが通ることを確かめた",
-  "result": "pass",
-  "shots": [
-   "shots/1378/mobile-02-mode-select.jpg",
-   "shots/1378/mobile-19-custom-og-credit-card.jpg",
-   "shots/1378/mobile-34-chapter-1-play.jpg",
-   "shots/1378/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "724d5be",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46064542845"
- },
- {
   "at": "2026-11-27T21:45:35.315Z",
   "branch": "claude/autodev-20261128-0621-R790",
   "task": "R790 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "c2646b4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47830830125"
+ },
+ {
+  "at": "2026-12-07T13:48:11.976Z",
+  "branch": "claude/autodev-20261207-2238-R945",
+  "task": "R945 確認役がパソコンのタイトルから外の画面の24枚と正方形の画面の地図8枚を見たが、新しい不具合は無かった。スクショは R944 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R701・R721・R926・R941 など）だった",
+  "summary": "確認役がパソコンのタイトルから外の画面の24枚を見た\n確認役が正方形の画面の地図8枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1608/mobile-02-mode-select.jpg",
+   "shots/1608/mobile-19-custom-og-credit-card.jpg",
+   "shots/1608/mobile-34-chapter-1-play.jpg",
+   "shots/1608/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "7b5ae81",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47832899594"
  }
 ]
