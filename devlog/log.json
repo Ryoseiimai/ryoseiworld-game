@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T01:50:12.428Z",
-  "branch": "claude/autodev-20261127-1021-R769",
-  "task": "R769 全章のスクショから確認役が5つ挙げたので確かめた。ヒカクマオウに足元の影が無いのは R241 で浮くボスと決めた形、ネオンの掃除機は歩道の上にいる、町の「話す」ボタンの位置は R177 からの作り、ミナモの端の家と砂場は画面の端で切れているだけ、ザコ戦の主人公が手前に低く立つのは R137・R618 の作りなので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\n5つとも、前の件で決めた作りどおりか、画面の端で切れているだけと確かめた\n今回は直す所が無かったので、コードは変えなかった。手元の smoke は通った",
-  "result": "pass",
-  "shots": [
-   "shots/1348/mobile-02-mode-select.jpg",
-   "shots/1348/mobile-19-custom-og-credit-card.jpg",
-   "shots/1348/mobile-34-chapter-1-play.jpg",
-   "shots/1348/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "6cf038c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45922813300"
- },
- {
   "at": "2026-11-27T02:39:00.859Z",
   "branch": "claude/autodev-20261127-1121-R770",
   "task": "R770 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "af8d6d9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47706422252"
+ },
+ {
+  "at": "2026-12-07T00:37:36.132Z",
+  "branch": "claude/autodev-20261207-0921-R920",
+  "task": "R920 全章のスクショ157枚を通し、確認役がスマホのカスタム場面と外の画面20枚とパソコンのメニュー・ボス・戦いの8枚を見たが、新しい不具合は無かった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通した（エラー無し）\n確認役がスマホのカスタム場面と外の画面20枚とパソコンの戦い8枚を見た\n新しい不具合は無かった。鍵の枝への push は止められたので鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1579/mobile-02-mode-select.jpg",
+   "shots/1579/mobile-19-custom-og-credit-card.jpg",
+   "shots/1579/mobile-34-chapter-1-play.jpg",
+   "shots/1579/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "800be2f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47722482251"
  }
 ]
