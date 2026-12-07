@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T10:39:41.705Z",
-  "branch": "claude/autodev-20261127-1922-R779",
-  "task": "R779 全章のスクショから確認役が5つ挙げたので確かめた。戦闘のソラの名札は24pxで描いていて、縮めた画面で小さく見えただけ。塔の上り下りの雲は同じ絵で、札の「上へ」「下へ」で分ける作り。勝った後の窓は1.9秒で自動で進む。コンビニの店員はカウンターの奥に立ち、頭が壁の下の端に少しかかるだけ。実績だけのメニューは試しの場面なので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n5つとも、決めた作りか撮る場面の都合だったので直さなかった\nソラの名札は24pxで、縮めた画面で小さく見えただけだった",
-  "result": "pass",
-  "shots": [
-   "shots/1364/mobile-02-mode-select.jpg",
-   "shots/1364/mobile-19-custom-og-credit-card.jpg",
-   "shots/1364/mobile-34-chapter-1-play.jpg",
-   "shots/1364/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e76f582",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45982543194"
- },
- {
   "at": "2026-11-27T11:41:22.960Z",
   "branch": "claude/autodev-20261127-2021-R780",
   "task": "R780 全章のスクショから確認役が5つ挙げたので確かめた。タイトルのボタンの後ろの無地の歩道は R581 で敷石を描かないと決めてテストもある形、章の終わりの札の後ろの緑の帯は R570・R581 の作りの芝生、ボス戦の始めにボスがいないのは登場前の場面、戦闘の窓は「窓から来た」の場面の絵、ネオンの左上の木は R774 で見た画面の端なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "e2c569e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47766842874"
+ },
+ {
+  "at": "2026-12-07T07:41:16.134Z",
+  "branch": "claude/autodev-20261207-1621-R934",
+  "task": "R934",
+  "summary": "R931 と同じスクショの通しを使い、ゲームは変えなかった\n確認役が正方形の地図と章16枚とパソコンの外の画面20枚を見た\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1594/mobile-02-mode-select.jpg",
+   "shots/1594/mobile-19-custom-og-credit-card.jpg",
+   "shots/1594/mobile-34-chapter-1-play.jpg",
+   "shots/1594/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "db42a63",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47772408270"
  }
 ]
