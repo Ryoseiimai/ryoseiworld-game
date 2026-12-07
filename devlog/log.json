@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T18:57:06.475Z",
-  "branch": "claude/autodev-20261128-0321-R787",
-  "task": "R787 タイトルの月が右上の「アニメを見る」ボタンの18px横まで来て窮屈に見えていたので、月を22px左へ動かした",
-  "summary": "タイトルの月を22px左へ動かし、右上のボタンとの間を40pxにした\n月とボタンの間が32px以上あることを確かめるテストを足した\n確認役の他の4つは、24pxで描いている字・テストで決めた形なので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1376/mobile-02-mode-select.jpg",
-   "shots/1376/mobile-19-custom-og-credit-card.jpg",
-   "shots/1376/mobile-34-chapter-1-play.jpg",
-   "shots/1376/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "cefd4c5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46051961962"
- },
- {
   "at": "2026-11-27T19:58:27.329Z",
   "branch": "claude/autodev-20261128-0421-R788",
   "task": "R788 町に着いた時、公園のベンチの脚が画面の下の端とぼかしの帯の下に切れていたので、看板とベンチを0.42マス上げた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "57035f4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47822444586"
+ },
+ {
+  "at": "2026-12-07T13:00:16.098Z",
+  "branch": "claude/autodev-20261207-2150-R943",
+  "task": "R943 確認役がパソコンの章からボスと戦いの20枚と正方形の画面のボスと戦いの10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。メニューの「デバッグモード」は words.js の学ぶ言葉なので、ソラの説明が漢字多めなのは大人モードの文なので直さなかった",
+  "summary": "確認役がパソコンの20枚と正方形の画面の10枚を見た\n挙がった4件はどれも今までに決めた作りだった\n3回続けて新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1606/mobile-02-mode-select.jpg",
+   "shots/1606/mobile-19-custom-og-credit-card.jpg",
+   "shots/1606/mobile-34-chapter-1-play.jpg",
+   "shots/1606/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ed73d49",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47824503069"
  }
 ]
