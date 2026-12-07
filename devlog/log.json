@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T09:42:40.902Z",
-  "branch": "claude/autodev-20261127-1822-R778",
-  "task": "R778 全章のスクショから確認役が5つ挙げたので確かめた。主人公が学校の左上の角に重なるのは試しの場面の立ち位置（町の 5,5）で、主人公は学校の奥の草の上に立ち絵の順も正しい。「話す」ボタンと下の暗い帯は画面の作り、カテイノジジョウの横のカレンダーは攻撃の弾、戦闘の主人公と敵の床の高さは奥と手前の並び、部屋の灰色の精霊は人の横に浮く仕組みなので、どれも直さなかった。ヒカクマオウの足元に光を足す案は、R241 で宙に浮く形と決めてテストもあるので見送った",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらった\n5つとも、決めた作りか撮る場面の都合だったので直さなかった\nヒカクマオウの足元の光は R241 の決まりとぶつかるので見送った",
-  "result": "pass",
-  "shots": [
-   "shots/1363/mobile-02-mode-select.jpg",
-   "shots/1363/mobile-19-custom-og-credit-card.jpg",
-   "shots/1363/mobile-34-chapter-1-play.jpg",
-   "shots/1363/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "a5201a1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45974442535"
- },
- {
   "at": "2026-11-27T10:39:41.705Z",
   "branch": "claude/autodev-20261127-1922-R779",
   "task": "R779 全章のスクショから確認役が5つ挙げたので確かめた。戦闘のソラの名札は24pxで描いていて、縮めた画面で小さく見えただけ。塔の上り下りの雲は同じ絵で、札の「上へ」「下へ」で分ける作り。勝った後の窓は1.9秒で自動で進む。コンビニの店員はカウンターの奥に立ち、頭が壁の下の端に少しかかるだけ。実績だけのメニューは試しの場面なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "d86dcfd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47765312054"
+ },
+ {
+  "at": "2026-12-07T07:00:15.858Z",
+  "branch": "claude/autodev-20261207-1548-R933",
+  "task": "R933 確認役が正方形の画面の地図と章16枚とパソコンのカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R931 と同じ通し（ゲームは変えていない）を使った。パソコンのタイトルに主人公が写らない枚は走って画面の外にいる途中の一枚（R914）なので直さなかった",
+  "summary": "R931 と同じスクショの通しを使い、ゲームは変えなかった\n確認役が正方形の地図と章16枚とパソコンの外の画面20枚を見た\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1593/mobile-02-mode-select.jpg",
+   "shots/1593/mobile-19-custom-og-credit-card.jpg",
+   "shots/1593/mobile-34-chapter-1-play.jpg",
+   "shots/1593/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e2c569e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47766842874"
  }
 ]
