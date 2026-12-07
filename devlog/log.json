@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T14:32:48.261Z",
-  "branch": "claude/autodev-20261127-2321-R783",
-  "task": "R783 遊んで一番気になる所を1つ直す",
-  "summary": "歩ける自分の部屋の窓に窓台が無く、プロローグの窓と形が違っていた\n窓の下に、プロローグと同じ色の木の窓台を描き、確かめを足した\n前と後のスクショを v5/verification/R782_room-window-sill_*.png に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1369/mobile-02-mode-select.jpg",
-   "shots/1369/mobile-19-custom-og-credit-card.jpg",
-   "shots/1369/mobile-34-chapter-1-play.jpg",
-   "shots/1369/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7c29820",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46015265843"
- },
- {
   "at": "2026-11-27T14:59:45.790Z",
   "branch": "claude/autodev-20261127-2321-R783",
   "task": "R783 スマホの縦長の画面で、戦いに勝って町に戻った直後に上下の帯が戦いの色のまま残っていたので、場面が変わったらすぐ帯を塗り直すようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "27245b6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47780811639"
+ },
+ {
+  "at": "2026-12-07T09:46:38.881Z",
+  "branch": "claude/autodev-20261207-1821-R936",
+  "task": "R936 確認役がスマホと正方形の画面のカスタム場面22枚を見て、年下の妹からお小遣いをもらう形を見つけたので、妹のごほうびのお金を「へそくり」にした。前と後のスクショは docs/shots/R936",
+  "summary": "確認役がスマホと正方形の画面のカスタム場面22枚を見た\n12歳の主人公が年下の妹からお小遣いをもらう形を見つけた\n妹のごほうびのお金を「へそくり」にし、テストを足した",
+  "result": "pass",
+  "shots": [
+   "shots/1598/mobile-02-mode-select.jpg",
+   "shots/1598/mobile-19-custom-og-credit-card.jpg",
+   "shots/1598/mobile-34-chapter-1-play.jpg",
+   "shots/1598/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fab305b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47791836489"
  }
 ]
