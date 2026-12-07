@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T05:50:29.033Z",
-  "branch": "claude/autodev-20261127-1421-R774",
-  "task": "R774 全章のスクショから確認役が5つ挙げたので確かめた。町の砂嵐の帯は R168・R752 の演出、電柱の上が目標の札の下で切れるのは R771 で決めた形、場所の窓の中の黒い影は止めた画面で出ず動く敵が透けた見込み、ネオンの街灯は広場の床に立っている、ネオンの左上の木は画面の端で切れているだけなので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらって確かめた\n場所の窓の中の黒い影は、止めた画面では出ず、動く敵が透けた見込みだった\n残りの4つは前に決めた形か画面の端の切れなので、直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1358/mobile-02-mode-select.jpg",
-   "shots/1358/mobile-19-custom-og-credit-card.jpg",
-   "shots/1358/mobile-34-chapter-1-play.jpg",
-   "shots/1358/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "ad4517b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45946529933"
- },
- {
   "at": "2026-11-27T06:39:18.845Z",
   "branch": "claude/autodev-20261127-1521-R775",
   "task": "R775 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "8396205",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47743951923"
+ },
+ {
+  "at": "2026-12-07T04:41:21.664Z",
+  "branch": "claude/autodev-20261207-1321-R928",
+  "task": "R928 全章のスクショ156枚を通し、確認役がパソコンのカスタム場面と外の画面20枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ヒカクマオウ戦のソラの言葉はちょうど30字で決まりの範囲内なので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ156枚を通し、手元の確認はすべて通った\n確認役がパソコンのカスタム場面と外の画面20枚とスマホの戦い12枚を見た\n新しい不具合は無かった。鍵の枝への push は止められたので鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1588/mobile-02-mode-select.jpg",
+   "shots/1588/mobile-19-custom-og-credit-card.jpg",
+   "shots/1588/mobile-34-chapter-1-play.jpg",
+   "shots/1588/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d0f2205",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47749855781"
  }
 ]
