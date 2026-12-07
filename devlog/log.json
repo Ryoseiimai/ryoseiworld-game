@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T17:01:31.252Z",
-  "branch": "claude/autodev-20261128-0121-R785",
-  "task": "R785 学校の屋上の手すりと家のアンテナに抜き残しの紫が線のように見えていたので、読み込む時に灰色にした",
-  "summary": "学校の屋上の手すりと家のアンテナに、抜き残しの紫の点が線のように見えていた\n絵を読み込む時に、上の部分の紫の点だけを同じ明るさの灰色にし、確かめを足した\n前と後のスクショを v5/verification/R785_school-railing_*.png に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1374/mobile-02-mode-select.jpg",
-   "shots/1374/mobile-19-custom-og-credit-card.jpg",
-   "shots/1374/mobile-34-chapter-1-play.jpg",
-   "shots/1374/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "b44a722",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46036935840"
- },
- {
   "at": "2026-11-27T17:42:52.538Z",
   "branch": "claude/autodev-20261128-0221-R786",
   "task": "R786 全章のスクショから確認役が5つ挙げたので確かめた。戦闘の空の窓枠は R780 で決めた「窓から来た」の絵、BUG KING の床の光は R777 で足した形、章の終わりの札の後ろに木が無いのは R570 で決めてテストもある形、ソラの名札の位置は R512・R596 のテストが光との間と HP の欄との間を決めている。カテイノジジョウの足元が石垣にかかって見える件は、ボスの高さを変えると弾よけの遊びが変わるので、今回は直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "f64bdb4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47812783868"
+ },
+ {
+  "at": "2026-12-07T12:37:30.520Z",
+  "branch": "claude/autodev-20261207-2121-R941",
+  "task": "R941 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。タイトルの実績の数がメニューより少ないのは、タイトルが保存済みの記録を数える作りなので直さなかった。おとなモードの「おさらいもできるよ」は R409、妹の「へそくり」は R936、「話す」ボタンが砂場に重なる時の透け方は R742 の作りなので直さなかった",
+  "summary": "全章のスクショ157枚を通し、確認役が32枚を見た\nタイトルの実績の数は保存済みの記録を数える作りだった\n新しい不具合は無かったので、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1604/mobile-02-mode-select.jpg",
+   "shots/1604/mobile-19-custom-og-credit-card.jpg",
+   "shots/1604/mobile-34-chapter-1-play.jpg",
+   "shots/1604/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5502448",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47820389542"
  }
 ]
