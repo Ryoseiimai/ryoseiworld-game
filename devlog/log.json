@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T02:53:40.087Z",
-  "branch": "claude/autodev-20261128-1121-R795",
-  "task": "R795 部屋と塔で「話す」ボタンが床のふちの線の2px下にあり、線にくっついて見えたので、ボタンを4px下げて6px離した",
-  "summary": "部屋と塔で、話すボタンが床のふちの線にくっついて見えていた\nボタンを4px下げ、線との間を2pxから6pxにした。画面の下は8px以上あけた\n確認役が挙げたボス戦の上下の詰まりと文字の大きさは、前の件で決めた形と縮小のためで、直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1388/mobile-02-mode-select.jpg",
-   "shots/1388/mobile-19-custom-og-credit-card.jpg",
-   "shots/1388/mobile-34-chapter-1-play.jpg",
-   "shots/1388/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "54305ac",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46099453656"
- },
- {
   "at": "2026-11-28T03:54:48.873Z",
   "branch": "claude/autodev-20261128-1221-R796",
   "task": "R796 弾を受け続けたボスが白い光でほぼ真っ白に見えていた（カテイノジジョウ）ので、光る間を0.12秒から0.25秒にし、明るい重ねも同じ時だけ出すようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "084ad3f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47904213943"
+ },
+ {
+  "at": "2026-12-07T20:38:19.905Z",
+  "branch": "claude/autodev-20261208-0521-R953",
+  "task": "R953 全章のスクショ157枚を通し、確認役がパソコンのカスタム場面11枚と正方形の画面の地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R695・R907・R909・R914・R934・R936・R941 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通し、自動の確認は全部通った\n確認役がパソコンのカスタム場面11枚と正方形の画面の地図8枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1617/mobile-02-mode-select.jpg",
+   "shots/1617/mobile-19-custom-og-credit-card.jpg",
+   "shots/1617/mobile-34-chapter-1-play.jpg",
+   "shots/1617/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3665054",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47911978389"
  }
 ]
