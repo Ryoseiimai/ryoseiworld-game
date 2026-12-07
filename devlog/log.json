@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T19:58:27.329Z",
-  "branch": "claude/autodev-20261128-0421-R788",
-  "task": "R788 町に着いた時、公園のベンチの脚が画面の下の端とぼかしの帯の下に切れていたので、看板とベンチを0.42マス上げた",
-  "summary": "町に着いた時に公園のベンチの脚が画面の下で切れていたので、看板とベンチを20px上げた\n看板と車道の間12pxとベンチと看板の間のテストはそのまま通り、ベンチが画面に収まるテストを足した\n確認役が挙げたネオンの切れ端・地図の札・敷物・ボタンの字は軽いので今回は直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1377/mobile-02-mode-select.jpg",
-   "shots/1377/mobile-19-custom-og-credit-card.jpg",
-   "shots/1377/mobile-34-chapter-1-play.jpg",
-   "shots/1377/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "f3993c1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46058944389"
- },
- {
   "at": "2026-11-27T20:44:49.657Z",
   "branch": "claude/autodev-20261128-0521-R789",
   "task": "R789 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの公園とミナモの看板の近さは R505 で決めた12pxの間、話すボタンの下に砂場が透けるのはボタンの形、ネオンの町の下の人と章2の家が画面の端にかかるのは主人公の位置で決まる見え方、地図の札の柱は画面の右端から約20px離れていた。町に残る灰色のノイズは確認用に飛ばした状態のためで、今回は直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "ed73d49",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47824503069"
+ },
+ {
+  "at": "2026-12-07T13:37:22.713Z",
+  "branch": "claude/autodev-20261207-2221-R944",
+  "task": "R944 全章のスクショ157枚を通し、確認役がスマホの地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R691・R695・R701・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通し、自動の通しは合格だった\n確認役がスマホの地図・章・メニュー・ボス・戦いの28枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1607/mobile-02-mode-select.jpg",
+   "shots/1607/mobile-19-custom-og-credit-card.jpg",
+   "shots/1607/mobile-34-chapter-1-play.jpg",
+   "shots/1607/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c2646b4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47830830125"
  }
 ]
