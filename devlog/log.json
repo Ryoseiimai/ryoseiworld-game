@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T13:49:28.390Z",
-  "branch": "claude/autodev-20261127-2221-R782",
-  "task": "R782 歩ける自分の部屋の窓に窓台が無く、プロローグの部屋の窓と形が違っていたので、同じ木の窓台を付けた",
-  "summary": "歩ける自分の部屋の窓に窓台が無く、プロローグの窓と形が違っていた\n窓の下に、プロローグと同じ色の木の窓台を描き、確かめを足した\n前と後のスクショを v5/verification/R782_room-window-sill_*.png に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1368/mobile-02-mode-select.jpg",
-   "shots/1368/mobile-19-custom-og-credit-card.jpg",
-   "shots/1368/mobile-34-chapter-1-play.jpg",
-   "shots/1368/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "07ce4d4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46008637807"
- },
- {
   "at": "2026-11-27T14:32:48.261Z",
   "branch": "claude/autodev-20261127-2321-R783",
   "task": "R783 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "cb66b6c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47780672768"
+ },
+ {
+  "at": "2026-12-07T08:47:34.243Z",
+  "branch": "claude/autodev-20261207-1721-R935",
+  "task": "R935 全章のスクショ156枚を通し、確認役がパソコンの地図・章・メニュー・ボス・戦いの28枚と3つの画面の勝った画面6枚を見たが、新しい不具合は無かった。町の戦いで勝った後に「▾」が無いのは、1.9秒で会話窓へ自動で進む作りなので直さなかった",
+  "summary": "全章のスクショ156枚を撮り直し、手元の通しは通った\n確認役がパソコンの地図と戦いの28枚と勝った画面6枚を見た\n勝った後の合図が無いのは1.9秒で自動で進む作りなので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1597/mobile-02-mode-select.jpg",
+   "shots/1597/mobile-19-custom-og-credit-card.jpg",
+   "shots/1597/mobile-34-chapter-1-play.jpg",
+   "shots/1597/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "27245b6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47780811639"
  }
 ]
