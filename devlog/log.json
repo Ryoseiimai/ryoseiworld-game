@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T03:58:54.261Z",
-  "branch": "claude/autodev-20261127-1241-R771",
-  "task": "R771 遊んで一番気になる所を1つ直す",
-  "summary": "戦いの背景の波が、HP札とログ札の横で途中で切れていた\n波を画面の下の端まで描くようにし、前と後のスクショで確かめた\n確認役が挙げた残り4つ（電柱・木・話すボタン・呼び出しの窓）は小さいので次に回す",
-  "result": "pass",
-  "shots": [
-   "shots/1352/mobile-02-mode-select.jpg",
-   "shots/1352/mobile-19-custom-og-credit-card.jpg",
-   "shots/1352/mobile-34-chapter-1-play.jpg",
-   "shots/1352/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "d087354",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45936320082"
- },
- {
   "at": "2026-11-27T04:08:58.367Z",
   "branch": "claude/autodev-20261127-1241-R771",
   "task": "R771 町の電柱の腕と変圧器が、すけた目標の札の字の下に見えていたので、札の下の端まで電柱を描かないようにした",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "b2542c9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47730310347"
+ },
+ {
+  "at": "2026-12-07T01:59:39.139Z",
+  "branch": "claude/autodev-20261207-1047-R923",
+  "task": "R923 確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。地図の目標が「メニューのチャレンジで遊ぼう」なのは ch4.js の塔を終えた印で出す文なので直さなかった",
+  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\n確認役が正方形の画面の地図と章16枚を見た（スクショは R921 の通しを使った）\n新しい不具合は無かった。この起動で R921〜R923 の3件を終えた",
+  "result": "pass",
+  "shots": [
+   "shots/1582/mobile-02-mode-select.jpg",
+   "shots/1582/mobile-19-custom-og-credit-card.jpg",
+   "shots/1582/mobile-34-chapter-1-play.jpg",
+   "shots/1582/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1f5a374",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47731463089"
  }
 ]
