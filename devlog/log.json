@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T13:00:06.001Z",
-  "branch": "claude/autodev-20261127-2121-R781",
-  "task": "R781 スマホの縦長の画面で、会話の窓の下に床の色の帯と暗い継ぎ目が見えていたので、画面の下の帯にも会話のぼかしと同じ暗い色をかぶせた",
-  "summary": "スマホのプロローグで、会話の窓の下に床の色の帯が見えていた\n会話の窓が出ている間、画面の下の帯に会話のぼかしと同じ色をかぶせた\n前と後のスクショを v5/verification/R781_prologue-band_*.png に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/1367/mobile-02-mode-select.jpg",
-   "shots/1367/mobile-19-custom-og-credit-card.jpg",
-   "shots/1367/mobile-34-chapter-1-play.jpg",
-   "shots/1367/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "a1c1ee3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46001992058"
- },
- {
   "at": "2026-11-27T13:49:28.390Z",
   "branch": "claude/autodev-20261127-2221-R782",
   "task": "R782 歩ける自分の部屋の窓に窓台が無く、プロローグの部屋の窓と形が違っていたので、同じ木の窓台を付けた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "1480540",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47773107777"
+ },
+ {
+  "at": "2026-12-07T08:38:01.273Z",
+  "branch": "claude/autodev-20261207-1721-R935",
+  "task": "R935 全章のスクショ156枚を通し、確認役がパソコンの地図・章・メニュー・ボス・戦いの28枚と3つの画面の勝った画面6枚を見たが、新しい不具合は無かった。町の戦いで勝った後に「▾」が無いのは、1.9秒で会話窓へ自動で進む作りなので直さなかった",
+  "summary": "全章のスクショ156枚を撮り直し、手元の通しは通った\n確認役がパソコンの地図と戦いの28枚と勝った画面6枚を見た\n勝った後の合図が無いのは1.9秒で自動で進む作りなので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1596/mobile-02-mode-select.jpg",
+   "shots/1596/mobile-19-custom-og-credit-card.jpg",
+   "shots/1596/mobile-34-chapter-1-play.jpg",
+   "shots/1596/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "cb66b6c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47780672768"
  }
 ]
