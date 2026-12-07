@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T06:39:18.845Z",
-  "branch": "claude/autodev-20261127-1521-R775",
-  "task": "R775 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、気になる所を5つ挙げてもらって確かめた\n場所の窓の中の黒い影は、止めた画面では出ず、動く敵が透けた見込みだった\n残りの4つは前に決めた形か画面の端の切れなので、直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1359/mobile-02-mode-select.jpg",
-   "shots/1359/mobile-19-custom-og-credit-card.jpg",
-   "shots/1359/mobile-34-chapter-1-play.jpg",
-   "shots/1359/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "212c249",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45952144930"
- },
- {
   "at": "2026-11-27T06:49:42.822Z",
   "branch": "claude/autodev-20261127-1521-R775",
   "task": "R775 プロローグの部屋の窓が枠の無い紺色の板に見えていたので、地図の部屋と同じ色の枠と木の窓台を付けた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "d0f2205",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47749855781"
+ },
+ {
+  "at": "2026-12-07T04:52:47.823Z",
+  "branch": "claude/autodev-20261207-1342-R929",
+  "task": "R929 確認役がスマホの地図と章16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R928 と同じ通し（ゲームは変えていない）を使った。スマホの地図で主人公の足元の水色の線はキックボードの絵、2章の白い点の帯は町のノイズの帯（R175）なので直さなかった",
+  "summary": "確認役がスマホの地図と章16枚と正方形の画面の戦い12枚を見た\n足元の水色の線はキックボードの絵と確かめ、直さなかった\n新しい不具合は無かった。この起動で R928 と R929 を終えた",
+  "result": "pass",
+  "shots": [
+   "shots/1589/mobile-02-mode-select.jpg",
+   "shots/1589/mobile-19-custom-og-credit-card.jpg",
+   "shots/1589/mobile-34-chapter-1-play.jpg",
+   "shots/1589/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "26e9268",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47751324245"
  }
 ]
