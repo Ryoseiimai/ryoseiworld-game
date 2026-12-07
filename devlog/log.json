@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T03:54:48.873Z",
-  "branch": "claude/autodev-20261128-1221-R796",
-  "task": "R796 弾を受け続けたボスが白い光でほぼ真っ白に見えていた（カテイノジジョウ）ので、光る間を0.12秒から0.25秒にし、明るい重ねも同じ時だけ出すようにした",
-  "summary": "弾を受け続けたボスが、白い光で真っ白に見えていた\n光る間を0.12秒から0.25秒にし、明るい重ねも同じ時だけにした\n確認役が挙げた勝利後の話す枠の1文字目の撮影と、ネオンの木の欠けは次に回した",
-  "result": "pass",
-  "shots": [
-   "shots/1389/mobile-02-mode-select.jpg",
-   "shots/1389/mobile-19-custom-og-credit-card.jpg",
-   "shots/1389/mobile-34-chapter-1-play.jpg",
-   "shots/1389/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "c96e246",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46104302876"
- },
- {
   "at": "2026-11-28T04:43:00.586Z",
   "branch": "claude/autodev-20261128-1321-R797",
   "task": "R797 全章のスクショから確認役が5つ挙げたので確かめた。ネオンシティの灰色の帯は「ネオンのノイズを静めよう」の間だけ出る乱れで、R168・R578・R784 で顔と看板だけをよける形に決めてある。ランク86位の人が灰色なのは数字の人の絵の色、ヒカクマオウが橋より下にいるのはボスが画面の中を動く戦いのため、町とミナモの話すボタンの下が透けるのは R789 で確かめたボタンの形、カテイノジジョウ戦のプレイテストとビートの間は R375・R624 で決めた16pxなので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3665054",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47911978389"
+ },
+ {
+  "at": "2026-12-07T20:49:32.461Z",
+  "branch": "claude/autodev-20261208-0538-R954",
+  "task": "R954 確認役がスマホの地図と章16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R953 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R903・R907・R909・R910・R918・R934・R939・R942 など）だった",
+  "summary": "確認役がスマホの地図と章16枚を見た\n確認役がパソコンのメニュー・ボス・戦いの12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1618/mobile-02-mode-select.jpg",
+   "shots/1618/mobile-19-custom-og-credit-card.jpg",
+   "shots/1618/mobile-34-chapter-1-play.jpg",
+   "shots/1618/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2269f0f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47914027052"
  }
 ]
