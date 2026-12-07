@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T22:43:05.342Z",
-  "branch": "claude/autodev-20261128-0721-R791",
-  "task": "R791 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの看板の右の柱の足の草が歩道の縁にかかるのは R522 で決めた形で、西へ動かすと R505 の公園の看板との12pxが落ちる。ボス戦の「ドラッグで動く」の札がボスの足元に近いのは、主人公が動くと消える案内で、置き場所は R541 で決めた。プロローグのラグの下の端が暗くなるのは R757・R765 の会話の下のぼかし、タイトルで主人公の車輪だけ見えるのは走り込む途中、章の終わりの札の下の細い帯は R570・R581 の背景なので、どれも直さなかった",
-  "summary": "全章のスクショを確認役が見て、文字の重なりやはみ出しは無かった\n挙がった5つは、前に決めた形か一瞬だけ見える場面だったので直さなかった\n鍵のブランチへの push は、ルーチンの決まりで止められたので鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1383/mobile-02-mode-select.jpg",
-   "shots/1383/mobile-19-custom-og-credit-card.jpg",
-   "shots/1383/mobile-34-chapter-1-play.jpg",
-   "shots/1383/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "e69a1b6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46077308520"
- },
- {
   "at": "2026-11-27T23:41:39.371Z",
   "branch": "claude/autodev-20261128-0821-R792",
   "task": "R792 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "1ab739a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47854436097"
+ },
+ {
+  "at": "2026-12-07T16:38:43.480Z",
+  "branch": "claude/autodev-20261208-0121-R948",
+  "task": "R948 全章のスクショ157枚を通し、確認役が正方形の画面のカスタム場面11枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R897・R902・R907・R934・R936 など）だった",
+  "summary": "全章のスクショ157枚を撮り、手元の確認は全部通った\n確認役が正方形の画面のカスタム場面11枚とスマホのメニュー・ボス・戦いの12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1612/mobile-02-mode-select.jpg",
+   "shots/1612/mobile-19-custom-og-credit-card.jpg",
+   "shots/1612/mobile-34-chapter-1-play.jpg",
+   "shots/1612/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "96f4a2e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47867083151"
  }
 ]
