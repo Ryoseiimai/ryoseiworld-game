@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-27T02:54:03.318Z",
-  "branch": "claude/autodev-20261127-1121-R770",
-  "task": "R770 戦いの背景の波が580で止まり、HP札の横の余白で途中で切れて平らな色になっていたので、画面の下の端まで描いた",
-  "summary": "戦いの背景の波が、HP札とログ札の横で途中で切れていた\n波を画面の下の端まで描くようにし、前と後のスクショで確かめた\n確認役が挙げた残り4つ（電柱・木・話すボタン・呼び出しの窓）は小さいので次に回す",
-  "result": "pass",
-  "shots": [
-   "shots/1350/mobile-02-mode-select.jpg",
-   "shots/1350/mobile-19-custom-og-credit-card.jpg",
-   "shots/1350/mobile-34-chapter-1-play.jpg",
-   "shots/1350/mobile-50-battle-bugking.jpg"
-  ],
-  "sha": "7da9b09",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/45930046407"
- },
- {
   "at": "2026-11-27T03:58:54.261Z",
   "branch": "claude/autodev-20261127-1241-R771",
   "task": "R771 遊んで一番気になる所を1つ直す",
@@ -2973,5 +2958,20 @@
   ],
   "sha": "4ef99d4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47729175471"
+ },
+ {
+  "at": "2026-12-07T01:46:55.616Z",
+  "branch": "claude/autodev-20261207-1036-R922",
+  "task": "R922 確認役がパソコンのカスタム場面と外の画面20枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。ランクの札「86位」は ch3.js のデータどおり、きずなの次の目標はごほうびの無い段を飛ばす作りなので直さなかった",
+  "summary": "確認役がパソコンのカスタム場面と外の画面20枚を見た\n確認役がスマホの地図と章16枚を見た（スクショは R921 の通しを使った）\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1581/mobile-02-mode-select.jpg",
+   "shots/1581/mobile-19-custom-og-credit-card.jpg",
+   "shots/1581/mobile-34-chapter-1-play.jpg",
+   "shots/1581/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b2542c9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47730310347"
  }
 ]
