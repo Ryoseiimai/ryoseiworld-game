@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T14:44:12.754Z",
-  "branch": "claude/autodev-20261128-2322-R806",
-  "task": "R806 遊んで一番気になる所を1つ直す",
-  "summary": "スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいた\n縦長のときは背景にぼかしをかけず、帯を舞台の下の端まで伸ばした\nぼかしが無いことと帯の位置を確かめる試験を足した（手元の全試験は通った）",
-  "result": "pass",
-  "shots": [
-   "shots/1405/mobile-02-mode-select.jpg",
-   "shots/1405/mobile-19-custom-og-credit-card.jpg",
-   "shots/1405/mobile-34-chapter-1-play.jpg",
-   "shots/1405/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4c6094d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46155297687"
- },
- {
   "at": "2026-11-28T14:55:06.093Z",
   "branch": "claude/autodev-20261128-2322-R806",
   "task": "R806 ミナモ町の南の右の花壇が石のふちごと歩道に14pxはみ出していたので、花壇を少し小さくして西へ寄せ、草の上で終わるようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "27cb105",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47971248831"
+ },
+ {
+  "at": "2026-12-08T03:37:01.329Z",
+  "branch": "claude/autodev-20261208-1221-R968",
+  "task": "R968 全章のスクショ156枚を通し、確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。召喚の場面でカラスの所が光の玉になるのは R594 の召喚の光、タイトルで主人公が見えないのは横切る途中（R3）、ほかも今までに決めた作り（R175・R528・R413・R628・R387 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ156枚を通した\n確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1633/mobile-02-mode-select.jpg",
+   "shots/1633/mobile-19-custom-og-credit-card.jpg",
+   "shots/1633/mobile-34-chapter-1-play.jpg",
+   "shots/1633/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "55d1cb8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47978964977"
  }
 ]
