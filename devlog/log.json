@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T04:41:27.835Z",
-  "branch": "claude/autodev-20261129-1321-R821",
-  "task": "R821 遊んで一番気になる所を1つ直す",
-  "summary": "町のノイズの帯が、歩くカラスの頭を横切っていた\n帯がよける行に画面の敵の上半分を足し、カラスの頭に帯がかからなくなった\n敵の行を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1438/mobile-02-mode-select.jpg",
-   "shots/1438/mobile-19-custom-og-credit-card.jpg",
-   "shots/1438/mobile-34-chapter-1-play.jpg",
-   "shots/1438/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1ff74fd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46224936860"
- },
- {
   "at": "2026-11-29T04:51:52.260Z",
   "branch": "claude/autodev-20261129-1321-R821",
   "task": "R821 カテイノジジョウが弾に当たった時に白い四角だけに見えていたので、当たった時の白と明るい重ねを弱め、窓と扉と時計が見えるようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "a187c0d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48142913250"
+ },
+ {
+  "at": "2026-12-08T19:52:43.168Z",
+  "branch": "claude/autodev-20261209-0441-R997",
+  "task": "R997 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのカスタム場面と外の画面の20枚を見たが、新しい不具合は無かった。スクショは R996 と同じ通し（ゲームは変えていない）を使った。呼び出しの間にカラスが光の玉になるのは R594 で決めた作り（R968）。ほかの気になる所もどれも今までに決めた作り（R884・R960・R535・R473・R825・R599・R502・R526・R426・R623・R779・R655・R640・R430）",
+  "summary": "確認役がパソコンのメニューとボスとスマホのカスタム場面と外の画面の32枚を見た\nスクショは R996 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1664/mobile-02-mode-select.jpg",
+   "shots/1664/mobile-19-custom-og-credit-card.jpg",
+   "shots/1664/mobile-34-chapter-1-play.jpg",
+   "shots/1664/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d410d34",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48145465063"
  }
 ]
