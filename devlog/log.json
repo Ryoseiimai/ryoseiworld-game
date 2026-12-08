@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-03T18:59:20.062Z",
-  "branch": "claude/autodev-20261204-0341-R825",
-  "task": "R825 全章のスクショから確認役が4つ挙げたので確かめた。終わりの札の「GoogleのLyria」と「Xで投稿」は R473 で決めた音楽の出どころと投稿のボタン、ネオンの左上で切れる木は R727 で外へ寄せた広場の木、道の端で切れる敵は地図をカメラが追う途中、カテイノジジョウの横の電卓と白い輪は戦いの弾なので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を4つ挙げた\n4つとも前の件で決めた形か、戦いの弾などの演出だったので直さなかった\n直す所が見つからない回が4回続いた（R822〜R825）",
-  "result": "pass",
-  "shots": [
-   "shots/1450/mobile-02-mode-select.jpg",
-   "shots/1450/mobile-19-custom-og-credit-card.jpg",
-   "shots/1450/mobile-34-chapter-1-play.jpg",
-   "shots/1450/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cbccd8e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47178004538"
- },
- {
   "at": "2026-12-03T22:04:35.133Z",
   "branch": "claude/autodev-20261204-0641-R826",
   "task": "R826 全章のスクショから確認役が5つ挙げたので確かめた。家の前の主人公は塀より手前の道に立ち、重なる順も正しい。チャレンジの記録の0と実績の数のちがいは確かめ用の状態、タイトル左端の主人公は横切る途中、「BUG KING を静めた」の空きは英字の後の空きなので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "2d1d87a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48165903768"
+ },
+ {
+  "at": "2026-12-08T22:36:39.036Z",
+  "branch": "claude/autodev-20261209-0721-R1002",
+  "task": "R1002 全章のスクショ156枚を通し、確認役がスマホのカスタム場面11枚と正方形の画面の地図と章16枚とパソコンのボスと戦いの10枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R535・R626・R640・R623・R655・R779・R426・R176・R662・R768・R413・R701・R73・R895・R387・R420）",
+  "summary": "全章のスクショ156枚を通し、確認役がスマホのカスタム場面11枚を見た\n確認役は正方形の画面の地図と章16枚、パソコンのボスと戦い10枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1669/mobile-02-mode-select.jpg",
+   "shots/1669/mobile-19-custom-og-credit-card.jpg",
+   "shots/1669/mobile-34-chapter-1-play.jpg",
+   "shots/1669/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "833cb4a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48176558369"
  }
 ]
