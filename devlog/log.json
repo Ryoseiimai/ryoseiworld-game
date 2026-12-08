@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T01:39:00.328Z",
-  "branch": "claude/autodev-20261129-1021-R817",
-  "task": "R817 遊んで一番気になる所を1つ直す",
-  "summary": "ネオンシティの木の根もとに、草を消した後の茶色の粒が点々と残っていた\n幹につながらない粒を消し、ピンクの花びらだけを残すようにした\n影を根のいちばん下に寄せ、粒が消えたことと影の位置を確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1430/mobile-02-mode-select.jpg",
-   "shots/1430/mobile-19-custom-og-credit-card.jpg",
-   "shots/1430/mobile-34-chapter-1-play.jpg",
-   "shots/1430/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2e8e454",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46211379120"
- },
- {
   "at": "2026-11-29T01:54:10.817Z",
   "branch": "claude/autodev-20261129-1021-R817",
   "task": "R817 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "73afbf8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48072376995"
+ },
+ {
+  "at": "2026-12-08T15:50:27.184Z",
+  "branch": "claude/autodev-20261209-0021-R990",
+  "task": "R990 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R51・R868・R631・R383・R502・R846・R557・R648・R626・R655・R472・R387・R535・R430）",
+  "summary": "全章のスクショ157枚を通し、手元の確認はすべて通った\n確認役がパソコンのメニュー・ボス・戦いとスマホのカスタム場面の23枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1657/mobile-02-mode-select.jpg",
+   "shots/1657/mobile-19-custom-og-credit-card.jpg",
+   "shots/1657/mobile-34-chapter-1-play.jpg",
+   "shots/1657/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4d328d2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48096549320"
  }
 ]
