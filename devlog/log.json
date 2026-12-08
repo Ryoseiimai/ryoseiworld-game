@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-03T13:05:15.150Z",
-  "branch": "claude/autodev-20261203-2141-R823",
-  "task": "R823 全章のスクショから確認役が5つ挙げたので確かめた。字が小さく見えるのは縮めた画面で撮ったため（R623・R779 で確かめた）、カラス戦の窓は R768 の「窓から来た」の場面、メニューが2つだけなのは確かめ用に作った窓、部屋の「← 外へ」は R528 で階段の横に立てた札、2章の左端で家が切れるのは地図をカメラが追う途中なので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、確かめ用の画面だったので直さなかった\n鍵のブランチ（ryw-lock）へは今回の指示で push できないので、鍵を取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1448/mobile-02-mode-select.jpg",
-   "shots/1448/mobile-19-custom-og-credit-card.jpg",
-   "shots/1448/mobile-34-chapter-1-play.jpg",
-   "shots/1448/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b236862",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47110026990"
- },
- {
   "at": "2026-12-03T16:02:00.090Z",
   "branch": "claude/autodev-20261204-0041-R824",
   "task": "R824 全章のスクショから確認役が5つ挙げたので確かめた。章の札の上の家と店は R815 で札の上に描いた形、タイトルの木の奥の家は R571・R801 で残した形、ネオンの着いた画面の広さは R704・R709 で決めた並び、砂嵐の帯は R168 の演出、友達の家の子の頭の横の守護霊は SPEC_V6 の「人のそばに浮く」形なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "fa562ba",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48156464069"
+ },
+ {
+  "at": "2026-12-08T21:01:32.760Z",
+  "branch": "claude/autodev-20261209-0550-R1000",
+  "task": "R1000 確認役が正方形の画面のカスタム場面と外の画面の20枚とスマホのタイトルと始まりの4枚とパソコンのメニューとボスの8枚を見たが、新しい不具合は無かった。スクショは R998 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R884・R857・R870・R564・R827・R828・R599・R482・R546・R502・R621・R623・R779・R823・R858・R815・R824・R537・R637）",
+  "summary": "確認役が正方形のカスタム場面とスマホのタイトルとパソコンのボスの32枚を見た\nスクショは R998 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1667/mobile-02-mode-select.jpg",
+   "shots/1667/mobile-19-custom-og-credit-card.jpg",
+   "shots/1667/mobile-34-chapter-1-play.jpg",
+   "shots/1667/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "6c3c21e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48158679784"
  }
 ]
