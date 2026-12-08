@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T02:06:21.471Z",
-  "branch": "claude/autodev-20261129-1021-R817",
-  "task": "R817 ネオンシティの看板の石の台のまわりに緑の草と土が残り、紫の床の上で浮いて見えていたので、絵を読む時に草と土を消した",
-  "summary": "ネオンシティの看板の石の台のまわりに、緑の草と土が残っていた\n絵を読む時に、台の幅の外と草と土の色だけを消すようにした\n台の白いふちと石が残り、草が消えたことを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1432/mobile-02-mode-select.jpg",
-   "shots/1432/mobile-19-custom-og-credit-card.jpg",
-   "shots/1432/mobile-34-chapter-1-play.jpg",
-   "shots/1432/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "fe32f08",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46213483292"
- },
- {
   "at": "2026-11-29T02:45:10.980Z",
   "branch": "claude/autodev-20261129-1121-R818",
   "task": "R818 ネオンシティの画面の下の帯が、町にない灰色で読み込み前に見えていたので、端の行で一番多い色でぬるようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "40e7fef",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48106652856"
+ },
+ {
+  "at": "2026-12-08T17:42:45.776Z",
+  "branch": "claude/autodev-20261209-0221-R992",
+  "task": "R992 全章のスクショ157枚を通し、確認役が正方形の画面の地図と章16枚とパソコンのタイトルと外の画面13枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R869・R960・R592・R603・R413・R959・R972・R927・R655・R905・R614・R884・R937・R880・R941・R570・R581・R761・R38・R797・R939）",
+  "summary": "全章のスクショ157枚を通し、手元の確認はすべて通った\n確認役が正方形の画面の地図と章とパソコンの外の画面の29枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1659/mobile-02-mode-select.jpg",
+   "shots/1659/mobile-19-custom-og-credit-card.jpg",
+   "shots/1659/mobile-34-chapter-1-play.jpg",
+   "shots/1659/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "63c8a03",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48119506278"
  }
 ]
