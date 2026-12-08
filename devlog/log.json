@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T23:32:34.266Z",
-  "branch": "claude/autodev-20261129-0821-R815",
-  "task": "R815 章カードとエンディングのカードの後ろで、タイトル画面の木と街灯が消えて薄緑の帯と格子の床だけに見える所を直す",
-  "summary": "ネオンシティの紫の石の床に立つ木の足元に、草の丸が見えていた\nネオンの木だけ、描く時に足元の緑を消した。町とミナモの木は草を残した\n草が消え幹が残る試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1422/mobile-02-mode-select.jpg",
-   "shots/1422/mobile-19-custom-og-credit-card.jpg",
-   "shots/1422/mobile-34-chapter-1-play.jpg",
-   "shots/1422/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "013f882",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46201237873"
- },
- {
   "at": "2026-11-28T23:49:49.094Z",
   "branch": "claude/autodev-20261129-0821-R815",
   "task": "R815 章カードと THE END の後ろが薄緑の帯と格子の床だけに見えていたので、札のすぐ上に地面を上げ、家と店を札の上に描いた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3862b7c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48049955001"
+ },
+ {
+  "at": "2026-12-08T11:47:31.435Z",
+  "branch": "claude/autodev-20261208-2037-R984",
+  "task": "R984 確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のカスタム場面と外の画面の20枚を見たが、新しい不具合は無かった。スクショは R983 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R426・R846・R173・R383・R798・R535・R862・R912・R884・R473・R825）",
+  "summary": "確認役がパソコンのメニュー・ボス・戦いの12枚を見た\n正方形の画面のカスタム場面と外の画面20枚も見たが、新しい不具合は無かった\n今回の起動で R983・R984 の2件を終えた",
+  "result": "pass",
+  "shots": [
+   "shots/1650/mobile-02-mode-select.jpg",
+   "shots/1650/mobile-19-custom-og-credit-card.jpg",
+   "shots/1650/mobile-34-chapter-1-play.jpg",
+   "shots/1650/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "7f15079",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48051849933"
  }
 ]
