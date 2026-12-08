@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T05:48:12.327Z",
-  "branch": "claude/autodev-20261204-1421-R829",
-  "task": "R829 全章のスクショから確認役が4つ挙げたので確かめた。召喚中に主人公が透けるのは召喚の演出、会話の窓の下に暗い地図が見えるのは窓の下の余白、ミナモの「公園」の看板はカメラが左へ動くとベンチが見える位置、正方形の画面で操作の札がボスの裾に触れるのは動く途中なので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を4つ挙げた（どれも確信は低い）\n召喚の演出・窓の下の余白・カメラの途中などで、どれも直さなかった\n直す所が見つからない回が8回続いた（R822〜R829）",
-  "result": "pass",
-  "shots": [
-   "shots/1456/mobile-02-mode-select.jpg",
-   "shots/1456/mobile-19-custom-og-credit-card.jpg",
-   "shots/1456/mobile-34-chapter-1-play.jpg",
-   "shots/1456/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "92d1745",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47275379043"
- },
- {
   "at": "2026-12-04T06:53:46.818Z",
   "branch": "claude/autodev-20261204-1521-R830",
   "task": "R830 ヒカクマオウが弾に当たった時に金と赤が抜けてクリーム色に見えていたので、カテイノジジョウと同じく当たった時の白と明るい重ねを弱めた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "b52b656",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48187444916"
+ },
+ {
+  "at": "2026-12-08T23:52:41.433Z",
+  "branch": "claude/autodev-20261209-0842-R1006",
+  "task": "R1006 確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1005 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R779・R828・R535・R957・R467・R856・R387・R430・R426・R482・R392・R473・R825）",
+  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n確認役はパソコンのメニューとボスと戦いの12枚も見た（R1005 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1673/mobile-02-mode-select.jpg",
+   "shots/1673/mobile-19-custom-og-credit-card.jpg",
+   "shots/1673/mobile-34-chapter-1-play.jpg",
+   "shots/1673/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3d1dfc2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48189433247"
  }
 ]
