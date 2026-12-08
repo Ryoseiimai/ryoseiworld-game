@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T02:45:10.980Z",
-  "branch": "claude/autodev-20261129-1121-R818",
-  "task": "R818 ネオンシティの画面の下の帯が、町にない灰色で読み込み前に見えていたので、端の行で一番多い色でぬるようにした",
-  "summary": "ネオンシティの画面の下の帯が、町にない灰色で塗られていた\n帯の色を端の行の平均から、端の行で一番多い色に変え、紫の床の色になった\n帯の色の決め方を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1434/mobile-02-mode-select.jpg",
-   "shots/1434/mobile-19-custom-og-credit-card.jpg",
-   "shots/1434/mobile-34-chapter-1-play.jpg",
-   "shots/1434/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e3eb1d5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46216426681"
- },
- {
   "at": "2026-11-29T03:08:11.026Z",
   "branch": "claude/autodev-20261129-1145-R819",
   "task": "R819 塔の床の1マスごとに明るい青の線があり、方眼紙に見えていたので、線を暗い青にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "63c8a03",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48119506278"
+ },
+ {
+  "at": "2026-12-08T18:02:16.963Z",
+  "branch": "claude/autodev-20261209-0243-R993",
+  "task": "R993 確認役がスマホのカスタム場面11枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R992 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R931・R846・R502・R640・R934・R798・R828・R910・R907・R535・R836・R897・R868・R941・R936・R409）",
+  "summary": "確認役がスマホのカスタム場面とパソコンのメニュー・ボス・戦いの23枚を見た\nスクショは R992 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1660/mobile-02-mode-select.jpg",
+   "shots/1660/mobile-19-custom-og-credit-card.jpg",
+   "shots/1660/mobile-34-chapter-1-play.jpg",
+   "shots/1660/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "eba8e02",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48122019231"
  }
 ]
