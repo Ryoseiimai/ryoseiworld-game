@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T17:39:17.105Z",
-  "branch": "claude/autodev-20261129-0221-R809",
-  "task": "R809 遊んで一番気になる所を1つ直す",
-  "summary": "スマホの確かめで、BUG KING に勝った時のスクショが町の会話の「B」1文字になっていた\n勝ってから町に戻る1.9秒より前（約1.2秒）に撮り、戦いの画面が閉じていたら落とすようにした\n撮る時間が戻る時間より0.5秒以上早いことを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1410/mobile-02-mode-select.jpg",
-   "shots/1410/mobile-19-custom-og-credit-card.jpg",
-   "shots/1410/mobile-34-chapter-1-play.jpg",
-   "shots/1410/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "67d1f2b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46170691898"
- },
- {
   "at": "2026-11-28T17:51:32.671Z",
   "branch": "claude/autodev-20261129-0221-R809",
   "task": "R809 部屋と店と公園のゴミ箱の口の中に紫の点が並んで見えていたので、絵を読む時にその紫を灰色にした。確認役が挙げた部屋の中のゴミ箱の足元の草、BUG KING の王冠の左の紫の線、町のベンチの切れ端は次に回した",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "1a2220f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47994659569"
+ },
+ {
+  "at": "2026-12-08T05:50:14.622Z",
+  "branch": "claude/autodev-20261208-1438-R973",
+  "task": "R973 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R972 と同じ通し（ゲームは変えていない）を使った。1章の始めで目標の矢印がスマホとパソコンで違うのは、画面の広さで一番近いノイズが変わるためなので直さなかった。ほかも今までに決めた作り（R879・R900・R909・R175・R413・R528・R862・R836・R880・R473・R884・R798・R829 など）だった",
+  "summary": "確認役が正方形のタイトルからカスタム場面と外の画面の24枚を見た\nスマホの地図と章の16枚も見た（R972 と同じスクショ）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1638/mobile-02-mode-select.jpg",
+   "shots/1638/mobile-19-custom-og-credit-card.jpg",
+   "shots/1638/mobile-34-chapter-1-play.jpg",
+   "shots/1638/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "214e8aa",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47996235607"
  }
 ]
