@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T10:09:59.939Z",
-  "branch": "claude/autodev-20261128-1821-R802",
-  "task": "R802 部屋の戦いで窓の上の棒がことばカードの下の端にくっついていたので、窓の上の端を12下げて少し低くした",
-  "summary": "部屋の戦いで、窓の上の棒がことばカードの下の端にくっついていた\n窓の上の端を12下げて窓を低くし、カードとの間を14あけた\n24下げる案は、確認役の指摘でソラの光に重なるのでやめた。鍵の枝への push は決まりで止められ、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1400/mobile-02-mode-select.jpg",
-   "shots/1400/mobile-19-custom-og-credit-card.jpg",
-   "shots/1400/mobile-34-chapter-1-play.jpg",
-   "shots/1400/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "76720c7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46132834199"
- },
- {
   "at": "2026-11-28T11:53:26.765Z",
   "branch": "claude/autodev-20261128-2021-R803",
   "task": "R803 ボス戦で、浮いたキックボードの下に紫の抜き残りが線のように見えていたので、絵を読む時にその帯を透明にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "14a56d3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47955552058"
+ },
+ {
+  "at": "2026-12-08T00:58:13.211Z",
+  "branch": "claude/autodev-20261208-0948-R964",
+  "task": "R964 確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R962 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R848・R857・R936・R473 など）だった",
+  "summary": "R962 と同じ通しのスクショを使った\n確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1628/mobile-02-mode-select.jpg",
+   "shots/1628/mobile-19-custom-og-credit-card.jpg",
+   "shots/1628/mobile-34-chapter-1-play.jpg",
+   "shots/1628/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "eaf3f82",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47957188548"
  }
 ]
