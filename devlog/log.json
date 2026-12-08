@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T11:53:26.765Z",
-  "branch": "claude/autodev-20261128-2021-R803",
-  "task": "R803 ボス戦で、浮いたキックボードの下に紫の抜き残りが線のように見えていたので、絵を読む時にその帯を透明にした",
-  "summary": "ボス戦で、キックボードの下に紫の線が見えていた\n乗った絵の下の端の紫の帯を、読み込む時に透明にした\n確認役の指摘で、黒い縁は残し、帯の端の青紫も消すようにした",
-  "result": "pass",
-  "shots": [
-   "shots/1401/mobile-02-mode-select.jpg",
-   "shots/1401/mobile-19-custom-og-credit-card.jpg",
-   "shots/1401/mobile-34-chapter-1-play.jpg",
-   "shots/1401/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a77e85d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46141257632"
- },
- {
   "at": "2026-11-28T12:52:36.548Z",
   "branch": "claude/autodev-20261128-2121-R804",
   "task": "R804 部屋の戦いで、呼び出しの名札が窓の左のカーテンと枠にかかって見えていたので、名札が出ている間は窓を描かないようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "eaf3f82",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47957188548"
+ },
+ {
+  "at": "2026-12-08T01:39:12.974Z",
+  "branch": "claude/autodev-20261208-1021-R965",
+  "task": "R965 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R912・R471・R430・R733・R655 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通し、手元のテストも全部通った\n確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1629/mobile-02-mode-select.jpg",
+   "shots/1629/mobile-19-custom-og-credit-card.jpg",
+   "shots/1629/mobile-34-chapter-1-play.jpg",
+   "shots/1629/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c3dfed5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47963063179"
  }
 ]
