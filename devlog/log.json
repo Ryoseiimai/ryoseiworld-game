@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T23:49:49.094Z",
-  "branch": "claude/autodev-20261129-0821-R815",
-  "task": "R815 章カードと THE END の後ろが薄緑の帯と格子の床だけに見えていたので、札のすぐ上に地面を上げ、家と店を札の上に描いた",
-  "summary": "章の札と THE END の後ろは、家が札の下に隠れて帯と格子だけに見えていた\n札の画面だけ地面を札の上まで上げ、家と店を札の上に描いた\n家が札の上に出て横にはみ出さない試験を足し、前と後のスクショを比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1423/mobile-02-mode-select.jpg",
-   "shots/1423/mobile-19-custom-og-credit-card.jpg",
-   "shots/1423/mobile-34-chapter-1-play.jpg",
-   "shots/1423/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0282f45",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46202640458"
- },
- {
   "at": "2026-11-29T00:02:55.874Z",
   "branch": "claude/autodev-20261129-0821-R815",
   "task": "R815 章カードと THE END の後ろが薄緑の帯と格子の床だけに見えていたので、札のすぐ上に地面を上げ、家と店を札の上に描いた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "7f15079",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48051849933"
+ },
+ {
+  "at": "2026-12-08T12:00:22.949Z",
+  "branch": "claude/autodev-20261208-2048-R985",
+  "task": "R985 確認役がスマホの地図と章16枚とパソコンのタイトルと地図と章の20枚を見たが、新しい不具合は無かった。スクショは R983 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R597・R649・R566・R640・R168・R691・R705・R413・R388・R79・R467）",
+  "summary": "確認役がスマホの地図と章16枚とパソコンのタイトルと地図と章20枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\n今回の起動で R983・R984・R985 の3件を終えた（鍵の枝への push は止められた）",
+  "result": "pass",
+  "shots": [
+   "shots/1651/mobile-02-mode-select.jpg",
+   "shots/1651/mobile-19-custom-og-credit-card.jpg",
+   "shots/1651/mobile-34-chapter-1-play.jpg",
+   "shots/1651/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d07ec8a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48053570798"
  }
 ]
