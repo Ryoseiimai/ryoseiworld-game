@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-03T22:04:35.133Z",
-  "branch": "claude/autodev-20261204-0641-R826",
-  "task": "R826 全章のスクショから確認役が5つ挙げたので確かめた。家の前の主人公は塀より手前の道に立ち、重なる順も正しい。チャレンジの記録の0と実績の数のちがいは確かめ用の状態、タイトル左端の主人公は横切る途中、「BUG KING を静めた」の空きは英字の後の空きなので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた（どれも小）\n家の前の主人公は塀の手前に立っていて、ほかは確かめ用の状態か演出だったので直さなかった\n直す所が見つからない回が5回続いた（R822〜R826）",
-  "result": "pass",
-  "shots": [
-   "shots/1452/mobile-02-mode-select.jpg",
-   "shots/1452/mobile-19-custom-og-credit-card.jpg",
-   "shots/1452/mobile-34-chapter-1-play.jpg",
-   "shots/1452/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e6bef73",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47211606642"
- },
- {
   "at": "2026-12-04T03:32:24.398Z",
   "branch": "claude/autodev-20261204-0941-R827",
   "task": "R827 全章のスクショから確認役が3つ挙げたので確かめた。召喚の間に敵の絵が消えるのは R564 で敵が仲間の後ろに透けないようにした形、コンビニの店員の横の灰色の霊は R197・R245 で頭の外の床へずらした守護霊、勝った後の灰色のボタンは R563 で地を濃くした形なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "833cb4a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48176558369"
+ },
+ {
+  "at": "2026-12-08T22:48:17.802Z",
+  "branch": "claude/autodev-20261209-0737-R1003",
+  "task": "R1003 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1002 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R881・R779・R640・R930・R418・R633・R815・R833・R857・R884・R941・R631・R936・R73）",
+  "summary": "確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見た\n確認役はスマホのメニューとボスと戦いの12枚も見た（R1002 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1670/mobile-02-mode-select.jpg",
+   "shots/1670/mobile-19-custom-og-credit-card.jpg",
+   "shots/1670/mobile-34-chapter-1-play.jpg",
+   "shots/1670/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5692fe8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48178681125"
  }
 ]
