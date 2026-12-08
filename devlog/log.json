@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T15:41:54.355Z",
-  "branch": "claude/autodev-20261129-0021-R807",
-  "task": "R807 ネオンシティの交差点の街灯4本が歩道の下の紫の床に立って見えていたので、0.75マス上げて足を歩道に乗せた",
-  "summary": "ネオンシティの交差点の街灯4本が、歩道の下の紫の床に立って見えていた\n街灯を0.75マス上げて、足が歩道の上に立つようにした\n街灯の足が歩道に乗っていることを確かめる試験を足した",
-  "result": "fail",
-  "shots": [
-   "shots/1407/mobile-02-mode-select.jpg",
-   "shots/1407/mobile-19-custom-og-credit-card.jpg",
-   "shots/1407/mobile-34-chapter-1-play.jpg",
-   "shots/1407/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2d16cb5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46160356806"
- },
- {
   "at": "2026-11-28T15:54:39.506Z",
   "branch": "claude/autodev-20261129-0021-R807",
   "task": "R807 ネオンシティの交差点の街灯4本が歩道の下の紫の床に立って見えていたので、0.75マス上げて足を歩道に乗せた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "5e2a349",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47982043176"
+ },
+ {
+  "at": "2026-12-08T04:38:55.857Z",
+  "branch": "claude/autodev-20261208-1321-R970",
+  "task": "R970 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のカスタム場面11枚を見たが、新しい不具合は無かった。R969 で直したメニューの目標の行は矢印なしで出ていた。挙がった気になる所はどれも今までに決めた作り（R868・R934・R798・R913・R904・R846・R909・R927・R930・R914・R880・R907・R869 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章を通して撮った157枚のスクショで、自動の確認に不合格は無かった\n確認役がスマホのメニュー・ボス・戦いと正方形のカスタム場面23枚を見た\n新しい不具合は無く、R969 で外した矢印はメニューに出ていなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1635/mobile-02-mode-select.jpg",
+   "shots/1635/mobile-19-custom-og-credit-card.jpg",
+   "shots/1635/mobile-34-chapter-1-play.jpg",
+   "shots/1635/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "36c1b3b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47986990109"
  }
 ]
