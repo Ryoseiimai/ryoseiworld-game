@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T13:47:06.575Z",
-  "branch": "claude/autodev-20261128-2221-R805",
-  "task": "R805 スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいたので、帯にぼかしをかけないようにした",
-  "summary": "スマホの縦長の画面で、舞台の下の帯の左右の端が暗くにじんでいた\n縦長のときは背景にぼかしをかけず、帯を舞台の下の端まで伸ばした\nぼかしが無いことと帯の位置を確かめる試験を足した（手元の全試験は通った）",
-  "result": "pass",
-  "shots": [
-   "shots/1404/mobile-02-mode-select.jpg",
-   "shots/1404/mobile-19-custom-og-credit-card.jpg",
-   "shots/1404/mobile-34-chapter-1-play.jpg",
-   "shots/1404/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "547976f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46150474405"
- },
- {
   "at": "2026-11-28T14:44:12.754Z",
   "branch": "claude/autodev-20261128-2322-R806",
   "task": "R806 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "61e67c8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47964698047"
+ },
+ {
+  "at": "2026-12-08T02:38:42.751Z",
+  "branch": "claude/autodev-20261208-1121-R967",
+  "task": "R967 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R833・R884・R930・R626・R426・R392・R412・R628 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ156枚を通した\n確認役が正方形の画面のタイトルから外の画面24枚とパソコンのメニュー・ボス・戦い12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1632/mobile-02-mode-select.jpg",
+   "shots/1632/mobile-19-custom-og-credit-card.jpg",
+   "shots/1632/mobile-34-chapter-1-play.jpg",
+   "shots/1632/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "27cb105",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47971248831"
  }
 ]
