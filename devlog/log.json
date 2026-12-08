@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T03:08:11.026Z",
-  "branch": "claude/autodev-20261129-1145-R819",
-  "task": "R819 塔の床の1マスごとに明るい青の線があり、方眼紙に見えていたので、線を暗い青にした",
-  "summary": "塔の床の1マスごとに明るい青の線があり、方眼紙に見えていた\nその線を床より少し明るいだけの暗い青にし、方眼が目立たなくなった\n線の色を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1435/mobile-02-mode-select.jpg",
-   "shots/1435/mobile-19-custom-og-credit-card.jpg",
-   "shots/1435/mobile-34-chapter-1-play.jpg",
-   "shots/1435/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3127fe4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46217969862"
- },
- {
   "at": "2026-11-29T03:38:48.995Z",
   "branch": "claude/autodev-20261129-1221-R820",
   "task": "R820 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "eba8e02",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48122019231"
+ },
+ {
+  "at": "2026-12-08T18:36:41.324Z",
+  "branch": "claude/autodev-20261209-0321-R994",
+  "task": "R994 全章のスクショ157枚を通し、確認役がスマホのタイトルと始まりの4枚と地図と章16枚とパソコンのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R930・R789・R880・R797・R640・R558・R839・R505・R592・R959・R941・R860・R932・R535・R744・R882・R884）",
+  "summary": "全章のスクショ157枚を通した（自動の通しは合格）\n確認役がスマホのタイトルと地図と章、パソコンのカスタム場面の31枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1661/mobile-02-mode-select.jpg",
+   "shots/1661/mobile-19-custom-og-credit-card.jpg",
+   "shots/1661/mobile-34-chapter-1-play.jpg",
+   "shots/1661/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3cdc9f7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48130422609"
  }
 ]
