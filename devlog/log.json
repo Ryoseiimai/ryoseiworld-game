@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T18:58:32.812Z",
-  "branch": "claude/autodev-20261129-0321-R810",
-  "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
-  "summary": "コマンド戦の BUG KING の王冠の左の縁に、紫の線が縦に見えていた\n絵を読む時に、その縁の四角の中の紫と明るい桃色だけを灰色にした\n確認役の指摘で、赤いアンテナの玉を四角の外に出し、色が残る試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1414/mobile-02-mode-select.jpg",
-   "shots/1414/mobile-19-custom-og-credit-card.jpg",
-   "shots/1414/mobile-34-chapter-1-play.jpg",
-   "shots/1414/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cb35bed",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46177023233"
- },
- {
   "at": "2026-11-28T19:52:06.943Z",
   "branch": "claude/autodev-20261129-0421-R811",
   "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "98a84b3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48010794382"
+ },
+ {
+  "at": "2026-12-08T08:37:04.582Z",
+  "branch": "claude/autodev-20261208-1721-R977",
+  "task": "R977 全章のスクショ156枚を通し、確認役がパソコンの地図と章16枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R904・R383・R631・R168・R528・R603・R614・R865・R655・R552 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ156枚を手元で通した（smoke は合格）\n確認役がパソコンの地図と章・スマホのメニューとボスと戦いの28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1642/mobile-02-mode-select.jpg",
+   "shots/1642/mobile-19-custom-og-credit-card.jpg",
+   "shots/1642/mobile-34-chapter-1-play.jpg",
+   "shots/1642/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e976280",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48019770517"
  }
 ]
