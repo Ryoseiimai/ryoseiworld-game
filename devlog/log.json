@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T16:53:38.485Z",
-  "branch": "claude/autodev-20261129-0121-R808",
-  "task": "R808 スマホの確かめで、勝った時のスクショが町に戻った後の「B」1文字の会話になっていたので、戦いの画面が閉じる前に撮るようにした。確認役が挙げた画面の下の無地の帯は R640 で人の判断を待つ件、タイトルの木の間の家は R801 で残すと決めた形なので直さなかった",
-  "summary": "スマホの確かめで、BUG KING に勝った時のスクショが町の会話の「B」1文字になっていた\n勝ってから町に戻る1.9秒より前（約1.2秒）に撮り、戦いの画面が閉じていたら落とすようにした\n撮る時間が戻る時間より0.5秒以上早いことを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1409/mobile-02-mode-select.jpg",
-   "shots/1409/mobile-19-custom-og-credit-card.jpg",
-   "shots/1409/mobile-34-chapter-1-play.jpg",
-   "shots/1409/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e8e4de4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46166583219"
- },
- {
   "at": "2026-11-28T17:39:17.105Z",
   "branch": "claude/autodev-20261129-0221-R809",
   "task": "R809 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "cd19877",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47988526703"
+ },
+ {
+  "at": "2026-12-08T05:37:39.116Z",
+  "branch": "claude/autodev-20261208-1421-R972",
+  "task": "R972 全章のスクショ157枚を通し、確認役がパソコンの地図と章16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。3章で画面の左端の敵が半分切れて見えるのは画面を動かした時の見え方だけ（R959）なので直さなかった。ほかも今までに決めた作り（R175・R862・R868・R846・R934・R798・R413・R528・R312・R842 など）だった",
+  "summary": "全章のスクショ157枚を通し、手元のテストも通った\n確認役がパソコンの地図と章、正方形のメニューと戦いの28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1637/mobile-02-mode-select.jpg",
+   "shots/1637/mobile-19-custom-og-credit-card.jpg",
+   "shots/1637/mobile-34-chapter-1-play.jpg",
+   "shots/1637/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1a2220f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47994659569"
  }
 ]
