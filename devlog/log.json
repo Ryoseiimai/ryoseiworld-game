@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T00:56:51.999Z",
-  "branch": "claude/autodev-20261129-0921-R816",
-  "task": "R816 ネオンシティの木の根もとに、草を消した後の土の粒が点々と残り、影も根から離れていたので、粒を消して影を根の下に寄せた",
-  "summary": "ネオンシティの木の根もとに、草を消した後の茶色の粒が点々と残っていた\n幹につながらない粒を消し、ピンクの花びらだけを残すようにした\n影を根のいちばん下に寄せ、粒が消えたことと影の位置を確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1429/mobile-02-mode-select.jpg",
-   "shots/1429/mobile-19-custom-og-credit-card.jpg",
-   "shots/1429/mobile-34-chapter-1-play.jpg",
-   "shots/1429/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "7f411be",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46207468425"
- },
- {
   "at": "2026-11-29T01:39:00.328Z",
   "branch": "claude/autodev-20261129-1021-R817",
   "task": "R817 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "4b95e2f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48070423267"
+ },
+ {
+  "at": "2026-12-08T13:48:50.615Z",
+  "branch": "claude/autodev-20261208-2236-R989",
+  "task": "R989 確認役がスマホの外の画面9枚とパソコンの地図8枚と正方形の画面のタイトルと始まりの4枚を見たが、新しい不具合は無かった。スクショは R988 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R826・R878・R884・R473・R825・R640・R771・R869・R705・R899・R930・R467・R389）",
+  "summary": "確認役がスマホの外の画面とパソコンの地図と正方形のタイトルの21枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\n今回の起動で R988・R989 の2件を終えた",
+  "result": "pass",
+  "shots": [
+   "shots/1656/mobile-02-mode-select.jpg",
+   "shots/1656/mobile-19-custom-og-credit-card.jpg",
+   "shots/1656/mobile-34-chapter-1-play.jpg",
+   "shots/1656/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "73afbf8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48072376995"
  }
 ]
