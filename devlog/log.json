@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T03:49:28.791Z",
-  "branch": "claude/autodev-20261129-1221-R820",
-  "task": "R820 ヒダマリちょうのノイズの帯が歩くカラスの頭を横切っていたので、画面の敵の頭も人の顔と同じように帯がよけるようにした",
-  "summary": "町のノイズの帯が、歩くカラスの頭を横切っていた\n帯がよける行に画面の敵の上半分を足し、カラスの頭に帯がかからなくなった\n敵の行を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1437/mobile-02-mode-select.jpg",
-   "shots/1437/mobile-19-custom-og-credit-card.jpg",
-   "shots/1437/mobile-34-chapter-1-play.jpg",
-   "shots/1437/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a9ae06e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46221272191"
- },
- {
   "at": "2026-11-29T04:41:27.835Z",
   "branch": "claude/autodev-20261129-1321-R821",
   "task": "R821 遊んで一番気になる所を1つ直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "9a95fd9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48132792439"
+ },
+ {
+  "at": "2026-12-08T19:41:26.960Z",
+  "branch": "claude/autodev-20261209-0421-R996",
+  "task": "R996 全章のスクショ156枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のタイトルと始まりの4枚とパソコンの地図と章16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R51・R798・R383・R846・R631・R426・R502・R640・R897・R930・R597・R168・R959・R705・R398・R413・R506・R560）。スマホのボス戦の上の帯の字が小さい件は R640 の決定を待つ。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ156枚を撮り、確認役がスマホとパソコンと正方形の32枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\nスマホのボス戦の上の帯の字が小さい件は R640 の決定を待つ",
+  "result": "pass",
+  "shots": [
+   "shots/1663/mobile-02-mode-select.jpg",
+   "shots/1663/mobile-19-custom-og-credit-card.jpg",
+   "shots/1663/mobile-34-chapter-1-play.jpg",
+   "shots/1663/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a187c0d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48142913250"
  }
 ]
