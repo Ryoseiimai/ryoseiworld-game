@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-03T16:02:00.090Z",
-  "branch": "claude/autodev-20261204-0041-R824",
-  "task": "R824 全章のスクショから確認役が5つ挙げたので確かめた。章の札の上の家と店は R815 で札の上に描いた形、タイトルの木の奥の家は R571・R801 で残した形、ネオンの着いた画面の広さは R704・R709 で決めた並び、砂嵐の帯は R168 の演出、友達の家の子の頭の横の守護霊は SPEC_V6 の「人のそばに浮く」形なので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、仕様どおりの演出だったので直さなかった\n直す所が見つからない回が3回続いた（R822〜R824）",
-  "result": "pass",
-  "shots": [
-   "shots/1449/mobile-02-mode-select.jpg",
-   "shots/1449/mobile-19-custom-og-credit-card.jpg",
-   "shots/1449/mobile-34-chapter-1-play.jpg",
-   "shots/1449/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2b34790",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47143543764"
- },
- {
   "at": "2026-12-03T18:59:20.062Z",
   "branch": "claude/autodev-20261204-0341-R825",
   "task": "R825 全章のスクショから確認役が4つ挙げたので確かめた。終わりの札の「GoogleのLyria」と「Xで投稿」は R473 で決めた音楽の出どころと投稿のボタン、ネオンの左上で切れる木は R727 で外へ寄せた広場の木、道の端で切れる敵は地図をカメラが追う途中、カテイノジジョウの横の電卓と白い輪は戦いの弾なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "6c3c21e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48158679784"
+ },
+ {
+  "at": "2026-12-08T21:44:04.982Z",
+  "branch": "claude/autodev-20261209-0621-R1001",
+  "task": "R1001 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショはこの回の全章の通し156枚（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R51・R868・R386・R427・R426・R482・R413・R390・R176・R936・R343・R779）。ヒカクマオウ戦の「ビート」ボタンが暗く見えたのは拍に合わせた明るさの変化と見て直さなかった",
+  "summary": "全章のスクショ156枚を通し、確認役がパソコンの地図と章の16枚を見た\n確認役は正方形の画面のメニューとボスと戦いの12枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1668/mobile-02-mode-select.jpg",
+   "shots/1668/mobile-19-custom-og-credit-card.jpg",
+   "shots/1668/mobile-34-chapter-1-play.jpg",
+   "shots/1668/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2d1d87a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48165903768"
  }
 ]
