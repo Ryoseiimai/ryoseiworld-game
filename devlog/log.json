@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T18:37:21.302Z",
-  "branch": "claude/autodev-20261129-0321-R810",
-  "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
-  "summary": "コマンド戦の BUG KING の王冠の左の縁に、紫の線が縦に見えていた\n絵を読む時に、その縁の四角の中の紫と桃色だけを灰色にした\n紫が残らず、火花など四角の外は変わらないことを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1412/mobile-02-mode-select.jpg",
-   "shots/1412/mobile-19-custom-og-credit-card.jpg",
-   "shots/1412/mobile-34-chapter-1-play.jpg",
-   "shots/1412/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1297df3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46175941837"
- },
- {
   "at": "2026-11-28T18:47:36.415Z",
   "branch": "claude/autodev-20261129-0321-R810",
   "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "bcfdf67",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48002718349"
+ },
+ {
+  "at": "2026-12-08T06:51:56.930Z",
+  "branch": "claude/autodev-20261208-1541-R975",
+  "task": "R975 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R974 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R923・R884・R880・R535・R467・R473・R458・R876・R906・R973・R959・R869 など）だった",
+  "summary": "確認役がスマホのタイトルから外の画面の24枚を見た\n正方形の画面の地図と章の16枚も見た（R974 と同じスクショ）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1640/mobile-02-mode-select.jpg",
+   "shots/1640/mobile-19-custom-og-credit-card.jpg",
+   "shots/1640/mobile-34-chapter-1-play.jpg",
+   "shots/1640/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "740145b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48004468081"
  }
 ]
