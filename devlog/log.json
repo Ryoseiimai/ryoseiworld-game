@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T14:55:06.093Z",
-  "branch": "claude/autodev-20261128-2322-R806",
-  "task": "R806 ミナモ町の南の右の花壇が石のふちごと歩道に14pxはみ出していたので、花壇を少し小さくして西へ寄せ、草の上で終わるようにした",
-  "summary": "ミナモ町の南の右の花壇が、歩道に14pxはみ出していた\n花壇の幅を80から68にして西へ寄せ、歩道の3px手前で終わるようにした\n歩道にはみ出さないことを確かめる試験を足した（手元の全試験と全章の確認は通った）",
-  "result": "pass",
-  "shots": [
-   "shots/1406/mobile-02-mode-select.jpg",
-   "shots/1406/mobile-19-custom-og-credit-card.jpg",
-   "shots/1406/mobile-34-chapter-1-play.jpg",
-   "shots/1406/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e956924",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46156223836"
- },
- {
   "at": "2026-11-28T15:41:54.355Z",
   "branch": "claude/autodev-20261129-0021-R807",
   "task": "R807 ネオンシティの交差点の街灯4本が歩道の下の紫の床に立って見えていたので、0.75マス上げて足を歩道に乗せた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "55d1cb8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47978964977"
+ },
+ {
+  "at": "2026-12-08T04:01:30.206Z",
+  "branch": "claude/autodev-20261208-1237-R969",
+  "task": "R969 メニューの窓の目標の行に道しるべの矢印（↑など）がそのまま付き、指す先の無い矢印が窓の後ろの帯と2つ並んでいたので、メニューの中だけ矢印を外した。地図の上の目標の帯は矢印のまま。スマホのメニューの前と後のスクショで確かめた。正方形の画面の地図と章16枚には新しい不具合は無かった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "確認役がスマホのメニューの目標の行に、指す先の無い矢印が付いているのを見つけた\nメニューの中だけ矢印を外し、地図の上の帯は矢印のままにした\nテストに1つ足し、スマホのメニューの前と後のスクショで確かめた",
+  "result": "pass",
+  "shots": [
+   "shots/1634/mobile-02-mode-select.jpg",
+   "shots/1634/mobile-19-custom-og-credit-card.jpg",
+   "shots/1634/mobile-34-chapter-1-play.jpg",
+   "shots/1634/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5e2a349",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47982043176"
  }
 ]
