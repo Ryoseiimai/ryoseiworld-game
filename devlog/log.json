@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T05:42:08.021Z",
-  "branch": "claude/autodev-20261129-1421-R822",
-  "task": "R822 全章のスクショから確認役が5つ挙げたので確かめた。外の「話す」ボタンが地図に乗るのは R789 で確かめた形、戦いのソラの札が光から離れているのは R596 で光と札の間を空けた形、メニューの下の「▼ 続き」は R798 で決めた形、ランク86位の人の灰色の顔は R797 で確かめた数字の人の絵、プロローグのベッドは画面の中に収まっていたので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を5つ挙げた\n5つとも前の件で決めた形か、見まちがいだったので直さなかった\nBUG KING の横の赤い点は1から2画素の火花で、体の絵の一部なので残した",
-  "result": "pass",
-  "shots": [
-   "shots/1440/mobile-02-mode-select.jpg",
-   "shots/1440/mobile-19-custom-og-credit-card.jpg",
-   "shots/1440/mobile-34-chapter-1-play.jpg",
-   "shots/1440/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c77f9fc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46229332687"
- },
- {
   "at": "2026-12-03T13:05:15.150Z",
   "branch": "claude/autodev-20261203-2141-R823",
   "task": "R823 全章のスクショから確認役が5つ挙げたので確かめた。字が小さく見えるのは縮めた画面で撮ったため（R623・R779 で確かめた）、カラス戦の窓は R768 の「窓から来た」の場面、メニューが2つだけなのは確かめ用に作った窓、部屋の「← 外へ」は R528 で階段の横に立てた札、2章の左端で家が切れるのは地図をカメラが追う途中なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "122092c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48154438335"
+ },
+ {
+  "at": "2026-12-08T20:49:36.571Z",
+  "branch": "claude/autodev-20261209-0539-R999",
+  "task": "R999 確認役がパソコンのカスタム場面と外の画面の20枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R998 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R881・R872・R564・R827・R882・R829・R884・R857・R779・R648・R557・R662・R349・R369・R473・R926）。スマホの字の大きさは R640、ボスの台詞の時間は R173 の決定を待つ",
+  "summary": "確認役がパソコンのカスタム場面とスマホのメニューとボスの32枚を見た\nスクショは R998 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1666/mobile-02-mode-select.jpg",
+   "shots/1666/mobile-19-custom-og-credit-card.jpg",
+   "shots/1666/mobile-34-chapter-1-play.jpg",
+   "shots/1666/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fa562ba",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48156464069"
  }
 ]
