@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T20:05:10.746Z",
-  "branch": "claude/autodev-20261129-0421-R811",
-  "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
-  "summary": "部屋と店のゴミ箱の足元に、草が描かれていた\n絵を読む時に、足元の緑と茶色だけを消し、青緑の足は残した\n草が残らず足が欠けない試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1416/mobile-02-mode-select.jpg",
-   "shots/1416/mobile-19-custom-og-credit-card.jpg",
-   "shots/1416/mobile-34-chapter-1-play.jpg",
-   "shots/1416/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e3732eb",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46182920620"
- },
- {
   "at": "2026-11-28T20:47:20.237Z",
   "branch": "claude/autodev-20261129-0521-R812",
   "task": "R812 町の公園とミナモのベンチの鉄の脚のまわりと下に、紫の抜き残りが点の切れ端に見えていたので、絵を読む時にその紫を灰色にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "e3f7c45",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48029591031"
+ },
+ {
+  "at": "2026-12-08T09:48:18.337Z",
+  "branch": "claude/autodev-20261208-1837-R979",
+  "task": "R979 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R978 と同じ通し（ゲームは変えていない）を使った。きずなの画面でお母さんの守護霊がナオスライムなのは ch1.js の bonds の spirit:'nao' のとおり、ほかも今までに決めた作り（R3・R815・R884・R880・R941・R906・R959・R413・R900・R869・R473・R226 など）だった",
+  "summary": "確認役がパソコンのタイトルと外の画面・スマホの地図と章の40枚を見た\nお母さんの守護霊がナオスライムなのは設定どおりと確かめた\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1644/mobile-02-mode-select.jpg",
+   "shots/1644/mobile-19-custom-og-credit-card.jpg",
+   "shots/1644/mobile-34-chapter-1-play.jpg",
+   "shots/1644/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "886933c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48031564775"
  }
 ]
