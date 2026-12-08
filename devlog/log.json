@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T15:54:39.506Z",
-  "branch": "claude/autodev-20261129-0021-R807",
-  "task": "R807 ネオンシティの交差点の街灯4本が歩道の下の紫の床に立って見えていたので、0.75マス上げて足を歩道に乗せた",
-  "summary": "ネオンシティの交差点の街灯4本が、歩道の下の紫の床に立って見えていた\n街灯を0.75マス上げて、足が歩道の上に立つようにした\n街灯の足が歩道に乗っていることを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1408/mobile-02-mode-select.jpg",
-   "shots/1408/mobile-19-custom-og-credit-card.jpg",
-   "shots/1408/mobile-34-chapter-1-play.jpg",
-   "shots/1408/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "12f4c1b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46161447902"
- },
- {
   "at": "2026-11-28T16:53:38.485Z",
   "branch": "claude/autodev-20261129-0121-R808",
   "task": "R808 スマホの確かめで、勝った時のスクショが町に戻った後の「B」1文字の会話になっていたので、戦いの画面が閉じる前に撮るようにした。確認役が挙げた画面の下の無地の帯は R640 で人の判断を待つ件、タイトルの木の間の家は R801 で残すと決めた形なので直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "36c1b3b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47986990109"
+ },
+ {
+  "at": "2026-12-08T04:50:59.487Z",
+  "branch": "claude/autodev-20261208-1339-R971",
+  "task": "R971 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R970 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R909・R931・R846・R934・R868・R922・R880・R884・R914・R833・R473・R535・R930・R779・R923 など）だった",
+  "summary": "確認役がパソコンのメニュー・ボス・戦いの12枚を見た\nスマホのタイトルからカスタム場面と外の画面の24枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1636/mobile-02-mode-select.jpg",
+   "shots/1636/mobile-19-custom-og-credit-card.jpg",
+   "shots/1636/mobile-34-chapter-1-play.jpg",
+   "shots/1636/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "cd19877",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47988526703"
  }
 ]
