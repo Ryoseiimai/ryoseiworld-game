@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T21:49:04.376Z",
-  "branch": "claude/autodev-20261129-0621-R813",
-  "task": "R813 ボス戦の BUG KING の王冠の左に紫の抜き残りが縦の線に見えていたので、コマンド戦と同じ枠で灰色にした",
-  "summary": "ボス戦の BUG KING の王冠の左に、紫の縦の線が残っていた\nボス戦も絵を読む時に、コマンド戦と同じ枠で紫を灰色にした\n灰色の色がコマンド戦と同じになる試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1420/mobile-02-mode-select.jpg",
-   "shots/1420/mobile-19-custom-og-credit-card.jpg",
-   "shots/1420/mobile-34-chapter-1-play.jpg",
-   "shots/1420/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0b63cd8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46192648100"
- },
- {
   "at": "2026-11-28T22:52:22.959Z",
   "branch": "claude/autodev-20261129-0721-R814",
   "task": "R814 ネオンシティの紫の石の床に立つ木の足元に草の丸が見えていたので、ネオンの木だけ草を消して描くようにした。確認役が一番に挙げた章カードの後ろの背景は R815 に回した",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "c951e63",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48040435703"
+ },
+ {
+  "at": "2026-12-08T10:52:53.280Z",
+  "branch": "claude/autodev-20261208-1940-R982",
+  "task": "R982 確認役が正方形の画面のメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R981 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R779・R728・R633・R426・R392・R422・R868・R833・R62・R473・R623）",
+  "summary": "確認役が正方形の画面のメニューとボスと戦い・パソコンのタイトルから外の画面の36枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\n今回の起動で R981・R982 の2件を終えた",
+  "result": "pass",
+  "shots": [
+   "shots/1647/mobile-02-mode-select.jpg",
+   "shots/1647/mobile-19-custom-og-credit-card.jpg",
+   "shots/1647/mobile-34-chapter-1-play.jpg",
+   "shots/1647/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3f83535",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48042484194"
  }
 ]
