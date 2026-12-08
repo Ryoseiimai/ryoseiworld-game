@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T04:51:52.260Z",
-  "branch": "claude/autodev-20261129-1321-R821",
-  "task": "R821 カテイノジジョウが弾に当たった時に白い四角だけに見えていたので、当たった時の白と明るい重ねを弱め、窓と扉と時計が見えるようにした",
-  "summary": "カテイノジジョウが弾に当たった時、白い四角だけに見えていた\nこのボスだけ当たった時の白と明るい重ねを弱め、窓と扉と時計が見えるようにした\n光の強さを確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1439/mobile-02-mode-select.jpg",
-   "shots/1439/mobile-19-custom-og-credit-card.jpg",
-   "shots/1439/mobile-34-chapter-1-play.jpg",
-   "shots/1439/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8a73412",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46225670548"
- },
- {
   "at": "2026-11-29T05:42:08.021Z",
   "branch": "claude/autodev-20261129-1421-R822",
   "task": "R822 全章のスクショから確認役が5つ挙げたので確かめた。外の「話す」ボタンが地図に乗るのは R789 で確かめた形、戦いのソラの札が光から離れているのは R596 で光と札の間を空けた形、メニューの下の「▼ 続き」は R798 で決めた形、ランク86位の人の灰色の顔は R797 で確かめた数字の人の絵、プロローグのベッドは画面の中に収まっていたので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "d410d34",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48145465063"
+ },
+ {
+  "at": "2026-12-08T20:38:49.742Z",
+  "branch": "claude/autodev-20261209-0521-R998",
+  "task": "R998 全章のスクショ156枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章16枚とパソコンのタイトルと始まりの4枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R621・R768・R502・R626・R875・R633・R418・R176・R647・R349・R872・R897・R655・R779・R868・R930・R528・R558・R413・R603・R475・R412）。町のカラスと電柱の重なりは R691、公園の看板の柱は R773 の決定を待つ。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
+  "summary": "全章のスクショ156枚を撮り、確認役が32枚を見た\n正方形のメニューとボス、スマホの地図と章、パソコンのタイトルを見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1665/mobile-02-mode-select.jpg",
+   "shots/1665/mobile-19-custom-og-credit-card.jpg",
+   "shots/1665/mobile-34-chapter-1-play.jpg",
+   "shots/1665/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "122092c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48154438335"
  }
 ]
