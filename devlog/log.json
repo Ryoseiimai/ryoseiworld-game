@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T00:45:52.684Z",
-  "branch": "claude/autodev-20261129-0921-R816",
-  "task": "R816 遊んで一番気になる所を1つ直す",
-  "summary": "章の札と THE END の後ろは、家が札の下に隠れて帯と格子だけに見えていた\n札の画面だけ地面を札の上まで上げ、家と店を札の上に描いた\n家が札の上に出て横にはみ出さない試験を足し、前と後のスクショを比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1427/mobile-02-mode-select.jpg",
-   "shots/1427/mobile-19-custom-og-credit-card.jpg",
-   "shots/1427/mobile-34-chapter-1-play.jpg",
-   "shots/1427/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "dc918f2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46207042246"
- },
- {
   "at": "2026-11-29T00:56:51.999Z",
   "branch": "claude/autodev-20261129-0921-R816",
   "task": "R816 ネオンシティの木の根もとに、草を消した後の土の粒が点々と残り、影も根から離れていたので、粒を消して影を根の下に寄せた",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "6379663",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48062257679"
+ },
+ {
+  "at": "2026-12-08T13:36:45.104Z",
+  "branch": "claude/autodev-20261208-2221-R988",
+  "task": "R988 全章のスクショ156枚を通し、確認役がスマホのタイトルと始まりの4枚とパソコンの外の画面9枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。ネオンで1歩動いた後に左端で半分切れたノイズは、歩くノイズと動いた長さで変わるスクロールなので直さない（R705・R398）。ほかの気になる所はどれも今までに決めた作り（R640・R473・R825・R858・R884・R626・R691・R695・R773・R721・R666・R413・R343）",
+  "summary": "全章のスクショ156枚を通し、自動の確認はエラー0だった\n確認役がスマホのタイトルとパソコンの外の画面と正方形の地図と章の29枚を見た\n新しい不具合は無く、左端で切れたノイズは動いた後のスクロールだった（R705）",
+  "result": "pass",
+  "shots": [
+   "shots/1654/mobile-02-mode-select.jpg",
+   "shots/1654/mobile-19-custom-og-credit-card.jpg",
+   "shots/1654/mobile-34-chapter-1-play.jpg",
+   "shots/1654/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4b95e2f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48070423267"
  }
 ]
