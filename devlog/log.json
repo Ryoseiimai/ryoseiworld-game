@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T17:51:32.671Z",
-  "branch": "claude/autodev-20261129-0221-R809",
-  "task": "R809 部屋と店と公園のゴミ箱の口の中に紫の点が並んで見えていたので、絵を読む時にその紫を灰色にした。確認役が挙げた部屋の中のゴミ箱の足元の草、BUG KING の王冠の左の紫の線、町のベンチの切れ端は次に回した",
-  "summary": "部屋と店と公園のゴミ箱の口の中に、紫の点が横一列に並んで見えていた\n絵を読む時に、ゴミ箱の上の半分の紫を灰色にするようにした\n紫が残らず、本体と足は変わらないことを確かめる試験を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1411/mobile-02-mode-select.jpg",
-   "shots/1411/mobile-19-custom-og-credit-card.jpg",
-   "shots/1411/mobile-34-chapter-1-play.jpg",
-   "shots/1411/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "10de932",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46171805313"
- },
- {
   "at": "2026-11-28T18:37:21.302Z",
   "branch": "claude/autodev-20261129-0321-R810",
   "task": "R810 コマンド戦の BUG KING の王冠の左の縁に紫の抜き残りが縦の線に見えていたので、絵を読む時にその縁だけを灰色にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "214e8aa",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47996235607"
+ },
+ {
+  "at": "2026-12-08T06:40:36.614Z",
+  "branch": "claude/autodev-20261208-1521-R974",
+  "task": "R974 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R846・R640・R872・R535・R826・R443・R473・R884・R825・R867 など）だった",
+  "summary": "全章のスクショ157枚を通し、手元のテストも通った\n確認役がスマホのメニューと戦いの12枚とパソコンの24枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1639/mobile-02-mode-select.jpg",
+   "shots/1639/mobile-19-custom-og-credit-card.jpg",
+   "shots/1639/mobile-34-chapter-1-play.jpg",
+   "shots/1639/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bcfdf67",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48002718349"
  }
 ]
