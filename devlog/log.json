@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T22:52:22.959Z",
-  "branch": "claude/autodev-20261129-0721-R814",
-  "task": "R814 ネオンシティの紫の石の床に立つ木の足元に草の丸が見えていたので、ネオンの木だけ草を消して描くようにした。確認役が一番に挙げた章カードの後ろの背景は R815 に回した",
-  "summary": "ネオンシティの紫の石の床に立つ木の足元に、草の丸が見えていた\nネオンの木だけ、描く時に足元の緑を消した。町とミナモの木は草を残した\n草が消え幹が残る試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1421/mobile-02-mode-select.jpg",
-   "shots/1421/mobile-19-custom-og-credit-card.jpg",
-   "shots/1421/mobile-34-chapter-1-play.jpg",
-   "shots/1421/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a3dbaaf",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46197950675"
- },
- {
   "at": "2026-11-28T23:32:34.266Z",
   "branch": "claude/autodev-20261129-0821-R815",
   "task": "R815 章カードとエンディングのカードの後ろで、タイトル画面の木と街灯が消えて薄緑の帯と格子の床だけに見える所を直す",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3f83535",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48042484194"
+ },
+ {
+  "at": "2026-12-08T11:37:18.545Z",
+  "branch": "claude/autodev-20261208-2021-R983",
+  "task": "R983 全章のスクショ157枚を通し、確認役がスマホのカスタム場面と外の画面の20枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R833・R941・R640・R383・R535・R471・R175・R959・R413・R528・R626）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を撮り、確認役がスマホのカスタム場面と外の画面20枚を見た\n正方形の画面の地図と章16枚も見たが、新しい不具合は無かった\n鍵の枝への push は止められたので、鍵を取らずに進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1648/mobile-02-mode-select.jpg",
+   "shots/1648/mobile-19-custom-og-credit-card.jpg",
+   "shots/1648/mobile-34-chapter-1-play.jpg",
+   "shots/1648/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3862b7c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48049955001"
  }
 ]
