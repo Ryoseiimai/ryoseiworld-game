@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T19:52:06.943Z",
-  "branch": "claude/autodev-20261129-0421-R811",
-  "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
-  "summary": "部屋と店のゴミ箱の足元に、草が描かれていた\n絵を読む時に、足元の緑と茶色だけを消し、青緑の足は残した\n草が残らず足が欠けない試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1415/mobile-02-mode-select.jpg",
-   "shots/1415/mobile-19-custom-og-credit-card.jpg",
-   "shots/1415/mobile-34-chapter-1-play.jpg",
-   "shots/1415/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d7299e6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46182475566"
- },
- {
   "at": "2026-11-28T20:05:10.746Z",
   "branch": "claude/autodev-20261129-0421-R811",
   "task": "R811 部屋と店のゴミ箱の足元に草が描かれ、木の床から草が生えて見えていたので、絵を読む時にその草を消した",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "e976280",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48019770517"
+ },
+ {
+  "at": "2026-12-08T09:36:26.554Z",
+  "branch": "claude/autodev-20261208-1821-R978",
+  "task": "R978 全章のスクショ157枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R846・R175・R535・R888・R880・R941・R430・R936・R869・R596・R640 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を手元で通した（smoke は合格）\n確認役が正方形の画面のメニューと戦い・スマホのカスタム場面の23枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1643/mobile-02-mode-select.jpg",
+   "shots/1643/mobile-19-custom-og-credit-card.jpg",
+   "shots/1643/mobile-34-chapter-1-play.jpg",
+   "shots/1643/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e3f7c45",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48029591031"
  }
 ]
