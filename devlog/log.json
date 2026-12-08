@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-29T03:38:48.995Z",
-  "branch": "claude/autodev-20261129-1221-R820",
-  "task": "R820 遊んで一番気になる所を1つ直す",
-  "summary": "塔の床の1マスごとに明るい青の線があり、方眼紙に見えていた\nその線を床より少し明るいだけの暗い青にし、方眼が目立たなくなった\n線の色を確かめる試験を足し、手元の試験と全章の画面撮りが通った",
-  "result": "pass",
-  "shots": [
-   "shots/1436/mobile-02-mode-select.jpg",
-   "shots/1436/mobile-19-custom-og-credit-card.jpg",
-   "shots/1436/mobile-34-chapter-1-play.jpg",
-   "shots/1436/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "fbb3988",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46220504954"
- },
- {
   "at": "2026-11-29T03:49:28.791Z",
   "branch": "claude/autodev-20261129-1221-R820",
   "task": "R820 ヒダマリちょうのノイズの帯が歩くカラスの頭を横切っていたので、画面の敵の頭も人の顔と同じように帯がよけるようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3cdc9f7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48130422609"
+ },
+ {
+  "at": "2026-12-08T18:50:14.680Z",
+  "branch": "claude/autodev-20261209-0337-R995",
+  "task": "R995 確認役が正方形の画面のカスタム場面と外の画面の20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R994 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R914・R933・R626・R862・R883・R878・R880・R913・R884・R175・R869・R882・R934・R923・R473・R825・R833・R868・R867・R779・R943・R631・R846・R173・R647・R881・R894）",
+  "summary": "確認役が正方形の画面のカスタム場面と外の画面とパソコンのメニュー・ボス・戦いの32枚を見た\nスクショは R994 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1662/mobile-02-mode-select.jpg",
+   "shots/1662/mobile-19-custom-og-credit-card.jpg",
+   "shots/1662/mobile-34-chapter-1-play.jpg",
+   "shots/1662/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9a95fd9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48132792439"
  }
 ]
