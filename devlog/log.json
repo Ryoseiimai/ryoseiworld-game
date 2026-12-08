@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T20:57:41.336Z",
-  "branch": "claude/autodev-20261129-0521-R812",
-  "task": "R812 町の公園とミナモのベンチの鉄の脚のまわりと下に、紫の抜き残りが点の切れ端に見えていたので、絵を読む時にその紫を灰色にした",
-  "summary": "町の公園とミナモのベンチの脚のまわりと下に、紫の点が残っていた\n絵を読む時に、ベンチの紫だけを灰色にし、木と鉄の色は残した\n紫が残らず木と鉄の色が変わらない試験を足した。前と後のスクショは手元で比べた",
-  "result": "pass",
-  "shots": [
-   "shots/1418/mobile-02-mode-select.jpg",
-   "shots/1418/mobile-19-custom-og-credit-card.jpg",
-   "shots/1418/mobile-34-chapter-1-play.jpg",
-   "shots/1418/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6cb6b01",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46188110769"
- },
- {
   "at": "2026-11-28T21:49:04.376Z",
   "branch": "claude/autodev-20261129-0621-R813",
   "task": "R813 ボス戦の BUG KING の王冠の左に紫の抜き残りが縦の線に見えていたので、コマンド戦と同じ枠で灰色にした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3d24b85",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48033409870"
+ },
+ {
+  "at": "2026-12-08T10:40:03.473Z",
+  "branch": "claude/autodev-20261208-1921-R981",
+  "task": "R981 全章のスクショ156枚を通し、確認役がパソコンの地図と章16枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R175・R413・R528・R558・R633・R176・R426・R631・R51・R312・R388）",
+  "summary": "全章のスクショ156枚を通し、手元の確認はすべて通った\n確認役がパソコンの地図と章・スマホのメニューとボスと戦いの28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1646/mobile-02-mode-select.jpg",
+   "shots/1646/mobile-19-custom-og-credit-card.jpg",
+   "shots/1646/mobile-34-chapter-1-play.jpg",
+   "shots/1646/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c951e63",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48040435703"
  }
 ]
