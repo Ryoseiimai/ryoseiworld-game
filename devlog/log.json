@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T08:49:58.318Z",
-  "branch": "claude/autodev-20261128-1722-R801",
-  "task": "R801 遊んで一番気になる所を1つ直す",
-  "summary": "町の電柱が目標の札の下で切れ、変圧器と腕の切れ端が残っていた\n札の下は柱だけを描き、腕と変圧器は描かないようにした\n確認役が挙げたタイトルの建物とソラの名札は次に回した",
-  "result": "pass",
-  "shots": [
-   "shots/1398/mobile-02-mode-select.jpg",
-   "shots/1398/mobile-19-custom-og-credit-card.jpg",
-   "shots/1398/mobile-34-chapter-1-play.jpg",
-   "shots/1398/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a1de06b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/46126840495"
- },
- {
   "at": "2026-11-28T09:00:27.178Z",
   "branch": "claude/autodev-20261128-1722-R801",
   "task": "R801 タイトルの木の間から店の平らな屋根と室外機だけが灰色の切れ端に見えていたので、タイトルでは店を描かないようにした",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "933192f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47946731526"
+ },
+ {
+  "at": "2026-12-08T00:36:49.812Z",
+  "branch": "claude/autodev-20261208-0921-R962",
+  "task": "R962 全章のスクショ157枚を通し、確認役が正方形の画面のカスタム場面11枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R846・R535・R936・R868・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "summary": "全章のスクショ157枚を通した（smoke は合格）\n確認役が正方形の画面のカスタム場面とスマホのメニュー・ボス・戦いの23枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1626/mobile-02-mode-select.jpg",
+   "shots/1626/mobile-19-custom-og-credit-card.jpg",
+   "shots/1626/mobile-34-chapter-1-play.jpg",
+   "shots/1626/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5d230fd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47953880070"
  }
 ]
