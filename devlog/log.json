@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T03:32:24.398Z",
-  "branch": "claude/autodev-20261204-0941-R827",
-  "task": "R827 全章のスクショから確認役が3つ挙げたので確かめた。召喚の間に敵の絵が消えるのは R564 で敵が仲間の後ろに透けないようにした形、コンビニの店員の横の灰色の霊は R197・R245 で頭の外の床へずらした守護霊、勝った後の灰色のボタンは R563 で地を濃くした形なので、どれも直さなかった",
-  "summary": "全章を画面撮りし、確認役が気になる所を3つ挙げた（大は無し）\n召喚中に敵が消える・店員の横の霊・勝った後の灰色のボタンは、前の件で決めた形だったので直さなかった\n直す所が見つからない回が6回続いた（R822〜R827）",
-  "result": "pass",
-  "shots": [
-   "shots/1454/mobile-02-mode-select.jpg",
-   "shots/1454/mobile-19-custom-og-credit-card.jpg",
-   "shots/1454/mobile-34-chapter-1-play.jpg",
-   "shots/1454/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2c0f4f0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47258539175"
- },
- {
   "at": "2026-12-04T04:00:42.782Z",
   "branch": "claude/autodev-20261204-1241-R828",
   "task": "R828 全章のスクショから確認役が5つ挙げたので確かめた。ボタンが2つのメニューは撮影用に作った窓、ボス戦の始めにボスがいないのは登場の途中、16px ほどの文字は 540x960 の24px を390幅に縮めた大きさ、スマホの地図の下が切れて見えるのは画面の外のぼかしの背景、町の「話す」ボタンは砂場の角にかかるだけなので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "5692fe8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48178681125"
+ },
+ {
+  "at": "2026-12-08T22:59:56.835Z",
+  "branch": "claude/autodev-20261209-0749-R1004",
+  "task": "R1004 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1002 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R168・R51・R158・R426・R173・R176・R413・R563・R647・R494・R306）。カテイノジジョウ戦でボスの縁に写った白い丸は、ボスの弾が一瞬写ったものと見て直さなかった",
+  "summary": "確認役がスマホの地図と章の16枚を見た\n確認役は正方形の画面のメニューとボスと戦いの12枚も見た（R1002 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1671/mobile-02-mode-select.jpg",
+   "shots/1671/mobile-19-custom-og-credit-card.jpg",
+   "shots/1671/mobile-34-chapter-1-play.jpg",
+   "shots/1671/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2261a4f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48180700026"
  }
 ]
