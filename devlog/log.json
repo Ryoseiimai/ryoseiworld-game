@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T08:38:23.913Z",
-  "branch": "claude/autodev-20261205-1721-R853",
-  "task": "R853 全章のスクショ156枚を通し、確認役がパソコンと正方形の画面の分を見たが、新しい不具合は無かった",
-  "summary": "全章を通してスクショを156枚撮った。エラーは無かった\n確認役がパソコンと正方形の画面の104枚を見た。新しい不具合は無かった\n一番小さく見える札も540x960の基準で約24pxあった",
-  "result": "pass",
-  "shots": [
-   "shots/1499/mobile-02-mode-select.jpg",
-   "shots/1499/mobile-19-custom-og-credit-card.jpg",
-   "shots/1499/mobile-34-chapter-1-play.jpg",
-   "shots/1499/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b97b372",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47499250470"
- },
- {
   "at": "2026-12-05T09:37:14.531Z",
   "branch": "claude/autodev-20261205-1821-R854",
   "task": "R854 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "b13ac26",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48376566257"
+ },
+ {
+  "at": "2026-12-09T19:00:54.419Z",
+  "branch": "claude/autodev-20261210-0349-R1045",
+  "task": "R1045 確認役がスマホとパソコンのメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。スクショは R1043 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R708・R779・R51・R868・R904・R631・R426・R502・R621・R648・R728・R849・R563・R647）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役がスマホとパソコンのメニュー・ボス・戦いの24枚を見た\nスクショは R1043 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。鍵を返す push はルーチンの決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1714/mobile-02-mode-select.jpg",
+   "shots/1714/mobile-19-custom-og-credit-card.jpg",
+   "shots/1714/mobile-34-chapter-1-play.jpg",
+   "shots/1714/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fe9877a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48378898921"
  }
 ]
