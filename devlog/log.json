@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T13:41:57.782Z",
-  "branch": "claude/autodev-20261204-2221-R836",
-  "task": "R836 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R835）\n戦いのソラの札は24pxの字で、砂嵐の帯はボスを倒すまでの作りどおり\n実績だけのメニューは確かめ用の窓なので、どれも直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1469/mobile-02-mode-select.jpg",
-   "shots/1469/mobile-19-custom-og-credit-card.jpg",
-   "shots/1469/mobile-34-chapter-1-play.jpg",
-   "shots/1469/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "556ffde",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47344164237"
- },
- {
   "at": "2026-12-04T13:55:49.849Z",
   "branch": "claude/autodev-20261204-2221-R836",
   "task": "R836 全章のスクショから確認役が5つ挙げたので確かめた。ボスの出だしの台詞のひらがなは物語の台詞なのでSTORYの調子どおり（SPEC_V7_MANABU.md の9）、地図の下の帯は R640 の判断待ち、呼び出しの場面で敵が隠れるのと窓の枠とボスの出る前の札は作りどおりなので、どれも直さなかった",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "c2ee717",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48228954299"
+ },
+ {
+  "at": "2026-12-09T04:50:32.872Z",
+  "branch": "claude/autodev-20261209-1338-R1018",
+  "task": "R1018 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1017 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R623・R823・R640・R771・R774・R168・R844・R959・R848・R869・R896・R861・R825・R868・R904・R936・R629・R546・R502）",
+  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\n確認役はパソコンの地図と章の16枚も見た（R1017 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1686/mobile-02-mode-select.jpg",
+   "shots/1686/mobile-19-custom-og-credit-card.jpg",
+   "shots/1686/mobile-34-chapter-1-play.jpg",
+   "shots/1686/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9da8055",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48230243335"
  }
 ]
