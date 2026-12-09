@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T10:41:26.357Z",
-  "branch": "claude/autodev-20261204-1921-R834",
-  "task": "R834 遊んで一番気になる所を1つ直す",
-  "summary": "ボス戦の始めと、やられ・負け・勝ちの主人公の靴の下の紫を灰色にした（R832、自動確認に通った）\n全章のスクショで確認役が挙げた白い帯と章の札の上の絵を見た。どちらも作りどおりで直さなかった（R833）\n鍵の枝は R493 のとおり push できず使わなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1465/mobile-02-mode-select.jpg",
-   "shots/1465/mobile-19-custom-og-credit-card.jpg",
-   "shots/1465/mobile-34-chapter-1-play.jpg",
-   "shots/1465/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ffbc4e9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316244309"
- },
- {
   "at": "2026-12-04T10:52:09.923Z",
   "branch": "claude/autodev-20261204-1921-R834",
   "task": "R834 全章のスクショから確認役が2つ挙げたので確かめた。カテイノジジョウ戦の上の木の帯は上下から迫る壁（shooter.js の gap と wall）で「壁が固く」の札どおりの作り、ネオンの右上で切れる木は地図の端なので、どれも直さなかった",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "fa75585",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48214776414"
+ },
+ {
+  "at": "2026-12-09T02:59:05.979Z",
+  "branch": "claude/autodev-20261209-1148-R1014",
+  "task": "R1014 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1012 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R655・R473・R833・R884・R51・R426・R502・R631・R825・R392・R535・R626・R646・R798）",
+  "summary": "確認役が正方形の画面のメニュー・ボス・戦いの12枚を見た\n確認役はスマホのタイトルと外の画面の24枚も見た（R1012 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1682/mobile-02-mode-select.jpg",
+   "shots/1682/mobile-19-custom-og-credit-card.jpg",
+   "shots/1682/mobile-34-chapter-1-play.jpg",
+   "shots/1682/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f7de907",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48216184771"
  }
 ]
