@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T16:53:05.315Z",
-  "branch": "claude/autodev-20261205-0121-R838",
-  "task": "R838 遊んで一番気になる所を1つ直す",
-  "summary": "スマホの一休みメニューの「戻る」が隠れていたので、窓の外を押すと閉じるようにした（R837）\nクイズ・物語の選択・店は外を押しても閉じない。smoke に外を押して閉じる確かめを足した\n呼び名が3つ・BUG KING の英字は設計書どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1474/mobile-02-mode-select.jpg",
-   "shots/1474/mobile-19-custom-og-credit-card.jpg",
-   "shots/1474/mobile-34-chapter-1-play.jpg",
-   "shots/1474/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a17da73",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47378434639"
- },
- {
   "at": "2026-12-04T17:04:59.090Z",
   "branch": "claude/autodev-20261205-0121-R838",
   "task": "R838 スマホの一休みメニューで13個のボタンのうち7つしか見えず、設定と戻るが隠れていたので、短いボタンを2列に並べて全部が見えるようにした。矢印の上下は同じ列の上下へ動く。ヒカクマオウ戦の始めに用語の札が出ないのと、カラスの右の窓の枠は今回は見送った",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "03bc77d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48239055191"
+ },
+ {
+  "at": "2026-12-09T06:39:33.220Z",
+  "branch": "claude/autodev-20261209-1521-R1022",
+  "task": "R1022 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R691・R773・R258・R649・R10・R862・R640・R623・R779・R566・R840・R413・R51・R868・R631・R846・R502・R422・R834・R836・R233・R606・R647）",
+  "summary": "全章のスクショ156枚を通した（ゲームは変えていない）\n確認役がスマホの地図と章とパソコンのメニュー・ボス・戦いの28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1690/mobile-02-mode-select.jpg",
+   "shots/1690/mobile-19-custom-og-credit-card.jpg",
+   "shots/1690/mobile-34-chapter-1-play.jpg",
+   "shots/1690/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3346b02",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48243907764"
  }
 ]
