@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T03:40:39.738Z",
-  "branch": "claude/autodev-20261205-1221-R848",
-  "task": "R848 全章のスクショを確認役が見たが、新しい不具合は無かった。外のマップで右下の「話す」ボタンが絵に重なるのは、画面の上に置く操作ボタンの作りなので直さなかった",
-  "summary": "R848 で全章を通して撮り、確認役がスクショを見た\n新しい不具合は無かった。「話す」ボタンが外のマップに重なるのは作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1493/mobile-02-mode-select.jpg",
-   "shots/1493/mobile-19-custom-og-credit-card.jpg",
-   "shots/1493/mobile-34-chapter-1-play.jpg",
-   "shots/1493/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5685218",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47473355362"
- },
- {
   "at": "2026-12-05T03:52:38.089Z",
   "branch": "claude/autodev-20261205-1241-R849",
   "task": "R849 遊んで一番気になる所を1つ直す",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "06dae38",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48326642425"
+ },
+ {
+  "at": "2026-12-09T14:59:30.758Z",
+  "branch": "claude/autodev-20261209-2349-R1039",
+  "task": "R1039 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1037 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R3・R626・R631・R482・R310・R383）",
+  "summary": "確認役がスマホのタイトルから外の画面24枚と正方形のメニュー・ボス・戦い12枚を見た（R1037 と同じ通し）\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった\n1回の起動で R1037〜R1039 の3件を終えた。鍵の枝への push は止められたので鍵は取らなかった（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1708/mobile-02-mode-select.jpg",
+   "shots/1708/mobile-19-custom-og-credit-card.jpg",
+   "shots/1708/mobile-34-chapter-1-play.jpg",
+   "shots/1708/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c33553b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48328795816"
  }
 ]
