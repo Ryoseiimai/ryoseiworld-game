@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T09:54:27.514Z",
-  "branch": "claude/autodev-20261205-1838-R855",
-  "task": "R855 全章のスクショを確認役がパソコンと正方形の画面の104枚で見たが、新しい不具合は無かった。正方形だけに出たザラザラの帯は、外マップで時々出るノイズの演出だった",
-  "summary": "R854 で撮った156枚を使った（その後 v5 と tools は変わっていない）\n確認役がパソコンと正方形の画面の104枚を見た。新しい不具合は無かった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1501/mobile-02-mode-select.jpg",
-   "shots/1501/mobile-19-custom-og-credit-card.jpg",
-   "shots/1501/mobile-34-chapter-1-play.jpg",
-   "shots/1501/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3bf5577",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47505872613"
- },
- {
   "at": "2026-12-05T09:55:58.512Z",
   "branch": "claude/autodev-20261205-1841-R855",
   "task": "R855 全章のスクショ156枚を通し、確認役がスマホの52枚を見た。挙がった2つを確かめた。最初の戦いの「0になると倒れる」は R467 で決めたHPの説明で主人公にも使う言葉、ミナモの右の暗い帯は R839 で確かめた縦の道なので、どれも直さなかった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "0237084",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48386621901"
+ },
+ {
+  "at": "2026-12-09T19:52:32.153Z",
+  "branch": "claude/autodev-20261210-0440-R1047",
+  "task": "R1047 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚と地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1046 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R930・R856・R626・R826・R621・R833・R894・R779・R815・R473・R825・R912・R884・R857・R828・R869・R848・R1027・R727・R413・R839・R640）",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚と地図と章の16枚を見た\nスクショは R1046 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1716/mobile-02-mode-select.jpg",
+   "shots/1716/mobile-19-custom-og-credit-card.jpg",
+   "shots/1716/mobile-34-chapter-1-play.jpg",
+   "shots/1716/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "24beaf5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48388977263"
  }
 ]
