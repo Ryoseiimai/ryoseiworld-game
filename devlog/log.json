@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T07:51:58.371Z",
-  "branch": "claude/autodev-20261205-1621-R852",
-  "task": "R852 自動確認の test_v5 を手元で約2分55秒から約2分20秒に縮めた（R593 の分ける件の続き）。フレームの名前を使い回し、戦いの波の高さを表で出すようにした。絵と確かめる項目は変えていない",
-  "summary": "自動確認の test_v5 を手元で約2分55秒から約2分20秒に縮めた\nフレームの名前を使い回し、戦いの波を sin と cos の表で出すようにした\n前と同じ名前と波の高さになることを確かめるテストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1498/mobile-02-mode-select.jpg",
-   "shots/1498/mobile-19-custom-og-credit-card.jpg",
-   "shots/1498/mobile-34-chapter-1-play.jpg",
-   "shots/1498/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0d77dc1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47495329667"
- },
- {
   "at": "2026-12-05T08:38:23.913Z",
   "branch": "claude/autodev-20261205-1721-R853",
   "task": "R853 全章のスクショ156枚を通し、確認役がパソコンと正方形の画面の分を見たが、新しい不具合は無かった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "130c84b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48374412688"
+ },
+ {
+  "at": "2026-12-09T18:49:37.783Z",
+  "branch": "claude/autodev-20261210-0338-R1044",
+  "task": "R1044 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1043 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R691・R413・R592・R701・R640・R353・R528・R558・R727・R1027・R631・R846・R502・R426・R392・R422・R623・R655・R897・R779・R868・R312）",
+  "summary": "確認役がパソコンの地図と章16枚と正方形のメニュー・ボス・戦い12枚を見た\nスクショは R1043 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。気になる所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1713/mobile-02-mode-select.jpg",
+   "shots/1713/mobile-19-custom-og-credit-card.jpg",
+   "shots/1713/mobile-34-chapter-1-play.jpg",
+   "shots/1713/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b13ac26",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48376566257"
  }
 ]
