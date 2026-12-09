@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T04:03:26.051Z",
-  "branch": "claude/autodev-20261205-1241-R849",
-  "task": "R849 全章のスクショ52枚を確認役が見たが、新しい不具合は無かった。勝った後にボタンが薄くなるのは、少し待つと戦いが自動で閉じる作りなので直さなかった",
-  "summary": "R849 で全章を通して撮り、確認役がスマホのスクショ52枚を見た\n新しい不具合は無かった。勝った後にボタンが薄いのは、戦いが自動で閉じる作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1495/mobile-02-mode-select.jpg",
-   "shots/1495/mobile-19-custom-og-credit-card.jpg",
-   "shots/1495/mobile-34-chapter-1-play.jpg",
-   "shots/1495/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9820e16",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47475229565"
- },
- {
   "at": "2026-12-05T04:42:26.724Z",
   "branch": "claude/autodev-20261205-1321-R850",
   "task": "R850 全章のスクショ156枚を通し、確認役がスマホの分を見たが、新しい不具合は無かった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "24ef3f6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48336718979"
+ },
+ {
+  "at": "2026-12-09T16:45:45.905Z",
+  "branch": "claude/autodev-20261210-0121-R1041",
+  "task": "R1041 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R930・R626・R62・R826・R798・R833・R473・R825・R884・R640・R848・R773・R691・R828・R839・R789・R895・R701・R973・R727・R1027）",
+  "summary": "全章のスクショ157枚を通し、手元のテストも全部通った\n確認役がパソコンのタイトルからカスタム場面と外の画面24枚とスマホの地図と章16枚を見た\n新しい不具合は無かった。気になる所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1710/mobile-02-mode-select.jpg",
+   "shots/1710/mobile-19-custom-og-credit-card.jpg",
+   "shots/1710/mobile-34-chapter-1-play.jpg",
+   "shots/1710/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f10dc92",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48351150533"
  }
 ]
