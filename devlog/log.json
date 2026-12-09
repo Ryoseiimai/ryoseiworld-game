@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T19:38:42.743Z",
-  "branch": "claude/autodev-20261205-0421-R840",
-  "task": "R840 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R839）\nミナモの右の帯は縦の道、ランクの札の小ささは R640 の判断待ちだった\nヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1478/mobile-02-mode-select.jpg",
-   "shots/1478/mobile-19-custom-og-credit-card.jpg",
-   "shots/1478/mobile-34-chapter-1-play.jpg",
-   "shots/1478/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "94e60df",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47408616014"
- },
- {
   "at": "2026-12-04T19:54:23.412Z",
   "branch": "claude/autodev-20261205-0421-R840",
   "task": "R840 ネオンシティに着いた時、南の道の右の床が紫のマスだけで作りかけに見えていたので、自販機を置いた。確認役が挙げた塔の下り口・タイトルの屋根・話すボタン・ミナモの看板は R646・R801・R789・R505 で確かめた形",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "faa7385",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48261014343"
+ },
+ {
+  "at": "2026-12-09T08:48:39.297Z",
+  "branch": "claude/autodev-20261209-1737-R1025",
+  "task": "R1025 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1024 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R881・R640・R839・R615・R172・R173・R528・R900・R614・R51・R388・R392）",
+  "summary": "確認役がスマホの地図と章と正方形の画面のメニュー・ボス・戦いの28枚を見た\nスクショは R1024 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1693/mobile-02-mode-select.jpg",
+   "shots/1693/mobile-19-custom-og-credit-card.jpg",
+   "shots/1693/mobile-34-chapter-1-play.jpg",
+   "shots/1693/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "878e4c7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48262873865"
  }
 ]
