@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T01:39:57.992Z",
-  "branch": "claude/autodev-20261205-1021-R846",
-  "task": "R846 全章のスクショから確認役が5つ挙げたので確かめた。ボスの始めの「キックボードが浮かんだ」の板と用語の札は登場の途中、後半の「ドラッグで動く」は撮影で主人公が動かないため残る R502 の作り、コマンド式の BUG KING は確かめ用に呼んだ戦い、チャレンジの記録と「▼ 続き」は R826・R798 で決めた形なので、どれも直さなかった",
-  "summary": "R846 で全章のスクショを確認役に見せ、気になる所を5つ挙げさせた\nボス戦の始めの板と札、後半の操作の札は、登場の途中と撮影で動かないためだった\n5つとも前に決めた形だったので、コードは変えなかった。鍵の枝は push できず使わなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1490/mobile-02-mode-select.jpg",
-   "shots/1490/mobile-19-custom-og-credit-card.jpg",
-   "shots/1490/mobile-34-chapter-1-play.jpg",
-   "shots/1490/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cb23d66",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47461559596"
- },
- {
   "at": "2026-12-05T02:39:49.842Z",
   "branch": "claude/autodev-20261205-1121-R847",
   "task": "R847 全章のスクショ64枚を確認役が見たが、新しい不具合は無かった。札の後ろの木、ミナモの砂場の壁、主人公と守護霊の並びも作りどおりだった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "c9e7175",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48314818428"
+ },
+ {
+  "at": "2026-12-09T14:38:58.455Z",
+  "branch": "claude/autodev-20261209-2321-R1037",
+  "task": "R1037 全章のスクショ156枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R597・R695・R592・R404・R419・R388・R614・R638）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し、確認役がパソコンのタイトルから外の画面24枚と正方形の地図と章16枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった\n鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1706/mobile-02-mode-select.jpg",
+   "shots/1706/mobile-19-custom-og-credit-card.jpg",
+   "shots/1706/mobile-34-chapter-1-play.jpg",
+   "shots/1706/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ef715eb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48324516398"
  }
 ]
