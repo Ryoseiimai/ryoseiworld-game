@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T06:53:46.818Z",
-  "branch": "claude/autodev-20261204-1521-R830",
-  "task": "R830 ヒカクマオウが弾に当たった時に金と赤が抜けてクリーム色に見えていたので、カテイノジジョウと同じく当たった時の白と明るい重ねを弱めた",
-  "summary": "全章を画面撮りし、確認役が1つ挙げた（ヒカクマオウが当たると白く抜ける）\nヒカクマオウの当たった時の光を、カテイノジジョウと同じ弱さにした\n前と後のスクショ（square-48）で金と赤が見えることを確かめ、確認を1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1457/mobile-02-mode-select.jpg",
-   "shots/1457/mobile-19-custom-og-credit-card.jpg",
-   "shots/1457/mobile-34-chapter-1-play.jpg",
-   "shots/1457/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d24842d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47283548308"
- },
- {
   "at": "2026-12-04T06:55:42.582Z",
   "branch": "claude/autodev-20261204-1541-R830",
   "task": "R830 全章のスクショから確認役が5つ挙げたので確かめた。実績の数が画面で違うのは撮影の場面ごとに保存の状態が進むため（数える関数は1つ）、ボス戦の始めに文字が重なるのは R158・R172 で見直し R173 で判断待ちの件、ヒカクマオウが白っぽいのは弾が当たった時の光、カテイノジジョウの台詞の改行は台詞の中の改行どおり、タイトルの左端の木は R571・R801 で残した形なので、どれも直さなかった",
@@ -2978,5 +2963,20 @@
   ],
   "sha": "3d1dfc2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48189433247"
+ },
+ {
+  "at": "2026-12-09T00:40:55.931Z",
+  "branch": "claude/autodev-20261209-0921-R1007",
+  "task": "R1007 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚とパソコンのタイトルと始まりの4枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R839・R779・R392・R422・R834・R868・R961・R505・R840・R930・R385）。公園の看板の柱は R773、町のカラスと電柱の重なりは R691 の決定を待つ",
+  "summary": "全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚を見た\n確認役は正方形の画面のメニューとボスと戦いの12枚とパソコンの始まりの4枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1674/mobile-02-mode-select.jpg",
+   "shots/1674/mobile-19-custom-og-credit-card.jpg",
+   "shots/1674/mobile-34-chapter-1-play.jpg",
+   "shots/1674/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "01937b8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48196576216"
  }
 ]
