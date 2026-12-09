@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T21:00:55.390Z",
-  "branch": "claude/autodev-20261205-0521-R841",
-  "task": "R841 スマホの戦いで、画面の下の帯が波の線の灰色に時々変わり、上の青とちがって見えていたので、戦いの間は帯を戦いの地の色で塗るようにした。召喚で画面が暗い間は前の塗り方のまま。確認役が挙げた砂場の横の家・塔の下り口・街灯の上のクモ・カラス戦の窓の枠は今回は見送った",
-  "summary": "スマホの戦いで、下の帯が時々灰色に変わる所を直した（R841）\n戦いの間は、上下の帯を戦いの地の色で塗るようにした\n召喚で画面が暗い間は、帯も前と同じく暗くなるようにした",
-  "result": "pass",
-  "shots": [
-   "shots/1480/mobile-02-mode-select.jpg",
-   "shots/1480/mobile-19-custom-og-credit-card.jpg",
-   "shots/1480/mobile-34-chapter-1-play.jpg",
-   "shots/1480/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b6b5ba0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47422542717"
- },
- {
   "at": "2026-12-04T21:44:06.101Z",
   "branch": "claude/autodev-20261205-0621-R842",
   "task": "R842 カテイノジジョウ戦の右下の「プレイテスト」の字が上の縁に寄り、下の金色の棒との間だけ空いて窮屈に見えたので、行の高さを24pxにして字を少し下げ、上と下の空きを約4pxずつにした。ネオンシティの置物の少なさ・町の灰色の守護霊・章カードの「続く」の行・タイトルで端から出てくる主人公は、これまでの直しと作りの意図どおりなので見送った",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "8a5259f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48264726532"
+ },
+ {
+  "at": "2026-12-09T09:36:57.723Z",
+  "branch": "claude/autodev-20261209-1821-R1027",
+  "task": "R1027 全章のスクショ157枚を通し、確認役が正方形の画面の地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい大きな不具合は無かった。小さな候補はカメラが動いた途中の見え方（3章の右端の木の冠の切れ・2章の左上の見出しの後ろ）だけで、R727 と同じ扱いとして直さなかった。ほかはどれも今までに決めた作り（R868・R961・R846・R502・R631・R779・R655・R596・R897・R798・R422・R834・R413・R38・R939・R640・R505・R789・R791・R694）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通し、確認役が正方形の地図と章とパソコンのメニュー・ボス・戦いの28枚を見た\n新しい大きな不具合は無く、小さな候補はスクロール途中の木の端の切れだけだった\n鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1695/mobile-02-mode-select.jpg",
+   "shots/1695/mobile-19-custom-og-credit-card.jpg",
+   "shots/1695/mobile-34-chapter-1-play.jpg",
+   "shots/1695/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1cde375",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48270920567"
  }
 ]
