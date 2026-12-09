@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T15:53:43.870Z",
-  "branch": "claude/autodev-20261205-0021-R837",
-  "task": "R837 スマホで一休みメニューを開くと「戻る」が「▼ 続き」の下に隠れ、閉じ方が分からなかったので、窓の外の暗い所を押すとメニューと、そこから開いた窓が閉じるようにした。クイズや物語の選択や店は閉じない。仲間の呼び名が3つあるのと BUG KING の英字は設計書の言葉どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
-  "summary": "スマホの一休みメニューの「戻る」が隠れていたので、窓の外を押すと閉じるようにした（R837）\nクイズ・物語の選択・店は外を押しても閉じない。smoke に外を押して閉じる確かめを足した\n呼び名が3つ・BUG KING の英字は設計書どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1473/mobile-02-mode-select.jpg",
-   "shots/1473/mobile-19-custom-og-credit-card.jpg",
-   "shots/1473/mobile-34-chapter-1-play.jpg",
-   "shots/1473/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c34a961",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47368010744"
- },
- {
   "at": "2026-12-04T16:53:05.315Z",
   "branch": "claude/autodev-20261205-0121-R838",
   "task": "R838 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "76303d9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48237600411"
+ },
+ {
+  "at": "2026-12-09T05:59:10.818Z",
+  "branch": "claude/autodev-20261209-1448-R1021",
+  "task": "R1021 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1019 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R655・R779・R473・R825・R912・R630・R708・R430・R62）",
+  "summary": "確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見た\nスクショは R1019 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1689/mobile-02-mode-select.jpg",
+   "shots/1689/mobile-19-custom-og-credit-card.jpg",
+   "shots/1689/mobile-34-chapter-1-play.jpg",
+   "shots/1689/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "03bc77d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48239055191"
  }
 ]
