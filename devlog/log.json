@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T23:59:17.174Z",
-  "branch": "claude/autodev-20261205-0838-R844",
-  "task": "R844 全章のスクショから確認役が3つ挙げたので確かめた。ネオンシティでノイズの帯が駅の屋根と木を横切るのは顔と札だけを避ける R578 の作り、カテイノジジョウ戦の「プレイテスト」はとくぎの名前で R842 で位置を直した形、体力の下の説明と「タップ」の字が小さく見えるのは R640 の判断待ちなので、今回は直さなかった",
-  "summary": "R843 に最新の main を取りこみ、自動確認に通した\nR844 で全章のスクショを確認役に見せ、気になる所を3つ挙げさせた\n3つとも前の回の作りか R640 の判断待ちだったので、コードは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1487/mobile-02-mode-select.jpg",
-   "shots/1487/mobile-19-custom-og-credit-card.jpg",
-   "shots/1487/mobile-34-chapter-1-play.jpg",
-   "shots/1487/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9616c46",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47449090226"
- },
- {
   "at": "2026-12-05T00:32:48.661Z",
   "branch": "claude/autodev-20261205-0921-R845",
   "task": "R845 遊んで一番気になる所を1つ直す",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "40bb68c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48303872258"
+ },
+ {
+  "at": "2026-12-09T12:59:43.616Z",
+  "branch": "claude/autodev-20261209-2149-R1034",
+  "task": "R1034 確認役が正方形のタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1032 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R292・R857・R662・R168・R683・R528・R413・R490・R420・R685）",
+  "summary": "確認役が正方形の画面のタイトルから外の画面の24枚を見た（R1032 と同じ通し）\n確認役がパソコンの地図と章の16枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1702/mobile-02-mode-select.jpg",
+   "shots/1702/mobile-19-custom-og-credit-card.jpg",
+   "shots/1702/mobile-34-chapter-1-play.jpg",
+   "shots/1702/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a3c64fb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48305988898"
  }
 ]
