@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T10:52:09.923Z",
-  "branch": "claude/autodev-20261204-1921-R834",
-  "task": "R834 全章のスクショから確認役が2つ挙げたので確かめた。カテイノジジョウ戦の上の木の帯は上下から迫る壁（shooter.js の gap と wall）で「壁が固く」の札どおりの作り、ネオンの右上で切れる木は地図の端なので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、文字の重なりや紫の残りが無いことを確かめた（R834）\nカテイノジジョウ戦の上の木の帯は迫る壁の作りどおりで、直さなかった\n鍵の枝は R493 のとおり push できず使わなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1466/mobile-02-mode-select.jpg",
-   "shots/1466/mobile-19-custom-og-credit-card.jpg",
-   "shots/1466/mobile-34-chapter-1-play.jpg",
-   "shots/1466/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f548591",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47316393294"
- },
- {
   "at": "2026-12-04T12:39:50.572Z",
   "branch": "claude/autodev-20261204-2121-R835",
   "task": "R835 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "f7de907",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48216184771"
+ },
+ {
+  "at": "2026-12-09T03:41:17.567Z",
+  "branch": "claude/autodev-20261209-1221-R1015",
+  "task": "R1015 全章のスクショ156枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R51・R798・R383・R631・R426・R846・R869・R705・R492・R548・R959・R398・R413・R528）。字の大きさは R640 の決定を待つ",
+  "summary": "全章のスクショ156枚を撮り、手元の確認は通った\n確認役がパソコンのボスと戦いと正方形の地図と章の28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1683/mobile-02-mode-select.jpg",
+   "shots/1683/mobile-19-custom-og-credit-card.jpg",
+   "shots/1683/mobile-34-chapter-1-play.jpg",
+   "shots/1683/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b08b0c5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48221663149"
  }
 ]
