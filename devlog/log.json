@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T07:34:19.075Z",
-  "branch": "claude/autodev-20261204-1541-R830",
-  "task": "R830 ヒカクマオウが弾に当たった時に金と赤が抜けてクリーム色に見えていたので、カテイノジジョウと同じく当たった時の白と明るい重ねを弱めた",
-  "summary": "同じ R830 を2本の枝が作り、後の枝が main とぶつかった\n後の枝に main を取りこみ、先に合流した R830 の記録を残した\n後の枝の「どれも直さなかった」は先の枝の直しと重なるので行を足さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1459/mobile-02-mode-select.jpg",
-   "shots/1459/mobile-19-custom-og-credit-card.jpg",
-   "shots/1459/mobile-34-chapter-1-play.jpg",
-   "shots/1459/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "bff7182",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47288851702"
- },
- {
   "at": "2026-12-04T08:52:04.482Z",
   "branch": "claude/autodev-20261204-1721-R831",
   "task": "R831 コマンド戦の主人公の靴の下とキックボードの柱に紫の抜き残りが点々と見えていたので、絵を読む時にその紫を灰色にした",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "282fcb2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48198475194"
+ },
+ {
+  "at": "2026-12-09T01:36:43.012Z",
+  "branch": "claude/autodev-20261209-1021-R1009",
+  "task": "R1009 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R848・R869・R640・R779・R839・R857・R626・R504・R564・R691・R773・R833）。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
+  "summary": "全章のスクショ157枚を撮り直し、確認役が正方形の画面の24枚を見た\n確認役はパソコンの地図と章の16枚も見た（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1677/mobile-02-mode-select.jpg",
+   "shots/1677/mobile-19-custom-og-credit-card.jpg",
+   "shots/1677/mobile-34-chapter-1-play.jpg",
+   "shots/1677/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "07915cb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48205033628"
  }
 ]
