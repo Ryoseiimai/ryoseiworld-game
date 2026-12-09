@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T15:41:50.461Z",
-  "branch": "claude/autodev-20261205-0021-R837",
-  "task": "R837 遊んで一番気になる所を1つ直す",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R836）\nボスの出だしの台詞のひらがなは物語の台詞なので、STORYの調子のままにした\n地図の下の帯は R640 の判断待ちで、ほかは作りどおりなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1472/mobile-02-mode-select.jpg",
-   "shots/1472/mobile-19-custom-og-credit-card.jpg",
-   "shots/1472/mobile-34-chapter-1-play.jpg",
-   "shots/1472/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "807ed06",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47365705342"
- },
- {
   "at": "2026-12-04T15:53:43.870Z",
   "branch": "claude/autodev-20261205-0021-R837",
   "task": "R837 スマホで一休みメニューを開くと「戻る」が「▼ 続き」の下に隠れ、閉じ方が分からなかったので、窓の外の暗い所を押すとメニューと、そこから開いた窓が閉じるようにした。クイズや物語の選択や店は閉じない。仲間の呼び名が3つあるのと BUG KING の英字は設計書の言葉どおり、数字の人の灰色の顔は作りの意図なので直さなかった",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "1955233",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48236122704"
+ },
+ {
+  "at": "2026-12-09T05:47:59.321Z",
+  "branch": "claude/autodev-20261209-1437-R1020",
+  "task": "R1020 確認役が正方形の画面の地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。スクショは R1019 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R51・R168・R578・R768・R797・R38・R708・R761・R557・R728・R631・R828・R662・R163・R528・R597・R375・R624）",
+  "summary": "確認役が正方形の画面の地図・章・メニュー・ボス・戦いの28枚を見た\nスクショは R1019 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1688/mobile-02-mode-select.jpg",
+   "shots/1688/mobile-19-custom-og-credit-card.jpg",
+   "shots/1688/mobile-34-chapter-1-play.jpg",
+   "shots/1688/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "76303d9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48237600411"
  }
 ]
