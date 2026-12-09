@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T09:35:23.530Z",
-  "branch": "claude/autodev-20261204-1821-R832",
-  "task": "R832 ボス戦の始めと、やられ・負け・勝ちの主人公の靴の下とキックボードの柱に紫の抜き残りが見えていたので、コマンド戦と同じく絵を読む時に灰色にした",
-  "summary": "ボス戦の始めの主人公の靴の下とキックボードの柱の紫を、読み込む時に灰色にした\nやられ・負け・勝ちの絵にも同じ灰色をかけ、走る絵の R803 の掃除はそのままにした\n前と後のスクショで紫が消えたのを見た。鍵の枝は R493 のとおり push できず使わなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1461/mobile-02-mode-select.jpg",
-   "shots/1461/mobile-19-custom-og-credit-card.jpg",
-   "shots/1461/mobile-34-chapter-1-play.jpg",
-   "shots/1461/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6fff497",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47306275586"
- },
- {
   "at": "2026-12-04T09:47:08.602Z",
   "branch": "claude/autodev-20261204-1836-R833",
   "task": "R833 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "187bbc7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48206690002"
+ },
+ {
+  "at": "2026-12-09T02:00:24.338Z",
+  "branch": "claude/autodev-20261209-1049-R1011",
+  "task": "R1011 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1009 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R779・R839・R848・R869・R789・R691・R773・R701・R646・R631・R846・R482・R422・R440・R392・R563・R647）",
+  "summary": "確認役がスマホの地図と章の16枚を見た\n確認役は正方形の画面のメニュー・ボス・戦いの12枚も見た（R1009 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1679/mobile-02-mode-select.jpg",
+   "shots/1679/mobile-19-custom-og-credit-card.jpg",
+   "shots/1679/mobile-34-chapter-1-play.jpg",
+   "shots/1679/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f9d128c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48208281848"
  }
 ]
