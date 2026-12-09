@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T09:47:08.602Z",
-  "branch": "claude/autodev-20261204-1836-R833",
-  "task": "R833 遊んで一番気になる所を1つ直す",
-  "summary": "ボス戦の始めの主人公の靴の下とキックボードの柱の紫を、読み込む時に灰色にした\nやられ・負け・勝ちの絵にも同じ灰色をかけ、走る絵の R803 の掃除はそのままにした\n前と後のスクショで紫が消えたのを見た。鍵の枝は R493 のとおり push できず使わなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1462/mobile-02-mode-select.jpg",
-   "shots/1462/mobile-19-custom-og-credit-card.jpg",
-   "shots/1462/mobile-34-chapter-1-play.jpg",
-   "shots/1462/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1d81841",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47308093193"
- },
- {
   "at": "2026-12-04T09:57:51.930Z",
   "branch": "claude/autodev-20261204-1836-R833",
   "task": "R833 全章のスクショから確認役が2つ挙げたので確かめた。ミナモの白い砂嵐の帯は町が静まるまで流れる作りどおりのノイズ、章の終わりの札の上の家とコンビニは屋根まで全部見えているので、どれも直さなかった",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "f9d128c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48208281848"
+ },
+ {
+  "at": "2026-12-09T02:36:51.871Z",
+  "branch": "claude/autodev-20261209-1121-R1012",
+  "task": "R1012 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R826・R871・R504・R858・R473・R467・R884・R621・R742・R413・R979・R528・R437・R542）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を撮り、手元のテストも通った\n確認役がパソコンのタイトルと外の画面24枚と正方形の地図と章16枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1680/mobile-02-mode-select.jpg",
+   "shots/1680/mobile-19-custom-og-credit-card.jpg",
+   "shots/1680/mobile-34-chapter-1-play.jpg",
+   "shots/1680/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5845bb9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48213274358"
  }
 ]
