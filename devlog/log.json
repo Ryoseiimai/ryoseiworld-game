@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T13:55:49.849Z",
-  "branch": "claude/autodev-20261204-2221-R836",
-  "task": "R836 全章のスクショから確認役が5つ挙げたので確かめた。ボスの出だしの台詞のひらがなは物語の台詞なのでSTORYの調子どおり（SPEC_V7_MANABU.md の9）、地図の下の帯は R640 の判断待ち、呼び出しの場面で敵が隠れるのと窓の枠とボスの出る前の札は作りどおりなので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R836）\nボスの出だしの台詞のひらがなは物語の台詞なので、STORYの調子のままにした\n地図の下の帯は R640 の判断待ちで、ほかは作りどおりなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1470/mobile-02-mode-select.jpg",
-   "shots/1470/mobile-19-custom-og-credit-card.jpg",
-   "shots/1470/mobile-34-chapter-1-play.jpg",
-   "shots/1470/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cf9fae8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47344334588"
- },
- {
   "at": "2026-12-04T15:41:50.461Z",
   "branch": "claude/autodev-20261205-0021-R837",
   "task": "R837 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "9da8055",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48230243335"
+ },
+ {
+  "at": "2026-12-09T05:36:20.959Z",
+  "branch": "claude/autodev-20261209-1421-R1019",
+  "task": "R1019 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R706・R779・R823・R798・R789・R822・R791・R640・R623）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章を通してスクショ157枚を撮り、エラーは無かった\n確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1687/mobile-02-mode-select.jpg",
+   "shots/1687/mobile-19-custom-og-credit-card.jpg",
+   "shots/1687/mobile-34-chapter-1-play.jpg",
+   "shots/1687/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1955233",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48236122704"
  }
 ]
