@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T23:37:44.889Z",
-  "branch": "claude/autodev-20261205-0721-R843",
-  "task": "R843 町のノイズの帯が、人のそばの灰色の守護霊の上を横切って絵が裂けたように見えていたので、その回に描いた守護霊の高さも帯が避けるようにした。確認役が挙げた塔の床の下の紺の帯・戦いの「ソラ」の札・章カードの「続く」の行は今回は見送った",
-  "summary": "R843 の枝に最新の main を取りこみ、自動確認の記録の食いちがいをなくした\n守護霊を避けるノイズの帯の直しは、前の回のまま変えていない\n前と後のスクショは、前の回と同じく自動確認のスクショに任せた",
-  "result": "pass",
-  "shots": [
-   "shots/1485/mobile-02-mode-select.jpg",
-   "shots/1485/mobile-19-custom-og-credit-card.jpg",
-   "shots/1485/mobile-34-chapter-1-play.jpg",
-   "shots/1485/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "48591ef",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47446747662"
- },
- {
   "at": "2026-12-04T23:49:22.779Z",
   "branch": "claude/autodev-20261205-0838-R844",
   "task": "R844 遊んで一番気になる所を1つ直す",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "de863f4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48294298593"
+ },
+ {
+  "at": "2026-12-09T12:36:59.806Z",
+  "branch": "claude/autodev-20261209-2121-R1032",
+  "task": "R1032 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R857・R884・R930・R631・R623・R176・R936・R473・R825・R410・R542・R369）",
+  "summary": "全章のスクショ157枚を通し、smoke は合格だった\n確認役がパソコンのタイトルから外の画面とメニュー・ボス・戦いの36枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1700/mobile-02-mode-select.jpg",
+   "shots/1700/mobile-19-custom-og-credit-card.jpg",
+   "shots/1700/mobile-34-chapter-1-play.jpg",
+   "shots/1700/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "34ca5cc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48301870547"
  }
 ]
