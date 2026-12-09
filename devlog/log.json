@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T22:33:20.286Z",
-  "branch": "claude/autodev-20261205-0721-R843",
-  "task": "R843 遊んで一番気になる所を1つ直す",
-  "summary": "カテイノジジョウ戦の「プレイテスト」の字が上の縁に寄っていたので下げた（R842）\n字の上と金色の棒の間を約4pxずつにし、ほかのとくぎ名も同じ形になった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1482/mobile-02-mode-select.jpg",
-   "shots/1482/mobile-19-custom-og-credit-card.jpg",
-   "shots/1482/mobile-34-chapter-1-play.jpg",
-   "shots/1482/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "96f8ed4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47437404627"
- },
- {
   "at": "2026-12-04T22:48:47.768Z",
   "branch": "claude/autodev-20261205-0721-R843",
   "task": "R843 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "011a8e3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48281912317"
+ },
+ {
+  "at": "2026-12-09T10:51:46.845Z",
+  "branch": "claude/autodev-20261209-1941-R1029",
+  "task": "R1029 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1028 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R473・R825・R884・R727・R1027）",
+  "summary": "確認役がパソコンのタイトルから外の画面の24枚と正方形の画面の地図と章の16枚を見た\nスクショは R1028 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1697/mobile-02-mode-select.jpg",
+   "shots/1697/mobile-19-custom-og-credit-card.jpg",
+   "shots/1697/mobile-34-chapter-1-play.jpg",
+   "shots/1697/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "972aa2d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48283941802"
  }
 ]
