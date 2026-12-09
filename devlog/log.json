@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T21:44:06.101Z",
-  "branch": "claude/autodev-20261205-0621-R842",
-  "task": "R842 カテイノジジョウ戦の右下の「プレイテスト」の字が上の縁に寄り、下の金色の棒との間だけ空いて窮屈に見えたので、行の高さを24pxにして字を少し下げ、上と下の空きを約4pxずつにした。ネオンシティの置物の少なさ・町の灰色の守護霊・章カードの「続く」の行・タイトルで端から出てくる主人公は、これまでの直しと作りの意図どおりなので見送った",
-  "summary": "カテイノジジョウ戦の「プレイテスト」の字が上の縁に寄っていたので下げた（R842）\n字の上と金色の棒の間を約4pxずつにし、ほかのとくぎ名も同じ形になった\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1481/mobile-02-mode-select.jpg",
-   "shots/1481/mobile-19-custom-og-credit-card.jpg",
-   "shots/1481/mobile-34-chapter-1-play.jpg",
-   "shots/1481/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "fa0fcf0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47429712091"
- },
- {
   "at": "2026-12-04T22:33:20.286Z",
   "branch": "claude/autodev-20261205-0721-R843",
   "task": "R843 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "1cde375",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48270920567"
+ },
+ {
+  "at": "2026-12-09T10:39:58.853Z",
+  "branch": "claude/autodev-20261209-1921-R1028",
+  "task": "R1028 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R655・R779・R631・R846・R502・R872・R880・R858・R941・R826・R473・R825・R884）",
+  "summary": "全章のスクショ157枚を通し、手元のテストと見回りは合格だった\n確認役がスマホのメニュー・ボス・戦いと正方形の画面のタイトルから外の画面の36枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1696/mobile-02-mode-select.jpg",
+   "shots/1696/mobile-19-custom-og-credit-card.jpg",
+   "shots/1696/mobile-34-chapter-1-play.jpg",
+   "shots/1696/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "011a8e3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48281912317"
  }
 ]
