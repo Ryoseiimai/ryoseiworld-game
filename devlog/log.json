@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T07:11:32.414Z",
-  "branch": "claude/autodev-20261205-1556-R851",
-  "task": "R851 自動確認の test_v5 を約1分速くした（R593 の分ける件）。絵の足元の帯を列ごとに調べ、R178 の町の掃引を R191 の掃引と1回にまとめた。確かめる中身は減らしていない",
-  "summary": "自動確認の test_v5 を手元で4分47秒から3分46秒に縮めた\n絵の足元の帯を列ごとに調べ、R178 の町の掃引を R191 とまとめた\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1497/mobile-02-mode-select.jpg",
-   "shots/1497/mobile-19-custom-og-credit-card.jpg",
-   "shots/1497/mobile-34-chapter-1-play.jpg",
-   "shots/1497/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "92c6493",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47491963037"
- },
- {
   "at": "2026-12-05T07:51:58.371Z",
   "branch": "claude/autodev-20261205-1621-R852",
   "task": "R852 自動確認の test_v5 を手元で約2分55秒から約2分20秒に縮めた（R593 の分ける件の続き）。フレームの名前を使い回し、戦いの波の高さを表で出すようにした。絵と確かめる項目は変えていない",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "2ff2b3f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48361966960"
+ },
+ {
+  "at": "2026-12-09T18:37:26.296Z",
+  "branch": "claude/autodev-20261210-0321-R1043",
+  "task": "R1043 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R823・R626・R292・R857・R884・R960・R473・R825・R924・R413・R592・R839・R414・R528・R709・R724・R726）",
+  "summary": "全章のスクショ157枚を通し、手元のテストも流した\n確認役がスマホのタイトルから外の画面24枚と正方形の地図と章16枚を見た\n新しい不具合は無かった。気になる所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1712/mobile-02-mode-select.jpg",
+   "shots/1712/mobile-19-custom-og-credit-card.jpg",
+   "shots/1712/mobile-34-chapter-1-play.jpg",
+   "shots/1712/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "130c84b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48374412688"
  }
 ]
