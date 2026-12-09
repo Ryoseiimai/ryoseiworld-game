@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T18:43:44.788Z",
-  "branch": "claude/autodev-20261205-0321-R839",
-  "task": "R839 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの右の暗い帯は縦の道（地図の x14〜15）、ランクの札は24pxの字がスマホで縮んだもので R640 の判断待ち、章カードの後ろは R815 で直した形、タイトルの下の空きと話すボタンは作りどおり。ヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作り（SPEC_V7_MANABU.md の4.1）なので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R839）\nミナモの右の帯は縦の道、ランクの札の小ささは R640 の判断待ちだった\nヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1476/mobile-02-mode-select.jpg",
-   "shots/1476/mobile-19-custom-og-credit-card.jpg",
-   "shots/1476/mobile-34-chapter-1-play.jpg",
-   "shots/1476/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d15bf58",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47398893838"
- },
- {
   "at": "2026-12-04T19:38:42.743Z",
   "branch": "claude/autodev-20261205-0421-R840",
   "task": "R840 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "e5fb4ea",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48253179525"
+ },
+ {
+  "at": "2026-12-09T08:36:35.440Z",
+  "branch": "claude/autodev-20261209-1721-R1024",
+  "task": "R1024 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R779・R502・R631・R846・R427・R390・R728・R383・R51・R868・R798・R848・R869・R789・R691・R773・R528・R413・R701・R662・R2）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通した（ゲームは変えていない）\n確認役がスマホのメニュー・ボス・戦いとパソコンの地図と章の28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1692/mobile-02-mode-select.jpg",
+   "shots/1692/mobile-19-custom-og-credit-card.jpg",
+   "shots/1692/mobile-34-chapter-1-play.jpg",
+   "shots/1692/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "faa7385",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48261014343"
  }
 ]
