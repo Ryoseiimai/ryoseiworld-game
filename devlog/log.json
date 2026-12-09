@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T00:46:12.806Z",
-  "branch": "claude/autodev-20261205-0921-R845",
-  "task": "R845 全章のスクショから確認役が4つ挙げたので確かめた。タイトルの下の無地は R640 の判断待ちの帯、BUG KING のまわりの赤と黄の点は絵に描かれた火花、塔の「下へ」と「上へ」の台は R646 で確かめた形、戦いの札の右上の「ソラ」はソラのひとことだけに付く作りなので、どれも直さなかった",
-  "summary": "R845 で全章のスクショを確認役に見せ、気になる所を4つ挙げさせた\nBUG KING のまわりの点は絵の火花で、ほかも前の回の作りか R640 の判断待ちだった\n4つとも直さなかったので、コードは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1489/mobile-02-mode-select.jpg",
-   "shots/1489/mobile-19-custom-og-credit-card.jpg",
-   "shots/1489/mobile-34-chapter-1-play.jpg",
-   "shots/1489/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ee6f804",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47454771413"
- },
- {
   "at": "2026-12-05T01:39:57.992Z",
   "branch": "claude/autodev-20261205-1021-R846",
   "task": "R846 全章のスクショから確認役が5つ挙げたので確かめた。ボスの始めの「キックボードが浮かんだ」の板と用語の札は登場の途中、後半の「ドラッグで動く」は撮影で主人公が動かないため残る R502 の作り、コマンド式の BUG KING は確かめ用に呼んだ戦い、チャレンジの記録と「▼ 続き」は R826・R798 で決めた形なので、どれも直さなかった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "cac100e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48312621191"
+ },
+ {
+  "at": "2026-12-09T13:49:07.721Z",
+  "branch": "claude/autodev-20261209-2238-R1036",
+  "task": "R1036 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1035 と同じ通し（ゲームは変えていない）を使った。ビートの線で黄色の丸が輪にかかって見えるのは、ノーツが流れる途中の一瞬なので直さなかった。ほかはどれも今までに決めた作り（R631・R846・R502・R836・R872・R779・R655・R640・R621・R691・R388・R839・R727・R413・R536・R506）",
+  "summary": "確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章の16枚を見た（R1035 と同じ通し）\nビートの黄色の丸が輪にかかって見えるのは流れる途中の一瞬なので直さなかった\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1705/mobile-02-mode-select.jpg",
+   "shots/1705/mobile-19-custom-og-credit-card.jpg",
+   "shots/1705/mobile-34-chapter-1-play.jpg",
+   "shots/1705/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c9e7175",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48314818428"
  }
 ]
