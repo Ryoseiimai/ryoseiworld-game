@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T12:50:42.744Z",
-  "branch": "claude/autodev-20261204-2121-R835",
-  "task": "R835 全章のスクショから確認役が5つ挙げたので確かめた。戦いのソラの札は24pxの字（カタカナの形で小さく見える）、ヒダマリの砂嵐の帯はボスを倒すまで流れる作り、実績だけのメニューは確かめ用の窓、話すボタンと歩くタイトルの主人公は動く途中なので、どれも直さなかった",
-  "summary": "全章のスクショを確認役に見せ、挙がった5つを確かめた（R835）\n戦いのソラの札は24pxの字で、砂嵐の帯はボスを倒すまでの作りどおり\n実績だけのメニューは確かめ用の窓なので、どれも直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1468/mobile-02-mode-select.jpg",
-   "shots/1468/mobile-19-custom-og-credit-card.jpg",
-   "shots/1468/mobile-34-chapter-1-play.jpg",
-   "shots/1468/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8a99441",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47334835817"
- },
- {
   "at": "2026-12-04T13:41:57.782Z",
   "branch": "claude/autodev-20261204-2221-R836",
   "task": "R836 遊んで一番気になる所を1つ直す",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "9cf11c8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48222999967"
+ },
+ {
+  "at": "2026-12-09T04:38:23.878Z",
+  "branch": "claude/autodev-20261209-1321-R1017",
+  "task": "R1017 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R872・R844・R826・R871・R914・R869・R896・R907・R594・R648・R846・R502・R884・R930・R868・R473・R825・R430）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通し、自動の通しも手元のテストも通った\n確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚を見た\n確認役はパソコンのメニュー・ボス・戦いの12枚も見たが、新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1685/mobile-02-mode-select.jpg",
+   "shots/1685/mobile-19-custom-og-credit-card.jpg",
+   "shots/1685/mobile-34-chapter-1-play.jpg",
+   "shots/1685/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c2ee717",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48228954299"
  }
 ]
