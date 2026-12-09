@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T03:52:38.089Z",
-  "branch": "claude/autodev-20261205-1241-R849",
-  "task": "R849 遊んで一番気になる所を1つ直す",
-  "summary": "R848 で全章を通して撮り、確認役がスクショを見た\n新しい不具合は無かった。「話す」ボタンが外のマップに重なるのは作りどおり\nコードは変えなかった。鍵の枝への push は決まりで止められたので取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1494/mobile-02-mode-select.jpg",
-   "shots/1494/mobile-19-custom-og-credit-card.jpg",
-   "shots/1494/mobile-34-chapter-1-play.jpg",
-   "shots/1494/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d50a7ec",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47474682872"
- },
- {
   "at": "2026-12-05T04:03:26.051Z",
   "branch": "claude/autodev-20261205-1241-R849",
   "task": "R849 全章のスクショ52枚を確認役が見たが、新しい不具合は無かった。勝った後にボタンが薄くなるのは、少し待つと戦いが自動で閉じる作りなので直さなかった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "c33553b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48328795816"
+ },
+ {
+  "at": "2026-12-09T15:39:22.211Z",
+  "branch": "claude/autodev-20261210-0021-R1040",
+  "task": "R1040 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。パソコンの自販機に勝った画面に寝息の z が無いのは、勝って0.7秒後に出る z の出始めに撮ったためで、正方形の画面には出ていた。ほかはどれも今までに決めた作り（R742・R869・R860・R195）",
+  "summary": "全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦い12枚と正方形の地図と章16枚を見た\n新しい不具合は無かった。自販機の勝ちの画面の z が無いのは撮った瞬間の違いだった\n鍵の枝への push はルーチンの決まりで止められるので、鍵は取らずに進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1709/mobile-02-mode-select.jpg",
+   "shots/1709/mobile-19-custom-og-credit-card.jpg",
+   "shots/1709/mobile-34-chapter-1-play.jpg",
+   "shots/1709/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "24ef3f6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48336718979"
  }
 ]
