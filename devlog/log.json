@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T17:04:59.090Z",
-  "branch": "claude/autodev-20261205-0121-R838",
-  "task": "R838 スマホの一休みメニューで13個のボタンのうち7つしか見えず、設定と戻るが隠れていたので、短いボタンを2列に並べて全部が見えるようにした。矢印の上下は同じ列の上下へ動く。ヒカクマオウ戦の始めに用語の札が出ないのと、カラスの右の窓の枠は今回は見送った",
-  "summary": "一休みメニューのボタンを2列にし、スマホでも13個すべてと戻るが見えるようにした（R838）\n長い名前のボタンは1行全部を使う。矢印の上下は同じ列の上下へ動くようにした\nsmoke に、戻るが窓の中に見えることと、下の矢印で真下へ動くことの確かめを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1475/mobile-02-mode-select.jpg",
-   "shots/1475/mobile-19-custom-og-credit-card.jpg",
-   "shots/1475/mobile-34-chapter-1-play.jpg",
-   "shots/1475/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c6da264",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47381197359"
- },
- {
   "at": "2026-12-04T18:43:44.788Z",
   "branch": "claude/autodev-20261205-0321-R839",
   "task": "R839 全章のスクショから確認役が5つ挙げたので確かめた。ミナモの右の暗い帯は縦の道（地図の x14〜15）、ランクの札は24pxの字がスマホで縮んだもので R640 の判断待ち、章カードの後ろは R815 で直した形、タイトルの下の空きと話すボタンは作りどおり。ヒカクマオウ戦で用語の札が出ないのは、覚えた言葉を出さない作り（SPEC_V7_MANABU.md の4.1）なので、どれも直さなかった",
@@ -2983,5 +2968,20 @@
   ],
   "sha": "3346b02",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48243907764"
+ },
+ {
+  "at": "2026-12-09T07:44:02.533Z",
+  "branch": "claude/autodev-20261209-1621-R1023",
+  "task": "R1023 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R623・R779・R640・R886・R930・R768・R845・R535・R3・R292・R504・R815・R473・R825・R857・R823・R646・R884）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通した（ゲームは変えていない）\n確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1691/mobile-02-mode-select.jpg",
+   "shots/1691/mobile-19-custom-og-credit-card.jpg",
+   "shots/1691/mobile-34-chapter-1-play.jpg",
+   "shots/1691/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "e5fb4ea",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48253179525"
  }
 ]
