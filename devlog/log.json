@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-04T23:49:22.779Z",
-  "branch": "claude/autodev-20261205-0838-R844",
-  "task": "R844 遊んで一番気になる所を1つ直す",
-  "summary": "R843 の枝に最新の main を取りこみ、自動確認の記録の食いちがいをなくした\n守護霊を避けるノイズの帯の直しは、前の回のまま変えていない\n前と後のスクショは、前の回と同じく自動確認のスクショに任せた",
-  "result": "pass",
-  "shots": [
-   "shots/1486/mobile-02-mode-select.jpg",
-   "shots/1486/mobile-19-custom-og-credit-card.jpg",
-   "shots/1486/mobile-34-chapter-1-play.jpg",
-   "shots/1486/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "db1bbc0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47448371810"
- },
- {
   "at": "2026-12-04T23:59:17.174Z",
   "branch": "claude/autodev-20261205-0838-R844",
   "task": "R844 全章のスクショから確認役が3つ挙げたので確かめた。ネオンシティでノイズの帯が駅の屋根と木を横切るのは顔と札だけを避ける R578 の作り、カテイノジジョウ戦の「プレイテスト」はとくぎの名前で R842 で位置を直した形、体力の下の説明と「タップ」の字が小さく見えるのは R640 の判断待ちなので、今回は直さなかった",
@@ -2988,5 +2973,20 @@
   ],
   "sha": "34ca5cc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48301870547"
+ },
+ {
+  "at": "2026-12-09T12:48:47.211Z",
+  "branch": "claude/autodev-20261209-2138-R1033",
+  "task": "R1033 確認役がスマホのメニュー・ボス・戦いの14枚と正方形の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1032 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R779・R823・R828・R846・R868・R390・R413・R350・R862・R261・R398）",
+  "summary": "確認役がスマホのメニュー・ボス・戦いの14枚を見た（R1032 と同じ通し）\n確認役が正方形の画面の地図と章の16枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1701/mobile-02-mode-select.jpg",
+   "shots/1701/mobile-19-custom-og-credit-card.jpg",
+   "shots/1701/mobile-34-chapter-1-play.jpg",
+   "shots/1701/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "40bb68c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48303872258"
  }
 ]
