@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T20:48:07.725Z",
-  "branch": "claude/autodev-20261206-0536-R875",
-  "task": "R875 確認役が正方形の画面の地図・章・ボス・戦いの28枚を見たが、新しい不具合は無かった。スクショは同じ回の全章の通し（ゲームは変えていない）を使った。ボスの登場前の場面でビートが暗いのは押せない作りなので直さなかった",
-  "summary": "確認役が正方形の画面の地図・ボス・戦いの28枚を見た\n新しい不具合は無く、ゲームは変えていない\nスクショは同じ回の通しを使った（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1526/mobile-02-mode-select.jpg",
-   "shots/1526/mobile-19-custom-og-credit-card.jpg",
-   "shots/1526/mobile-34-chapter-1-play.jpg",
-   "shots/1526/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "65605a0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47566603500"
- },
- {
   "at": "2026-12-05T21:42:17.158Z",
   "branch": "claude/autodev-20261206-0621-R876",
   "task": "R876 全章のスクショ156枚を通し、確認役がパソコンの外の画面24枚とスマホの戦い12枚を見たが、新しい不具合は無かった。実績の「言葉を10個集めた（未達成）」は R867 で決めた形、話すボタンが人に重なるのは R869 の透ける作り、ボス戦の小さい補足は R640 の件なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "deb4ae9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48515044535"
+ },
+ {
+  "at": "2026-12-10T09:50:37.988Z",
+  "branch": "claude/autodev-20261210-1838-R1069",
+  "task": "R1069 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1068 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R779・R823・R835・R531・R473・R825・R884・R857・R930・R38・R858・R592・R603・R175・R578・R844・R894・R528・R895・R833・R789・R430）",
+  "summary": "確認役が正方形の画面の地図と章の16枚を等倍で見た\nスマホのタイトルからカスタム場面と外の画面の24枚も等倍で見た\n新しい不具合は無かった。4章の「0/3」で見えるノイズが1体なのは、残りが画面の外にいるためと見た",
+  "result": "pass",
+  "shots": [
+   "shots/1740/mobile-02-mode-select.jpg",
+   "shots/1740/mobile-19-custom-og-credit-card.jpg",
+   "shots/1740/mobile-34-chapter-1-play.jpg",
+   "shots/1740/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b24fd75",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48516962653"
  }
 ]
