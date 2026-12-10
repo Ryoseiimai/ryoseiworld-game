@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T21:42:17.158Z",
-  "branch": "claude/autodev-20261206-0621-R876",
-  "task": "R876 全章のスクショ156枚を通し、確認役がパソコンの外の画面24枚とスマホの戦い12枚を見たが、新しい不具合は無かった。実績の「言葉を10個集めた（未達成）」は R867 で決めた形、話すボタンが人に重なるのは R869 の透ける作り、ボス戦の小さい補足は R640 の件なので直さなかった",
-  "summary": "全章のスクショ156枚を通し、手元のテストも通った\n確認役がパソコンの外の画面とスマホの戦い36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1527/mobile-02-mode-select.jpg",
-   "shots/1527/mobile-19-custom-og-credit-card.jpg",
-   "shots/1527/mobile-34-chapter-1-play.jpg",
-   "shots/1527/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ef2efbc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47571722207"
- },
- {
   "at": "2026-12-05T21:54:25.081Z",
   "branch": "claude/autodev-20261206-0645-R877",
   "task": "R877 確認役がパソコンの地図と章の18枚と正方形の画面の外の画面24枚を見たが、新しい不具合は無かった。スクショは R876 と同じ通し（ゲームは変えていない）を使った。戦いの「デバッグ！HPが戻った」は R535 で決めた文、クレジットの作った人の欄は作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "b24fd75",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48516962653"
+ },
+ {
+  "at": "2026-12-10T10:37:08.571Z",
+  "branch": "claude/autodev-20261210-1921-R1070",
+  "task": "R1070 全章のスクショ156枚を通し、確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R834・R839・R879・R969・R789・R505・R822・R640・R895・R631・R846・R828・R502・R626・R875・R557・R648・R836・R623・R779・R655・R835）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し、手元のテストも全部通った\n確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1741/mobile-02-mode-select.jpg",
+   "shots/1741/mobile-19-custom-og-credit-card.jpg",
+   "shots/1741/mobile-34-chapter-1-play.jpg",
+   "shots/1741/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "04e1970",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48525174141"
  }
 ]
