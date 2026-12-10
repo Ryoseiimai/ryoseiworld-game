@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T20:36:16.675Z",
-  "branch": "claude/autodev-20261206-0521-R874",
-  "task": "R874 全章のスクショ156枚を通し、確認役がスマホのクイズ・メニュー・外の画面など22枚を見たが、新しい不具合は無かった。クレジットの音楽の道具の名前は作った道具を書く文なので直さなかった",
-  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役がスマホのクイズとメニューなど22枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1525/mobile-02-mode-select.jpg",
-   "shots/1525/mobile-19-custom-og-credit-card.jpg",
-   "shots/1525/mobile-34-chapter-1-play.jpg",
-   "shots/1525/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "abd3668",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47565516579"
- },
- {
   "at": "2026-12-05T20:48:07.725Z",
   "branch": "claude/autodev-20261206-0536-R875",
   "task": "R875 確認役が正方形の画面の地図・章・ボス・戦いの28枚を見たが、新しい不具合は無かった。スクショは同じ回の全章の通し（ゲームは変えていない）を使った。ボスの登場前の場面でビートが暗いのは押せない作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "10cfcc2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48507124755"
+ },
+ {
+  "at": "2026-12-10T09:38:20.936Z",
+  "branch": "claude/autodev-20261210-1821-R1068",
+  "task": "R1068 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R834・R839・R879・R1027・R727・R536・R293・R701・R789・R828・R640・R708・R779・R872・R615・R780・R846・R836・R502・R631・R837・R897・R942）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通し、スモークは合格した\n確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1738/mobile-02-mode-select.jpg",
+   "shots/1738/mobile-19-custom-og-credit-card.jpg",
+   "shots/1738/mobile-34-chapter-1-play.jpg",
+   "shots/1738/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "deb4ae9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48515044535"
  }
 ]
