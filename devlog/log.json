@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T00:57:28.481Z",
-  "branch": "claude/autodev-20261206-0941-R881",
-  "task": "R881 全章のスクショ156枚を通し、確認役がスマホのメニューとボスの8枚とパソコンのカスタム場面の11枚を見たが、新しい不具合は無かった。一番小さい文字は約23.4pxで、24pxの境目に近い（ゲームは変えていない）",
-  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役がスマホのメニューとボス、パソコンのカスタム場面の19枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は決まりで止めた",
-  "result": "pass",
-  "shots": [
-   "shots/1532/mobile-02-mode-select.jpg",
-   "shots/1532/mobile-19-custom-og-credit-card.jpg",
-   "shots/1532/mobile-34-chapter-1-play.jpg",
-   "shots/1532/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a300fdc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47589687688"
- },
- {
   "at": "2026-12-06T01:38:18.146Z",
   "branch": "claude/autodev-20261206-1021-R882",
   "task": "R882 全章のスクショ156枚を通し、確認役がスマホのカスタム場面20枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。召喚の間に敵の絵が消えるのは castHide の作り、実績の「言葉」は R867 で決めた形なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "be087c0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48535765544"
+ },
+ {
+  "at": "2026-12-10T11:58:11.811Z",
+  "branch": "claude/autodev-20261210-2047-R1074",
+  "task": "R1074 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1073 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R934・R839・R640・R503・R592・R918・R927・R681・R879・R900・R909・R907・R695・R691・R931・R902・R51・R897）",
+  "summary": "確認役がスマホの地図と章と正方形の画面のメニュー・ボス・戦いの28枚を等倍で見た\nスクショは前の件と同じ通しを使った。新しい不具合は無かった\n鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1746/mobile-02-mode-select.jpg",
+   "shots/1746/mobile-19-custom-og-credit-card.jpg",
+   "shots/1746/mobile-34-chapter-1-play.jpg",
+   "shots/1746/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5c2bee0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48539149804"
  }
 ]
