@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T20:01:17.609Z",
-  "branch": "claude/autodev-20261206-0450-R873",
-  "task": "R873 全章のスクショを確認役がパソコンのタイトルから地図までの32枚で見たが、新しい不具合は無かった。章の札の上の家とコンビニは R833・R868 で決めた共通の絵、大人モードの「きずな」は R352 で名前を変えない言葉と決めた物、ネオンの街灯の柱は R807 で足を歩道に乗せた形なので直さなかった",
-  "summary": "確認役がパソコンのタイトルから地図までの32枚を見た\n文字はコードで24px以上で、重なりや切れは無かった\n挙がった3つは前の回で決めた作りどおりで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1524/mobile-02-mode-select.jpg",
-   "shots/1524/mobile-19-custom-og-credit-card.jpg",
-   "shots/1524/mobile-34-chapter-1-play.jpg",
-   "shots/1524/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "aae9287",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47562081179"
- },
- {
   "at": "2026-12-05T20:36:16.675Z",
   "branch": "claude/autodev-20261206-0521-R874",
   "task": "R874 全章のスクショ156枚を通し、確認役がスマホのクイズ・メニュー・外の画面など22枚を見たが、新しい不具合は無かった。クレジットの音楽の道具の名前は作った道具を書く文なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "f14f6c7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48505361309"
+ },
+ {
+  "at": "2026-12-10T08:52:33.585Z",
+  "branch": "claude/autodev-20261210-1740-R1067",
+  "task": "R1067 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1066 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R815・R857・R779・R930・R640・R631・R846・R502・R655）",
+  "summary": "確認役がスマホの外の画面の24枚を等倍で見た\n正方形の画面のメニュー・ボス・戦いの12枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1737/mobile-02-mode-select.jpg",
+   "shots/1737/mobile-19-custom-og-credit-card.jpg",
+   "shots/1737/mobile-34-chapter-1-play.jpg",
+   "shots/1737/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "10cfcc2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48507124755"
  }
 ]
