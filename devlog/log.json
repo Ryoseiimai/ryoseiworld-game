@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T17:39:17.776Z",
-  "branch": "claude/autodev-20261206-0221-R867",
-  "task": "R867 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。実績の「言葉を10個集めた」は大人向けの漢字書きで「集めた言葉」とそろう形、きずなの文の空きは改行、ボスの「緑の自分のペース」は後で出る物の説明なので直さなかった",
-  "summary": "全章のスクショ156枚を撮り、確認役がスマホの52枚を見た\n挙がった3つは、漢字書き・改行・先の説明で、作りどおりだった\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1516/mobile-02-mode-select.jpg",
-   "shots/1516/mobile-19-custom-og-credit-card.jpg",
-   "shots/1516/mobile-34-chapter-1-play.jpg",
-   "shots/1516/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d17e3ca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47548104814"
- },
- {
   "at": "2026-12-05T17:51:31.513Z",
   "branch": "claude/autodev-20261206-0240-R868",
   "task": "R868 全章のスクショを確認役がパソコンの52枚で見たが、新しい不具合は無かった。メニューの「デバッグモード」は Playables の束では消える作り、章の札の上の家とコンビニは R833 で確かめた共通の絵なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "188671f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48473724177"
+ },
+ {
+  "at": "2026-12-10T05:44:02.597Z",
+  "branch": "claude/autodev-20261210-1421-R1060",
+  "task": "R1060 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボスの8枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。2章を動いた後の右端の暗い帯は地図の端の列で、前の回でも見て直さなかった所（R834・R839・R879）。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R929・R823・R789・R51・R798・R631・R846・R502・R390・R413・R685・R528）",
+  "summary": "全章を通し直してスクショ157枚を撮った\n確認役がスマホの地図と章と正方形のメニューとボスの24枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1730/mobile-02-mode-select.jpg",
+   "shots/1730/mobile-19-custom-og-credit-card.jpg",
+   "shots/1730/mobile-34-chapter-1-play.jpg",
+   "shots/1730/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5249d76",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48480453428"
  }
 ]
