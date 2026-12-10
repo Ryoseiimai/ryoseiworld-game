@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T06:01:52.482Z",
-  "branch": "claude/autodev-20261206-1449-R894",
-  "task": "R894 確認役がパソコンの地図と章の16枚とスマホのタイトルから始まりの4枚を見た。スクショは R892 と同じ通し（ゲームは変えていない）を使った。3章の白い点の帯は町のノイズの帯（R175 など）、札と上の欄の文字はコードで24px（測った字の高さが小さいのは字の形のため）なので直さなかった。自分の部屋の出口札の矢印は次の件にした",
-  "summary": "確認役がパソコンの地図と章とスマホのタイトルの20枚を見た\n文字の大きさと3章の白い帯は作りどおりと確かめた\n自分の部屋の出口札の矢印の向きを次の件にした",
-  "result": "pass",
-  "shots": [
-   "shots/1546/mobile-02-mode-select.jpg",
-   "shots/1546/mobile-19-custom-og-credit-card.jpg",
-   "shots/1546/mobile-34-chapter-1-play.jpg",
-   "shots/1546/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f5e9958",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47615053730"
- },
- {
   "at": "2026-12-06T06:33:11.129Z",
   "branch": "claude/autodev-20261206-1521-R895",
   "task": "R895 自分の部屋の出口札「← 外へ」は階段の右横にあり、矢印は階段を指していて合っていたので、ゲームは変えず向きを確かめるテストを足した",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "fe0c72d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48606907021"
+ },
+ {
+  "at": "2026-12-10T18:42:57.691Z",
+  "branch": "claude/autodev-20261211-0321-R1087",
+  "task": "R1087 全章のスクショ156枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元の通しに不合格は無かった。挙がった気になる所はどれも今までに決めた作り",
+  "summary": "全章のスクショ156枚を通し、自動の通しは合格だった\n確認役がスマホのタイトルから外の画面とパソコンの戦いの36枚を見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められ、鍵なしで進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1759/mobile-02-mode-select.jpg",
+   "shots/1759/mobile-19-custom-og-credit-card.jpg",
+   "shots/1759/mobile-34-chapter-1-play.jpg",
+   "shots/1759/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "0a40ca3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48617617402"
  }
 ]
