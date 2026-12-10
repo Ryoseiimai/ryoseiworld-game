@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T16:52:28.841Z",
-  "branch": "claude/autodev-20261206-0121-R866",
-  "task": "R866 メニューの題が「ソラと一休み」で、中の一時停止の「一休み」ボタンと同じ言葉だったので、題を開くボタンと同じ「メニュー」にした。確認役が挙げた仲間の3つの呼び名は R837 で決めた形なので直さなかった",
-  "summary": "メニューの題を「ソラと一休み」から「メニュー」に変えた\n中の「一休み」ボタン（一時停止）と同じ言葉で紛らわしかったため\n章の始めに札が写らないのは、札が章の終わりだけに出る作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1515/mobile-02-mode-select.jpg",
-   "shots/1515/mobile-19-custom-og-credit-card.jpg",
-   "shots/1515/mobile-34-chapter-1-play.jpg",
-   "shots/1515/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f0237b6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47543737376"
- },
- {
   "at": "2026-12-05T17:39:17.776Z",
   "branch": "claude/autodev-20261206-0221-R867",
   "task": "R867 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。実績の「言葉を10個集めた」は大人向けの漢字書きで「集めた言葉」とそろう形、きずなの文の空きは改行、ボスの「緑の自分のペース」は後で出る物の説明なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "2da6b21",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48472387077"
+ },
+ {
+  "at": "2026-12-10T04:51:15.617Z",
+  "branch": "claude/autodev-20261210-1339-R1059",
+  "task": "R1059 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1058 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R655・R779・R596・R822・R631・R846・R502・R621・R630・R848・R907・R884・R815・R892・R979・R922・R867）",
+  "summary": "確認役がスマホのメニューとボスと戦いの12枚を等倍で見た\nパソコンのタイトルと外の画面の24枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1729/mobile-02-mode-select.jpg",
+   "shots/1729/mobile-19-custom-og-credit-card.jpg",
+   "shots/1729/mobile-34-chapter-1-play.jpg",
+   "shots/1729/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "188671f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48473724177"
  }
 ]
