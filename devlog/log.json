@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T12:36:18.381Z",
-  "branch": "claude/autodev-20261205-2121-R860",
-  "task": "R860 全章のスクショ156枚を通し、確認役がパソコンの52枚を見たが、新しい不具合は無かった。クイズの外れの答えは別の言葉の意味を混ぜる作り、「電池」の字は24pxなので直さなかった",
-  "summary": "R860 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がパソコンの52枚を見た。新しい不具合は無かった\n挙がった3つは低い確信度で、どれも作りどおりだった",
-  "result": "pass",
-  "shots": [
-   "shots/1508/mobile-02-mode-select.jpg",
-   "shots/1508/mobile-19-custom-og-credit-card.jpg",
-   "shots/1508/mobile-34-chapter-1-play.jpg",
-   "shots/1508/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4a8e984",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47519814044"
- },
- {
   "at": "2026-12-05T12:50:31.925Z",
   "branch": "claude/autodev-20261205-2137-R861",
   "task": "R861 全章のスクショを確認役が正方形の画面の52枚で見たが、新しい不具合は無かった。ミナモの時計の建物の扉が砂場の縁に乗って見えるのは、画面の端で切れているだけの見込みが高いので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "6dca936",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48443378150"
+ },
+ {
+  "at": "2026-12-10T01:41:31.185Z",
+  "branch": "claude/autodev-20261210-1021-R1053",
+  "task": "R1053 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚を等倍で、パソコンのメニュー・ボス・戦いの12枚と合わせて見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R884・R937・R631・R648・R427・R940・R640・R655・R872・R942・R941・R409・R490・R936・R343・R542・R833）",
+  "summary": "全章のスクショ157枚を通し、手元のテストに不合格は無かった\n確認役がスマホのタイトルと外の画面の24枚を等倍で見た\nパソコンのメニューとボスと戦いの12枚も見た。新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/1722/mobile-02-mode-select.jpg",
+   "shots/1722/mobile-19-custom-og-credit-card.jpg",
+   "shots/1722/mobile-34-chapter-1-play.jpg",
+   "shots/1722/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "18b790f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48449207288"
  }
 ]
