@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T15:35:58.947Z",
-  "branch": "claude/autodev-20261206-0021-R864",
-  "task": "R864 全章のスクショ156枚を通し、確認役が戦い・ボス・マップの54枚を3つの画面で見たが、新しい不具合は無かった。町の電柱が上の帯の下で切れるのは地図が帯の下へ続く作りなので直さなかった",
-  "summary": "R864 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役が戦い・ボス・マップの54枚を3つの画面で見た。新しい不具合は無かった\n町の電柱が上の帯の下で切れるのは、地図が帯の下へ続く作りなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1513/mobile-02-mode-select.jpg",
-   "shots/1513/mobile-19-custom-og-credit-card.jpg",
-   "shots/1513/mobile-34-chapter-1-play.jpg",
-   "shots/1513/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "e5138a9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47536338601"
- },
- {
   "at": "2026-12-05T15:52:01.460Z",
   "branch": "claude/autodev-20261206-0036-R865",
   "task": "R865 全章のスクショ156枚を通し、確認役がタイトルと章の36枚を3つの画面で見たが、新しい不具合は無かった。塔の中で主人公がキックボードを持たないのは降りる作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "6d71bdc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48458328307"
+ },
+ {
+  "at": "2026-12-10T03:01:16.222Z",
+  "branch": "claude/autodev-20261210-1149-R1057",
+  "task": "R1057 確認役がパソコンの地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1055 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R789・R822・R175・R929・R797・R592・R603・R839・R959・R972・R1027・R914・R833・R868・R873・R924・R473・R825・R884・R835・R798・R421・R596・R640・R872）",
+  "summary": "確認役がパソコンの地図と章の16枚を等倍で見た\nスマホのタイトルと外の画面の24枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1726/mobile-02-mode-select.jpg",
+   "shots/1726/mobile-19-custom-og-credit-card.jpg",
+   "shots/1726/mobile-34-chapter-1-play.jpg",
+   "shots/1726/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "39a1983",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48459755097"
  }
 ]
