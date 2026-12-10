@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T04:48:05.901Z",
-  "branch": "claude/autodev-20261206-1338-R890",
-  "task": "R890 確認役がスマホのカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R889 と同じ通し（ゲームは変えていない）を使った。ソラの札とボス戦の補足が小さいのは R640・R872 の件なので直さなかった",
-  "summary": "R889 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がスマホのカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1542/mobile-02-mode-select.jpg",
-   "shots/1542/mobile-19-custom-og-credit-card.jpg",
-   "shots/1542/mobile-34-chapter-1-play.jpg",
-   "shots/1542/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "551a813",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47609282167"
- },
- {
   "at": "2026-12-06T05:00:13.049Z",
   "branch": "claude/autodev-20261206-1348-R891",
   "task": "R891 確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。スクショは R889 と同じ通し（ゲームは変えていない）を使った。スマホの戦いの上下の空きは画面の縦横比をそろえる作り、案内の文が端末で変わるのも作りどおりなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "9b33949",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48571563899"
+ },
+ {
+  "at": "2026-12-10T15:38:56.517Z",
+  "branch": "claude/autodev-20261211-0021-R1083",
+  "task": "R1083 全章のスクショ156枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R623・R655・R535・R957・R869・R826・R880・R941・R473・R825・R884・R867・R913・R897・R846・R899）",
+  "summary": "全章のスクショ156枚を通し、手元のテストも全部通った\n確認役がパソコンの外の画面と正方形のメニュー・ボス・戦いの36枚を等倍で見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1755/mobile-02-mode-select.jpg",
+   "shots/1755/mobile-19-custom-og-credit-card.jpg",
+   "shots/1755/mobile-34-chapter-1-play.jpg",
+   "shots/1755/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3b9b3ce",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48581051948"
  }
 ]
