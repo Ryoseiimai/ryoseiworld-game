@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T08:50:02.003Z",
-  "branch": "claude/autodev-20261206-1740-R899",
-  "task": "R899 確認役がスマホの外の画面9枚と正方形の画面のタイトルから始まりの4枚を見たが、新しい不具合は無かった。スクショは R898 と同じ通し（ゲームは変えていない）を使った。タイトルとメニューの実績の数の差は R878 の確かめ用の保存、大人モードでも台詞がひらがななのはモード選びの窓に書いたとおりなので直さなかった",
-  "summary": "確認役がスマホの外の画面9枚と正方形の画面の始まり4枚を見て、不具合は無いと答えた\nスクショは R898 と同じ通し（ゲームは変えていない）を使った\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1554/mobile-02-mode-select.jpg",
-   "shots/1554/mobile-19-custom-og-credit-card.jpg",
-   "shots/1554/mobile-34-chapter-1-play.jpg",
-   "shots/1554/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b79136c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47629141015"
- },
- {
   "at": "2026-12-06T09:39:30.969Z",
   "branch": "claude/autodev-20261206-1821-R900",
   "task": "R900 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ミナモの縦の道が地図の下で切れるのは R839・R879 で決めた地図の端なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "cb1b4c3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48642930649"
+ },
+ {
+  "at": "2026-12-10T21:36:36.203Z",
+  "branch": "claude/autodev-20261211-0621-R1093",
+  "task": "R1093 全章のスクショ156枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R833・R912・R640・R556・R458・R914・R826・R884・R836）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し、エラーは無かった\n確認役がスマホのタイトルから外の画面とパソコンのメニュー・ボス・戦いの36枚を見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1766/mobile-02-mode-select.jpg",
+   "shots/1766/mobile-19-custom-og-credit-card.jpg",
+   "shots/1766/mobile-34-chapter-1-play.jpg",
+   "shots/1766/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "72b0f17",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48651589022"
  }
 ]
