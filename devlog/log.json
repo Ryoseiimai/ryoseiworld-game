@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T04:37:21.333Z",
-  "branch": "claude/autodev-20261206-1321-R889",
-  "task": "R889 全章のスクショ156枚を通し、確認役がスマホとパソコンのタイトルから始まりの8枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。ネオンの章で目標のノイズが写らないのは画面の外にあるため（矢印が下を指す）なので直さなかった",
-  "summary": "全章のスクショ156枚を通した（エラーは0件）\n確認役がスマホとパソコンの始まりの8枚と正方形の画面の地図と章の16枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は R493 のとおり止められた",
-  "result": "pass",
-  "shots": [
-   "shots/1541/mobile-02-mode-select.jpg",
-   "shots/1541/mobile-19-custom-og-credit-card.jpg",
-   "shots/1541/mobile-34-chapter-1-play.jpg",
-   "shots/1541/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8fe9c13",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47608274112"
- },
- {
   "at": "2026-12-06T04:48:05.901Z",
   "branch": "claude/autodev-20261206-1338-R890",
   "task": "R890 確認役がスマホのカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R889 と同じ通し（ゲームは変えていない）を使った。ソラの札とボス戦の補足が小さいのは R640・R872 の件なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "feb872d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48569102384"
+ },
+ {
+  "at": "2026-12-10T14:54:43.687Z",
+  "branch": "claude/autodev-20261210-2342-R1082",
+  "task": "R1082 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1081 と同じ通し（ゲームは変えていない）を使った。最初のカラス戦の HP 30/60 は、あとで回復を見せる場面の作り。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R839・R879・R398・R654・R708・R848・R896・R640・R388・R626・R571・R458・R528・R542・R430・R472）",
+  "summary": "確認役が正方形の地図と章とスマホの外の画面の40枚を等倍で見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\n最初のカラス戦の HP が半分なのは、回復を見せる場面の作りとした",
+  "result": "pass",
+  "shots": [
+   "shots/1754/mobile-02-mode-select.jpg",
+   "shots/1754/mobile-19-custom-og-credit-card.jpg",
+   "shots/1754/mobile-34-chapter-1-play.jpg",
+   "shots/1754/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9b33949",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48571563899"
  }
 ]
