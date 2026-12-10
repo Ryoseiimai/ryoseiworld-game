@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T13:36:22.368Z",
-  "branch": "claude/autodev-20261205-2221-R862",
-  "task": "R862 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。町の灰色のもやは人のそばの守護霊、タイトルのアニメのボタンの有無は確かめ用の保存のちがいなので直さなかった",
-  "summary": "R862 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がスマホの52枚を見た。新しい不具合は無かった\n鍵のブランチへの push は許されなかったので、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1510/mobile-02-mode-select.jpg",
-   "shots/1510/mobile-19-custom-og-credit-card.jpg",
-   "shots/1510/mobile-34-chapter-1-play.jpg",
-   "shots/1510/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "94c1f7b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47525114889"
- },
- {
   "at": "2026-12-05T14:39:38.061Z",
   "branch": "claude/autodev-20261205-2321-R863",
   "task": "R863 全章のスクショ156枚を通し、確認役がクイズ・メニュー・設定などの60枚を3つの画面で見たが、新しい不具合は無かった。絆のご褒美の武器は次の台詞で出る作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "05b32b9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48450857792"
+ },
+ {
+  "at": "2026-12-10T02:37:47.492Z",
+  "branch": "claude/autodev-20261210-1121-R1055",
+  "task": "R1055 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R872・R835・R833・R868・R873・R884・R857・R960・R912・R862・R467・R856・R789・R822・R647）",
+  "summary": "確認役がパソコンのタイトルと外の画面の24枚を等倍で見た\n正方形の画面のメニュー・ボス・戦いの12枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1724/mobile-02-mode-select.jpg",
+   "shots/1724/mobile-19-custom-og-credit-card.jpg",
+   "shots/1724/mobile-34-chapter-1-play.jpg",
+   "shots/1724/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "34f9873",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48456612936"
  }
 ]
