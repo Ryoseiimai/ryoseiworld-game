@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T06:41:31.987Z",
-  "branch": "claude/autodev-20261206-1521-R895",
-  "task": "R895 自分の部屋の出口札「← 外へ」は階段の右横にあり、矢印は階段を指していて合っていたので、ゲームは変えず向きを確かめるテストを足した",
-  "summary": "自分の部屋を撮り、出口札の矢印が階段を指すと確かめた\n札の向きと階段との位置を確かめるテストを足した\nゲームは変えないので、直した後のスクショは無い",
-  "result": "pass",
-  "shots": [
-   "shots/1550/mobile-02-mode-select.jpg",
-   "shots/1550/mobile-19-custom-og-credit-card.jpg",
-   "shots/1550/mobile-34-chapter-1-play.jpg",
-   "shots/1550/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1f6f6ae",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47618122608"
- },
- {
   "at": "2026-12-06T07:37:16.657Z",
   "branch": "claude/autodev-20261206-1621-R896",
   "task": "R896 確認役が正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。4章の目標の帯のふちが青いのは塔の中の色、話すボタンが砂場に重なるのは画面に固定したボタンの作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "c9e41fd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48619860352"
+ },
+ {
+  "at": "2026-12-10T19:38:55.194Z",
+  "branch": "claude/autodev-20261211-0421-R1089",
+  "task": "R1089 全章のスクショ156枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R626・R884・R848・R896・R745・R640・R815・R826）",
+  "summary": "全章のスクショ156枚を通し、手元のテストも全部通った\n確認役がパソコンのタイトルから外の画面と正方形の戦いの36枚を見た\n新しい不具合は無かった。気になる所はどれも決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1761/mobile-02-mode-select.jpg",
+   "shots/1761/mobile-19-custom-og-credit-card.jpg",
+   "shots/1761/mobile-34-chapter-1-play.jpg",
+   "shots/1761/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "99b140a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48628790307"
  }
 ]
