@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T02:47:53.109Z",
-  "branch": "claude/autodev-20261206-1138-R885",
-  "task": "R885 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの外の画面9枚を見たが、新しい不具合は無かった。スクショは R884 と同じ通し（ゲームは変えていない）を使った。ボス戦の補足と戦いの札が小さいのは R640・R872 の件なので直さなかった",
-  "summary": "R884 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がスマホのメニュー・ボス・戦いとパソコンの外の画面の21枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は決まりで止めた",
-  "result": "pass",
-  "shots": [
-   "shots/1537/mobile-02-mode-select.jpg",
-   "shots/1537/mobile-19-custom-og-credit-card.jpg",
-   "shots/1537/mobile-34-chapter-1-play.jpg",
-   "shots/1537/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c89d2db",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47599311290"
- },
- {
   "at": "2026-12-06T02:58:15.054Z",
   "branch": "claude/autodev-20261206-1148-R886",
   "task": "R886 確認役がパソコンの地図と章の16枚と正方形の画面のタイトルから始まりの4枚を見たが、新しい不具合は無かった。スクショは R884 と同じ通し（ゲームは変えていない）を使った。ミナモの横の白い帯はノイズを静める話の帯（R175・R784）、最初の戦いで HP が30/60なのは回復の呼び出しを教えるためにコードで30にしている作りなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "95f11a3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48549685042"
+ },
+ {
+  "at": "2026-12-10T13:36:21.209Z",
+  "branch": "claude/autodev-20261210-2221-R1078",
+  "task": "R1078 全章のスクショ156枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R924・R823・R912・R826・R779・R640・R631・R834・R836）。鍵の枝への push は決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、手元のテストも全部通った\n確認役がパソコンの外の画面と正方形の戦いの36枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1750/mobile-02-mode-select.jpg",
+   "shots/1750/mobile-19-custom-og-credit-card.jpg",
+   "shots/1750/mobile-34-chapter-1-play.jpg",
+   "shots/1750/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4bd7f1d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48556544175"
  }
 ]
