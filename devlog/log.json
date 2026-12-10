@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T11:37:19.565Z",
-  "branch": "claude/autodev-20261205-2021-R858",
-  "task": "R858 全章のスクショ156枚を通し、確認役が正方形の画面の52枚を見た。挙がった3つを確かめた。タイトルと窓で実績の数がちがうのは、タイトルを撮った後にチャレンジで実績が増える確かめ用の順（R826）、ランクの札の人の灰色の顔は作りの意図（R837）、タイトル左端の主人公は横切る途中なので、どれも直さなかった",
-  "summary": "全章を通してスクショを156枚撮った。エラーは無く、手元の test_v5 も全部通った\n確認役が正方形の画面の52枚を見て3つ挙げた。どれも前に確かめた作りだった\n鍵の枝へは push しない決まりのまま進めた（R493 の件）",
-  "result": "pass",
-  "shots": [
-   "shots/1506/mobile-02-mode-select.jpg",
-   "shots/1506/mobile-19-custom-og-credit-card.jpg",
-   "shots/1506/mobile-34-chapter-1-play.jpg",
-   "shots/1506/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "93981be",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47514599890"
- },
- {
   "at": "2026-12-05T11:49:43.509Z",
   "branch": "claude/autodev-20261205-2038-R859",
   "task": "R859 全章のスクショを確認役がスマホの52枚で見たが、新しい不具合は無かった。章の札の上で家とコンビニの足元が札の縁に付くのは、R833 で確かめた形なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "4012094",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48439920777"
+ },
+ {
+  "at": "2026-12-10T00:49:28.265Z",
+  "branch": "claude/autodev-20261210-0938-R1051",
+  "task": "R1051 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1050 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R779・R655・R631・R846・R502・R621・R894・R727・R1027・R701・R695・R869・R691・R895・R868）",
+  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\nパソコンの地図と章の16枚も見た。スクショは R1050 と同じ通しを使った\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1720/mobile-02-mode-select.jpg",
+   "shots/1720/mobile-19-custom-og-credit-card.jpg",
+   "shots/1720/mobile-34-chapter-1-play.jpg",
+   "shots/1720/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1d2d9b2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48441770026"
  }
 ]
