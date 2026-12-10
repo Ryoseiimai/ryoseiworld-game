@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T07:37:16.657Z",
-  "branch": "claude/autodev-20261206-1621-R896",
-  "task": "R896 確認役が正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。4章の目標の帯のふちが青いのは塔の中の色、話すボタンが砂場に重なるのは画面に固定したボタンの作りなので直さなかった",
-  "summary": "全章を通してスクショ157枚を撮った（smoke は合格）\n確認役が正方形の画面の地図と章の16枚を見て、不具合は無いと答えた\n鍵の枝への push はルーチンの決まりで止められたので、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1551/mobile-02-mode-select.jpg",
-   "shots/1551/mobile-19-custom-og-credit-card.jpg",
-   "shots/1551/mobile-34-chapter-1-play.jpg",
-   "shots/1551/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0bc7d20",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47622983746"
- },
- {
   "at": "2026-12-06T07:49:12.967Z",
   "branch": "claude/autodev-20261206-1637-R897",
   "task": "R897 確認役がパソコンのメニューと戦いの12枚を見たが、新しい不具合は無かった。BUG KING がコマンド式の戦いで出るのは確認用の台本が作る場面（遊ぶ時はシューティング）、英字の名前の後の空白は作りどおりなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "99b140a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48628790307"
+ },
+ {
+  "at": "2026-12-10T19:51:28.853Z",
+  "branch": "claude/autodev-20261211-0439-R1090",
+  "task": "R1090 確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1089 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R914・R473・R825・R833・R884・R923・R535・R789・R705・R503）",
+  "summary": "確認役がスマホのタイトルから外の画面とパソコンの地図と章の40枚を見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\n気になる所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1762/mobile-02-mode-select.jpg",
+   "shots/1762/mobile-19-custom-og-credit-card.jpg",
+   "shots/1762/mobile-34-chapter-1-play.jpg",
+   "shots/1762/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ca7c897",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48631136480"
  }
 ]
