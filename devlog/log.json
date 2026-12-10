@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T03:38:44.346Z",
-  "branch": "claude/autodev-20261206-1221-R887",
-  "task": "R887 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚と正方形の画面の外の画面9枚を見たが、新しい不具合は無かった。章の始めに札が写らないのは debugStartChapter で地図へ直に飛ぶ撮り方、実績の「言葉を10個集めた（未達成）」は R862・R867 の確かめ用の保存なので直さなかった",
-  "summary": "全章のスクショ156枚を通した（エラーは0件）\n確認役がスマホの地図と章と正方形の画面の外の画面の25枚を見た\n挙がった2つは撮り方と確かめ用の保存の作りで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1539/mobile-02-mode-select.jpg",
-   "shots/1539/mobile-19-custom-og-credit-card.jpg",
-   "shots/1539/mobile-34-chapter-1-play.jpg",
-   "shots/1539/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ba3cda5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47603417775"
- },
- {
   "at": "2026-12-06T03:49:23.680Z",
   "branch": "claude/autodev-20261206-1239-R888",
   "task": "R888 確認役がパソコンと正方形の画面のカスタム場面22枚を見たが、新しい不具合は無かった。スクショは R887 と同じ通し（ゲームは変えていない）を使った。きずなの場面で HP が30と60に分かれるのは直前の召喚の場面の練習の戦い（R886）の続きの状態、♥3から「次は♥5」は bondHint のごほうびの表どおりなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "831c9f7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48558594771"
+ },
+ {
+  "at": "2026-12-10T14:03:22.652Z",
+  "branch": "claude/autodev-20261210-2247-R1080",
+  "task": "R1080 全章のスクショ156枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R833・R823・R768・R690・R869・R969）。スマホのボス戦の上下の暗い帯は縦長の画面を縮めた時の余白",
+  "summary": "全章のスクショ156枚を通し直し、自動確認の形でも不合格は無かった\n確認役が正方形の外の画面とスマホの戦いの36枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1752/mobile-02-mode-select.jpg",
+   "shots/1752/mobile-19-custom-og-credit-card.jpg",
+   "shots/1752/mobile-34-chapter-1-play.jpg",
+   "shots/1752/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "502416e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48561422021"
  }
 ]
