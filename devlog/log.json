@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T05:00:13.049Z",
-  "branch": "claude/autodev-20261206-1348-R891",
-  "task": "R891 確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。スクショは R889 と同じ通し（ゲームは変えていない）を使った。スマホの戦いの上下の空きは画面の縦横比をそろえる作り、案内の文が端末で変わるのも作りどおりなので直さなかった",
-  "summary": "R889 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1543/mobile-02-mode-select.jpg",
-   "shots/1543/mobile-19-custom-og-credit-card.jpg",
-   "shots/1543/mobile-34-chapter-1-play.jpg",
-   "shots/1543/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f476fc0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47610099407"
- },
- {
   "at": "2026-12-06T05:36:40.169Z",
   "branch": "claude/autodev-20261206-1421-R892",
   "task": "R892 全章のスクショ156枚を通し、確認役がパソコンのカスタム場面11枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。選んだ答えの後ろの「。」は選択肢のボタンと同じ言葉を出す作り、修理屋さんが〔友〕なのは ch1.js のデータどおり、記録の場面の目標の札は場面の用意のしかたなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "3b9b3ce",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48581051948"
+ },
+ {
+  "at": "2026-12-10T15:53:00.989Z",
+  "branch": "claude/autodev-20261211-0039-R1084",
+  "task": "R1084 確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1083 と同じ通し（ゲームは変えていない）を使った。スマホの字が小さく見える件は判断待ちの R640。ほかの気になる所はどれも今までに決めた作り（R839・R413・R844・R528・R694・R868・R798・R846・R631・R390・R392・R399・R647・R623）",
+  "summary": "確認役がスマホの地図と章とパソコンのメニュー・ボス・戦いの28枚を等倍で見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\nスマホの字が小さく見える件は、判断待ちの R640 のままにした",
+  "result": "pass",
+  "shots": [
+   "shots/1756/mobile-02-mode-select.jpg",
+   "shots/1756/mobile-19-custom-og-credit-card.jpg",
+   "shots/1756/mobile-34-chapter-1-play.jpg",
+   "shots/1756/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "75d9384",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48583668208"
  }
 ]
