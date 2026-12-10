@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T19:48:59.165Z",
-  "branch": "claude/autodev-20261206-0437-R872",
-  "task": "R872 全章のスクショを確認役がパソコンとスマホの章・ボス・戦いの40枚で見たが、新しい不具合は無かった。ボス戦のソラの漢字の文は大人モードのひとこと、戦いのソラの札はコードで24pxでスマホの縮みは R640 の件、眠る敵の顔は R647 の作り、BUG KING は物語の名前なので直さなかった",
-  "summary": "確認役がパソコンとスマホの章・ボス・戦いの40枚を見た\n戦いのソラの札はコードで24pxで、スマホで小さく見えるのは R640 の件\nほかに挙がった物も前の回で決めた作りどおりで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1523/mobile-02-mode-select.jpg",
-   "shots/1523/mobile-19-custom-og-credit-card.jpg",
-   "shots/1523/mobile-34-chapter-1-play.jpg",
-   "shots/1523/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "04bdb39",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47560886739"
- },
- {
   "at": "2026-12-05T20:01:17.609Z",
   "branch": "claude/autodev-20261206-0450-R873",
   "task": "R873 全章のスクショを確認役がパソコンのタイトルから地図までの32枚で見たが、新しい不具合は無かった。章の札の上の家とコンビニは R833・R868 で決めた共通の絵、大人モードの「きずな」は R352 で名前を変えない言葉と決めた物、ネオンの街灯の柱は R807 で足を歩道に乗せた形なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "a1188a8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48497399746"
+ },
+ {
+  "at": "2026-12-10T08:40:26.415Z",
+  "branch": "claude/autodev-20261210-1721-R1066",
+  "task": "R1066 全章のスクショ157枚を通し、確認役が正方形の画面の地図と章の16枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R857・R930・R708・R779・R640・R858・R826・R815・R824・R443・R528・R592・R839・R768・R774・R833・R727・R834・R780）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ157枚を通した\n確認役が正方形の地図と章、パソコンの外の画面の40枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた",
+  "result": "pass",
+  "shots": [
+   "shots/1736/mobile-02-mode-select.jpg",
+   "shots/1736/mobile-19-custom-og-credit-card.jpg",
+   "shots/1736/mobile-34-chapter-1-play.jpg",
+   "shots/1736/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f14f6c7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48505361309"
  }
 ]
