@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T03:49:23.680Z",
-  "branch": "claude/autodev-20261206-1239-R888",
-  "task": "R888 確認役がパソコンと正方形の画面のカスタム場面22枚を見たが、新しい不具合は無かった。スクショは R887 と同じ通し（ゲームは変えていない）を使った。きずなの場面で HP が30と60に分かれるのは直前の召喚の場面の練習の戦い（R886）の続きの状態、♥3から「次は♥5」は bondHint のごほうびの表どおりなので直さなかった",
-  "summary": "R887 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がパソコンと正方形の画面のカスタム場面の22枚を見た\n挙がった HP の差と♥5の案内は作りどおりで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1540/mobile-02-mode-select.jpg",
-   "shots/1540/mobile-19-custom-og-credit-card.jpg",
-   "shots/1540/mobile-34-chapter-1-play.jpg",
-   "shots/1540/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9726642",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47604475652"
- },
- {
   "at": "2026-12-06T04:37:21.333Z",
   "branch": "claude/autodev-20261206-1321-R889",
   "task": "R889 全章のスクショ156枚を通し、確認役がスマホとパソコンのタイトルから始まりの8枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。ネオンの章で目標のノイズが写らないのは画面の外にあるため（矢印が下を指す）なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "502416e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48561422021"
+ },
+ {
+  "at": "2026-12-10T14:42:14.067Z",
+  "branch": "claude/autodev-20261210-2321-R1081",
+  "task": "R1081 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R839・R879・R939・R528・R848・R896・R779・R633・R647・R754・R596）",
+  "summary": "全章のスクショ156枚を通し、手元のテストにも不合格は無かった\n確認役がスマホの地図と章とパソコンの戦いの28枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1753/mobile-02-mode-select.jpg",
+   "shots/1753/mobile-19-custom-og-credit-card.jpg",
+   "shots/1753/mobile-34-chapter-1-play.jpg",
+   "shots/1753/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "feb872d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48569102384"
  }
 ]
