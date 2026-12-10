@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T21:54:25.081Z",
-  "branch": "claude/autodev-20261206-0645-R877",
-  "task": "R877 確認役がパソコンの地図と章の18枚と正方形の画面の外の画面24枚を見たが、新しい不具合は無かった。スクショは R876 と同じ通し（ゲームは変えていない）を使った。戦いの「デバッグ！HPが戻った」は R535 で決めた文、クレジットの作った人の欄は作りなので直さなかった",
-  "summary": "確認役がパソコンの地図と章の18枚を見た\n確認役が正方形の画面の外の画面24枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1528/mobile-02-mode-select.jpg",
-   "shots/1528/mobile-19-custom-og-credit-card.jpg",
-   "shots/1528/mobile-34-chapter-1-play.jpg",
-   "shots/1528/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "007a645",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47573006220"
- },
- {
   "at": "2026-12-05T22:38:15.116Z",
   "branch": "claude/autodev-20261206-0721-R878",
   "task": "R878 全章のスクショ156枚を通し、確認役がスマホのタイトルから外の画面までの24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。タイトルとメニューで実績の数がちがうのは確かめ用の保存のちがい（R862）なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "04e1970",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48525174141"
+ },
+ {
+  "at": "2026-12-10T10:48:49.333Z",
+  "branch": "claude/autodev-20261210-1937-R1071",
+  "task": "R1071 確認役がスマホの地図と章の16枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1070 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R834・R839・R879・R640・R828・R675・R833・R835・R398・R413・R592・R779・R930・R884・R857・R473・R825・R868・R12・R13）",
+  "summary": "確認役がスマホの地図と章の16枚を等倍で見た\nパソコンのタイトルからカスタム場面と外の画面の24枚も等倍で見た\n新しい不具合は無かった。スクショは R1070 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1742/mobile-02-mode-select.jpg",
+   "shots/1742/mobile-19-custom-og-credit-card.jpg",
+   "shots/1742/mobile-34-chapter-1-play.jpg",
+   "shots/1742/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "8bfb18a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48527211631"
  }
 ]
