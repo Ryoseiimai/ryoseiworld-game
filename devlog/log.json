@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T11:49:43.509Z",
-  "branch": "claude/autodev-20261205-2038-R859",
-  "task": "R859 全章のスクショを確認役がスマホの52枚で見たが、新しい不具合は無かった。章の札の上で家とコンビニの足元が札の縁に付くのは、R833 で確かめた形なので直さなかった",
-  "summary": "R858 で全章を通してスクショを156枚撮った。エラーは無く、test_v5 も全部通った\nR858 は正方形の52枚、R859 はスマホの52枚を確認役が見た。新しい不具合は無かった\n鍵の枝へは push しない決まりのまま進めた（R493 の件）",
-  "result": "pass",
-  "shots": [
-   "shots/1507/mobile-02-mode-select.jpg",
-   "shots/1507/mobile-19-custom-og-credit-card.jpg",
-   "shots/1507/mobile-34-chapter-1-play.jpg",
-   "shots/1507/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "22785d5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47515634462"
- },
- {
   "at": "2026-12-05T12:36:18.381Z",
   "branch": "claude/autodev-20261205-2121-R860",
   "task": "R860 全章のスクショ156枚を通し、確認役がパソコンの52枚を見たが、新しい不具合は無かった。クイズの外れの答えは別の言葉の意味を混ぜる作り、「電池」の字は24pxなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "1d2d9b2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48441770026"
+ },
+ {
+  "at": "2026-12-10T01:00:15.697Z",
+  "branch": "claude/autodev-20261210-0950-R1052",
+  "task": "R1052 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を、4枚ずつ並べた縮小の一覧で見たが、新しい不具合は無かった。等倍では見ていないので細かい字の欠けは次の回で見る。スクショは R1050 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R845・R844・R413・R503・R701・R839・R691・R695・R431・R471・R473・R825・R856・R623・R626）",
+  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n正方形の画面の地図と章の16枚も見た。どちらも縮小の一覧で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1721/mobile-02-mode-select.jpg",
+   "shots/1721/mobile-19-custom-og-credit-card.jpg",
+   "shots/1721/mobile-34-chapter-1-play.jpg",
+   "shots/1721/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "6dca936",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48443378150"
  }
 ]
