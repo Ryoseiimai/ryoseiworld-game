@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T01:38:18.146Z",
-  "branch": "claude/autodev-20261206-1021-R882",
-  "task": "R882 全章のスクショ156枚を通し、確認役がスマホのカスタム場面20枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。召喚の間に敵の絵が消えるのは castHide の作り、実績の「言葉」は R867 で決めた形なので直さなかった",
-  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役がスマホのカスタム場面と正方形の画面の地図と章の36枚を見た\n新しい不具合は無く、ゲームは変えていない。鍵の枝への push は決まりで止めた",
-  "result": "pass",
-  "shots": [
-   "shots/1533/mobile-02-mode-select.jpg",
-   "shots/1533/mobile-19-custom-og-credit-card.jpg",
-   "shots/1533/mobile-34-chapter-1-play.jpg",
-   "shots/1533/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5f46c26",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47593228829"
- },
- {
   "at": "2026-12-06T01:50:10.878Z",
   "branch": "claude/autodev-20261206-1039-R883",
   "task": "R883 確認役が正方形の画面のカスタム場面20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R882 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウの台詞が絵より先に出るのは R173 の件、アニメのボタンの有無は R862 の確かめ用の保存のちがいなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "5c2bee0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48539149804"
+ },
+ {
+  "at": "2026-12-10T12:35:47.712Z",
+  "branch": "claude/autodev-20261210-2121-R1075",
+  "task": "R1075 全章のスクショ156枚を通し、確認役がパソコンの地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R640・R834・R839・R879・R398・R488・R686・R727・R784）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通した。ゲームは変えていない\n確認役がパソコンの地図と章とスマホのタイトルから外の画面の40枚を見た。新しい不具合は無かった\n鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1747/mobile-02-mode-select.jpg",
+   "shots/1747/mobile-19-custom-og-credit-card.jpg",
+   "shots/1747/mobile-34-chapter-1-play.jpg",
+   "shots/1747/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "96f7d85",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48545773335"
  }
 ]
