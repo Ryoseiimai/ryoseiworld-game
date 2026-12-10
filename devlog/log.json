@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T12:50:31.925Z",
-  "branch": "claude/autodev-20261205-2137-R861",
-  "task": "R861 全章のスクショを確認役が正方形の画面の52枚で見たが、新しい不具合は無かった。ミナモの時計の建物の扉が砂場の縁に乗って見えるのは、画面の端で切れているだけの見込みが高いので直さなかった",
-  "summary": "R860 で全章を通してスクショを156枚撮った。エラーは無かった\nR860 はパソコンの52枚、R861 は正方形の52枚を確認役が見た。新しい不具合は無かった\nR861 は v5 が変わっていないので、R860 のスクショを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1509/mobile-02-mode-select.jpg",
-   "shots/1509/mobile-19-custom-og-credit-card.jpg",
-   "shots/1509/mobile-34-chapter-1-play.jpg",
-   "shots/1509/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "37b99f7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47520888089"
- },
- {
   "at": "2026-12-05T13:36:22.368Z",
   "branch": "claude/autodev-20261205-2221-R862",
   "task": "R862 全章のスクショ156枚を通し、確認役がスマホの52枚を見たが、新しい不具合は無かった。町の灰色のもやは人のそばの守護霊、タイトルのアニメのボタンの有無は確かめ用の保存のちがいなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "18b790f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48449207288"
+ },
+ {
+  "at": "2026-12-10T01:53:29.802Z",
+  "branch": "claude/autodev-20261210-1042-R1054",
+  "task": "R1054 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1053 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R884・R833・R443・R915・R930・R380・R175・R248・R504・R292・R413・R542・R880・R941）",
+  "summary": "確認役が正方形の画面のタイトルと外の画面の24枚を等倍で見た\nスマホの地図と章の16枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1723/mobile-02-mode-select.jpg",
+   "shots/1723/mobile-19-custom-og-credit-card.jpg",
+   "shots/1723/mobile-34-chapter-1-play.jpg",
+   "shots/1723/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "05b32b9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48450857792"
  }
 ]
