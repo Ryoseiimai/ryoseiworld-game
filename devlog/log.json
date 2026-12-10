@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T15:52:01.460Z",
-  "branch": "claude/autodev-20261206-0036-R865",
-  "task": "R865 全章のスクショ156枚を通し、確認役がタイトルと章の36枚を3つの画面で見たが、新しい不具合は無かった。塔の中で主人公がキックボードを持たないのは降りる作りなので直さなかった",
-  "summary": "R865 で全章を通してスクショを156枚撮った。エラーは無かった\n確認役がタイトルと章の36枚を3つの画面で見た。新しい不具合は無かった\n章の札を撮るはずの4枚に札が写っていなかった。撮る前に札が消えている見込み",
-  "result": "pass",
-  "shots": [
-   "shots/1514/mobile-02-mode-select.jpg",
-   "shots/1514/mobile-19-custom-og-credit-card.jpg",
-   "shots/1514/mobile-34-chapter-1-play.jpg",
-   "shots/1514/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3a79186",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47537794819"
- },
- {
   "at": "2026-12-05T16:52:28.841Z",
   "branch": "claude/autodev-20261206-0121-R866",
   "task": "R866 メニューの題が「ソラと一休み」で、中の一時停止の「一休み」ボタンと同じ言葉だったので、題を開くボタンと同じ「メニュー」にした。確認役が挙げた仲間の3つの呼び名は R837 で決めた形なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "39a1983",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48459755097"
+ },
+ {
+  "at": "2026-12-10T04:38:50.439Z",
+  "branch": "claude/autodev-20261210-1321-R1058",
+  "task": "R1058 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R655・R708・R779・R835・R857・R890・R502・R631・R675・R897・R789・R848・R621・R815・R833・R868・R828・R884・R826・R878・R867）",
+  "summary": "全章を通し、スクショを157枚とった\n確認役がパソコンのメニューとボスと戦いの12枚と正方形のタイトルと外の画面の24枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1728/mobile-02-mode-select.jpg",
+   "shots/1728/mobile-19-custom-og-credit-card.jpg",
+   "shots/1728/mobile-34-chapter-1-play.jpg",
+   "shots/1728/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2da6b21",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48472387077"
  }
 ]
