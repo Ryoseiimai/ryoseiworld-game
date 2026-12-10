@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T02:58:15.054Z",
-  "branch": "claude/autodev-20261206-1148-R886",
-  "task": "R886 確認役がパソコンの地図と章の16枚と正方形の画面のタイトルから始まりの4枚を見たが、新しい不具合は無かった。スクショは R884 と同じ通し（ゲームは変えていない）を使った。ミナモの横の白い帯はノイズを静める話の帯（R175・R784）、最初の戦いで HP が30/60なのは回復の呼び出しを教えるためにコードで30にしている作りなので直さなかった",
-  "summary": "R884 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がパソコンの地図と章と正方形の画面の始まりの20枚を見た\n挙がった白い帯と HP 30/60 は作りどおりで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1538/mobile-02-mode-select.jpg",
-   "shots/1538/mobile-19-custom-og-credit-card.jpg",
-   "shots/1538/mobile-34-chapter-1-play.jpg",
-   "shots/1538/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d6faea7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47600172979"
- },
- {
   "at": "2026-12-06T03:38:44.346Z",
   "branch": "claude/autodev-20261206-1221-R887",
   "task": "R887 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚と正方形の画面の外の画面9枚を見たが、新しい不具合は無かった。章の始めに札が写らないのは debugStartChapter で地図へ直に飛ぶ撮り方、実績の「言葉を10個集めた（未達成）」は R862・R867 の確かめ用の保存なので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "4bd7f1d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48556544175"
+ },
+ {
+  "at": "2026-12-10T13:47:03.370Z",
+  "branch": "claude/autodev-20261210-2236-R1079",
+  "task": "R1079 確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1078 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R768・R640・R467・R473・R833・R823・R912・R839・R503・R646・R865・R458）",
+  "summary": "確認役がスマホの外の画面とパソコンの地図と章の40枚を等倍で見た\nスクショは前の件と同じ通しを使った。新しい不具合は無かった\n鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1751/mobile-02-mode-select.jpg",
+   "shots/1751/mobile-19-custom-og-credit-card.jpg",
+   "shots/1751/mobile-34-chapter-1-play.jpg",
+   "shots/1751/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "831c9f7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48558594771"
  }
 ]
