@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T18:39:38.539Z",
-  "branch": "claude/autodev-20261206-0321-R869",
-  "task": "R869 全章のスクショ156枚を通し、確認役が8つの地図の24枚を3つの画面で見たが、新しい不具合は無かった。町の話すボタンが砂場に少しかぶるのは透ける作り、ミナモのバス停は町の飾りなので直さなかった",
-  "summary": "全章を通してスクショを撮り、確認役が8つの地図の24枚を見た\n挙がった3つは小さく、ボタンが透ける作りなどで作りどおりだった\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1519/mobile-02-mode-select.jpg",
-   "shots/1519/mobile-19-custom-og-credit-card.jpg",
-   "shots/1519/mobile-34-chapter-1-play.jpg",
-   "shots/1519/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "104953a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47553911243"
- },
- {
   "at": "2026-12-05T18:59:54.855Z",
   "branch": "claude/autodev-20261206-0341-R870",
   "task": "R870 全章のスクショ156枚を通し、確認役がスマホの遊び場面と戦いなど36枚を見たが、新しい不具合は無かった。シェアの窓のメニューにチャレンジが無いのは確かめ用の仮のメニューなので直さなかった",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "3f7d71c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48488127713"
+ },
+ {
+  "at": "2026-12-10T06:51:32.587Z",
+  "branch": "claude/autodev-20261210-1541-R1063",
+  "task": "R1063 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1062 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R828・R655・R779・R631・R846・R502・R621・R822・R835・R905・R504・R833・R868・R473・R825・R884・R857・R789）",
+  "summary": "確認役がスマホのメニューとボスと戦いの12枚を等倍で見た\nパソコンのタイトルと外の画面の24枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
+  "result": "pass",
+  "shots": [
+   "shots/1733/mobile-02-mode-select.jpg",
+   "shots/1733/mobile-19-custom-og-credit-card.jpg",
+   "shots/1733/mobile-34-chapter-1-play.jpg",
+   "shots/1733/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d44b5e5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48489566717"
  }
 ]
