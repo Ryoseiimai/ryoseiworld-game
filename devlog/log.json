@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T06:33:11.129Z",
-  "branch": "claude/autodev-20261206-1521-R895",
-  "task": "R895 自分の部屋の出口札「← 外へ」は階段の右横にあり、矢印は階段を指していて合っていたので、ゲームは変えず向きを確かめるテストを足した",
-  "summary": "自分の部屋を撮り、出口札の矢印が階段を指すと確かめた\n札の向きと階段との位置を確かめるテストを足した\n鍵のブランチは push できないので、鍵を取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1548/mobile-02-mode-select.jpg",
-   "shots/1548/mobile-19-custom-og-credit-card.jpg",
-   "shots/1548/mobile-34-chapter-1-play.jpg",
-   "shots/1548/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "38be032",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47617801678"
- },
- {
   "at": "2026-12-06T06:41:31.987Z",
   "branch": "claude/autodev-20261206-1521-R895",
   "task": "R895 自分の部屋の出口札「← 外へ」は階段の右横にあり、矢印は階段を指していて合っていたので、ゲームは変えず向きを確かめるテストを足した",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "0a40ca3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48617617402"
+ },
+ {
+  "at": "2026-12-10T18:54:25.779Z",
+  "branch": "claude/autodev-20261211-0343-R1088",
+  "task": "R1088 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1087 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り",
+  "summary": "確認役が正方形のタイトルから外の画面とスマホの地図と章の40枚を見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\n鍵の枝への push は決まりで止められたので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1760/mobile-02-mode-select.jpg",
+   "shots/1760/mobile-19-custom-og-credit-card.jpg",
+   "shots/1760/mobile-34-chapter-1-play.jpg",
+   "shots/1760/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "c9e41fd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48619860352"
  }
 ]
