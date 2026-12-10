@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T05:48:42.132Z",
-  "branch": "claude/autodev-20261206-1437-R893",
-  "task": "R893 確認役がパソコンの外の画面9枚と正方形の画面のカスタム場面11枚を見たが、新しい不具合は無かった。スクショは R892 と同じ通し（ゲームは変えていない）を使った。妹の♥2が「お小遣い」なのは家族のお金をお小遣いと呼ぶ SPEC_V6 の2どおり、続きが第4章で実績1なのは撮影用の保存のため、主人公が街灯に重なるのは横切る途中の一枚なので直さなかった",
-  "summary": "R892 と同じ全章のスクショの通しを使った（エラーは0件）\n確認役がパソコンの外の画面と正方形の画面のカスタム場面の20枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1545/mobile-02-mode-select.jpg",
-   "shots/1545/mobile-19-custom-og-credit-card.jpg",
-   "shots/1545/mobile-34-chapter-1-play.jpg",
-   "shots/1545/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "943c80c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47614130518"
- },
- {
   "at": "2026-12-06T06:01:52.482Z",
   "branch": "claude/autodev-20261206-1449-R894",
   "task": "R894 確認役がパソコンの地図と章の16枚とスマホのタイトルから始まりの4枚を見た。スクショは R892 と同じ通し（ゲームは変えていない）を使った。3章の白い点の帯は町のノイズの帯（R175 など）、札と上の欄の文字はコードで24px（測った字の高さが小さいのは字の形のため）なので直さなかった。自分の部屋の出口札の矢印は次の件にした",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "d27b5f9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48604502559"
+ },
+ {
+  "at": "2026-12-10T17:50:00.858Z",
+  "branch": "claude/autodev-20261211-0238-R1086",
+  "task": "R1086 確認役がパソコンの地図と章の16枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1085 と同じ通し（ゲームは変えていない）を使った。タイトルの実績 5/12 とメニューの 7/12 の差は、確かめの場面を順に流す間に実績が増えたため。ほかの気になる所はどれも今までに決めた作りか判断待ちの件（R691・R695・R701）",
+  "summary": "確認役がパソコンの地図と章と正方形のタイトルから外の画面の40枚を等倍で見た\n新しい不具合は無かった。実績の数の差は確かめの場面の順のためだった\n鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1758/mobile-02-mode-select.jpg",
+   "shots/1758/mobile-19-custom-og-credit-card.jpg",
+   "shots/1758/mobile-34-chapter-1-play.jpg",
+   "shots/1758/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "fe0c72d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48606907021"
  }
 ]
