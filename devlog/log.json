@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-05T23:35:43.691Z",
-  "branch": "claude/autodev-20261206-0821-R880",
-  "task": "R880 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからメニューまでの17枚を見たが、新しい不具合は無かった。灰色のノイズ・横切る途中の主人公・実績の数の差・話すボタンのかぶりは R860〜R879 で見送った物なので直さなかった",
-  "summary": "全章のスクショ156枚を通し、エラーは0件だった\n確認役が正方形の画面のタイトルからメニューまでの17枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1531/mobile-02-mode-select.jpg",
-   "shots/1531/mobile-19-custom-og-credit-card.jpg",
-   "shots/1531/mobile-34-chapter-1-play.jpg",
-   "shots/1531/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0f2544c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47582474089"
- },
- {
   "at": "2026-12-06T00:57:28.481Z",
   "branch": "claude/autodev-20261206-0941-R881",
   "task": "R881 全章のスクショ156枚を通し、確認役がスマホのメニューとボスの8枚とパソコンのカスタム場面の11枚を見たが、新しい不具合は無かった。一番小さい文字は約23.4pxで、24pxの境目に近い（ゲームは変えていない）",
@@ -2993,5 +2978,20 @@
   ],
   "sha": "d45df64",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48535582440"
+ },
+ {
+  "at": "2026-12-10T11:47:03.054Z",
+  "branch": "claude/autodev-20261210-2021-R1073",
+  "task": "R1073 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R623・R779・R857・R823・R835・R626・R815・R640・R87・R648・R647・R941・R899・R912・R633・R836）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し、不合格は無かった\n確認役が正方形の画面のタイトルから外の画面とパソコンのメニュー・ボス・戦いの36枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1745/mobile-02-mode-select.jpg",
+   "shots/1745/mobile-19-custom-og-credit-card.jpg",
+   "shots/1745/mobile-34-chapter-1-play.jpg",
+   "shots/1745/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "be087c0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48535765544"
  }
 ]
