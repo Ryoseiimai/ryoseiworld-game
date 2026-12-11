@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T10:53:14.650Z",
-  "branch": "claude/autodev-20261206-1943-R903",
-  "task": "R903 確認役が正方形の画面の外の画面9枚とパソコンの地図8枚を見たが、新しい不具合は無かった。スクショは R902 と同じ通し（ゲームは変えていない）を使った。部屋の札の「← 外へ」は R528、交差点の街灯は R807 で決めた形なので直さなかった",
-  "summary": "前の回の2本目の枝（R901）を main に合わせ、R902 と R903 で全章のスクショを確認役が見た\nR903 は正方形の画面の外の画面9枚とパソコンの地図8枚を見た。新しい不具合は無かった\n同時に動かない鍵の枝は claude/autodev- で始まらないので、今回は鍵を取らなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1561/mobile-02-mode-select.jpg",
-   "shots/1561/mobile-19-custom-og-credit-card.jpg",
-   "shots/1561/mobile-34-chapter-1-play.jpg",
-   "shots/1561/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c77566d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47640072425"
- },
- {
   "at": "2026-12-06T11:36:49.860Z",
   "branch": "claude/autodev-20261206-2021-R904",
   "task": "R904 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルから始まりの4枚を見たが、新しい不具合は無かった。メニューのデバッグの釦は遊ぶ人向けの版では出ない作り、ボス戦ごとのキックボードの文は始めに必ず出す演出なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ba841de",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48675719255"
+ },
+ {
+  "at": "2026-12-11T00:39:14.140Z",
+  "branch": "claude/autodev-20261211-0921-R1099",
+  "task": "R1099 全章のスクショ156枚を通し直し、確認役がパソコンのカスタム場面の後半と外の画面の12枚とスマホのタイトルからカスタム場面の前半の12枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R473・R825・R833・R884・R912・R880・R930・R535・R869・R914）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がパソコンのカスタム場面の後半と外の画面とスマホのタイトルから前半の24枚を見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1772/mobile-02-mode-select.jpg",
+   "shots/1772/mobile-19-custom-og-credit-card.jpg",
+   "shots/1772/mobile-34-chapter-1-play.jpg",
+   "shots/1772/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ef7f742",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48682125027"
  }
 ]
