@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T01:46:55.616Z",
-  "branch": "claude/autodev-20261207-1036-R922",
-  "task": "R922 確認役がパソコンのカスタム場面と外の画面20枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。ランクの札「86位」は ch3.js のデータどおり、きずなの次の目標はごほうびの無い段を飛ばす作りなので直さなかった",
-  "summary": "確認役がパソコンのカスタム場面と外の画面20枚を見た\n確認役がスマホの地図と章16枚を見た（スクショは R921 の通しを使った）\n新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/1581/mobile-02-mode-select.jpg",
-   "shots/1581/mobile-19-custom-og-credit-card.jpg",
-   "shots/1581/mobile-34-chapter-1-play.jpg",
-   "shots/1581/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b2542c9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47730310347"
- },
- {
   "at": "2026-12-07T01:59:39.139Z",
   "branch": "claude/autodev-20261207-1047-R923",
   "task": "R923 確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。地図の目標が「メニューのチャレンジで遊ぼう」なのは ch4.js の塔を終えた印で出す文なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9588144",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48756124914"
+ },
+ {
+  "at": "2026-12-11T10:36:59.232Z",
+  "branch": "claude/autodev-20261211-1921-R1118",
+  "task": "R1118 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R623・R779・R872・R828・R846・R631・R502・R897・R875）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面のメニュー・ボス・戦いの36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1792/mobile-02-mode-select.jpg",
+   "shots/1792/mobile-19-custom-og-credit-card.jpg",
+   "shots/1792/mobile-34-chapter-1-play.jpg",
+   "shots/1792/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bcc9958",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48763885728"
  }
 ]
