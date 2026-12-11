@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T02:49:47.046Z",
-  "branch": "claude/autodev-20261207-1138-R925",
-  "task": "R925 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R924 と同じ通し（ゲームは変えていない）を使った。1章の主人公が母の横に立つ1枚は歩いている途中のものなので直さなかった",
-  "summary": "確認役が正方形の画面のメニュー・ボス・戦いの12枚を見た\n確認役がスマホの地図と章16枚を見た（スクショは R924 の通しを使った）\n新しい不具合は無かった。この起動で R924 と R925 を終えた",
-  "result": "pass",
-  "shots": [
-   "shots/1585/mobile-02-mode-select.jpg",
-   "shots/1585/mobile-19-custom-og-credit-card.jpg",
-   "shots/1585/mobile-34-chapter-1-play.jpg",
-   "shots/1585/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6930bc0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47737196936"
- },
- {
   "at": "2026-12-07T03:36:26.734Z",
   "branch": "claude/autodev-20261207-1221-R926",
   "task": "R926 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のタイトルから外の画面24枚を見たが、新しい不具合は無かった。終わりの札の「GoogleのLyria」と「Xで投稿」は R473 で決めた音楽の出どころと投稿のボタンなので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "69520f0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48783297217"
+ },
+ {
+  "at": "2026-12-11T13:38:56.523Z",
+  "branch": "claude/autodev-20261211-2221-R1121",
+  "task": "R1121 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R691・R695・R773・R742・R597・R701・R963・R959・R906・R972・R988・R721・R388・R973）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面の地図と章の画面の48枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1795/mobile-02-mode-select.jpg",
+   "shots/1795/mobile-19-custom-og-credit-card.jpg",
+   "shots/1795/mobile-34-chapter-1-play.jpg",
+   "shots/1795/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "3cbac5d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48792369484"
  }
 ]
