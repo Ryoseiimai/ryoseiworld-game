@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T04:41:21.664Z",
-  "branch": "claude/autodev-20261207-1321-R928",
-  "task": "R928 全章のスクショ156枚を通し、確認役がパソコンのカスタム場面と外の画面20枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ヒカクマオウ戦のソラの言葉はちょうど30字で決まりの範囲内なので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ156枚を通し、手元の確認はすべて通った\n確認役がパソコンのカスタム場面と外の画面20枚とスマホの戦い12枚を見た\n新しい不具合は無かった。鍵の枝への push は止められたので鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1588/mobile-02-mode-select.jpg",
-   "shots/1588/mobile-19-custom-og-credit-card.jpg",
-   "shots/1588/mobile-34-chapter-1-play.jpg",
-   "shots/1588/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d0f2205",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47749855781"
- },
- {
   "at": "2026-12-07T04:52:47.823Z",
   "branch": "claude/autodev-20261207-1342-R929",
   "task": "R929 確認役がスマホの地図と章16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R928 と同じ通し（ゲームは変えていない）を使った。スマホの地図で主人公の足元の水色の線はキックボードの絵、2章の白い点の帯は町のノイズの帯（R175）なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1826d8b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48813772676"
+ },
+ {
+  "at": "2026-12-11T16:42:04.948Z",
+  "branch": "claude/autodev-20261212-0121-R1124",
+  "task": "R1124 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R871・R914・R490・R473・R825・R1086・R826・R458・R924）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1798/mobile-02-mode-select.jpg",
+   "shots/1798/mobile-19-custom-og-credit-card.jpg",
+   "shots/1798/mobile-34-chapter-1-play.jpg",
+   "shots/1798/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b831a7c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48826274748"
  }
 ]
