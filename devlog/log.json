@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T21:49:13.547Z",
-  "branch": "claude/autodev-20261207-0638-R918",
-  "task": "R918 確認役がスマホのタイトルから外の画面24枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R917 と同じ通し（ゲームは変えていない）を使った。ボス戦の上の注記が細く見えるのは shooter.js で24pxと確かめた、コンビニの看板はロゴの無い仮の店の絵なので直さなかった",
-  "summary": "確認役がスマホのタイトルから外の画面24枚を見た\n確認役が正方形の画面のメニュー・ボス・戦いの12枚を見た\n新しい不具合は無かった。スクショは R917 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1577/mobile-02-mode-select.jpg",
-   "shots/1577/mobile-19-custom-og-credit-card.jpg",
-   "shots/1577/mobile-34-chapter-1-play.jpg",
-   "shots/1577/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "409103c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47705305475"
- },
- {
   "at": "2026-12-06T22:00:33.814Z",
   "branch": "claude/autodev-20261207-0649-R919",
   "task": "R919 確認役がパソコンのタイトルから外の画面24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R917 と同じ通し（ゲームは変えていない）を使った。実績の「言葉を10個集めた（未達成）」は実績の名前に印を付ける作り（R419）、3章の数字の人の灰色の顔は数ばかり気にする人の絵なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "64c947b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48738412269"
+ },
+ {
+  "at": "2026-12-11T08:40:34.079Z",
+  "branch": "claude/autodev-20261211-1721-R1114",
+  "task": "R1114 全章のスクショ156枚を通し直し、確認役が正方形とパソコンのタイトルからカスタム場面の前半の30枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R655・R745・R843・R930・R626・R1103・R888・R898・R430・R826・R878・R914・R567・R789・R388）",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が正方形とパソコンのタイトルからカスタム場面の前半の30枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1787/mobile-02-mode-select.jpg",
+   "shots/1787/mobile-19-custom-og-credit-card.jpg",
+   "shots/1787/mobile-34-chapter-1-play.jpg",
+   "shots/1787/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "8a9c156",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48745371966"
  }
 ]
