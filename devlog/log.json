@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T02:37:18.829Z",
-  "branch": "claude/autodev-20261207-1121-R924",
-  "task": "R924 全章のスクショ157枚を通し直し、確認役がパソコンの地図と章16枚とスマホのカスタム場面と外の画面24枚を見たが、新しい不具合は無かった。コンビニの看板の帯は実在の店と同じ色の並びではないので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "開発係が全章のスクショ157枚を撮り直した（エラーは0件）\n確認役がパソコンの地図と章16枚、スマホのカスタム場面と外の画面24枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1584/mobile-02-mode-select.jpg",
-   "shots/1584/mobile-19-custom-og-credit-card.jpg",
-   "shots/1584/mobile-34-chapter-1-play.jpg",
-   "shots/1584/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "05ead56",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47735830072"
- },
- {
   "at": "2026-12-07T02:49:47.046Z",
   "branch": "claude/autodev-20261207-1138-R925",
   "task": "R925 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R924 と同じ通し（ゲームは変えていない）を使った。1章の主人公が母の横に立つ1枚は歩いている途中のものなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f5b4411",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48765778752"
+ },
+ {
+  "at": "2026-12-11T12:42:37.190Z",
+  "branch": "claude/autodev-20261211-2121-R1120",
+  "task": "R1120 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R1086・R871・R914・R640・R490）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1794/mobile-02-mode-select.jpg",
+   "shots/1794/mobile-19-custom-og-credit-card.jpg",
+   "shots/1794/mobile-34-chapter-1-play.jpg",
+   "shots/1794/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "69520f0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48783297217"
  }
 ]
