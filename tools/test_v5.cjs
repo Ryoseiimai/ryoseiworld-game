@@ -2775,8 +2775,8 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(/const \{skip,rules,keep\}=plan;/.test(html)&&/if\(keep\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col>=keep\[0\]&&col<keep\[1\]&&row>=keep\[2\]&&row<keep\[3\]\)continue;\}/.test(html),'recolor() leaves the keep box alone');
   const r=await runtime();const kid=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='kid');assert(kid&&kid.kind==='npc'&&kid.frame===11,'the town game kid is npc frame 11');
   const plan=RECOLOR['npc:'+Math.floor(kid.frame/4)+'_'+kid.frame%4];assert(plan&&plan.rules&&plan.skip&&plan.keep,'the kid\'s frame has a recolor rule with a keep box');
-  const file=path.join(root,'assets','npc','npc_r2_c3.png'),buf=fs.readFileSync(file),W=buf.readUInt32BE(16),H=buf.readUInt32BE(20),{data}=pngPixels(file);
-  const red=(h,s)=>s>=.5&&(h>=340||h<=14);let capRed=0,left=0,changedOutside=0;
+  const file=path.join(root,'assets','npc','npc_r2_c3.png'),buf=fs.readFileSync(file),W=buf.readUInt32BE(16),H=buf.readUInt32BE(20);decoded.delete(file);const data=Buffer.from(pngPixels(file).data);decoded.delete(file);/* the runtime's recolor writes into the shared decoded buffer, so read the shipped file fresh */
+  const red=(h,s)=>s>=.3&&(h>=340||h<=14);let capRed=0,left=0,changedOutside=0;
   for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*4;if(data[i+3]<16)continue;const row=y/H,col=x/W,hsl=hueOf(data[i]/255,data[i+1]/255,data[i+2]/255);if(!hsl||hsl[2]>.85)continue;const [h,s,l]=hsl;
    const kept=row>=plan.skip[0]&&row<plan.skip[1]||col>=plan.keep[0]&&col<plan.keep[1]&&row>=plan.keep[2]&&row<plan.keep[3];let out=[data[i],data[i+1],data[i+2]];
    if(!kept)for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;out=fromHsl(to,s,l);break;}
@@ -2785,7 +2785,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    if(!kept&&red(h,s)&&nh&&!(nh[0]>90&&nh[0]<180))left++;}
   assert(capRed>=800,'the cap has many red pixels in the shipped art: '+capRed);assert.equal(left,0,'no red cap pixel stays red');assert.equal(changedOutside,0,'the face, body and forehead hair edge keep their colours');
   const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
-  assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([52,80,160]),[52,80,160],'the blue jacket and the blue part of the cap keep their colour');assert.deepEqual(paint([83,36,31]),[83,36,31],'the dull red at the hair edge keeps its colour');}
+  assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([52,80,160]),[52,80,160],'the blue jacket and the blue part of the cap keep their colour');assert(plan.rules[0][2]>=.3,'grey-pink outlines stay out of the rule');}
  result.push('R1132: 町のゲームの子の赤と白の帽子を、ほかのゲームの主人公に似ないよう緑で描き、顔と体の色はそのまま PASS');
  // R186: the field said 「フクの ちからで…しゃりんが ひかった」「うかんでる！」 and the shooter band then said 「フクの ちからで／キックボードが うかんだ！」 again.
  {const r=await runtime();const lift=r.g.GAME_DATA.dialogue.lift.map(l=>l[1]).join('\n');
