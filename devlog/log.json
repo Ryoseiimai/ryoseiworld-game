@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T13:37:54.567Z",
-  "branch": "claude/autodev-20261206-2221-R908",
-  "task": "R908 全章のスクショ157枚を通し、確認役が正方形のタイトルとカスタム場面15枚とパソコンの章と目次10枚を見たが、新しい不具合は無かった。章の画面に章カードが無いのは章を直に始めて撮る作り（カードは og-chapter-card で撮る）、正方形のタイトルの「続きは第4章」は保存の進みを読む作りなので直さなかった",
-  "summary": "全章のスクショ157枚を撮り、確認役が25枚を見た\n正方形のタイトルとカスタム場面、パソコンの章と目次を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1566/mobile-02-mode-select.jpg",
-   "shots/1566/mobile-19-custom-og-credit-card.jpg",
-   "shots/1566/mobile-34-chapter-1-play.jpg",
-   "shots/1566/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b2f8a5b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47655086967"
- },
- {
   "at": "2026-12-06T14:39:09.035Z",
   "branch": "claude/autodev-20261206-2321-R909",
   "task": "R909 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ネオンの縦の道が地図の下で切れるのは R879 で決めた地図の端、勝った後の画面のボタンが灰色なのは1.9秒で地図に戻る作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4665f9e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48700170460"
+ },
+ {
+  "at": "2026-12-11T03:43:08.325Z",
+  "branch": "claude/autodev-20261211-1221-R1104",
+  "task": "R1104 全章のスクショ156枚を通し直し、確認役が正方形の画面のカスタム場面の後半と外の画面の10枚とパソコンの地図と章の16枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無く、手元の確認も全部通った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R858・R826・R880・R884・R912・R914・R691・R695・R705・R413・R503・R701・R528・R789・R640）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が正方形のカスタム場面の後半と外の画面、パソコンの地図と章の26枚を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1777/mobile-02-mode-select.jpg",
+   "shots/1777/mobile-19-custom-og-credit-card.jpg",
+   "shots/1777/mobile-34-chapter-1-play.jpg",
+   "shots/1777/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b5f7ceb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48706574049"
  }
 ]
