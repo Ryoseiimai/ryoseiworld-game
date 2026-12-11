@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T07:50:51.805Z",
-  "branch": "claude/autodev-20261207-1621-R934",
-  "task": "R934 確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。きずなの窓が上の札の下の線にかかるのは、暗くした地図の上に窓を重ねているだけなので直さなかった",
-  "summary": "全章のスクショ157枚を撮り直し、手元のテストと通しは通った\n確認役がスマホと正方形のメニュー・ボス・戦いの24枚を見た\n新しい不具合は無く、小さい見た目の気づき4つは直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1595/mobile-02-mode-select.jpg",
-   "shots/1595/mobile-19-custom-og-credit-card.jpg",
-   "shots/1595/mobile-34-chapter-1-play.jpg",
-   "shots/1595/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1480540",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47773107777"
- },
- {
   "at": "2026-12-07T08:38:01.273Z",
   "branch": "claude/autodev-20261207-1721-R935",
   "task": "R935 全章のスクショ156枚を通し、確認役がパソコンの地図・章・メニュー・ボス・戦いの28枚と3つの画面の勝った画面6枚を見たが、新しい不具合は無かった。町の戦いで勝った後に「▾」が無いのは、1.9秒で会話窓へ自動で進む作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ff1ef65",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48862207098"
+ },
+ {
+  "at": "2026-12-11T21:45:04.781Z",
+  "branch": "claude/autodev-20261212-0621-R1130",
+  "task": "R1130 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R825・R871）",
+  "summary": "R1130: 全章を通し直し、確認役が3つの画面の地図と章の画面の48枚を見た\n新しい不具合は無かった。挙がった所は判断済みか判断待ちの件だった\n鍵の枝へは push が許されず、鍵は取れなかった。前の回と同じく先へ進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1806/mobile-02-mode-select.jpg",
+   "shots/1806/mobile-19-custom-og-credit-card.jpg",
+   "shots/1806/mobile-34-chapter-1-play.jpg",
+   "shots/1806/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "a2b3a14",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48880760406"
  }
 ]
