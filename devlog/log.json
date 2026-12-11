@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T08:47:34.243Z",
-  "branch": "claude/autodev-20261207-1721-R935",
-  "task": "R935 全章のスクショ156枚を通し、確認役がパソコンの地図・章・メニュー・ボス・戦いの28枚と3つの画面の勝った画面6枚を見たが、新しい不具合は無かった。町の戦いで勝った後に「▾」が無いのは、1.9秒で会話窓へ自動で進む作りなので直さなかった",
-  "summary": "全章のスクショ156枚を撮り直し、手元の通しは通った\n確認役がパソコンの地図と戦いの28枚と勝った画面6枚を見た\n勝った後の合図が無いのは1.9秒で自動で進む作りなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1597/mobile-02-mode-select.jpg",
-   "shots/1597/mobile-19-custom-og-credit-card.jpg",
-   "shots/1597/mobile-34-chapter-1-play.jpg",
-   "shots/1597/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "27245b6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47780811639"
- },
- {
   "at": "2026-12-07T09:46:38.881Z",
   "branch": "claude/autodev-20261207-1821-R936",
   "task": "R936 確認役がスマホと正方形の画面のカスタム場面22枚を見て、年下の妹からお小遣いをもらう形を見つけたので、妹のごほうびのお金を「へそくり」にした。前と後のスクショは docs/shots/R936",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "92be01f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48882635017"
+ },
+ {
+  "at": "2026-12-11T22:50:10.225Z",
+  "branch": "claude/autodev-20261212-0721-R1132",
+  "task": "R1132 町の公園のゲームの子の赤と白の帽子と青い上着が、ほかのゲームの有名な主人公に似ていたので、帽子の赤を緑にした（顔と体の色はそのまま）",
+  "summary": "R1132: 確認役がタイトルからカスタム場面の前半の36枚を見た\n公園のゲームの子の赤白の帽子が有名な主人公に似ていたので、帽子を緑にした\n主人公の白い帽子も少し似ていると挙がったが、本人の絵なので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1808/mobile-02-mode-select.jpg",
+   "shots/1808/mobile-19-custom-og-credit-card.jpg",
+   "shots/1808/mobile-34-chapter-1-play.jpg",
+   "shots/1808/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1d4b221",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48890998154"
  }
 ]
