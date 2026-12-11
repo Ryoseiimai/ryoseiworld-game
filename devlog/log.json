@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T01:36:21.946Z",
-  "branch": "claude/autodev-20261207-1021-R921",
-  "task": "R921 全章のスクショ157枚を通し、確認役が正方形の画面のカスタム場面と外の画面20枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を通した（エラー無し）\n確認役が正方形の画面のカスタム場面と外の画面20枚とパソコンの戦い12枚を見た\n新しい不具合は無かった。鍵の枝への push は止められたので鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1580/mobile-02-mode-select.jpg",
-   "shots/1580/mobile-19-custom-og-credit-card.jpg",
-   "shots/1580/mobile-34-chapter-1-play.jpg",
-   "shots/1580/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4ef99d4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47729175471"
- },
- {
   "at": "2026-12-07T01:46:55.616Z",
   "branch": "claude/autodev-20261207-1036-R922",
   "task": "R922 確認役がパソコンのカスタム場面と外の画面20枚とスマホの地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。ランクの札「86位」は ch3.js のデータどおり、きずなの次の目標はごほうびの無い段を飛ばす作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a3437ff",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48754329432"
+ },
+ {
+  "at": "2026-12-11T09:49:56.053Z",
+  "branch": "claude/autodev-20261211-1838-R1117",
+  "task": "R1117 確認役がスマホの地図の後半と章の画面の12枚を等倍で見たが、新しい不具合は無かった。スクショは R1116 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R836・R845・R839・R614・R38・R761・R939・R503・R592・R603・R701・R789・R871・R388・R797・R578・R844・R822・R184・R685・R694・R713・R558）",
+  "summary": "確認役がスマホの地図の後半と章の画面の12枚を等倍で見た\nスクショは R1116 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1790/mobile-02-mode-select.jpg",
+   "shots/1790/mobile-19-custom-og-credit-card.jpg",
+   "shots/1790/mobile-34-chapter-1-play.jpg",
+   "shots/1790/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9588144",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48756124914"
  }
 ]
