@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T03:36:26.734Z",
-  "branch": "claude/autodev-20261207-1221-R926",
-  "task": "R926 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のタイトルから外の画面24枚を見たが、新しい不具合は無かった。終わりの札の「GoogleのLyria」と「Xで投稿」は R473 で決めた音楽の出どころと投稿のボタンなので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を通し、自動の確認は合格だった\n確認役がパソコンのメニュー・ボス・戦いと正方形の画面の外の画面36枚を見た\n新しい不具合は無かった。Lyria の表示は R473 の決めどおり残した",
-  "result": "pass",
-  "shots": [
-   "shots/1586/mobile-02-mode-select.jpg",
-   "shots/1586/mobile-19-custom-og-credit-card.jpg",
-   "shots/1586/mobile-34-chapter-1-play.jpg",
-   "shots/1586/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f4dfed4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47742512906"
- },
- {
   "at": "2026-12-07T03:50:23.581Z",
   "branch": "claude/autodev-20261207-1237-R927",
   "task": "R927 確認役がスマホのタイトルから外の画面24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R926 と同じ通し（ゲームは変えていない）を使った。戦いの画面の「ソラ」の札が小さく見えるのは index.html の soraTag で540幅の24pxと確かめた、地図の端で家や敵が切れるのはネオンの木と同じ画面の端なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3cbac5d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48792369484"
+ },
+ {
+  "at": "2026-12-11T14:37:05.853Z",
+  "branch": "claude/autodev-20261211-2321-R1122",
+  "task": "R1122 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R708・R779・R835・R596・R173・R383・R310）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1796/mobile-02-mode-select.jpg",
+   "shots/1796/mobile-19-custom-og-credit-card.jpg",
+   "shots/1796/mobile-34-chapter-1-play.jpg",
+   "shots/1796/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f3be734",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48802609090"
  }
 ]
