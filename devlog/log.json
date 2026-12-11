@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T15:53:12.740Z",
-  "branch": "claude/autodev-20261207-0041-R911",
-  "task": "R911 確認役が正方形の画面のカスタム場面11枚とスマホの外の画面9枚を見たが、新しい不具合は無かった。スクショは R910 と同じ通し（ゲームは変えていない）を使った。正方形のタイトルにアニメの行が無いのは links.anime が空の間は隠す作り、スマホの上下の暗い帯は画面の縦横比をそろえる余白なので直さなかった",
-  "summary": "確認役が正方形のカスタム場面11枚とスマホの外の画面9枚を見た\nスクショは R910 と同じ通しを使い、ゲームは変えていない\n新しい不具合は無かった。鍵の枝への push は止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1569/mobile-02-mode-select.jpg",
-   "shots/1569/mobile-19-custom-og-credit-card.jpg",
-   "shots/1569/mobile-34-chapter-1-play.jpg",
-   "shots/1569/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cab3a3a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47668583254"
- },
- {
   "at": "2026-12-06T16:39:43.960Z",
   "branch": "claude/autodev-20261207-0121-R912",
   "task": "R912 全章のスクショ157枚を通し、確認役がパソコンの地図と章の16枚と正方形の画面の外の画面9枚を見たが、新しい不具合は無かった。外の画面の「アニメを見る」は撮影用の場面だけ入れる作り（遊ぶ時は links.anime が空なので出ない）、コンビニの青と赤の帯は名前もロゴも無い仮の店の絵なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "47f8a6f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48713767674"
+ },
+ {
+  "at": "2026-12-11T05:37:21.174Z",
+  "branch": "claude/autodev-20261211-1421-R1107",
+  "task": "R1107 全章のスクショ156枚を通し直し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面の前半の15枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無く、手元の確認も全部通った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R779・R835・R158・R502・R1076・R1077・R1086・R1082・R490・R388・R869）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がスマホのメニュー・ボス・戦いとパソコンのカスタム場面の前半を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1780/mobile-02-mode-select.jpg",
+   "shots/1780/mobile-19-custom-og-credit-card.jpg",
+   "shots/1780/mobile-34-chapter-1-play.jpg",
+   "shots/1780/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1554d87",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48720867741"
  }
 ]
