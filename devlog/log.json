@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T06:47:12.255Z",
-  "branch": "claude/autodev-20261207-1536-R932",
-  "task": "R932 確認役がスマホの地図と章16枚と正方形の画面のカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R931 と同じ通し（ゲームは変えていない）を使った。クイズの不正解の答えが画面ごとに違うのは撮った時に選んだ答えが違うだけなので直さなかった",
-  "summary": "R931 と同じスクショの通しを使い、ゲームは変えなかった\n確認役がスマホの地図と章16枚と正方形の画面20枚を見た\n新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/1592/mobile-02-mode-select.jpg",
-   "shots/1592/mobile-19-custom-og-credit-card.jpg",
-   "shots/1592/mobile-34-chapter-1-play.jpg",
-   "shots/1592/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d86dcfd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47765312054"
- },
- {
   "at": "2026-12-07T07:00:15.858Z",
   "branch": "claude/autodev-20261207-1548-R933",
   "task": "R933 確認役が正方形の画面の地図と章16枚とパソコンのカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R931 と同じ通し（ゲームは変えていない）を使った。パソコンのタイトルに主人公が写らない枚は走って画面の外にいる途中の一枚（R914）なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "07b0751",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48848380525"
+ },
+ {
+  "at": "2026-12-11T19:36:45.089Z",
+  "branch": "claude/autodev-20261212-0421-R1128",
+  "task": "R1128 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R826・R871・R914・R1086・R458・R473・R825・R924・R640）",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見た\n新しい不具合は無かった。同時に動かない鍵は取れなかった（鍵の枝へ push が許されなかった）",
+  "result": "pass",
+  "shots": [
+   "shots/1802/mobile-02-mode-select.jpg",
+   "shots/1802/mobile-19-custom-og-credit-card.jpg",
+   "shots/1802/mobile-34-chapter-1-play.jpg",
+   "shots/1802/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "d02df30",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48858437716"
  }
 ]
