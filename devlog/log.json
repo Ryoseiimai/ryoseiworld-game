@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T11:48:56.370Z",
-  "branch": "claude/autodev-20261206-2038-R905",
-  "task": "R905 パソコンの部屋の画面の上の端の細い暗い帯を確かめた。壁の上の飾りの縁（v5/index.html の ground で描く高さ8pxの帯）で、作りどおりなのでゲームは変えなかった",
-  "summary": "R904 で全章のスクショを撮り、確認役がスマホの戦いとパソコンの始まりを見た\nR905 で部屋の上の端の暗い帯を確かめた。壁の上の飾りの縁で、作りどおりだった\n2件ともゲームは変えていない。新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/1563/mobile-02-mode-select.jpg",
-   "shots/1563/mobile-19-custom-og-credit-card.jpg",
-   "shots/1563/mobile-34-chapter-1-play.jpg",
-   "shots/1563/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4772aca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47644889397"
- },
- {
   "at": "2026-12-06T12:41:47.880Z",
   "branch": "claude/autodev-20261206-2121-R906",
   "task": "R906 全章のスクショ156枚を通し、確認役が正方形の画面の地図と章の16枚とスマホのタイトルから始まりの4枚を見たが、新しい不具合は無かった。スマホのタイトルの下が平らな地面だけなのは縦長の画面で地面を広げる作り（R580）、3章の駅の丸屋根を横切る帯は R168 のノイズの帯なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ec9b859",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48683819738"
+ },
+ {
+  "at": "2026-12-11T01:39:13.816Z",
+  "branch": "claude/autodev-20261211-1021-R1101",
+  "task": "R1101 全章のスクショ156枚を通し直し、確認役がパソコンのタイトルからカスタム場面の前半の15枚と正方形の画面の地図と章の16枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R691・R695・R701・R413・R503・R626・R655・R826・R789・R640）",
+  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の前半と正方形の画面の地図と章の31枚を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1774/mobile-02-mode-select.jpg",
+   "shots/1774/mobile-19-custom-og-credit-card.jpg",
+   "shots/1774/mobile-34-chapter-1-play.jpg",
+   "shots/1774/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "9510982",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48690577224"
  }
 ]
