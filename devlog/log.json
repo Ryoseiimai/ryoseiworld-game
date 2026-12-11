@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T21:38:06.732Z",
-  "branch": "claude/autodev-20261207-0621-R917",
-  "task": "R917 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章16枚を見たが、新しい不具合は無かった。3章の札が「86位」と出るのはデータの「86い」を大人向けの漢字で出す作りなので直さなかった",
-  "summary": "全章のスクショ157枚を通し、自動の確かめは合格した\n確認役がスマホのメニュー・ボス・戦い12枚とパソコンの地図と章16枚を見た\n新しい不具合は無かった。3章の札の「86位」は漢字で出す作りなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1576/mobile-02-mode-select.jpg",
-   "shots/1576/mobile-19-custom-og-credit-card.jpg",
-   "shots/1576/mobile-34-chapter-1-play.jpg",
-   "shots/1576/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2910cba",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47704215670"
- },
- {
   "at": "2026-12-06T21:49:13.547Z",
   "branch": "claude/autodev-20261207-0638-R918",
   "task": "R918 確認役がスマホのタイトルから外の画面24枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R917 と同じ通し（ゲームは変えていない）を使った。ボス戦の上の注記が細く見えるのは shooter.js で24pxと確かめた、コンビニの看板はロゴの無い仮の店の絵なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7f6c180",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48736538146"
+ },
+ {
+  "at": "2026-12-11T07:50:20.812Z",
+  "branch": "claude/autodev-20261211-1639-R1113",
+  "task": "R1113 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面の前半の15枚を等倍で見たが、新しい不具合は無かった。スクショは R1112 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R934・R640・R845・R631・R16・R426・R648・R836・R383・R310・R3・R292・R504・R597・R525・R51・R322・R868・R473・R825・R833・R884）",
+  "summary": "確認役がパソコンのメニュー・ボス・戦いの12枚を等倍で見た\n確認役がスマホのタイトルからカスタム場面の前半の15枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1786/mobile-02-mode-select.jpg",
+   "shots/1786/mobile-19-custom-og-credit-card.jpg",
+   "shots/1786/mobile-34-chapter-1-play.jpg",
+   "shots/1786/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "64c947b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48738412269"
  }
 ]
