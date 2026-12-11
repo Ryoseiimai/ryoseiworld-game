@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T01:59:39.139Z",
-  "branch": "claude/autodev-20261207-1047-R923",
-  "task": "R923 確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R921 と同じ通し（ゲームは変えていない）を使った。地図の目標が「メニューのチャレンジで遊ぼう」なのは ch4.js の塔を終えた印で出す文なので直さなかった",
-  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\n確認役が正方形の画面の地図と章16枚を見た（スクショは R921 の通しを使った）\n新しい不具合は無かった。この起動で R921〜R923 の3件を終えた",
-  "result": "pass",
-  "shots": [
-   "shots/1582/mobile-02-mode-select.jpg",
-   "shots/1582/mobile-19-custom-og-credit-card.jpg",
-   "shots/1582/mobile-34-chapter-1-play.jpg",
-   "shots/1582/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1f5a374",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47731463089"
- },
- {
   "at": "2026-12-07T02:37:18.829Z",
   "branch": "claude/autodev-20261207-1121-R924",
   "task": "R924 全章のスクショ157枚を通し直し、確認役がパソコンの地図と章16枚とスマホのカスタム場面と外の画面24枚を見たが、新しい不具合は無かった。コンビニの看板の帯は実在の店と同じ色の並びではないので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bcc9958",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48763885728"
+ },
+ {
+  "at": "2026-12-11T10:48:02.666Z",
+  "branch": "claude/autodev-20261211-1938-R1119",
+  "task": "R1119 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見たが、新しい不具合は無かった。スクショは R1118 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R845・R175・R3・R292・R655・R798・R383・R822・R789・R551・R628・R487）",
+  "summary": "確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見た\nスクショは R1118 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1793/mobile-02-mode-select.jpg",
+   "shots/1793/mobile-19-custom-og-credit-card.jpg",
+   "shots/1793/mobile-34-chapter-1-play.jpg",
+   "shots/1793/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f5b4411",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48765778752"
  }
 ]
