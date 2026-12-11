@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T05:36:52.575Z",
-  "branch": "claude/autodev-20261207-1421-R930",
-  "task": "R930 全章のスクショ157枚を通し、確認役がパソコンの地図と章16枚と正方形の画面のタイトルから外の画面24枚を見たが、新しい不具合は無かった。最初の戦いが HP 30/60 で始まるのは呼び出しを教える最初の戦いの作りなので直さなかった",
-  "summary": "全章を通してスクショ157枚を撮り、自動の確認は全部通った\n確認役がパソコンの地図と章16枚と正方形の画面の24枚を見た\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1590/mobile-02-mode-select.jpg",
-   "shots/1590/mobile-19-custom-og-credit-card.jpg",
-   "shots/1590/mobile-34-chapter-1-play.jpg",
-   "shots/1590/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c6ca2df",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47756492774"
- },
- {
   "at": "2026-12-07T06:36:38.178Z",
   "branch": "claude/autodev-20261207-1521-R931",
   "task": "R931 全章のスクショ157枚を通し、確認役がスマホのタイトルから外の画面24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。ボス戦でキックボードが浮かぶ札が背景に重なるのは出てすぐ消える演出なので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0242061",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48828430236"
+ },
+ {
+  "at": "2026-12-11T17:45:59.152Z",
+  "branch": "claude/autodev-20261212-0221-R1126",
+  "task": "R1126 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R708・R779・R835・R596・R173・R383・R310）",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のメニュー・ボス・戦いの36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1800/mobile-02-mode-select.jpg",
+   "shots/1800/mobile-19-custom-og-credit-card.jpg",
+   "shots/1800/mobile-34-chapter-1-play.jpg",
+   "shots/1800/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b7466f1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48837282562"
  }
 ]
