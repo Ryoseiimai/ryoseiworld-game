@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T09:46:38.881Z",
-  "branch": "claude/autodev-20261207-1821-R936",
-  "task": "R936 確認役がスマホと正方形の画面のカスタム場面22枚を見て、年下の妹からお小遣いをもらう形を見つけたので、妹のごほうびのお金を「へそくり」にした。前と後のスクショは docs/shots/R936",
-  "summary": "確認役がスマホと正方形の画面のカスタム場面22枚を見た\n12歳の主人公が年下の妹からお小遣いをもらう形を見つけた\n妹のごほうびのお金を「へそくり」にし、テストを足した",
-  "result": "pass",
-  "shots": [
-   "shots/1598/mobile-02-mode-select.jpg",
-   "shots/1598/mobile-19-custom-og-credit-card.jpg",
-   "shots/1598/mobile-34-chapter-1-play.jpg",
-   "shots/1598/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "fab305b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47791836489"
- },
- {
   "at": "2026-12-07T10:42:41.414Z",
   "branch": "claude/autodev-20261207-1921-R937",
   "task": "R937 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。確認用のメニューに外の画面の1行しか無いのは、確認のためにわざと抜き出した画面なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1d4b221",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48890998154"
+ },
+ {
+  "at": "2026-12-11T23:38:57.133Z",
+  "branch": "claude/autodev-20261212-0821-R1133",
+  "task": "R1133 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R826・R871・R914・R924・R473・R825・R1086・R884・R867・R490）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、手元のテストと通しにエラーは無かった\n確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、気になる所は R640・R884 などの決めた件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1809/mobile-02-mode-select.jpg",
+   "shots/1809/mobile-19-custom-og-credit-card.jpg",
+   "shots/1809/mobile-34-chapter-1-play.jpg",
+   "shots/1809/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1cab027",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48898293432"
  }
 ]
