@@ -2753,7 +2753,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
   const r=await runtime();const boy=r.g.GAME_DATA.maps.minamo_friend.objects.find(o=>o.id==='minamo_boy');assert(boy&&boy.kind==='npc2','the ミナモ boy uses the npc2 sheet');
   const plan=RECOLOR['npc2:'+Math.floor(boy.frame/3)+'_'+boy.frame%3];assert(plan&&plan.rules&&plan.skip,'the boy\'s frame has a recolor rule');const rules=plan.rules;
-  assert.deepEqual(Object.keys(RECOLOR),['npc2:2_1','npc:0_3','interior:1_2'],'only the boy, the store clerk and the counter are recoloured');
+  assert.deepEqual(Object.keys(RECOLOR),['npc2:2_1','npc:0_3','interior:1_2','npc:2_3'],'only the boy, the store clerk, the counter and the town game kid are recoloured');
   const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));if(l>.85)return rgb;for(const [lo,hi,least,to] of rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
   const cap=paint([214,40,44]),shirt=paint([242,204,48]),skin=paint([245,198,161]),hair=paint([92,60,40]);
   assert(cap[1]>cap[0],'the red cap is no longer red: '+cap);assert(shirt[2]>shirt[0]&&shirt[1]>shirt[0],'the yellow shirt turns teal: '+shirt);
@@ -2770,6 +2770,23 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    const blue=paint([52,104,196]);assert(blue[0]>blue[2],o.id+': the blue stripe is no longer blue: '+blue);
    assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([40,36,48]),[40,36,48],'the dark hair keeps its colour');assert.deepEqual(paint([57,61,85]),[57,61,85],'the navy trousers keep their colour');assert.deepEqual(paint([240,240,236]),[240,240,236],'white stays white');}}
  result.push('R1129: コンビニの店員さんの青白の縦じまの服とレジ台の青い帯を、実在の店に似ないようラズベリー色で描く PASS');
+ // R1132: 町のゲームの子の赤と白の帽子と青い上着が、ほかのゲームの有名な主人公に似ないよう、帽子の赤を緑で描く（RULES 4）。顔と体と前髪のふちは元の色のまま。
+ {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
+  assert(/const \{skip,rules,keep\}=plan;/.test(html)&&/if\(keep\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col>=keep\[0\]&&col<keep\[1\]&&row>=keep\[2\]&&row<keep\[3\]\)continue;\}/.test(html),'recolor() leaves the keep box alone');
+  const r=await runtime();const kid=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='kid');assert(kid&&kid.kind==='npc'&&kid.frame===11,'the town game kid is npc frame 11');
+  const plan=RECOLOR['npc:'+Math.floor(kid.frame/4)+'_'+kid.frame%4];assert(plan&&plan.rules&&plan.skip&&plan.keep,'the kid\'s frame has a recolor rule with a keep box');
+  const file=path.join(root,'assets','npc','npc_r2_c3.png'),buf=fs.readFileSync(file),W=buf.readUInt32BE(16),H=buf.readUInt32BE(20),{data}=pngPixels(file);
+  const red=(h,s)=>s>=.5&&(h>=340||h<=14);let capRed=0,left=0,changedOutside=0;
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*4;if(data[i+3]<16)continue;const row=y/H,col=x/W,hsl=hueOf(data[i]/255,data[i+1]/255,data[i+2]/255);if(!hsl||hsl[2]>.85)continue;const [h,s,l]=hsl;
+   const kept=row>=plan.skip[0]&&row<plan.skip[1]||col>=plan.keep[0]&&col<plan.keep[1]&&row>=plan.keep[2]&&row<plan.keep[3];let out=[data[i],data[i+1],data[i+2]];
+   if(!kept)for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;out=fromHsl(to,s,l);break;}
+   const nh=hueOf(...out.map(v=>v/255));if(row<.35&&red(h,s)&&l>.25){capRed++;if(nh&&red(nh[0],nh[1]))left++;}
+   if(kept&&String(out)!==String([data[i],data[i+1],data[i+2]]))changedOutside++;
+   if(!kept&&red(h,s)&&nh&&!(nh[0]>90&&nh[0]<180))left++;}
+  assert(capRed>=800,'the cap has many red pixels in the shipped art: '+capRed);assert.equal(left,0,'no red cap pixel stays red');assert.equal(changedOutside,0,'the face, body and forehead hair edge keep their colours');
+  const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
+  assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([52,80,160]),[52,80,160],'the blue jacket and the blue part of the cap keep their colour');assert.deepEqual(paint([83,36,31]),[83,36,31],'the dull red at the hair edge keeps its colour');}
+ result.push('R1132: 町のゲームの子の赤と白の帽子を、ほかのゲームの主人公に似ないよう緑で描き、顔と体の色はそのまま PASS');
  // R186: the field said 「フクの ちからで…しゃりんが ひかった」「うかんでる！」 and the shooter band then said 「フクの ちからで／キックボードが うかんだ！」 again.
  {const r=await runtime();const lift=r.g.GAME_DATA.dialogue.lift.map(l=>l[1]).join('\n');
   assert(!/ちから|うかん|うい/.test(lift),'the field lift lines leave 「フクの ちからで」 and the floating to the shooter band: '+lift);assert(/しゃりん/.test(lift),'the field still shows the wheels (STORY_V4)');
