@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T12:55:01.851Z",
-  "branch": "claude/autodev-20261206-2142-R907",
-  "task": "R907 確認役がパソコンのカスタム場面と外の画面20枚を見たが、新しい不具合は無かった。スクショは R906 と同じ通し（ゲームは変えていない）を使った。召喚の間に敵の絵が消えるのは castHide の作り、話すボタンが帽子の子に重なるのは透ける作り（behind）なので直さなかった",
-  "summary": "R906 で確認役が正方形の地図とスマホのタイトルを見た\nR907 で確認役がパソコンのカスタム場面と外の画面20枚を見た\n2件とも新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1565/mobile-02-mode-select.jpg",
-   "shots/1565/mobile-19-custom-og-credit-card.jpg",
-   "shots/1565/mobile-34-chapter-1-play.jpg",
-   "shots/1565/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9066db2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47650977700"
- },
- {
   "at": "2026-12-06T13:37:54.567Z",
   "branch": "claude/autodev-20261206-2221-R908",
   "task": "R908 全章のスクショ157枚を通し、確認役が正方形のタイトルとカスタム場面15枚とパソコンの章と目次10枚を見たが、新しい不具合は無かった。章の画面に章カードが無いのは章を直に始めて撮る作り（カードは og-chapter-card で撮る）、正方形のタイトルの「続きは第4章」は保存の進みを読む作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1691041",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48698711765"
+ },
+ {
+  "at": "2026-12-11T02:51:11.772Z",
+  "branch": "claude/autodev-20261211-1140-R1103",
+  "task": "R1103 確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面の前半の14枚を等倍で見たが、新しい不具合は無かった。スクショは R1102 と同じ通し（ゲームは変えていない）を使った。召喚の間にソラの名札が見えない所（正方形の08）は、召喚の暗転の演出（R626）と見て直さなかった。ほかに挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R828・R836・R617・R631・R449・R884・R629・R564・R827・R586・R789・R858・R826）",
+  "summary": "確認役がスマホのメニュー・ボス・戦いと正方形のタイトルからカスタム場面の前半の26枚を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった\n召喚の間にソラの名札が見えない所は、暗転の演出と見て直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1776/mobile-02-mode-select.jpg",
+   "shots/1776/mobile-19-custom-og-credit-card.jpg",
+   "shots/1776/mobile-34-chapter-1-play.jpg",
+   "shots/1776/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4665f9e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48700170460"
  }
 ]
