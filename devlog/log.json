@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T07:41:16.134Z",
-  "branch": "claude/autodev-20261207-1621-R934",
-  "task": "R934",
-  "summary": "R931 と同じスクショの通しを使い、ゲームは変えなかった\n確認役が正方形の地図と章16枚とパソコンの外の画面20枚を見た\n新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/1594/mobile-02-mode-select.jpg",
-   "shots/1594/mobile-19-custom-og-credit-card.jpg",
-   "shots/1594/mobile-34-chapter-1-play.jpg",
-   "shots/1594/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "db42a63",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47772408270"
- },
- {
   "at": "2026-12-07T07:50:51.805Z",
   "branch": "claude/autodev-20261207-1621-R934",
   "task": "R934 確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。きずなの窓が上の札の下の線にかかるのは、暗くした地図の上に窓を重ねているだけなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "352fe39",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48861163129"
+ },
+ {
+  "at": "2026-12-11T20:01:37.798Z",
+  "branch": "claude/autodev-20261212-0437-R1129",
+  "task": "R1129 コンビニの店員さんの青と白の縦じまの服とレジ台の青い帯が、実在のコンビニの制服に似ていたので、青をラズベリー色にした（同じ絵のネットカフェの受付も同じ色になる）",
+  "summary": "R1128: 確認役が3つの画面のカスタム場面の後半と外の画面を見たが、新しい不具合は無かった\nR1129: コンビニの店員さんの青白の縦じまの服とレジ台の青い帯をラズベリー色にした\n新しい絵は頼まなかった（色替えで似なくなった）。店の外の看板は R924 で決めたとおり変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1805/mobile-02-mode-select.jpg",
+   "shots/1805/mobile-19-custom-og-credit-card.jpg",
+   "shots/1805/mobile-34-chapter-1-play.jpg",
+   "shots/1805/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ff1ef65",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48862207098"
  }
 ]
