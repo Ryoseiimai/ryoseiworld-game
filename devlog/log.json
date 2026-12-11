@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-06T18:37:36.932Z",
-  "branch": "claude/autodev-20261207-0321-R914",
-  "task": "R914 全章のスクショ156枚を通し、確認役がスマホのタイトルから外の画面までの24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。タイトル左下で主人公が端で切れるのは走って入る途中の一枚、Lyria と X の文字は R473・R825 で決めた物なので直さなかった",
-  "summary": "全章のスクショ156枚を撮り、自動の通しは合格した\n確認役がスマホのタイトルから外の画面24枚とパソコンの戦い12枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1572/mobile-02-mode-select.jpg",
-   "shots/1572/mobile-19-custom-og-credit-card.jpg",
-   "shots/1572/mobile-34-chapter-1-play.jpg",
-   "shots/1572/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0a73187",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47685378434"
- },
- {
   "at": "2026-12-06T18:50:26.606Z",
   "branch": "claude/autodev-20261207-0338-R915",
   "task": "R915 確認役がパソコンのタイトルから外の画面24枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R914 と同じ通し（ゲームは変えていない）を使った。2章の終わりの札が電車なのは帰りに電車に乗る ch2.js の流れ（R443）、外の画面のメニューが実績と戻るだけなのは R884 の確かめ用の場面なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0a9ee55",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48723767343"
+ },
+ {
+  "at": "2026-12-11T06:37:14.299Z",
+  "branch": "claude/autodev-20261211-1521-R1110",
+  "task": "R1110 全章のスクショ156枚を通し直し、確認役がパソコンの地図と章の16枚とスマホのタイトルからカスタム場面の前半の15枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R413・R1085・R701・R1082・R1105・R898・R827・R1103・R384・R197・R312・R789・R537・R839）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がパソコンの地図と章とスマホの前半の31枚を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1783/mobile-02-mode-select.jpg",
+   "shots/1783/mobile-19-custom-og-credit-card.jpg",
+   "shots/1783/mobile-34-chapter-1-play.jpg",
+   "shots/1783/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ff6a8dc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48728509476"
  }
 ]
