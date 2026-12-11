@@ -2762,13 +2762,13 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const req=JSON.parse(fs.readFileSync(path.join(root,'..','autodev','ART_REQUESTS.json'),'utf8')).find(a=>a.task==='R185');assert(req&&req.status==='pending'&&req.ref!=='v5/assets/npc2_sheet.png','a new picture for the boy is requested, without the old boy as the reference');}
  result.push('R185: ミナモの友だちの子の赤い帽子と黄色の服を、新しい絵が届くまで緑と青緑で描く PASS');
  // R1129: コンビニの店員さんの青と白の縦じまの服と、レジ台の青い帯が、実在のコンビニの制服に似ないよう、青をラズベリー色で描く（RULES 4）。
- {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
+ {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
   const r=await runtime();const objs=r.g.GAME_DATA.maps.store.objects;const clerk=objs.find(o=>o.id==='clerk'),reg=objs.find(o=>o.id==='register');
   assert(clerk&&clerk.kind==='npc'&&reg&&reg.kind==='interior','the clerk and the register are in the store');
   for(const [kind,o] of [['npc',clerk],['interior',reg]]){const plan=RECOLOR[kind+':'+Math.floor(o.frame/4)+'_'+o.frame%4];assert(plan&&plan.rules,kind+' frame of '+o.id+' has a recolor rule');
    const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));if(l>.85)return rgb;for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
    const blue=paint([52,104,196]);assert(blue[0]>blue[2],o.id+': the blue stripe is no longer blue: '+blue);
-   assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([40,36,48]),[40,36,48],'the dark hair and trousers keep their colour');assert.deepEqual(paint([240,240,236]),[240,240,236],'white stays white');}}
+   assert.deepEqual(paint([245,198,161]),[245,198,161],'skin keeps its colour');assert.deepEqual(paint([40,36,48]),[40,36,48],'the dark hair keeps its colour');assert.deepEqual(paint([57,61,85]),[57,61,85],'the navy trousers keep their colour');assert.deepEqual(paint([240,240,236]),[240,240,236],'white stays white');}}
  result.push('R1129: コンビニの店員さんの青白の縦じまの服とレジ台の青い帯を、実在の店に似ないようラズベリー色で描く PASS');
  // R186: the field said 「フクの ちからで…しゃりんが ひかった」「うかんでる！」 and the shooter band then said 「フクの ちからで／キックボードが うかんだ！」 again.
  {const r=await runtime();const lift=r.g.GAME_DATA.dialogue.lift.map(l=>l[1]).join('\n');
