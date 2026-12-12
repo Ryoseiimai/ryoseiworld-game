@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T21:44:03.047Z",
-  "branch": "claude/autodev-20261208-0621-R956",
-  "task": "R956 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R846・R922・R936・R941 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を撮り、手元のテストも通った\n確認役が正方形の画面のタイトルから外の画面24枚とスマホの戦い12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1620/mobile-02-mode-select.jpg",
-   "shots/1620/mobile-19-custom-og-credit-card.jpg",
-   "shots/1620/mobile-34-chapter-1-play.jpg",
-   "shots/1620/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5ef750d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47923543647"
- },
- {
   "at": "2026-12-07T22:38:16.552Z",
   "branch": "claude/autodev-20261208-0721-R957",
   "task": "R957 全章のスクショ157枚を通し、確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。満タンでも「デバッグ！HPが戻った」と出る文は R535 で決めた文、ほかの気になる所も今までに決めた作り（R175・R503・R528・R564 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3f3c621",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48970170563"
+ },
+ {
+  "at": "2026-12-12T12:38:53.061Z",
+  "branch": "claude/autodev-20261212-2121-R1154",
+  "task": "R1154 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。町の歩道を横切る白いノイズの帯は、BUG KING を倒すまで出す作りだった。挙がった気になる所はどれも判断待ちの件（R691・R695・R701・R388）",
+  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役が地図と章の画面の48枚を見たが、新しい不具合は無かった\nゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1831/mobile-02-mode-select.jpg",
+   "shots/1831/mobile-19-custom-og-credit-card.jpg",
+   "shots/1831/mobile-34-chapter-1-play.jpg",
+   "shots/1831/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b19d889",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48974190366"
  }
 ]
