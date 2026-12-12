@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T04:38:55.857Z",
-  "branch": "claude/autodev-20261208-1321-R970",
-  "task": "R970 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のカスタム場面11枚を見たが、新しい不具合は無かった。R969 で直したメニューの目標の行は矢印なしで出ていた。挙がった気になる所はどれも今までに決めた作り（R868・R934・R798・R913・R904・R846・R909・R927・R930・R914・R880・R907・R869 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章を通して撮った157枚のスクショで、自動の確認に不合格は無かった\n確認役がスマホのメニュー・ボス・戦いと正方形のカスタム場面23枚を見た\n新しい不具合は無く、R969 で外した矢印はメニューに出ていなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1635/mobile-02-mode-select.jpg",
-   "shots/1635/mobile-19-custom-og-credit-card.jpg",
-   "shots/1635/mobile-34-chapter-1-play.jpg",
-   "shots/1635/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "36c1b3b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47986990109"
- },
- {
   "at": "2026-12-08T04:50:59.487Z",
   "branch": "claude/autodev-20261208-1339-R971",
   "task": "R971 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R970 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R909・R931・R846・R934・R868・R922・R880・R884・R914・R833・R473・R535・R930・R779・R923 など）だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "10daa43",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49029968746"
+ },
+ {
+  "at": "2026-12-12T22:38:07.805Z",
+  "branch": "claude/autodev-20261213-0721-R1167",
+  "task": "R1167 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R623・R631・R846・R502・R626・R798・R849・R383）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見て、新しい不具合は無かった\n鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1847/mobile-02-mode-select.jpg",
+   "shots/1847/mobile-19-custom-og-credit-card.jpg",
+   "shots/1847/mobile-34-chapter-1-play.jpg",
+   "shots/1847/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "636348d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49034368713"
  }
 ]
