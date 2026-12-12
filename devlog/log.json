@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T13:00:16.098Z",
-  "branch": "claude/autodev-20261207-2150-R943",
-  "task": "R943 確認役がパソコンの章からボスと戦いの20枚と正方形の画面のボスと戦いの10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。メニューの「デバッグモード」は words.js の学ぶ言葉なので、ソラの説明が漢字多めなのは大人モードの文なので直さなかった",
-  "summary": "確認役がパソコンの20枚と正方形の画面の10枚を見た\n挙がった4件はどれも今までに決めた作りだった\n3回続けて新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1606/mobile-02-mode-select.jpg",
-   "shots/1606/mobile-19-custom-og-credit-card.jpg",
-   "shots/1606/mobile-34-chapter-1-play.jpg",
-   "shots/1606/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ed73d49",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47824503069"
- },
- {
   "at": "2026-12-07T13:37:22.713Z",
   "branch": "claude/autodev-20261207-2221-R944",
   "task": "R944 全章のスクショ157枚を通し、確認役がスマホの地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R691・R695・R701・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "291215a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48936397272"
+ },
+ {
+  "at": "2026-12-12T05:51:34.477Z",
+  "branch": "claude/autodev-20261212-1438-R1140",
+  "task": "R1140 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1139 と同じ通し（ゲームは変えていない）を使った。町の赤いポストの〒の印は、国が決めた郵便の記号で会社のロゴではないので、絵は変えなかった。ほかに挙がった件は今までに決めた作り（R896・R907・R648・R826・R640）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった。ポストの〒の印は郵便の記号なので変えなかった\nスクショは R1139 と同じ通しを使った（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1817/mobile-02-mode-select.jpg",
+   "shots/1817/mobile-19-custom-og-credit-card.jpg",
+   "shots/1817/mobile-34-chapter-1-play.jpg",
+   "shots/1817/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f0c5aa6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48937508576"
  }
 ]
