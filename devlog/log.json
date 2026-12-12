@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T14:52:17.656Z",
-  "branch": "claude/autodev-20261207-2321-R946",
-  "task": "R946 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R901・R907・R914・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を撮り、手元の確認は全部通った\n確認役が正方形の画面24枚とパソコンの地図8枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1610/mobile-02-mode-select.jpg",
-   "shots/1610/mobile-19-custom-og-credit-card.jpg",
-   "shots/1610/mobile-34-chapter-1-play.jpg",
-   "shots/1610/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "31df503",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47845137548"
- },
- {
   "at": "2026-12-07T15:36:59.539Z",
   "branch": "claude/autodev-20261208-0021-R947",
   "task": "R947 全章のスクショ157枚を通し、確認役がスマホのタイトルから外の画面の24枚とパソコンの章とメニューの10枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R907・R913・R914・R941 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "66434cc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48947180003"
+ },
+ {
+  "at": "2026-12-12T07:49:45.827Z",
+  "branch": "claude/autodev-20261212-1638-R1144",
+  "task": "R1144 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、直すほどの新しい不具合は無かった。スクショは R1143 の直しの後の通し（156枚・エラー無し）を使った。プロローグ1行目「せんぷうきだけが はたらいていた」の間もパソコンの画面が小さく光るのは、テレビも同じ時に点いていて、光はソラが目を覚ます前の小さな光（3行目から大きくなる作り）なので、言い回しとして残した。ほかに挙がった件は今までに決めた作り（R907・R896・R640・R621・R888）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n直すほどの新しい不具合は無かった（ゲームは変えていない）\nプロローグでパソコンが光るのは、ソラの小さな光として残した",
+  "result": "pass",
+  "shots": [
+   "shots/1821/mobile-02-mode-select.jpg",
+   "shots/1821/mobile-19-custom-og-credit-card.jpg",
+   "shots/1821/mobile-34-chapter-1-play.jpg",
+   "shots/1821/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "45a61a4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48948205456"
  }
 ]
