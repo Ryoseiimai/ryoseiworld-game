@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T10:53:38.322Z",
-  "branch": "claude/autodev-20261207-1943-R938",
-  "task": "R938 確認役がスマホの地図と章16枚とパソコンの戦いと勝った画面4枚を見たが、新しい不具合は無かった。スクショは R937 と同じ通し（ゲームは変えていない）を使った。駅を横切るノイズの帯は R906 で直さないと決めたものなので直さなかった",
-  "summary": "確認役がスマホの地図と章の16枚を見た\nパソコンの戦いと勝った画面4枚も見た\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1600/mobile-02-mode-select.jpg",
-   "shots/1600/mobile-19-custom-og-credit-card.jpg",
-   "shots/1600/mobile-34-chapter-1-play.jpg",
-   "shots/1600/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "685b7e1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47803131559"
- },
- {
   "at": "2026-12-07T11:40:45.867Z",
   "branch": "claude/autodev-20261207-2021-R939",
   "task": "R939 全章のスクショ156枚を通し、確認役が正方形の画面の地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。ネオンのランクの札の人の顔が灰色なのは、数字にしばられた人を表す R38 の作りなので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "540e413",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48913254264"
+ },
+ {
+  "at": "2026-12-12T01:51:01.650Z",
+  "branch": "claude/autodev-20261212-1040-R1135",
+  "task": "R1135 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1134 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R631・R383・R708・R647・R808・R502・R14・R51）。カテイノジジョウ戦でボスの目に重なる白い丸は、R1004 と同じくボスの弾が写ったものと見て直さなかった",
+  "summary": "確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見た\n新しい不具合は無く、気になる所は R640・R647 などの決めた件だった\nボスの目に重なる白い丸は R1004 と同じくボスの弾と見て直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1811/mobile-02-mode-select.jpg",
+   "shots/1811/mobile-19-custom-og-credit-card.jpg",
+   "shots/1811/mobile-34-chapter-1-play.jpg",
+   "shots/1811/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "61f2e0b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48914531909"
  }
 ]
