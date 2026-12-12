@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T22:49:20.632Z",
-  "branch": "claude/autodev-20261208-0738-R958",
-  "task": "R958 確認役が正方形の画面のカスタム場面11枚とパソコンの外の画面9枚を見たが、新しい不具合は無かった。スクショは R957 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R779・R825・R877・R880・R912 など）だった",
-  "summary": "R957 と同じ通しのスクショを使った\n確認役が正方形の画面のカスタム場面11枚とパソコンの外の画面9枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1622/mobile-02-mode-select.jpg",
-   "shots/1622/mobile-19-custom-og-credit-card.jpg",
-   "shots/1622/mobile-34-chapter-1-play.jpg",
-   "shots/1622/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9111511",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47936517971"
- },
- {
   "at": "2026-12-07T23:00:45.893Z",
   "branch": "claude/autodev-20261208-0750-R959",
   "task": "R959 確認役が正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R957 と同じ通し（ゲームは変えていない）を使った。3章の駅を横切る帯は R168 のノイズの帯（R906）、ミナモで敵が見えない時も目標の矢印は出ている、画面を動かした時に端の家が切れるのは見え方だけなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a6bb9bf",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48975355718"
+ },
+ {
+  "at": "2026-12-12T14:39:06.268Z",
+  "branch": "claude/autodev-20261212-2321-R1156",
+  "task": "R1156 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった\n通しの156枚と手元のテストにエラーは無かった。ゲームは変えていない\n鍵のブランチへの push は許されなかったので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/1833/mobile-02-mode-select.jpg",
+   "shots/1833/mobile-19-custom-og-credit-card.jpg",
+   "shots/1833/mobile-34-chapter-1-play.jpg",
+   "shots/1833/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b4c86a8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48985687752"
  }
 ]
