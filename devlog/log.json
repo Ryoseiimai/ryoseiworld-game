@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T03:37:01.329Z",
-  "branch": "claude/autodev-20261208-1221-R968",
-  "task": "R968 全章のスクショ156枚を通し、確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。召喚の場面でカラスの所が光の玉になるのは R594 の召喚の光、タイトルで主人公が見えないのは横切る途中（R3）、ほかも今までに決めた作り（R175・R528・R413・R628・R387 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ156枚を通した\n確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1633/mobile-02-mode-select.jpg",
-   "shots/1633/mobile-19-custom-og-credit-card.jpg",
-   "shots/1633/mobile-34-chapter-1-play.jpg",
-   "shots/1633/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "55d1cb8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47978964977"
- },
- {
   "at": "2026-12-08T04:01:30.206Z",
   "branch": "claude/autodev-20261208-1237-R969",
   "task": "R969 メニューの窓の目標の行に道しるべの矢印（↑など）がそのまま付き、指す先の無い矢印が窓の後ろの帯と2つ並んでいたので、メニューの中だけ矢印を外した。地図の上の目標の帯は矢印のまま。スマホのメニューの前と後のスクショで確かめた。正方形の画面の地図と章16枚には新しい不具合は無かった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2751052",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49022388386"
+ },
+ {
+  "at": "2026-12-12T21:40:59.524Z",
+  "branch": "claude/autodev-20261213-0621-R1165",
+  "task": "R1165 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。実績と記録の窓の上の縁が後ろの目標の帯に付いて見えたが、暗くした画面の上に出す窓で、どちらの字も読めたので変えなかった。ほかに挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R912・R833・R868・R292・R644・R746）",
+  "summary": "全章の通しを流し直し、156枚のスクショにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n実績の窓の縁が目標の帯に付いて見えたが、字は読めたので変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1845/mobile-02-mode-select.jpg",
+   "shots/1845/mobile-19-custom-og-credit-card.jpg",
+   "shots/1845/mobile-34-chapter-1-play.jpg",
+   "shots/1845/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "4248e76",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49028777154"
  }
 ]
