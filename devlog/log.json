@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T12:37:30.520Z",
-  "branch": "claude/autodev-20261207-2121-R941",
-  "task": "R941 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。タイトルの実績の数がメニューより少ないのは、タイトルが保存済みの記録を数える作りなので直さなかった。おとなモードの「おさらいもできるよ」は R409、妹の「へそくり」は R936、「話す」ボタンが砂場に重なる時の透け方は R742 の作りなので直さなかった",
-  "summary": "全章のスクショ157枚を通し、確認役が32枚を見た\nタイトルの実績の数は保存済みの記録を数える作りだった\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1604/mobile-02-mode-select.jpg",
-   "shots/1604/mobile-19-custom-og-credit-card.jpg",
-   "shots/1604/mobile-34-chapter-1-play.jpg",
-   "shots/1604/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5502448",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47820389542"
- },
- {
   "at": "2026-12-07T12:49:09.922Z",
   "branch": "claude/autodev-20261207-2138-R942",
   "task": "R942 確認役がスマホのタイトルから外の画面の24枚と正方形の画面の章とメニュー10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。ボスの名前の「BUG KING」が英字なのは1章の台詞と同じ名前なので、「守護霊」と「呼び出す」の言い分けはきずなと戦いの作り（R475・R372）なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1088056",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48920638608"
+ },
+ {
+  "at": "2026-12-12T04:56:53.476Z",
+  "branch": "claude/autodev-20261212-1321-R1138",
+  "task": "R1138 友達の家の低い机のコントローラーの赤・黄・緑・青の4色のボタンが、実在のゲーム機のものに似ていたので、ボタンを1色のピンクにした（机・湯のみ・コースターの色はそのまま）。全章のスクショ156枚を通し、確認役が3つの画面の地図と章の画面の48枚を見て見つけた。ほかに挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R691・R695・R773・R742・R701・R388・R666）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役が地図と章の画面の48枚を見て、友達の家の机のコントローラーを見つけた\n4色のボタンが実在のゲーム機に似ていたので、ボタンを1色のピンクにした\n手元のテストと全章の通しは通った。鍵の枝への push は止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1815/mobile-02-mode-select.jpg",
+   "shots/1815/mobile-19-custom-og-credit-card.jpg",
+   "shots/1815/mobile-34-chapter-1-play.jpg",
+   "shots/1815/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f8f1518",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48932538960"
  }
 ]
