@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T02:38:42.751Z",
-  "branch": "claude/autodev-20261208-1121-R967",
-  "task": "R967 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R833・R884・R930・R626・R426・R392・R412・R628 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ156枚を通した\n確認役が正方形の画面のタイトルから外の画面24枚とパソコンのメニュー・ボス・戦い12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1632/mobile-02-mode-select.jpg",
-   "shots/1632/mobile-19-custom-og-credit-card.jpg",
-   "shots/1632/mobile-34-chapter-1-play.jpg",
-   "shots/1632/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "27cb105",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47971248831"
- },
- {
   "at": "2026-12-08T03:37:01.329Z",
   "branch": "claude/autodev-20261208-1221-R968",
   "task": "R968 全章のスクショ156枚を通し、確認役がパソコンの地図と章16枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。召喚の場面でカラスの所が光の玉になるのは R594 の召喚の光、タイトルで主人公が見えないのは横切る途中（R3）、ほかも今までに決めた作り（R175・R528・R413・R628・R387 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8f4aa5d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49016308439"
+ },
+ {
+  "at": "2026-12-12T20:37:41.621Z",
+  "branch": "claude/autodev-20261213-0521-R1164",
+  "task": "R1164 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作り（R621・R597・R542・R519・R183）",
+  "summary": "全章の通しを流し直し、156枚のスクショにエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n挙がった所は町の砂嵐の演出やきずなのハートの色など、今までに決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/1844/mobile-02-mode-select.jpg",
+   "shots/1844/mobile-19-custom-og-credit-card.jpg",
+   "shots/1844/mobile-34-chapter-1-play.jpg",
+   "shots/1844/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2751052",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49022388386"
  }
 ]
