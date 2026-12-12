@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T23:00:45.893Z",
-  "branch": "claude/autodev-20261208-0750-R959",
-  "task": "R959 確認役が正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。スクショは R957 と同じ通し（ゲームは変えていない）を使った。3章の駅を横切る帯は R168 のノイズの帯（R906）、ミナモで敵が見えない時も目標の矢印は出ている、画面を動かした時に端の家が切れるのは見え方だけなので直さなかった",
-  "summary": "R957 と同じ通しのスクショを使った\n確認役が正方形の画面の地図と章16枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1623/mobile-02-mode-select.jpg",
-   "shots/1623/mobile-19-custom-og-credit-card.jpg",
-   "shots/1623/mobile-34-chapter-1-play.jpg",
-   "shots/1623/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "16439d1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47938513415"
- },
- {
   "at": "2026-12-07T23:38:21.261Z",
   "branch": "claude/autodev-20261208-0821-R960",
   "task": "R960 全章のスクショ157枚を通し、確認役がスマホのタイトルと外の画面13枚とパソコンのカスタム場面11枚を見たが、新しい不具合は無かった。メニューに実績と戻るだけなのは R884、実績の数の差は R880・R941、タイトルの案内は R437・R490、話すボタンが人にかぶるのは R869、満タンでもHPが戻ったと出るのは R535 で決めた作りなので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b4c86a8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48985687752"
+ },
+ {
+  "at": "2026-12-12T15:48:59.887Z",
+  "branch": "claude/autodev-20261213-0021-R1157",
+  "task": "R1157 コンビニの外の看板の青い帯と白い看板の下の青い線が、R1129 で変えた店員さんの服と同じ青だったので、ラズベリー色にした（町の地図・タイトル・章のカード・クレジットのカードの同じ絵）。全章のスクショ156枚を通し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見て見つけた。R924 で直さなかった件を R1129 にそろえた。ほかに挙がった件は今までに決めた作り（R640・R473・R825・R826・R504・R884・R912・R419）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、コンビニの外の看板の青い帯を挙げた\n看板の帯と線の青を、店員さんの服（R1129）と同じラズベリー色にし、テストを足した\n手元のテストと通しの156枚にエラーは無かった。鍵の枝への push は許されなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1834/mobile-02-mode-select.jpg",
+   "shots/1834/mobile-19-custom-og-credit-card.jpg",
+   "shots/1834/mobile-34-chapter-1-play.jpg",
+   "shots/1834/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b8fccd5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48992748653"
  }
 ]
