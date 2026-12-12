@@ -1737,6 +1737,19 @@ async function browserAdapterChecks() {
     for (let y = 0; y < h; y++) { const f = raw[o++]; for (let x = 0; x < st; x++) { const a = x >= 4 ? out[y * st + x - 4] : 0, up = y ? out[(y - 1) * st + x] : 0, c = x >= 4 && y ? out[(y - 1) * st + x - 4] : 0; let v = raw[o++]; if (f === 1) v += a; else if (f === 2) v += up; else if (f === 3) v += (a + up) >> 1; else if (f === 4) { const p = a + up - c, pa = Math.abs(p - a), pb = Math.abs(p - up), pc = Math.abs(p - c); v += pa <= pb && pa <= pc ? a : pb <= pc ? up : c; } out[y * st + x] = v & 255; } }
     return { w, h, d: out };
   }
+  // R1143: hikaku_r0_c2 and hikaku_r2_c0 hold the scepter in the other hand, so the idle loop flipped the king every 0.6s (square-48).
+  // Each idle frame as drawn (mirrored when listed) must overlap frame 0_0 more than its own mirror image does.
+  {
+    const mask = (r, c, flip) => { const im = png(path.join(__dirname, '..', 'v5', 'assets', 'hikaku', 'hikaku_r' + r + '_c' + c + '.png')), m = []; for (let y = 0; y < 32; y++) for (let x = 0; x < 32; x++) { const sx = Math.floor((flip ? 31 - x : x) * im.w / 32), sy = Math.floor(y * im.h / 32); m.push(im.d[(sy * im.w + sx) * 4 + 3] > 15); } return m; };
+    const iou = (a, b) => { let i = 0, u = 0; for (let k = 0; k < a.length; k++) { if (a[k] && b[k]) i++; if (a[k] || b[k]) u++; } return i / u; };
+    const H = sim.BOSSES.hikaku, ref = mask(0, 0, false);
+    for (let c = 0; c < 3; c++) {
+      const mir = sim.bossFrameMirrored(H, [0, c]), drawn = iou(ref, mask(0, c, mir)), other = iou(ref, mask(0, c, !mir));
+      check('R1143: ヒカクマオウの待ちのコマ 0_' + c + ' は 0_0 と同じ向きで描く', drawn > other, [mir, drawn, other]);
+    }
+    check('R1143: ヒカクマオウの当たったコマ 2_0 は杖を右に戻すため左右を返し、2_1 はそのまま', sim.bossFrameMirrored(H, [2, 0]) && !sim.bossFrameMirrored(H, [2, 1]));
+    check('R1143: ほかのボスのコマは左右を返さない', ['bugking', 'kateino', 'zero'].every(id => [0, 1, 2].every(r => [0, 1, 2].every(c => !sim.bossFrameMirrored(sim.BOSSES[id], [r, c])))));
+  }
   const plan = sim.keyStripe().ryosei;
   check('R803: 乗った絵（ryosei の2行目）の下の端を掃除する', plan && plan.row === 1 && Math.floor(252 * plan.from) === 241, plan);
   for (let c = 0; c < 4; c++) {

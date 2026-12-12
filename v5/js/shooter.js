@@ -301,6 +301,9 @@
     hikaku: {
       name: 'ヒカクマオウ', sheet: 'hikaku', bg: 'bg_neon', hp: 370, x: 392, drawH: 224, bodyR: 67, bodyDY: 22,
       crown: [-6, -78, 32], moveA: 180, moveF: 0.6, color: '#ffd94a', hitLight: [0.4, 0.22],
+      // R1143: in the sheet the third idle frame (0_2) and the first hurt frame (2_0) hold the scepter in the other hand,
+      // so the king flipped left and right every 0.6s (square-48). These frames are drawn mirrored so he always faces one way.
+      mirror: ['0_2', '2_0'],
       lines: { intro: ['ヒカクマオウ', 'おなじ としで\nもう しゃちょう'],
         bursts: { 75: 'きのうの じぶんより\nすすんでる', 50: 'くらべる あいては\nきのうの じぶん', 25: 'はやさは ひとそれぞれ', 0: '…じぶんの はやさで いい' },
         hint: ['ソラ', 'すうじに あたると よわる。\nみどりの「じぶんの ペース」で もどる'],
@@ -1303,7 +1306,7 @@
 
   var SIM = {
     W: W, H: H, BOSS_FLASH_GAP: BOSS_FLASH_GAP, bossHitLight: bossHitLight, FIRE_INTERVAL: FIRE_INTERVAL, RAPID_INTERVAL: RAPID_INTERVAL, PLAY_T: PLAY_T, PLAY_B: PLAY_B, CHARGE_FULL: CHARGE_FULL, BARRIER_BACK: BARRIER_BACK, SHOW_TIME: SHOW_TIME, SHOW_COOLDOWN: SHOW_COOLDOWN,
-    clearMagenta: clearMagenta, keyStripe: keyStripe, greyBox: greyBox,
+    clearMagenta: clearMagenta, keyStripe: keyStripe, greyBox: greyBox, bossFrameMirrored: bossFrameMirrored, bossFrame: bossFrame,
     BOSSES: BOSSES, WEAPONS: WEAPONS, weaponLabel: weaponLabel, DEFAULT_VOICES: DEFAULT_VOICES, normalizeWeapons: normalizeWeapons, normalizeOptions: normalizeOptions,
     hitboxes: hitboxes, MUSIC: MUSIC, beatInfo: beatInfo, pressBeat: pressBeat, setCombo: setCombo, setStage: setStage, result: result,
     createWorld: createWorld, step: step, skillMode: skillMode, dmgMult: dmgMult, dens: dens, gap: gap, wallLabels: wallLabels, BUBBLE_POP_X: BUBBLE_POP_X, hurt: hurt, win: win, winHold: winHold,
@@ -2285,6 +2288,8 @@
     return [0, Math.floor(t * 5) % 3];
   }
 
+  // R1143: true when this frame of the boss sheet faces the other way and is drawn mirrored (def.mirror lists 'row_col').
+  function bossFrameMirrored(d, f) { return !!(d && d.mirror && d.mirror.indexOf(f[0] + '_' + f[1]) >= 0); }
   function drawBoss(ctx, S, w) {
     var b = w.b, d = w.def;
     if (b.x > W + 220) return;
@@ -2320,15 +2325,19 @@
       drawFeetGlow(ctx, bx, gy, h * d.feet * 1.5 * bsq.sx, d.color, 0.6 + Math.sin(w.t * 3) * 0.1, fr ? h * fr[1] * bsq.sx : 0, fr ? h * fr[2] * bsq.sy : 0);
     }
     ctx.save(); ctx.translate(bx, b.y); ctx.scale(bsq.sx, bsq.sy); ctx.translate(-bx, -b.y);
-    drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, false, d.name);
+    var mir = bossFrameMirrored(d, f);
+    drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, mir, d.name);
     var wimg = b.whiteT > 0 && whiteOf(frameImg(S, d.sheet, f[0], f[1])), hl = bossHitLight(d);
     if (wimg) {
       var ws = h / wimg.height, ww = wimg.width * ws;
-      ctx.globalAlpha = hl[0]; ctx.drawImage(wimg, bx - ww / 2, b.y - h / 2, ww, h); ctx.globalAlpha = 1;
+      ctx.globalAlpha = hl[0];
+      if (mir) { ctx.save(); ctx.translate(bx, b.y); ctx.scale(-1, 1); ctx.drawImage(wimg, -ww / 2, -h / 2, ww, h); ctx.restore(); }
+      else ctx.drawImage(wimg, bx - ww / 2, b.y - h / 2, ww, h);
+      ctx.globalAlpha = 1;
     }
     if (b.flash > 0.05) {
       ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = b.flash * hl[1];
-      drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, false);
+      drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, mir);
       ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     }
     ctx.restore();
