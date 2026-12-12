@@ -3185,7 +3185,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  result.push('R645: タイトルで主人公がソラの光の前を走り、体が透けて見えない PASS');
  // R647: after a town win the enemy kept its angry, red-eyed face and only faded; it now loses its colour and shows rising z marks.
  {const body=(html.match(/function drawBattle\(\)\{[^\n]*/)||[''])[0];assert(/if\(calm>0\)ctx\.filter=`saturate\(/.test(body),'drawBattle drains the beaten enemy colour');
-  assert(/enemyName\(def\)\);ctx\.globalAlpha=1;ctx\.filter='none';/.test(body),'drawBattle resets the canvas filter right after the enemy');assert(/if\(calm>=1&&hide<1\)calmZs\(/.test(body),'drawBattle shows z marks once the enemy is calm');
+  assert(/enemyName\(def\),def\.flip\);ctx\.globalAlpha=1;ctx\.filter='none';/.test(body),'drawBattle resets the canvas filter right after the enemy');assert(/if\(calm>=1&&hide<1\)calmZs\(/.test(body),'drawBattle shows z marks once the enemy is calm');
   assert(/function calmZs\(/.test(html),'calmZs is defined');}
  // R754: on the tall, narrow vending machine the first z sat on the machine's top-right corner; z marks now start outside the drawn picture's right edge.
  {const body=(html.match(/function drawBattle\(\)\{[^\n]*/)||[''])[0];assert(/calmZs\(270\+calmZx\(eArt,eFrame,eW,ep\.h\),/.test(body),'drawBattle starts the z marks from calmZx');
@@ -4578,8 +4578,8 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(x.globalCompositeOperation==='source-over','R568: blend mode is put back');
   assert(cb('enemies',3,'#2a4b5c')===a&&log.length===2,'R568: the backing is made once and reused');assert(cb('enemies',9,'#000')===null,'R568: no frame, no backing');
   const d=html.match(/function drawBattle\(\)\{[^\n]*/)[0];
-  assert(/back=calm>0&&hide<1\?calmBacking\(eArt,eFrame,def\.color\[0\]\):null;if\(back\)\{ctx\.globalAlpha=1-hide;sprite\(eArt,eFrame,270,eY,eW,ep\.h,'',false,back\);ctx\.globalAlpha=1;\}(?:if\(calm>0\)ctx\.filter=`[^`]*`;)?(?:\/\*[^*]*\*\/)?const fl=def\.floor\|\|\[0,120,20\];ellipse\(270,ep\.bot-5-fl\[0\]\*es,/.test(d),'R568: the backing goes down solid (only a summon hides it) under the shadow and the enemy, and only after the win');
-  assert(/eArt=def\.art\|\|'enemies'/.test(d)&&/ctx\.globalAlpha=seen;sprite\(def\.art\|\|'enemies',eFrame,270,eY,eW,ep\.h,enemyName\(def\)\);/.test(d),'R568: the enemy is drawn at the same spot and size as its backing');
+  assert(/back=calm>0&&hide<1\?calmBacking\(eArt,eFrame,def\.color\[0\],def\.flip\):null;if\(back\)\{ctx\.globalAlpha=1-hide;sprite\(eArt,eFrame,270,eY,eW,ep\.h,'',false,back\);ctx\.globalAlpha=1;\}(?:if\(calm>0\)ctx\.filter=`[^`]*`;)?(?:\/\*[^*]*\*\/)?const fl=def\.floor\|\|\[0,120,20\];ellipse\(270,ep\.bot-5-fl\[0\]\*es,/.test(d),'R568: the backing goes down solid (only a summon hides it) under the shadow and the enemy, and only after the win');
+  assert(/eArt=def\.art\|\|'enemies'/.test(d)&&/ctx\.globalAlpha=seen;sprite\(def\.art\|\|'enemies',eFrame,270,eY,eW,ep\.h,enemyName\(def\),def\.flip\);/.test(d),'R568: the enemy is drawn at the same spot and size as its backing');
   assert(/function sprite\(kind,index,x,y,w,h,name,flip,alt\)\{const f=alt\|\|\(flip\?mirrorFrame\(kind,index\):frameFor\(kind,index\)\);/.test(html),'R568: sprite can place another image on a frame');}
  result.push('R568: 勝った後に薄くなる敵の体に、後ろの波の線が透けない PASS');
  // R570: the chapter card and THE END card leave out the title's tree row and lamp, which only peeked out as slices at the card's edges.
@@ -5089,6 +5089,12 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
    assert(cy>=st.y*48-st.h&&cy<=st.y*48,'R895: the plate on '+id+' is level with its stairs');assert(Math.abs(cy-p.y*48)<=48,'R895: the plate on '+id+' sits within one tile of the exit height');}
   assert(n>=1,'R895: the own room has a plate beside its stairs');}
  result.push('R895: 自分の部屋の「← 外へ」の札は階段の右横にあり、矢印が階段を指す PASS');
+ // R1148: the glitch crow's picture looks right (toward ソラ and the window), so in battle it is drawn mirrored to face RYOSEI on the left.
+ {const ch1=fs.readFileSync(path.join(root,'data','ch1.js'),'utf8');
+  assert(/crow:\{name:'グリッチカラス',frame:1,flip:true/.test(ch1),'R1148: the crow is marked flip:true');
+  assert(html.includes("sprite(def.art||'enemies',eFrame,270,eY,eW,ep.h,enemyName(def),def.flip)"),'R1148: the battle enemy sprite takes def.flip');
+  assert(html.includes('calmBacking(eArt,eFrame,def.color[0],def.flip)'),'R1148: the calm backing is mirrored with the enemy');
+  result.push('R1148: グリッチカラスは戦いで左右を返して描かれ、左の RYOSEI の方を向く PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
