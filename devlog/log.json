@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T14:42:23.105Z",
-  "branch": "claude/autodev-20261207-2321-R946",
-  "task": "R946 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R901・R907・R914・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を撮り、手元の確認は全部通った\n確認役が正方形の画面24枚とパソコンの地図8枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1609/mobile-02-mode-select.jpg",
-   "shots/1609/mobile-19-custom-og-credit-card.jpg",
-   "shots/1609/mobile-34-chapter-1-play.jpg",
-   "shots/1609/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5c155c1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47843292838"
- },
- {
   "at": "2026-12-07T14:52:17.656Z",
   "branch": "claude/autodev-20261207-2321-R946",
   "task": "R946 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R901・R907・R914・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8ca6d28",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48943049363"
+ },
+ {
+  "at": "2026-12-12T07:38:34.922Z",
+  "branch": "claude/autodev-20261212-1621-R1143",
+  "task": "R1143 ヒカクマオウの絵のコマのうち2枚（待つ時の3枚目と当たった時の1枚目）が杖を反対の手に持っていて、戦いの間0.6秒ごとに左右が入れ替わって見えたので、その2枚を左右を返して描くようにした（絵のファイルはそのまま）。全章のスクショ156枚を通し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見て見つけた。ほかに挙がった気になる所は今までに決めた作り（R640・R502・R796）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "ヒカクマオウの絵が戦いの間に左右逆になる所を、確認役がスクショで見つけた\n杖を反対の手に持つ2枚のコマを、左右を返して描くようにした\n向きがそろうことを確かめるテストを足した。鍵の枝への push は止められた",
+  "result": "pass",
+  "shots": [
+   "shots/1820/mobile-02-mode-select.jpg",
+   "shots/1820/mobile-19-custom-og-credit-card.jpg",
+   "shots/1820/mobile-34-chapter-1-play.jpg",
+   "shots/1820/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "66434cc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48947180003"
  }
 ]
