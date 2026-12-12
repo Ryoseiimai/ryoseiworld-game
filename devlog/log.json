@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T04:50:59.487Z",
-  "branch": "claude/autodev-20261208-1339-R971",
-  "task": "R971 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R970 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R909・R931・R846・R934・R868・R922・R880・R884・R914・R833・R473・R535・R930・R779・R923 など）だった",
-  "summary": "確認役がパソコンのメニュー・ボス・戦いの12枚を見た\nスマホのタイトルからカスタム場面と外の画面の24枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1636/mobile-02-mode-select.jpg",
-   "shots/1636/mobile-19-custom-og-credit-card.jpg",
-   "shots/1636/mobile-34-chapter-1-play.jpg",
-   "shots/1636/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cd19877",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47988526703"
- },
- {
   "at": "2026-12-08T05:37:39.116Z",
   "branch": "claude/autodev-20261208-1421-R972",
   "task": "R972 全章のスクショ157枚を通し、確認役がパソコンの地図と章16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。3章で画面の左端の敵が半分切れて見えるのは画面を動かした時の見え方だけ（R959）なので直さなかった。ほかも今までに決めた作り（R175・R862・R868・R846・R934・R798・R413・R528・R312・R842 など）だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "636348d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49034368713"
+ },
+ {
+  "at": "2026-12-12T22:49:07.774Z",
+  "branch": "claude/autodev-20261213-0738-R1168",
+  "task": "R1168 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1167 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R779・R835・R829・R630・R597・R542・R845・R621・R564・R827）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nスクショは前の件と同じ通しを使った（ゲームは変えていない）\n鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "result": "pass",
+  "shots": [
+   "shots/1848/mobile-02-mode-select.jpg",
+   "shots/1848/mobile-19-custom-og-credit-card.jpg",
+   "shots/1848/mobile-34-chapter-1-play.jpg",
+   "shots/1848/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "bf32e6f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49035620149"
  }
 ]
