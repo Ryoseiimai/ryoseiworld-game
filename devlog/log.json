@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T12:49:09.922Z",
-  "branch": "claude/autodev-20261207-2138-R942",
-  "task": "R942 確認役がスマホのタイトルから外の画面の24枚と正方形の画面の章とメニュー10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。ボスの名前の「BUG KING」が英字なのは1章の台詞と同じ名前なので、「守護霊」と「呼び出す」の言い分けはきずなと戦いの作り（R475・R372）なので直さなかった",
-  "summary": "確認役がスマホの24枚と正方形の画面の10枚を見た\n挙がった5件はどれも今までに決めた作りだった\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1605/mobile-02-mode-select.jpg",
-   "shots/1605/mobile-19-custom-og-credit-card.jpg",
-   "shots/1605/mobile-34-chapter-1-play.jpg",
-   "shots/1605/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "57035f4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47822444586"
- },
- {
   "at": "2026-12-07T13:00:16.098Z",
   "branch": "claude/autodev-20261207-2150-R943",
   "task": "R943 確認役がパソコンの章からボスと戦いの20枚と正方形の画面のボスと戦いの10枚を見たが、新しい不具合は無かった。スクショは R941 と同じ通し（ゲームは変えていない）を使った。メニューの「デバッグモード」は words.js の学ぶ言葉なので、ソラの説明が漢字多めなのは大人モードの文なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f8f1518",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48932538960"
+ },
+ {
+  "at": "2026-12-12T05:38:06.778Z",
+  "branch": "claude/autodev-20261212-1421-R1139",
+  "task": "R1139 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。BUG KING の頭の窓の飾り（青い帯と×）はどのパソコンにもある形で、会社の名前やロゴが無いので直さなかった。メニューの窓の上の縁に見える帯は、後ろの塔の地図の線が写ったもの。BUG KING 戦の出だしの白い横線は速さの線の残りで、どちらも小さいので直さなかった。挙がったほかの件は判断待ち（R640・R825・R647）",
+  "summary": "全章を通し直し、確認役がメニュー・ボス・戦いの36枚を見た\n新しい不具合は無かった。小さい気になる所3つは直さなかった\n手元のテストと全章の通しは通った",
+  "result": "pass",
+  "shots": [
+   "shots/1816/mobile-02-mode-select.jpg",
+   "shots/1816/mobile-19-custom-og-credit-card.jpg",
+   "shots/1816/mobile-34-chapter-1-play.jpg",
+   "shots/1816/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "291215a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48936397272"
  }
 ]
