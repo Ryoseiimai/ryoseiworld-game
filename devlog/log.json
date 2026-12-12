@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T20:38:19.905Z",
-  "branch": "claude/autodev-20261208-0521-R953",
-  "task": "R953 全章のスクショ157枚を通し、確認役がパソコンのカスタム場面11枚と正方形の画面の地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R695・R907・R909・R914・R934・R936・R941 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を通し、自動の確認は全部通った\n確認役がパソコンのカスタム場面11枚と正方形の画面の地図8枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1617/mobile-02-mode-select.jpg",
-   "shots/1617/mobile-19-custom-og-credit-card.jpg",
-   "shots/1617/mobile-34-chapter-1-play.jpg",
-   "shots/1617/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3665054",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47911978389"
- },
- {
   "at": "2026-12-07T20:49:32.461Z",
   "branch": "claude/autodev-20261208-0538-R954",
   "task": "R954 確認役がスマホの地図と章16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R953 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R903・R907・R909・R910・R918・R934・R939・R942 など）だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "51e4986",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48964260260"
+ },
+ {
+  "at": "2026-12-12T10:59:42.836Z",
+  "branch": "claude/autodev-20261212-1948-R1151",
+  "task": "R1151 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1149 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R868・R383・R631・R836・R502・R209・R640）。鍵の枝を返す push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役がメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった\n今回の起動で R1149〜R1151 の3件を見た。どれも直す所は無かった\n鍵の枝を返す push は止められた。鍵は55分たつと次の回が取れる",
+  "result": "pass",
+  "shots": [
+   "shots/1828/mobile-02-mode-select.jpg",
+   "shots/1828/mobile-19-custom-og-credit-card.jpg",
+   "shots/1828/mobile-34-chapter-1-play.jpg",
+   "shots/1828/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "470f520",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48965311452"
  }
 ]
