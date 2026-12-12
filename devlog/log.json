@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T17:54:05.239Z",
-  "branch": "claude/autodev-20261208-0244-R950",
-  "task": "R950 確認役がスマホの地図と章16枚とパソコンのカスタム場面11枚を見たが、新しい不具合は無かった。スクショは R949 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R900・R906・R907・R914・R923・R932・R934 など）だった",
-  "summary": "確認役がスマホの地図と章16枚とパソコンのカスタム場面11枚を見た\nスクショは R949 と同じ通しを使い、手元の確認は全部通っていた\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1614/mobile-02-mode-select.jpg",
-   "shots/1614/mobile-19-custom-og-credit-card.jpg",
-   "shots/1614/mobile-34-chapter-1-play.jpg",
-   "shots/1614/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9ff1d44",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47882608267"
- },
- {
   "at": "2026-12-07T18:41:40.911Z",
   "branch": "claude/autodev-20261208-0321-R951",
   "task": "R951 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルから外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R924・R926・R931・R941 など）だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3ec365e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48958410603"
+ },
+ {
+  "at": "2026-12-12T10:13:53.409Z",
+  "branch": "claude/autodev-20261212-1845-R1148",
+  "task": "R1148 最初の戦いのグリッチカラスが右（ソラと窓の側）を向き、左の RYOSEI に背を向けて見えたので、戦いでは左右を返して描くようにした（絵のファイルはそのまま）。確認役が R1147 の通し（156枚・エラー無し）のタイトルからカスタム場面の前半の36枚を見て見つけた。直す前は desktop-04・mobile-04・square-04、直した後は自動確認のスクショ。ほかに挙がった件は今までに決めた作り（R640・R621・R826・R907・R845・R768・R888・R898・R896）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nグリッチカラスが RYOSEI に背を向けて見えたので、戦いで左右を返した\nテストに確かめを1つ足し、元の描き方を調べる3つのテストを新しい形に合わせた",
+  "result": "pass",
+  "shots": [
+   "shots/1825/mobile-02-mode-select.jpg",
+   "shots/1825/mobile-19-custom-og-credit-card.jpg",
+   "shots/1825/mobile-34-chapter-1-play.jpg",
+   "shots/1825/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "94a2de4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48961003042"
  }
 ]
