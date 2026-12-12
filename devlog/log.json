@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T11:40:45.867Z",
-  "branch": "claude/autodev-20261207-2021-R939",
-  "task": "R939 全章のスクショ156枚を通し、確認役が正方形の画面の地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。ネオンのランクの札の人の顔が灰色なのは、数字にしばられた人を表す R38 の作りなので直さなかった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
-  "summary": "全章を通してスクショ156枚を撮った\n確認役が正方形の画面の地図から戦いまで28枚を見た\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1601/mobile-02-mode-select.jpg",
-   "shots/1601/mobile-19-custom-og-credit-card.jpg",
-   "shots/1601/mobile-34-chapter-1-play.jpg",
-   "shots/1601/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1a7ad95",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47811029046"
- },
- {
   "at": "2026-12-07T11:51:48.071Z",
   "branch": "claude/autodev-20261207-2041-R940",
   "task": "R940 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面の12枚を見たが、新しい不具合は無かった。スクショは R939 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウ戦のソラの説明が漢字多めなのは大人モード用の文（R432・R737）なので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "61f2e0b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48914531909"
+ },
+ {
+  "at": "2026-12-12T02:38:47.671Z",
+  "branch": "claude/autodev-20261212-1121-R1136",
+  "task": "R1136 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の前半36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。話すボタンが砂場の子に重なる（R896）、召喚の間に敵の絵が消える（R907）、おとなモードのきずなのお知らせが漢字（R352）は、どれも今までに決めた作りなので直さなかった",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のカスタム場面の前半36枚を見た\n挙がった3つは R896・R907・R352 で決めた作りなので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/1812/mobile-02-mode-select.jpg",
+   "shots/1812/mobile-19-custom-og-credit-card.jpg",
+   "shots/1812/mobile-34-chapter-1-play.jpg",
+   "shots/1812/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "df66fca",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48919351440"
  }
 ]
