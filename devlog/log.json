@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T20:49:32.461Z",
-  "branch": "claude/autodev-20261208-0538-R954",
-  "task": "R954 確認役がスマホの地図と章16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R953 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R903・R907・R909・R910・R918・R934・R939・R942 など）だった",
-  "summary": "確認役がスマホの地図と章16枚を見た\n確認役がパソコンのメニュー・ボス・戦いの12枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1618/mobile-02-mode-select.jpg",
-   "shots/1618/mobile-19-custom-og-credit-card.jpg",
-   "shots/1618/mobile-34-chapter-1-play.jpg",
-   "shots/1618/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2269f0f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47914027052"
- },
- {
   "at": "2026-12-07T20:59:56.812Z",
   "branch": "claude/autodev-20261208-0549-R955",
   "task": "R955 確認役がパソコンのタイトルと外の画面13枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R953 と同じ通し（ゲームは変えていない）を使った。終わりの札の音楽の道具の名前は R473、ほかの気になる所も今までに決めた作り（R904・R910・R936・R941・R942 など）だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "470f520",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48965311452"
+ },
+ {
+  "at": "2026-12-12T11:41:39.341Z",
+  "branch": "claude/autodev-20261212-2021-R1152",
+  "task": "R1152 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。R1148 の直しでグリッチカラスが RYOSEI の側を向いていることも確かめた。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R845・R826・R292・R907・R648・R896・R888・R779・R835）",
+  "summary": "全章のスクショ156枚を通し直した。エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった\nグリッチカラスが RYOSEI の側を向く直しが入っていることを確かめた",
+  "result": "pass",
+  "shots": [
+   "shots/1829/mobile-02-mode-select.jpg",
+   "shots/1829/mobile-19-custom-og-credit-card.jpg",
+   "shots/1829/mobile-34-chapter-1-play.jpg",
+   "shots/1829/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "b1eb00c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48969003898"
  }
 ]
