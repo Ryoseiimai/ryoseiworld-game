@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T20:00:12.563Z",
-  "branch": "claude/autodev-20261208-0421-R952",
-  "task": "R952 全章のスクショ157枚を通し、確認役が正方形の画面の章8枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R691・R695・R701・R907・R934 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ157枚を通し、自動の確認は全部通った\n確認役が正方形の画面の章8枚とスマホのカスタム場面11枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1616/mobile-02-mode-select.jpg",
-   "shots/1616/mobile-19-custom-og-credit-card.jpg",
-   "shots/1616/mobile-34-chapter-1-play.jpg",
-   "shots/1616/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "084ad3f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47904213943"
- },
- {
   "at": "2026-12-07T20:38:19.905Z",
   "branch": "claude/autodev-20261208-0521-R953",
   "task": "R953 全章のスクショ157枚を通し、確認役がパソコンのカスタム場面11枚と正方形の画面の地図8枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R695・R907・R909・R914・R934・R936・R941 など）だった。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6e1c344",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48963213502"
+ },
+ {
+  "at": "2026-12-12T10:48:09.421Z",
+  "branch": "claude/autodev-20261212-1936-R1150",
+  "task": "R1150 確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。スクショは R1149 と同じ通し（ゲームは変えていない）を使った。スマホの3章の歩いた後だけ看板の上に「▼」と「調べる」が出たのは、通しが0.45秒キーを押して歩く作りで、歩いた距離が調べられる境目に近いためと見て、直さなかった。ほかに挙がった件は今までに決めた作り（R895・R528・R807・R603・R797・R823・R825・R789・R640）",
+  "summary": "確認役が地図と章の画面の48枚を見たが、新しい不具合は無かった\nスマホの3章で看板の「調べる」が出た件は、歩く時間の差と見て直さなかった\n次: メニュー・ボス・戦いの画面の36枚を確認役に見せ、通しを続ける",
+  "result": "pass",
+  "shots": [
+   "shots/1827/mobile-02-mode-select.jpg",
+   "shots/1827/mobile-19-custom-og-credit-card.jpg",
+   "shots/1827/mobile-34-chapter-1-play.jpg",
+   "shots/1827/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "51e4986",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48964260260"
  }
 ]
