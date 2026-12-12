@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T10:42:41.414Z",
-  "branch": "claude/autodev-20261207-1921-R937",
-  "task": "R937 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。確認用のメニューに外の画面の1行しか無いのは、確認のためにわざと抜き出した画面なので直さなかった",
-  "summary": "全章のスクショ157枚を通し、エラーは無かった\n確認役がパソコンのタイトルから外の画面24枚を見た\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1599/mobile-02-mode-select.jpg",
-   "shots/1599/mobile-19-custom-og-credit-card.jpg",
-   "shots/1599/mobile-34-chapter-1-play.jpg",
-   "shots/1599/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3d58e1b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47801128547"
- },
- {
   "at": "2026-12-07T10:53:38.322Z",
   "branch": "claude/autodev-20261207-1943-R938",
   "task": "R938 確認役がスマホの地図と章16枚とパソコンの戦いと勝った画面4枚を見たが、新しい不具合は無かった。スクショは R937 と同じ通し（ゲームは変えていない）を使った。駅を横切るノイズの帯は R906 で直さないと決めたものなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1cab027",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48898293432"
+ },
+ {
+  "at": "2026-12-12T01:39:51.297Z",
+  "branch": "claude/autodev-20261212-1021-R1134",
+  "task": "R1134 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R871・R388・R844・R839・R38・R398）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ156枚を通し直し、手元のテストと通しにエラーは無かった\n確認役が3つの画面の地図と章の画面の48枚を見た\n新しい不具合は無く、気になる所は R640・R871 などの決めた件だった",
+  "result": "pass",
+  "shots": [
+   "shots/1810/mobile-02-mode-select.jpg",
+   "shots/1810/mobile-19-custom-og-credit-card.jpg",
+   "shots/1810/mobile-34-chapter-1-play.jpg",
+   "shots/1810/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "540e413",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48913254264"
  }
 ]
