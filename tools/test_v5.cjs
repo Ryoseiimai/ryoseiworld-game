@@ -2803,7 +2803,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
   assert.deepEqual(paint([200,196,190]),[200,196,190],'the warm grey body keeps its colour');}
  result.push('R1138: 友達の家のコントローラーの4色のボタンを、実在のゲーム機に似ないよう1色のピンクで描く PASS');
- // R1157: コンビニの外の看板の帯と白い看板の下の線の青が、R1129 で変えた店員さんの服と同じ青だったので、その段だけラズベリー色で描く（RULES 4）。窓・ドア・ポスターの色はそのまま。
+ // R1157: コンビニの外の看板の帯と白い看板の下の線の青が、R1129 で変えた店員さんの服と同じ青だったので、その段だけ紫で描く（RULES 4）。ラズベリー色では橙と赤のしまになり、別の実在の店の看板に近く見えた。窓・ドア・ポスターの色はそのまま。
  {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
   const r=await runtime();const store=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='store');assert(store&&store.kind==='buildings'&&store.frame===1,'the town store is buildings frame 1');
   const plan=RECOLOR['buildings:0_1'];assert(plan&&plan.only&&plan.rules,'the store frame has a recolor rule with an only box');
@@ -2816,8 +2816,8 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
    if(h>=200&&h<=260&&s>=.45)band++;const nh=hueOf(...out.map(v=>v/255));if(nh&&nh[1]>=.25&&nh[0]>=190&&nh[0]<=275)leftBlue++;}
   assert(band>=2000,'the blue band lies inside the only box in the shipped art: '+band);assert.equal(leftBlue,0,'no blue is left in the band rows');assert(glass>=200,'the teal glass lies outside the only box and keeps its colour: '+glass);
   const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
-  const orange=[240,160,40];assert.deepEqual(paint(orange),orange,'the orange stripes keep their colour');}
- result.push('R1157: コンビニの外の看板の青い帯を、R1129 の店員さんの服とそろえてラズベリー色で描く PASS');
+  const orange=[240,160,40];assert.deepEqual(paint(orange),orange,'the orange stripes keep their colour');const nb=hueOf(...paint([28,81,244]).map(v=>v/255));assert(nb[0]>=265&&nb[0]<=300,'the blue band turns purple, not red or green: '+nb[0]);}
+ result.push('R1157: コンビニの外の看板の青い帯を、実在の店に似ないよう紫で描く PASS');
  // R186: the field said 「フクの ちからで…しゃりんが ひかった」「うかんでる！」 and the shooter band then said 「フクの ちからで／キックボードが うかんだ！」 again.
  {const r=await runtime();const lift=r.g.GAME_DATA.dialogue.lift.map(l=>l[1]).join('\n');
   assert(!/ちから|うかん|うい/.test(lift),'the field lift lines leave 「フクの ちからで」 and the floating to the shooter band: '+lift);assert(/しゃりん/.test(lift),'the field still shows the wheels (STORY_V4)');
