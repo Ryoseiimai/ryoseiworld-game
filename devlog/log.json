@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-07T11:51:48.071Z",
-  "branch": "claude/autodev-20261207-2041-R940",
-  "task": "R940 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面の12枚を見たが、新しい不具合は無かった。スクショは R939 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウ戦のソラの説明が漢字多めなのは大人モード用の文（R432・R737）なので直さなかった",
-  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\nパソコンのタイトルからカスタム場面の12枚も見た\n新しい不具合は無かったので、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1602/mobile-02-mode-select.jpg",
-   "shots/1602/mobile-19-custom-og-credit-card.jpg",
-   "shots/1602/mobile-34-chapter-1-play.jpg",
-   "shots/1602/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f64bdb4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/47812783868"
- },
- {
   "at": "2026-12-07T12:37:30.520Z",
   "branch": "claude/autodev-20261207-2121-R941",
   "task": "R941 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルから外の画面の24枚とパソコンの地図8枚を見たが、新しい不具合は無かった。タイトルの実績の数がメニューより少ないのは、タイトルが保存済みの記録を数える作りなので直さなかった。おとなモードの「おさらいもできるよ」は R409、妹の「へそくり」は R936、「話す」ボタンが砂場に重なる時の透け方は R742 の作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "df66fca",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48919351440"
+ },
+ {
+  "at": "2026-12-12T02:50:49.813Z",
+  "branch": "claude/autodev-20261212-1139-R1137",
+  "task": "R1137 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1136 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R884・R826・R858・R914・R633・R924・R473・R825・R310）",
+  "summary": "確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、気になる所は R884・R826 などの決めた件だった\nスクショは R1136 と同じ通しを使った（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/1813/mobile-02-mode-select.jpg",
+   "shots/1813/mobile-19-custom-og-credit-card.jpg",
+   "shots/1813/mobile-34-chapter-1-play.jpg",
+   "shots/1813/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "1088056",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48920638608"
  }
 ]
