@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T00:40:55.931Z",
-  "branch": "claude/autodev-20261209-0921-R1007",
-  "task": "R1007 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚とパソコンのタイトルと始まりの4枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R839・R779・R392・R422・R834・R868・R961・R505・R840・R930・R385）。公園の看板の柱は R773、町のカラスと電柱の重なりは R691 の決定を待つ",
-  "summary": "全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚を見た\n確認役は正方形の画面のメニューとボスと戦いの12枚とパソコンの始まりの4枚も見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1674/mobile-02-mode-select.jpg",
-   "shots/1674/mobile-19-custom-og-credit-card.jpg",
-   "shots/1674/mobile-34-chapter-1-play.jpg",
-   "shots/1674/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "01937b8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48196576216"
- },
- {
   "at": "2026-12-09T00:53:27.411Z",
   "branch": "claude/autodev-20261209-0941-R1008",
   "task": "R1008 確認役がパソコンのカスタム場面と外の画面の20枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1007 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R825・R882・R594・R968・R884・R915・R175・R784・R886・R868・R631・R846・R862・R883・R833）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c7d7be4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49179283431"
+ },
+ {
+  "at": "2026-12-13T23:54:22.957Z",
+  "branch": "claude/autodev-20261214-0843-R1204",
+  "task": "R1204 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1203 と同じ通し（ゲームは変えていない）を使った。挙がった点は R1188・R1192・R1196・R1198・R1200 と同じもの。PCだけ呼び出しの1つ前の場面を撮っているのは、撮った時の違い",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、挙がった点は前に確認したものと同じ\nスクショは R1203 の通しを使い、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1885/mobile-02-mode-select.jpg",
+   "shots/1885/mobile-19-custom-og-credit-card.jpg",
+   "shots/1885/mobile-34-chapter-1-play.jpg",
+   "shots/1885/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "2ffbb8e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49180629517"
  }
 ]
