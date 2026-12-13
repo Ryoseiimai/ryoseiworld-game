@@ -551,6 +551,7 @@ R683: ミナモに着いた時、ともだちの いえが画面の左端で半�
 R730: カプセルホテルの下の空いた床に、ソファと自販機とごみ箱を出口への道をふさがずに置く PASS
 R895: 自分の部屋の「← 外へ」の札は階段の右横にあり、矢印が階段を指す PASS
 R1148: グリッチカラスは戦いで左右を返して描かれ、左の RYOSEI の方を向く PASS
+R1202: 目標の矢印は斜め45度の近くで向きを保ち、↑と→が歩くたびに入れ替わらない PASS
 og-achievement: the records row is view-only (no challenge row, no do:start) and ships 12 distinct achievements PASS
 og-achievement: every boss/summon in `when` is real in GAME_DATA, and every atLeast stays inside what a save can reach PASS
 og-achievement: every row is earned on a save that satisfies its `when`, none on an empty save, and atLeast is a hard floor PASS

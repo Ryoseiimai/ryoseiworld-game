@@ -5110,6 +5110,18 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(html.includes("sprite(def.art||'enemies',eFrame,270,eY,eW,ep.h,enemyName(def),def.flip)"),'R1148: the battle enemy sprite takes def.flip');
   assert(html.includes('calmBacking(eArt,eFrame,def.color[0],def.flip)'),'R1148: the calm backing is mirrored with the enemy');
   result.push('R1148: グリッチカラスは戦いで左右を返して描かれ、左の RYOSEI の方を向く PASS');}
+ // R1202: near a 45-degree diagonal the quest arrow keeps its last direction instead of flipping between ↑ and → each step; away from the diagonal it still turns.
+ {const s=(html.match(/let lastArrow='';\nfunction arrowTo\(x,y\)\{.*/)||[''])[0];assert(s,'R1202: arrowTo() keeps lastArrow');
+  const g={x:0,y:0},arrowTo=new Function('g','TILE',s+'\nreturn arrowTo;')(g,48);
+  assert.equal(arrowTo(5,-4.8),'→','R1202: a little more right than up points right');
+  assert.equal(arrowTo(4.8,-5),'→','R1202: just past the diagonal it keeps →');
+  assert.equal(arrowTo(5,-5.2),'→','R1202: still near the diagonal it keeps →');
+  assert.equal(arrowTo(3,-6),'↑','R1202: clearly more up than right turns to ↑');
+  assert.equal(arrowTo(5,-4.9),'↑','R1202: back near the diagonal it keeps ↑ though a little more right');
+  assert.equal(arrowTo(-5,4.9),'←','R1202: a kept arrow that points the wrong way is dropped');
+  assert.equal(arrowTo(0.5,0.5),'','R1202: next to the goal there is no arrow');
+  assert.equal(arrowTo(4.9,-5),'↑','R1202: after no arrow the plain rule is used');
+  result.push('R1202: 目標の矢印は斜め45度の近くで向きを保ち、↑と→が歩くたびに入れ替わらない PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
