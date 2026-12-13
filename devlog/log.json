@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T19:41:26.960Z",
-  "branch": "claude/autodev-20261209-0421-R996",
-  "task": "R996 全章のスクショ156枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のタイトルと始まりの4枚とパソコンの地図と章16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R868・R51・R798・R383・R846・R631・R426・R502・R640・R897・R930・R597・R168・R959・R705・R398・R413・R506・R560）。スマホのボス戦の上の帯の字が小さい件は R640 の決定を待つ。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた（R493）",
-  "summary": "全章のスクショ156枚を撮り、確認役がスマホとパソコンと正方形の32枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\nスマホのボス戦の上の帯の字が小さい件は R640 の決定を待つ",
-  "result": "pass",
-  "shots": [
-   "shots/1663/mobile-02-mode-select.jpg",
-   "shots/1663/mobile-19-custom-og-credit-card.jpg",
-   "shots/1663/mobile-34-chapter-1-play.jpg",
-   "shots/1663/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a187c0d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48142913250"
- },
- {
   "at": "2026-12-08T19:52:43.168Z",
   "branch": "claude/autodev-20261209-0441-R997",
   "task": "R997 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのカスタム場面と外の画面の20枚を見たが、新しい不具合は無かった。スクショは R996 と同じ通し（ゲームは変えていない）を使った。呼び出しの間にカラスが光の玉になるのは R594 で決めた作り（R968）。ほかの気になる所もどれも今までに決めた作り（R884・R960・R535・R473・R825・R599・R502・R526・R426・R623・R779・R655・R640・R430）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "efa2442",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49123122064"
+ },
+ {
+  "at": "2026-12-13T15:39:39.750Z",
+  "branch": "claude/autodev-20261214-0021-R1193",
+  "task": "R1193 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。音楽の作り手の表記は R473 で決めた作り。気になった小さい点は、タイトルで主人公の絵が右端で切れることなど見た目だけ",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1874/mobile-02-mode-select.jpg",
+   "shots/1874/mobile-19-custom-og-credit-card.jpg",
+   "shots/1874/mobile-34-chapter-1-play.jpg",
+   "shots/1874/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "950e485",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49128116829"
  }
 ]
