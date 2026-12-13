@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T19:52:43.168Z",
-  "branch": "claude/autodev-20261209-0441-R997",
-  "task": "R997 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのカスタム場面と外の画面の20枚を見たが、新しい不具合は無かった。スクショは R996 と同じ通し（ゲームは変えていない）を使った。呼び出しの間にカラスが光の玉になるのは R594 で決めた作り（R968）。ほかの気になる所もどれも今までに決めた作り（R884・R960・R535・R473・R825・R599・R502・R526・R426・R623・R779・R655・R640・R430）",
-  "summary": "確認役がパソコンのメニューとボスとスマホのカスタム場面と外の画面の32枚を見た\nスクショは R996 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1664/mobile-02-mode-select.jpg",
-   "shots/1664/mobile-19-custom-og-credit-card.jpg",
-   "shots/1664/mobile-34-chapter-1-play.jpg",
-   "shots/1664/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d410d34",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48145465063"
- },
- {
   "at": "2026-12-08T20:38:49.742Z",
   "branch": "claude/autodev-20261209-0521-R998",
   "task": "R998 全章のスクショ156枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章16枚とパソコンのタイトルと始まりの4枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R621・R768・R502・R626・R875・R633・R418・R176・R647・R349・R872・R897・R655・R779・R868・R930・R528・R558・R413・R603・R475・R412）。町のカラスと電柱の重なりは R691、公園の看板の柱は R773 の決定を待つ。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "950e485",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49128116829"
+ },
+ {
+  "at": "2026-12-13T15:53:09.125Z",
+  "branch": "claude/autodev-20261214-0040-R1194",
+  "task": "R1194 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1193 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、2章のミナモちょうで道の上に白いノイズの帯が出ることで、ノイズを表す動く演出と見ている",
+  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、スクショは R1193 と同じ通しを使った\nゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1875/mobile-02-mode-select.jpg",
+   "shots/1875/mobile-19-custom-og-credit-card.jpg",
+   "shots/1875/mobile-34-chapter-1-play.jpg",
+   "shots/1875/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "15e2fa9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49129347615"
  }
 ]
