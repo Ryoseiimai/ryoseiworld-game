@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T12:39:26.501Z",
-  "branch": "claude/autodev-20261208-2121-R986",
-  "task": "R986 全章のスクショ157枚を通し、確認役が正方形の画面のタイトルと始まりの4枚とメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R828・R615・R426・R930・R897・R369・R418・R866・R468・R743・R936・R375）",
-  "summary": "全章のスクショ157枚を撮り直し、正方形の画面の16枚を確認役が見た\n新しい不具合は無く、どれも今までに決めた作りだった\nテストと通しの確認は手元でどちらも通った",
-  "result": "pass",
-  "shots": [
-   "shots/1652/mobile-02-mode-select.jpg",
-   "shots/1652/mobile-19-custom-og-credit-card.jpg",
-   "shots/1652/mobile-34-chapter-1-play.jpg",
-   "shots/1652/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8346c1e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48060115971"
- },
- {
   "at": "2026-12-08T12:50:41.145Z",
   "branch": "claude/autodev-20261208-2140-R987",
   "task": "R987 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのカスタム場面11枚を見たが、新しい不具合は無かった。スクショは R986 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R564・R626・R426・R868・R383・R897・R422・R430・R387・R845）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "439c85f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49078054939"
+ },
+ {
+  "at": "2026-12-13T07:37:25.058Z",
+  "branch": "claude/autodev-20261213-1621-R1183",
+  "task": "R1183 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R891・R836・R857・R626・R624・R798・R383・R631・R502・R621・R392・R822）",
+  "summary": "全章を通し直し、スクショ156枚を撮った。エラーは無かった\n確認役がメニューとボス戦と戦いの画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1863/mobile-02-mode-select.jpg",
+   "shots/1863/mobile-19-custom-og-credit-card.jpg",
+   "shots/1863/mobile-34-chapter-1-play.jpg",
+   "shots/1863/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5076f11",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49081924710"
  }
 ]
