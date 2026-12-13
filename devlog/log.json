@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T20:38:49.742Z",
-  "branch": "claude/autodev-20261209-0521-R998",
-  "task": "R998 全章のスクショ156枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章16枚とパソコンのタイトルと始まりの4枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R621・R768・R502・R626・R875・R633・R418・R176・R647・R349・R872・R897・R655・R779・R868・R930・R528・R558・R413・R603・R475・R412）。町のカラスと電柱の重なりは R691、公園の看板の柱は R773 の決定を待つ。鍵の枝への push はルーチンの決まりで止められたので、鍵を取らずに進めた",
-  "summary": "全章のスクショ156枚を撮り、確認役が32枚を見た\n正方形のメニューとボス、スマホの地図と章、パソコンのタイトルを見た\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1665/mobile-02-mode-select.jpg",
-   "shots/1665/mobile-19-custom-og-credit-card.jpg",
-   "shots/1665/mobile-34-chapter-1-play.jpg",
-   "shots/1665/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "122092c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48154438335"
- },
- {
   "at": "2026-12-08T20:49:36.571Z",
   "branch": "claude/autodev-20261209-0539-R999",
   "task": "R999 確認役がパソコンのカスタム場面と外の画面の20枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R998 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R881・R872・R564・R827・R882・R829・R884・R857・R779・R648・R557・R662・R349・R369・R473・R926）。スマホの字の大きさは R640、ボスの台詞の時間は R173 の決定を待つ",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "15e2fa9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49129347615"
+ },
+ {
+  "at": "2026-12-13T16:42:18.445Z",
+  "branch": "claude/autodev-20261214-0121-R1195",
+  "task": "R1195 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホで「ソラ」の札や名前の札の字が小さく見えるのは、24px の字を390幅に縮めた大きさで、コードの字はどれも24px以上。R1191 で挙がったヒカクマオウ戦の案内板は、ボスの足元から離れていた",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見て、新しい不具合は無かった\n小さく見えた名前の札は24pxの字を縮めた大きさで、決まりどおり",
+  "result": "pass",
+  "shots": [
+   "shots/1876/mobile-02-mode-select.jpg",
+   "shots/1876/mobile-19-custom-og-credit-card.jpg",
+   "shots/1876/mobile-34-chapter-1-play.jpg",
+   "shots/1876/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "7d41420",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49134700753"
  }
 ]
