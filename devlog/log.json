@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T22:48:17.802Z",
-  "branch": "claude/autodev-20261209-0737-R1003",
-  "task": "R1003 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1002 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R881・R779・R640・R930・R418・R633・R815・R833・R857・R884・R941・R631・R936・R73）",
-  "summary": "確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見た\n確認役はスマホのメニューとボスと戦いの12枚も見た（R1002 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1670/mobile-02-mode-select.jpg",
-   "shots/1670/mobile-19-custom-og-credit-card.jpg",
-   "shots/1670/mobile-34-chapter-1-play.jpg",
-   "shots/1670/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5692fe8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48178681125"
- },
- {
   "at": "2026-12-08T22:59:56.835Z",
   "branch": "claude/autodev-20261209-0749-R1004",
   "task": "R1004 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1002 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R168・R51・R158・R426・R173・R176・R413・R563・R647・R494・R306）。カテイノジジョウ戦でボスの縁に写った白い丸は、ボスの弾が一瞬写ったものと見て直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "325ac67",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49153638160"
+ },
+ {
+  "at": "2026-12-13T20:40:55.997Z",
+  "branch": "claude/autodev-20261214-0521-R1200",
+  "task": "R1200 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。最初の戦いが体力30で始まるのは、次の呼び出しで戻る作り。おとなモードでも物語の地の文がひらがななのは、モード選択の画面に書いた決まりどおり",
+  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n「話す」ボタンが公園の地図に少し重なるが、押すのに困らないので直していない",
+  "result": "pass",
+  "shots": [
+   "shots/1881/mobile-02-mode-select.jpg",
+   "shots/1881/mobile-19-custom-og-credit-card.jpg",
+   "shots/1881/mobile-34-chapter-1-play.jpg",
+   "shots/1881/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ba64967",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49160042261"
  }
 ]
