@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T21:01:32.760Z",
-  "branch": "claude/autodev-20261209-0550-R1000",
-  "task": "R1000 確認役が正方形の画面のカスタム場面と外の画面の20枚とスマホのタイトルと始まりの4枚とパソコンのメニューとボスの8枚を見たが、新しい不具合は無かった。スクショは R998 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R884・R857・R870・R564・R827・R828・R599・R482・R546・R502・R621・R623・R779・R823・R858・R815・R824・R537・R637）",
-  "summary": "確認役が正方形のカスタム場面とスマホのタイトルとパソコンのボスの32枚を見た\nスクショは R998 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1667/mobile-02-mode-select.jpg",
-   "shots/1667/mobile-19-custom-og-credit-card.jpg",
-   "shots/1667/mobile-34-chapter-1-play.jpg",
-   "shots/1667/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6c3c21e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48158679784"
- },
- {
   "at": "2026-12-08T21:44:04.982Z",
   "branch": "claude/autodev-20261209-0621-R1001",
   "task": "R1001 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショはこの回の全章の通し156枚（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R51・R868・R386・R427・R426・R482・R413・R390・R176・R936・R343・R779）。ヒカクマオウ戦の「ビート」ボタンが暗く見えたのは拍に合わせた明るさの変化と見て直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "48b3afb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49140785775"
+ },
+ {
+  "at": "2026-12-13T17:51:58.317Z",
+  "branch": "claude/autodev-20261214-0241-R1197",
+  "task": "R1197 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1196 と同じ通し（ゲームは変えていない）を使った。共有の窓の「Xで投稿」は R825 で決めた作り。ほかに挙がった点も R826・R858・R884・R473・R1193 と同じもの",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n共有の窓の「Xで投稿」は、R825 で決めた作りだと確かめた\nスクショは R1196 と同じ通しを使い、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1878/mobile-02-mode-select.jpg",
+   "shots/1878/mobile-19-custom-og-credit-card.jpg",
+   "shots/1878/mobile-34-chapter-1-play.jpg",
+   "shots/1878/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "f55999c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49142136389"
  }
 ]
