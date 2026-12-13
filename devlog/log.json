@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T13:36:45.104Z",
-  "branch": "claude/autodev-20261208-2221-R988",
-  "task": "R988 全章のスクショ156枚を通し、確認役がスマホのタイトルと始まりの4枚とパソコンの外の画面9枚と正方形の画面の地図と章16枚を見たが、新しい不具合は無かった。ネオンで1歩動いた後に左端で半分切れたノイズは、歩くノイズと動いた長さで変わるスクロールなので直さない（R705・R398）。ほかの気になる所はどれも今までに決めた作り（R640・R473・R825・R858・R884・R626・R691・R695・R773・R721・R666・R413・R343）",
-  "summary": "全章のスクショ156枚を通し、自動の確認はエラー0だった\n確認役がスマホのタイトルとパソコンの外の画面と正方形の地図と章の29枚を見た\n新しい不具合は無く、左端で切れたノイズは動いた後のスクロールだった（R705）",
-  "result": "pass",
-  "shots": [
-   "shots/1654/mobile-02-mode-select.jpg",
-   "shots/1654/mobile-19-custom-og-credit-card.jpg",
-   "shots/1654/mobile-34-chapter-1-play.jpg",
-   "shots/1654/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "4b95e2f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48070423267"
- },
- {
   "at": "2026-12-08T13:48:50.615Z",
   "branch": "claude/autodev-20261208-2236-R989",
   "task": "R989 確認役がスマホの外の画面9枚とパソコンの地図8枚と正方形の画面のタイトルと始まりの4枚を見たが、新しい不具合は無かった。スクショは R988 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R826・R878・R884・R473・R825・R640・R771・R869・R705・R899・R930・R467・R389）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0a6bbf8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49082966492"
+ },
+ {
+  "at": "2026-12-13T08:00:42.059Z",
+  "branch": "claude/autodev-20261213-1650-R1185",
+  "task": "R1185 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1183 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R458・R826・R858・R430・R626・R857・R630・R473・R825・R798・R306）",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、スクショは R1183 と同じ通しを使った\nゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1865/mobile-02-mode-select.jpg",
+   "shots/1865/mobile-19-custom-og-credit-card.jpg",
+   "shots/1865/mobile-34-chapter-1-play.jpg",
+   "shots/1865/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "31ca1ee",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49083982043"
  }
 ]
