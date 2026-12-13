@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T13:48:50.615Z",
-  "branch": "claude/autodev-20261208-2236-R989",
-  "task": "R989 確認役がスマホの外の画面9枚とパソコンの地図8枚と正方形の画面のタイトルと始まりの4枚を見たが、新しい不具合は無かった。スクショは R988 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R826・R878・R884・R473・R825・R640・R771・R869・R705・R899・R930・R467・R389）",
-  "summary": "確認役がスマホの外の画面とパソコンの地図と正方形のタイトルの21枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった\n今回の起動で R988・R989 の2件を終えた",
-  "result": "pass",
-  "shots": [
-   "shots/1656/mobile-02-mode-select.jpg",
-   "shots/1656/mobile-19-custom-og-credit-card.jpg",
-   "shots/1656/mobile-34-chapter-1-play.jpg",
-   "shots/1656/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "73afbf8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48072376995"
- },
- {
   "at": "2026-12-08T15:50:27.184Z",
   "branch": "claude/autodev-20261209-0021-R990",
   "task": "R990 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのカスタム場面11枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R51・R868・R631・R383・R502・R846・R557・R648・R626・R655・R472・R387・R535・R430）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "31ca1ee",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49083982043"
+ },
+ {
+  "at": "2026-12-13T08:39:28.201Z",
+  "branch": "claude/autodev-20261213-1721-R1186",
+  "task": "R1186 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。1章の目標の矢印がスマホだけ↑だったのは、撮った時の主人公の位置で向きが決まるためで、画面の大きさのせいではない。ほかの気になる所はボタンや HUD が地図に重なる見た目だけ",
+  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が地図と章の48枚を見たが、新しい不具合は無かった\n1章の矢印のちがいは、主人公の位置で向きが変わるためだった",
+  "result": "pass",
+  "shots": [
+   "shots/1866/mobile-02-mode-select.jpg",
+   "shots/1866/mobile-19-custom-og-credit-card.jpg",
+   "shots/1866/mobile-34-chapter-1-play.jpg",
+   "shots/1866/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "196ba05",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49087219076"
  }
 ]
