@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T18:49:37.783Z",
-  "branch": "claude/autodev-20261210-0338-R1044",
-  "task": "R1044 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1043 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R691・R413・R592・R701・R640・R353・R528・R558・R727・R1027・R631・R846・R502・R426・R392・R422・R623・R655・R897・R779・R868・R312）",
-  "summary": "確認役がパソコンの地図と章16枚と正方形のメニュー・ボス・戦い12枚を見た\nスクショは R1043 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。気になる所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1713/mobile-02-mode-select.jpg",
-   "shots/1713/mobile-19-custom-og-credit-card.jpg",
-   "shots/1713/mobile-34-chapter-1-play.jpg",
-   "shots/1713/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b13ac26",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48376566257"
- },
- {
   "at": "2026-12-09T19:00:54.419Z",
   "branch": "claude/autodev-20261210-0349-R1045",
   "task": "R1045 確認役がスマホとパソコンのメニュー・ボス・戦いの24枚を見たが、新しい不具合は無かった。スクショは R1043 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R708・R779・R51・R868・R904・R631・R426・R502・R621・R648・R728・R849・R563・R647）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e57a9fa",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49397634516"
+ },
+ {
+  "at": "2026-12-14T21:51:48.878Z",
+  "branch": "claude/autodev-20261215-0641-R1239",
+  "task": "R1239 確認役が3つの画面のカスタム場面の後半と外の画面の36枚のうち22枚を見たが、新しい不具合は無かった。スクショは R1238 と同じ通し（ゲームは変えていない）を使った。終わりの札の「GoogleのLyria」は R473 で決めた音楽の出どころ。残りの14枚はパソコンと同じ場面の窓",
+  "summary": "確認役がカスタム場面の後半と外の画面の写真を見た\n終わりの札の「GoogleのLyria」は R473 で決めた音楽の出どころ\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1926/mobile-02-mode-select.jpg",
+   "shots/1926/mobile-20-custom-og-settings.jpg",
+   "shots/1926/mobile-36-chapter-2-play.jpg",
+   "shots/1926/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "714af3f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49400083613"
  }
 ]
