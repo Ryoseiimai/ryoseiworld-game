@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T08:36:35.440Z",
-  "branch": "claude/autodev-20261209-1721-R1024",
-  "task": "R1024 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R779・R502・R631・R846・R427・R390・R728・R383・R51・R868・R798・R848・R869・R789・R691・R773・R528・R413・R701・R662・R2）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ157枚を通した（ゲームは変えていない）\n確認役がスマホのメニュー・ボス・戦いとパソコンの地図と章の28枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1692/mobile-02-mode-select.jpg",
-   "shots/1692/mobile-19-custom-og-credit-card.jpg",
-   "shots/1692/mobile-34-chapter-1-play.jpg",
-   "shots/1692/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "faa7385",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48261014343"
- },
- {
   "at": "2026-12-09T08:48:39.297Z",
   "branch": "claude/autodev-20261209-1737-R1025",
   "task": "R1025 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1024 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R881・R640・R839・R615・R172・R173・R528・R900・R614・R51・R388・R392）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b916f48",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49267575245"
+ },
+ {
+  "at": "2026-12-14T11:50:38.290Z",
+  "branch": "claude/autodev-20261214-2021-R1221",
+  "task": "R1221 確認役が3つの画面のメニューとボス戦と戦いの45枚を見て、きずなのメニューの枠の上の端が目標の札の下の縁に1〜2px重なるのを見つけた。メニューの窓の上の余白を150pxから190pxにし、窓の高さの上限を760pxから735pxにした。tools/smoke_v5.cjs に、きずなの枠が目標の札に重ならないかの確認を足した。正方形のカテイノジジョウが白く写ったのは当たった瞬間の光り",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\nきずなの枠が目標の札に重なるので、窓を下げた\n重なりを調べる確認を通しのテストに足した",
+  "result": "pass",
+  "shots": [
+   "shots/1903/mobile-02-mode-select.jpg",
+   "shots/1903/mobile-20-custom-og-settings.jpg",
+   "shots/1903/mobile-36-chapter-2-play.jpg",
+   "shots/1903/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2f289a0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49277949405"
  }
 ]
