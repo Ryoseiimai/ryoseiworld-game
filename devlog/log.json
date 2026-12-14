@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T18:37:26.296Z",
-  "branch": "claude/autodev-20261210-0321-R1043",
-  "task": "R1043 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R823・R626・R292・R857・R884・R960・R473・R825・R924・R413・R592・R839・R414・R528・R709・R724・R726）",
-  "summary": "全章のスクショ157枚を通し、手元のテストも流した\n確認役がスマホのタイトルから外の画面24枚と正方形の地図と章16枚を見た\n新しい不具合は無かった。気になる所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1712/mobile-02-mode-select.jpg",
-   "shots/1712/mobile-19-custom-og-credit-card.jpg",
-   "shots/1712/mobile-34-chapter-1-play.jpg",
-   "shots/1712/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "130c84b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48374412688"
- },
- {
   "at": "2026-12-09T18:49:37.783Z",
   "branch": "claude/autodev-20261210-0338-R1044",
   "task": "R1044 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1043 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R691・R413・R592・R701・R640・R353・R528・R558・R727・R1027・R631・R846・R502・R426・R392・R422・R623・R655・R897・R779・R868・R312）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "978c81c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49385059223"
+ },
+ {
+  "at": "2026-12-14T21:40:18.655Z",
+  "branch": "claude/autodev-20261215-0621-R1238",
+  "task": "R1238 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の札が小さく見えるのは、24pxの文字を縮めて写したため（v5/index.html の soraTag）。召喚の間に主人公の欄が薄いのは、ナオスライムを目立たせる演出",
+  "summary": "全章のスクショ165枚を通し直した。通しにエラーは無かった\n確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1925/mobile-02-mode-select.jpg",
+   "shots/1925/mobile-20-custom-og-settings.jpg",
+   "shots/1925/mobile-36-chapter-2-play.jpg",
+   "shots/1925/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e57a9fa",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49397634516"
  }
 ]
