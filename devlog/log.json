@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T09:00:15.480Z",
-  "branch": "claude/autodev-20261209-1749-R1026",
-  "task": "R1026 確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1024 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R825・R833・R835・R848・R857・R872・R878・R880・R884・R913・R914・R640・R708・R789）",
-  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\nスクショは R1024 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1694/mobile-02-mode-select.jpg",
-   "shots/1694/mobile-19-custom-og-credit-card.jpg",
-   "shots/1694/mobile-34-chapter-1-play.jpg",
-   "shots/1694/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8a5259f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48264726532"
- },
- {
   "at": "2026-12-09T09:36:57.723Z",
   "branch": "claude/autodev-20261209-1821-R1027",
   "task": "R1027 全章のスクショ157枚を通し、確認役が正方形の画面の地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい大きな不具合は無かった。小さな候補はカメラが動いた途中の見え方（3章の右端の木の冠の切れ・2章の左上の見出しの後ろ）だけで、R727 と同じ扱いとして直さなかった。ほかはどれも今までに決めた作り（R868・R961・R846・R502・R631・R779・R655・R596・R897・R798・R422・R834・R413・R38・R939・R640・R505・R789・R791・R694）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "265c610",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49286904477"
+ },
+ {
+  "at": "2026-12-14T12:52:33.200Z",
+  "branch": "claude/autodev-20261214-2121-R1222",
+  "task": "R1222 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。プロローグの話の枠で「Z / Enter / タップ ▼」が本文の3行目のすぐ下にあるが、重なってはいない。呼び出しの間にカラスの絵が消えるのは演出の見込み",
+  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1906/mobile-02-mode-select.jpg",
+   "shots/1906/mobile-20-custom-og-settings.jpg",
+   "shots/1906/mobile-36-chapter-2-play.jpg",
+   "shots/1906/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ff5f80d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49287026459"
  }
 ]
