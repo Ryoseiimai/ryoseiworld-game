@@ -1326,7 +1326,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const card=r.els.get('word-card');assert(!card.hidden,'card shows in battle');card.offsetHeight=h;const bottom=parseFloat(card.style.top)+h;
   if(!r.g.summons.includes(id))r.g.summons.push(id);r.g.state.battery=100;r.g.command('cast',id);assert(r.g.battle.cast,id+' cast starts');r.tick(400);r.canvasCalls.length=0;r.tick(16);assert(!card.hidden,'card still up during the cast');
   const name=r.canvasCalls.filter(c=>c[0]==='fillText'&&c[1]===D.summons[id].name).at(-1);assert(name,id+' name drawn');assert(name[3]-30>=bottom,id+' name top '+(name[3]-30)+' is below the card bottom '+bottom);
-  const extra=r.canvasCalls.filter(c=>c[0]==='fillText'&&(/fire/.test(c[1])||c[1]==='HP ほぞん'));if(id!=='nao')assert(extra.length,id+' effect text drawn');assert(extra.every(c=>c[3]-24>=bottom),id+' effect text below the card');
+  const extra=r.canvasCalls.filter(c=>c[0]==='fillText'&&(/fire/.test(c[1])||c[1]==='HP保存'/* R1218: おとなモードを選んだので漢字の札 */));if(id!=='nao')assert(extra.length,id+' effect text drawn');assert(extra.every(c=>c[3]-24>=bottom),id+' effect text below the card');
   // R98: a dark plate sits behind the summon's name and covers the whole name.
   const plate=r.canvasCalls.filter(c=>c[0]==='summonplate').at(-1),nw=D.summons[id].name.length*30;assert(plate,id+' name plate drawn');assert(plate[1]<=name[2]-nw/2-8&&plate[1]+plate[3]>=name[2]+nw/2+8,id+' plate covers the name width with a margin');assert(plate[2]>=bottom&&plate[2]+plate[4]<=488,id+' plate sits between the word card and the RYOSEI/HP card');assert(plate[2]<=name[3]-30&&plate[2]+plate[4]>=name[3],id+' plate covers the name height');
   assert(r.canvasCalls.indexOf(plate)<r.canvasCalls.indexOf(name),id+' plate is drawn before the name');}
@@ -5122,6 +5122,10 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert.equal(arrowTo(0.5,0.5),'','R1202: next to the goal there is no arrow');
   assert.equal(arrowTo(4.9,-5),'↑','R1202: after no arrow the plain rule is used');
   result.push('R1202: 目標の矢印は斜め45度の近くで向きを保ち、↑と→が歩くたびに入れ替わらない PASS');}
+ // R1218: the whale summon's flash label follows the mode like the other learning words (SPEC_V7_MANABU.md 9).
+ {assert(html.includes("label(menuLabel('HP保存','HP ほぞん'),270,summonNameY()+45"),'R1218: the whale label uses menuLabel');
+  assert(!html.includes("label('HP ほぞん'"),'R1218: no kids-only whale label is left');
+  result.push('R1218: サーバークジラの「HP保存」の札は、おとなモードでは漢字で出る PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
