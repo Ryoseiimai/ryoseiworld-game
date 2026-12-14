@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T10:51:46.845Z",
-  "branch": "claude/autodev-20261209-1941-R1029",
-  "task": "R1029 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1028 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R473・R825・R884・R727・R1027）",
-  "summary": "確認役がパソコンのタイトルから外の画面の24枚と正方形の画面の地図と章の16枚を見た\nスクショは R1028 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1697/mobile-02-mode-select.jpg",
-   "shots/1697/mobile-19-custom-og-credit-card.jpg",
-   "shots/1697/mobile-34-chapter-1-play.jpg",
-   "shots/1697/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "972aa2d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48283941802"
- },
- {
   "at": "2026-12-09T11:41:02.205Z",
   "branch": "claude/autodev-20261209-2021-R1030",
   "task": "R1030 全章のスクショ157枚を通し、確認役がスマホとパソコンの地図と章の32枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R894・R168・R621・R727・R1027・R973・R889・R898・R895）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3c71b26",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49298029042"
+ },
+ {
+  "at": "2026-12-14T13:56:35.852Z",
+  "branch": "claude/autodev-20261214-2244-R1224",
+  "task": "R1224 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1223 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、1章で話す相手がいるのに「話す」ボタンが半透明に見えること。ボタンが後ろの物に重なると薄くする作りのためで、変えるかは見た目の判断なので直していない",
+  "summary": "確認役が地図と章の48枚を見たが、新しい不具合は無かった\n1章で「話す」ボタンが半透明に見えるのは、重なると薄くする作り\nゲームは変えていない。スクショは R1223 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1909/mobile-02-mode-select.jpg",
+   "shots/1909/mobile-20-custom-og-settings.jpg",
+   "shots/1909/mobile-36-chapter-2-play.jpg",
+   "shots/1909/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "cb61b02",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49300845573"
  }
 ]
