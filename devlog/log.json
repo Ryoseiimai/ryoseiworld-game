@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T08:48:39.297Z",
-  "branch": "claude/autodev-20261209-1737-R1025",
-  "task": "R1025 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1024 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R828・R881・R640・R839・R615・R172・R173・R528・R900・R614・R51・R388・R392）",
-  "summary": "確認役がスマホの地図と章と正方形の画面のメニュー・ボス・戦いの28枚を見た\nスクショは R1024 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1693/mobile-02-mode-select.jpg",
-   "shots/1693/mobile-19-custom-og-credit-card.jpg",
-   "shots/1693/mobile-34-chapter-1-play.jpg",
-   "shots/1693/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "878e4c7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48262873865"
- },
- {
   "at": "2026-12-09T09:00:15.480Z",
   "branch": "claude/autodev-20261209-1749-R1026",
   "task": "R1026 確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1024 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R825・R833・R835・R848・R857・R872・R878・R880・R884・R913・R914・R640・R708・R789）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2f289a0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49277949405"
+ },
+ {
+  "at": "2026-12-14T12:41:59.392Z",
+  "branch": "claude/autodev-20261214-2121-R1222",
+  "task": "R1222 遊んで一番気になる所を1つ直す",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\nきずなの枠が目標の札に重なるので、窓を下げた\n重なりを調べる確認を通しのテストに足した",
+  "result": "pass",
+  "shots": [
+   "shots/1904/mobile-02-mode-select.jpg",
+   "shots/1904/mobile-20-custom-og-settings.jpg",
+   "shots/1904/mobile-36-chapter-2-play.jpg",
+   "shots/1904/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "265c610",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49286904477"
  }
 ]
