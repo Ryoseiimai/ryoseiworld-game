@@ -309,6 +309,9 @@ async function runViewport(browser, url, vp, errors, shots) {
                   return Number.isFinite(t) ? Math.round(((p.top + (pn.clientTop + t - pn.scrollTop) * k) - c.bottom) / k) : -2; })(),
                 cut: (() => { const lh = parseFloat(getComputedStyle(cp).lineHeight), ch = cp.clientHeight; if (!(lh > 0) || cp.scrollHeight <= ch + 4) return 0; const r = ch % lh; return Math.min(r, lh - r) > 1 ? Math.round(r) : 0; })() }; });
             await shot('menu-bonds');
+            // R1221: the tall きずな panel stays under the quest tag (it covered the tag's bottom edge by 1-2px).
+            const qgap = await page.evaluate(() => { const q = document.getElementById('quest'), pn = document.querySelector('#modal > .panel'); if (!q || !q.offsetParent || !q.textContent) return null; return Math.round(pn.getBoundingClientRect().top - q.getBoundingClientRect().bottom); });
+            if (qgap !== null && qgap < 2) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`きずな menu: the panel top is ${-qgap}px over the quest tag`) });
             if (!m.over) scenes.push({ name: 'menu-bonds-note', skipped: 'きずな list fits without scrolling, so the top check proves little' });
             if (!m.back) errors.push({ kind: 'layout', viewport: vp.name, message: tag('きずな menu: もどる is hidden below the list') });
             if (m.more !== 'ok' && m.more !== 'none') errors.push({ kind: 'layout', viewport: vp.name, message: tag(`きずな menu: the "▼ つづき" tag is ${m.more}`) });
