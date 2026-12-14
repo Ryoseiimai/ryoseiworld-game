@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T12:36:59.806Z",
-  "branch": "claude/autodev-20261209-2121-R1032",
-  "task": "R1032 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R857・R884・R930・R631・R623・R176・R936・R473・R825・R410・R542・R369）",
-  "summary": "全章のスクショ157枚を通し、smoke は合格だった\n確認役がパソコンのタイトルから外の画面とメニュー・ボス・戦いの36枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1700/mobile-02-mode-select.jpg",
-   "shots/1700/mobile-19-custom-og-credit-card.jpg",
-   "shots/1700/mobile-34-chapter-1-play.jpg",
-   "shots/1700/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "34ca5cc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48301870547"
- },
- {
   "at": "2026-12-09T12:48:47.211Z",
   "branch": "claude/autodev-20261209-2138-R1033",
   "task": "R1033 確認役がスマホのメニュー・ボス・戦いの14枚と正方形の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1032 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R779・R823・R828・R846・R868・R390・R413・R350・R862・R261・R398）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "92ca6e1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49312600393"
+ },
+ {
+  "at": "2026-12-14T15:38:11.912Z",
+  "branch": "claude/autodev-20261215-0021-R1227",
+  "task": "R1227 全章のスクショ166枚を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。終わりの札の音楽の出どころの会社名と「Xで投稿」は R473・R825 の決まり",
+  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった\n終わりの札の会社名と「Xで投稿」は前に決めた形なので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1913/mobile-02-mode-select.jpg",
+   "shots/1913/mobile-20-custom-og-settings.jpg",
+   "shots/1913/mobile-36-chapter-2-play.jpg",
+   "shots/1913/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2ef317d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49322064690"
  }
 ]
