@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T05:36:20.959Z",
-  "branch": "claude/autodev-20261209-1421-R1019",
-  "task": "R1019 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R706・R779・R823・R798・R789・R822・R791・R640・R623）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章を通してスクショ157枚を撮り、エラーは無かった\n確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1687/mobile-02-mode-select.jpg",
-   "shots/1687/mobile-19-custom-og-credit-card.jpg",
-   "shots/1687/mobile-34-chapter-1-play.jpg",
-   "shots/1687/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1955233",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48236122704"
- },
- {
   "at": "2026-12-09T05:47:59.321Z",
   "branch": "claude/autodev-20261209-1437-R1020",
   "task": "R1020 確認役が正方形の画面の地図・章・メニュー・ボス・戦いの28枚を見たが、新しい不具合は無かった。スクショは R1019 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R51・R168・R578・R768・R797・R38・R708・R761・R557・R728・R631・R828・R662・R163・R528・R597・R375・R624）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ea684fa",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49227189355"
+ },
+ {
+  "at": "2026-12-14T06:57:56.462Z",
+  "branch": "claude/autodev-20261214-1536-R1216",
+  "task": "R1216 ボス戦の途中（ボスの体力が減った所）をスクショに撮る。tools/smoke_v5.cjs が3体のボスの体力を45%にして3つの画面で撮る（9枚）。速さが上がった時の「BPM」の帯がゲージを隠すので、帯が消えてから撮る",
+  "summary": "全章の通しで、ボスの体力を45%にした写真を9枚撮るようにした\n確認役の指摘で、BPM の帯が消えてから撮るように直した\n通しは165枚でエラーは無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1898/mobile-02-mode-select.jpg",
+   "shots/1898/mobile-19-custom-og-credit-card.jpg",
+   "shots/1898/mobile-34-chapter-1-play.jpg",
+   "shots/1898/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "21cbac9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49229956896"
  }
 ]
