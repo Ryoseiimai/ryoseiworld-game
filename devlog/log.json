@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T12:48:47.211Z",
-  "branch": "claude/autodev-20261209-2138-R1033",
-  "task": "R1033 確認役がスマホのメニュー・ボス・戦いの14枚と正方形の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1032 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R779・R823・R828・R846・R868・R390・R413・R350・R862・R261・R398）",
-  "summary": "確認役がスマホのメニュー・ボス・戦いの14枚を見た（R1032 と同じ通し）\n確認役が正方形の画面の地図と章の16枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1701/mobile-02-mode-select.jpg",
-   "shots/1701/mobile-19-custom-og-credit-card.jpg",
-   "shots/1701/mobile-34-chapter-1-play.jpg",
-   "shots/1701/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "40bb68c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48303872258"
- },
- {
   "at": "2026-12-09T12:59:43.616Z",
   "branch": "claude/autodev-20261209-2149-R1034",
   "task": "R1034 確認役が正方形のタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1032 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R292・R857・R662・R168・R683・R528・R413・R490・R420・R685）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2ef317d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49322064690"
+ },
+ {
+  "at": "2026-12-14T15:51:36.788Z",
+  "branch": "claude/autodev-20261215-0038-R1228",
+  "task": "R1228 確認役が2つの画面の地図と章の32枚を見たが、新しい不具合は無かった。スクショは R1227 と同じ通し（ゲームは変えていない）を使った。地図の上の文字は24pxで、目標と矢印は1〜4章のどの画面にも出ていた",
+  "summary": "確認役がスマホと正方形の画面の地図と章の32枚を見たが、新しい不具合は無かった\nスクショは R1227 と同じ通しを使った。ゲームは変えていない\n話す相手がいない場面でも「話す」ボタンが出るのは、いつも出す作りなので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1914/mobile-02-mode-select.jpg",
+   "shots/1914/mobile-20-custom-og-settings.jpg",
+   "shots/1914/mobile-36-chapter-2-play.jpg",
+   "shots/1914/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6129b91",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49324658519"
  }
 ]
