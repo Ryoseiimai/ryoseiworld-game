@@ -349,6 +349,17 @@ async function runViewport(browser, url, vp, errors, shots) {
           if (pair && pair[0] > pair[1] - 4) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`boss ${b}: skill button ends at ${Math.round(pair[0])}, touching the beat button at ${Math.round(pair[1])}`) });
           for (const r of fit.beat) if (r[0] < -1 || r[1] < -1 || r[2] > vp.width + 1 || r[3] > vp.height + 1) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`boss ${b}: beat button ${r.map(Math.round).join(',')} is off the ${vp.width}x${vp.height} screen`) });
           await page.waitForTimeout(1500); await shot('boss-' + b + '-later');
+          // R1216: the shots above are taken with the boss at full HP; also take one with the boss at about 45%
+          // (past the half-way line, so the second half's attacks and the gauge's lower part are in the picture).
+          // debugGod keeps the hero alive while waiting, so the shot is not a game-over screen.
+          // Dropping below 75% and 50% raises the tempo, and a 'BPM …！' band then covers the gauge for 1 beat-second,
+          // so wait until the boss's own beat clock has moved past that band before taking the shot.
+          const half = await page.evaluate(() => { const s = window.__shooter; if (!s || !s.debugSetBossHp || !s.debugGod || !s.debugBeat || !s.bossMaxHp) return null;
+            s.debugGod(true); const hp = s.debugSetBossHp(Math.round(s.bossMaxHp * 0.45)); const bt = s.debugBeat(); return { hp, t0: bt ? bt.time : 0 }; });
+          if (half) {
+            await page.waitForFunction(t0 => { const bt = window.__shooter.debugBeat(); return !bt || bt.time > t0 + 1.3; }, half.t0, { timeout: 6000 }).catch(() => {});
+            await page.waitForTimeout(300); await shot('boss-' + b + '-half');
+          } else skip('boss-' + b + '-half', 'no __shooter.debugSetBossHp / debugGod / debugBeat');
         }
         catch (e) { errors.push({ kind: 'scene', viewport: vp.name, message: tag(`boss ${b}: ${e.message}`) }); }
       }
