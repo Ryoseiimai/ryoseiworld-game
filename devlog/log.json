@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T01:48:38.281Z",
-  "branch": "claude/autodev-20261209-1037-R1010",
-  "task": "R1010 確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1009 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R869・R640・R623・R857・R626・R791・R535・R884・R880・R941・R836・R648・R631）",
-  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n確認役はパソコンのメニュー・ボス・戦いの12枚も見た（R1009 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1678/mobile-02-mode-select.jpg",
-   "shots/1678/mobile-19-custom-og-credit-card.jpg",
-   "shots/1678/mobile-34-chapter-1-play.jpg",
-   "shots/1678/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "187bbc7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48206690002"
- },
- {
   "at": "2026-12-09T02:00:24.338Z",
   "branch": "claude/autodev-20261209-1049-R1011",
   "task": "R1011 確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。スクショは R1009 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R779・R839・R848・R869・R789・R691・R773・R701・R646・R631・R846・R482・R422・R440・R392・R563・R647）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ed81f60",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49192053077"
+ },
+ {
+  "at": "2026-12-14T01:50:32.072Z",
+  "branch": "claude/autodev-20261214-1039-R1207",
+  "task": "R1207 確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。スクショは R1206 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。挙がった点は R1187・R1191・R1195・R1199 と同じもの。正方形とパソコンでビートのボタンの光り方が違うのは、光りが周期で変わり撮った時が違うため",
+  "summary": "確認役がメニューとボス戦と戦いの画面の36枚を見た\n新しい不具合は無く、挙がった点は前に確かめたもの\nスクショは R1206 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1889/mobile-02-mode-select.jpg",
+   "shots/1889/mobile-19-custom-og-credit-card.jpg",
+   "shots/1889/mobile-34-chapter-1-play.jpg",
+   "shots/1889/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "5a2405b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49193321418"
  }
 ]
