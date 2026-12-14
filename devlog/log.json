@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T04:50:32.872Z",
-  "branch": "claude/autodev-20261209-1338-R1018",
-  "task": "R1018 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1017 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R623・R823・R640・R771・R774・R168・R844・R959・R848・R869・R896・R861・R825・R868・R904・R936・R629・R546・R502）",
-  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\n確認役はパソコンの地図と章の16枚も見た（R1017 と同じ通し）\n新しい不具合は無く、どれも今までに決めた作りだった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1686/mobile-02-mode-select.jpg",
-   "shots/1686/mobile-19-custom-og-credit-card.jpg",
-   "shots/1686/mobile-34-chapter-1-play.jpg",
-   "shots/1686/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9da8055",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48230243335"
- },
- {
   "at": "2026-12-09T05:36:20.959Z",
   "branch": "claude/autodev-20261209-1421-R1019",
   "task": "R1019 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R706・R779・R823・R798・R789・R822・R791・R640・R623）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0ec73fe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49215299349"
+ },
+ {
+  "at": "2026-12-14T06:36:03.615Z",
+  "branch": "claude/autodev-20261214-1521-R1215",
+  "task": "R1215 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボス戦の later の写真は開始から1.5秒後なので、ボスの体力が減った所はまだ誰も見ていない",
+  "summary": "確認役がメニューとボス戦と戦いの36枚を見た\n全章の通しは156枚でエラーは無く、ゲームは変えていない\nボス戦の途中の写真が無いので、撮る件を R1216 に足した",
+  "result": "pass",
+  "shots": [
+   "shots/1897/mobile-02-mode-select.jpg",
+   "shots/1897/mobile-19-custom-og-credit-card.jpg",
+   "shots/1897/mobile-34-chapter-1-play.jpg",
+   "shots/1897/mobile-51-battle-bugking.jpg"
+  ],
+  "sha": "ea684fa",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49227189355"
  }
 ]
