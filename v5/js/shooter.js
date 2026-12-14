@@ -2613,10 +2613,14 @@
     if (d.hp) {
       var x = 20, y = 50, bw = W - 40, bh = 20;
       ctx.fillStyle = 'rgba(0,0,0,0.55)'; rr(ctx, x, y, bw, bh, 8); ctx.fill();
-      ctx.fillStyle = 'rgba(255,236,170,0.8)'; rr(ctx, x + 3, y + 3, Math.max(0, (bw - 6) * b.ghostHp / b.maxHp), bh - 6, 6); ctx.fill();
+      // R1217: the trail of HP just lost is white (it used to be pale yellow, which blended into the yellow/orange
+      // boss gauges), and a dark line marks where the remaining HP ends so a half-empty gauge reads at a glance.
+      ctx.fillStyle = 'rgba(255,255,255,0.7)'; rr(ctx, x + 3, y + 3, Math.max(0, (bw - 6) * b.ghostHp / b.maxHp), bh - 6, 6); ctx.fill();
       var hg = ctx.createLinearGradient(x, 0, x + bw, 0); hg.addColorStop(0, '#ff6b8a'); hg.addColorStop(1, d.color);
-      ctx.fillStyle = hg; rr(ctx, x + 3, y + 3, Math.max(0, (bw - 6) * b.hp / b.maxHp), bh - 6, 6); ctx.fill();
+      var hpW = Math.max(0, (bw - 6) * b.hp / b.maxHp);
+      ctx.fillStyle = hg; rr(ctx, x + 3, y + 3, hpW, bh - 6, 6); ctx.fill();
       if (b.flash > 0.05) { ctx.fillStyle = 'rgba(255,255,255,' + (b.flash * 0.35) + ')'; ctx.fill(); }
+      if (b.ghostHp > b.hp + 0.5 && hpW > 4) { ctx.fillStyle = 'rgba(20,10,30,0.85)'; ctx.fillRect(x + 3 + hpW - 1, y + 3, 3, bh - 6); }
       ctx.fillStyle = 'rgba(0,0,0,0.5)'; [0.25, 0.5, 0.75].forEach(function (q) { ctx.fillRect(x + 3 + (bw - 6) * q - 1, y + 3, 2, bh - 6); });
       ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 2; rr(ctx, x, y, bw, bh, 8); ctx.stroke();
     } else if (w.bossId === 'jibun') {
