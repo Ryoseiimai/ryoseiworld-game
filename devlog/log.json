@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T10:39:58.853Z",
-  "branch": "claude/autodev-20261209-1921-R1028",
-  "task": "R1028 全章のスクショ157枚を通し、確認役がスマホのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R623・R655・R779・R631・R846・R502・R872・R880・R858・R941・R826・R473・R825・R884）",
-  "summary": "全章のスクショ157枚を通し、手元のテストと見回りは合格だった\n確認役がスマホのメニュー・ボス・戦いと正方形の画面のタイトルから外の画面の36枚を見た\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1696/mobile-02-mode-select.jpg",
-   "shots/1696/mobile-19-custom-og-credit-card.jpg",
-   "shots/1696/mobile-34-chapter-1-play.jpg",
-   "shots/1696/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "011a8e3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48281912317"
- },
- {
   "at": "2026-12-09T10:51:46.845Z",
   "branch": "claude/autodev-20261209-1941-R1029",
   "task": "R1029 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1028 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R473・R825・R884・R727・R1027）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a498562",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49296032240"
+ },
+ {
+  "at": "2026-12-14T13:43:41.528Z",
+  "branch": "claude/autodev-20261214-2221-R1223",
+  "task": "R1223 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。記録の窓の「言葉を10個集めた（未達成）」は R419 で決めた形。タイトルに「アニメを見る」が無い画面があるのは、アニメのリンクが空の間は出さない作り",
+  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1908/mobile-02-mode-select.jpg",
+   "shots/1908/mobile-20-custom-og-settings.jpg",
+   "shots/1908/mobile-36-chapter-2-play.jpg",
+   "shots/1908/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3c71b26",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49298029042"
  }
 ]
