@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T05:59:10.818Z",
-  "branch": "claude/autodev-20261209-1448-R1021",
-  "task": "R1021 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1019 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R623・R655・R779・R473・R825・R912・R630・R708・R430・R62）",
-  "summary": "確認役がパソコンのタイトルからカスタム場面と外の画面の24枚を見た\nスクショは R1019 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、どれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1689/mobile-02-mode-select.jpg",
-   "shots/1689/mobile-19-custom-og-credit-card.jpg",
-   "shots/1689/mobile-34-chapter-1-play.jpg",
-   "shots/1689/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "03bc77d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48239055191"
- },
- {
   "at": "2026-12-09T06:39:33.220Z",
   "branch": "claude/autodev-20261209-1521-R1022",
   "task": "R1022 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R691・R773・R258・R649・R10・R862・R640・R623・R779・R566・R840・R413・R51・R868・R631・R846・R502・R422・R834・R836・R233・R606・R647）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "eac82b5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49236629177"
+ },
+ {
+  "at": "2026-12-14T08:50:40.466Z",
+  "branch": "claude/autodev-20261214-1721-R1218",
+  "task": "R1218 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見た。通しにエラーは無かった。確認役がコードで見つけた、サーバークジラを呼んだ時の札「HP ほぞん」がおとなモードでもひらがなだった件を直し、おとなモードでは「HP保存」と出るようにした。矢印が画面ごとに違うのは R1202 の決まり",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nサーバークジラの札「HP ほぞん」を、おとなモードでは「HP保存」にした\n前と後のスクショを撮り、テストに確かめを1つ足した",
+  "result": "pass",
+  "shots": [
+   "shots/1900/mobile-02-mode-select.jpg",
+   "shots/1900/mobile-20-custom-og-settings.jpg",
+   "shots/1900/mobile-36-chapter-2-play.jpg",
+   "shots/1900/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5b64ddc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49246446052"
  }
 ]
