@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T15:39:22.211Z",
-  "branch": "claude/autodev-20261210-0021-R1040",
-  "task": "R1040 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面の地図と章の16枚を見たが、新しい不具合は無かった。パソコンの自販機に勝った画面に寝息の z が無いのは、勝って0.7秒後に出る z の出始めに撮ったためで、正方形の画面には出ていた。ほかはどれも今までに決めた作り（R742・R869・R860・R195）",
-  "summary": "全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦い12枚と正方形の地図と章16枚を見た\n新しい不具合は無かった。自販機の勝ちの画面の z が無いのは撮った瞬間の違いだった\n鍵の枝への push はルーチンの決まりで止められるので、鍵は取らずに進めた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1709/mobile-02-mode-select.jpg",
-   "shots/1709/mobile-19-custom-og-credit-card.jpg",
-   "shots/1709/mobile-34-chapter-1-play.jpg",
-   "shots/1709/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "24ef3f6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48336718979"
- },
- {
   "at": "2026-12-09T16:45:45.905Z",
   "branch": "claude/autodev-20261210-0121-R1041",
   "task": "R1041 全章のスクショ157枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R930・R626・R62・R826・R798・R833・R473・R825・R884・R640・R848・R773・R691・R828・R839・R789・R895・R701・R973・R727・R1027）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f578ed3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49363058595"
+ },
+ {
+  "at": "2026-12-14T19:41:06.540Z",
+  "branch": "claude/autodev-20261215-0421-R1235",
+  "task": "R1235 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホのタイトルで主人公が写らないのは、主人公が時間で横に走る作りで撮った時に画面の外にいたため。「BUG KING を静めた」の空白は英字の後の書き方",
+  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1922/mobile-02-mode-select.jpg",
+   "shots/1922/mobile-20-custom-og-settings.jpg",
+   "shots/1922/mobile-36-chapter-2-play.jpg",
+   "shots/1922/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b5eed42",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49373607118"
  }
 ]
