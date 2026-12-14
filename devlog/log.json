@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T11:52:07.675Z",
-  "branch": "claude/autodev-20261209-2042-R1031",
-  "task": "R1031 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。スクショは R1030 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R473・R825・R914・R911・R912・R884・R857・R915・R410・R532・R578・R880・R904・R910・R913・R878・R909）",
-  "summary": "確認役が正方形の画面のメニュー・ボス・戦いの12枚を見た\n確認役がスマホのタイトルから外の画面の24枚を見た（R1030 と同じ通し）\n新しい不具合は無く、挙がった所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1699/mobile-02-mode-select.jpg",
-   "shots/1699/mobile-19-custom-og-credit-card.jpg",
-   "shots/1699/mobile-34-chapter-1-play.jpg",
-   "shots/1699/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "de863f4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48294298593"
- },
- {
   "at": "2026-12-09T12:36:59.806Z",
   "branch": "claude/autodev-20261209-2121-R1032",
   "task": "R1032 確認役がパソコンのタイトルからカスタム場面と外の画面の24枚とメニュー・ボス・戦いの12枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R857・R884・R930・R631・R623・R176・R936・R473・R825・R410・R542・R369）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f4a9e02",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49310289757"
+ },
+ {
+  "at": "2026-12-14T14:54:07.431Z",
+  "branch": "claude/autodev-20261214-2342-R1226",
+  "task": "R1226 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1225 と同じ通し（ゲームは変えていない）を使った。目標の行の矢印の向きが変わるのは、動く敵の向きを指す作り",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった\nスクショは R1225 と同じ通しを使った。ゲームは変えていない\n目標の矢印の向きが変わるのは、動く敵を指す作りなので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1912/mobile-02-mode-select.jpg",
+   "shots/1912/mobile-20-custom-og-settings.jpg",
+   "shots/1912/mobile-36-chapter-2-play.jpg",
+   "shots/1912/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "92ca6e1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49312600393"
  }
 ]
