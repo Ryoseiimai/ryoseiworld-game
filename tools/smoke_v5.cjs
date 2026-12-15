@@ -156,6 +156,12 @@ async function runViewport(browser, url, vp, errors, shots) {
       const diff = Math.max(...rows[0].map((v, k) => Math.abs(v - rows[1][k])));
       if (diff > 8) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`title: a line shows at the stage's bottom edge (y=${edge}, ${rows[1]} vs ${rows[0]} above)`) });
     }
+    // R1246: the stage's top and bottom must land on whole pixels; a fractional edge let the map under the talk shade and the
+    // mode-select veil show through as a 1px light line under the stage (mobile-03 y=768).
+    {
+      const r = await page.evaluate(() => { const b = document.getElementById('stage').getBoundingClientRect(); return [b.top, b.bottom]; });
+      if (r.some(v => Math.abs(v - Math.round(v)) > 0.01)) errors.push({ kind: 'layout', viewport: vp.name, message: tag(`the stage's edges are not on whole pixels (top ${r[0]}, bottom ${r[1]})`) });
+    }
     // R156: a touch phone shows no keyboard hints (Z / Enter, arrows / WASD); a desktop keeps them.
     const kbd = await page.evaluate(() => ({ touch: document.documentElement.classList.contains('touch-only'),
       hints: [...document.querySelectorAll('.kbd')].map(e => getComputedStyle(e).display !== 'none') }));
