@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T04:51:15.617Z",
-  "branch": "claude/autodev-20261210-1339-R1059",
-  "task": "R1059 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1058 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R655・R779・R596・R822・R631・R846・R502・R621・R630・R848・R907・R884・R815・R892・R979・R922・R867）",
-  "summary": "確認役がスマホのメニューとボスと戦いの12枚を等倍で見た\nパソコンのタイトルと外の画面の24枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1729/mobile-02-mode-select.jpg",
-   "shots/1729/mobile-19-custom-og-credit-card.jpg",
-   "shots/1729/mobile-34-chapter-1-play.jpg",
-   "shots/1729/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "188671f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48473724177"
- },
- {
   "at": "2026-12-10T05:44:02.597Z",
   "branch": "claude/autodev-20261210-1421-R1060",
   "task": "R1060 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボスの8枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。2章を動いた後の右端の暗い帯は地図の端の列で、前の回でも見て直さなかった所（R834・R839・R879）。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R929・R823・R789・R51・R798・R631・R846・R502・R390・R413・R685・R528）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0e03528",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49590346450"
+ },
+ {
+  "at": "2026-12-15T16:53:46.077Z",
+  "branch": "claude/autodev-20261216-0142-R1253",
+  "task": "R1253 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1252 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。正方形の画面でカテイノジジョウが白っぽく写ったのは、撮った時の点滅と見た",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった。ゲームは変えていない\n写真は R1252 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1942/mobile-02-mode-select.jpg",
+   "shots/1942/mobile-20-custom-og-settings.jpg",
+   "shots/1942/mobile-36-chapter-2-play.jpg",
+   "shots/1942/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "152dea0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49593332007"
  }
 ]
