@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T19:52:32.153Z",
-  "branch": "claude/autodev-20261210-0440-R1047",
-  "task": "R1047 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚と地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1046 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R930・R856・R626・R826・R621・R833・R894・R779・R815・R473・R825・R912・R884・R857・R828・R869・R848・R1027・R727・R413・R839・R640）",
-  "summary": "確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚と地図と章の16枚を見た\nスクショは R1046 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1716/mobile-02-mode-select.jpg",
-   "shots/1716/mobile-19-custom-og-credit-card.jpg",
-   "shots/1716/mobile-34-chapter-1-play.jpg",
-   "shots/1716/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "24beaf5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48388977263"
- },
- {
   "at": "2026-12-09T21:40:25.589Z",
   "branch": "claude/autodev-20261210-0621-R1048",
   "task": "R1048 全章のスクショを通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R473・R825・R884・R857・R779・R623・R727・R1027）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c8cca0e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49464641541"
+ },
+ {
+  "at": "2026-12-15T05:43:17.008Z",
+  "branch": "claude/autodev-20261215-1421-R1242",
+  "task": "R1242 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の30枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。全部通しの写真でタイトルの左端にスクーターの切れ端が写るのは、主人公が画面に走りこむ途中の1コマ。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ165枚を通し直した。エラーは無かった\n確認役がタイトルからカスタム場面の前半の30枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1929/mobile-02-mode-select.jpg",
+   "shots/1929/mobile-20-custom-og-settings.jpg",
+   "shots/1929/mobile-36-chapter-2-play.jpg",
+   "shots/1929/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "433c999",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49471790670"
  }
 ]
