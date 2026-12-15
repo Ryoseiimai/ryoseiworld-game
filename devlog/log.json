@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T01:00:15.697Z",
-  "branch": "claude/autodev-20261210-0950-R1052",
-  "task": "R1052 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を、4枚ずつ並べた縮小の一覧で見たが、新しい不具合は無かった。等倍では見ていないので細かい字の欠けは次の回で見る。スクショは R1050 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R845・R844・R413・R503・R701・R839・R691・R695・R431・R471・R473・R825・R856・R623・R626）",
-  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\n正方形の画面の地図と章の16枚も見た。どちらも縮小の一覧で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1721/mobile-02-mode-select.jpg",
-   "shots/1721/mobile-19-custom-og-credit-card.jpg",
-   "shots/1721/mobile-34-chapter-1-play.jpg",
-   "shots/1721/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6dca936",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48443378150"
- },
- {
   "at": "2026-12-10T01:41:31.185Z",
   "branch": "claude/autodev-20261210-1021-R1053",
   "task": "R1053 全章のスクショ157枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚を等倍で、パソコンのメニュー・ボス・戦いの12枚と合わせて見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R884・R937・R631・R648・R427・R940・R640・R655・R872・R942・R941・R409・R490・R936・R343・R542・R833）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "679aa14",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49509940246"
+ },
+ {
+  "at": "2026-12-15T09:58:48.094Z",
+  "branch": "claude/autodev-20261215-1848-R1247",
+  "task": "R1247 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1246 と同じ通し（ゲームは変えていない）を使った。正方形のタイトルで主人公が街灯に重なって見えるのは、走っている途中の1コマ。記録の窓だけ最高ステージ12で上の表示が Lv 1 なのは、確かめ用の場面の作り",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった。ゲームは変えていない\n前の件（スマホの舞台の下の線）は自動確認に通った",
+  "result": "pass",
+  "shots": [
+   "shots/1934/mobile-02-mode-select.jpg",
+   "shots/1934/mobile-20-custom-og-settings.jpg",
+   "shots/1934/mobile-36-chapter-2-play.jpg",
+   "shots/1934/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2f38dbe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49511829686"
  }
 ]
