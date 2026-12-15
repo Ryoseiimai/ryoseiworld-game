@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T00:49:28.265Z",
-  "branch": "claude/autodev-20261210-0938-R1051",
-  "task": "R1051 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。スクショは R1050 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R779・R655・R631・R846・R502・R621・R894・R727・R1027・R701・R695・R869・R691・R895・R868）",
-  "summary": "確認役がスマホのメニュー・ボス・戦いの12枚を見た\nパソコンの地図と章の16枚も見た。スクショは R1050 と同じ通しを使った\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1720/mobile-02-mode-select.jpg",
-   "shots/1720/mobile-19-custom-og-credit-card.jpg",
-   "shots/1720/mobile-34-chapter-1-play.jpg",
-   "shots/1720/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1d2d9b2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48441770026"
- },
- {
   "at": "2026-12-10T01:00:15.697Z",
   "branch": "claude/autodev-20261210-0950-R1052",
   "task": "R1052 確認役がスマホのタイトルからカスタム場面と外の画面の24枚と正方形の画面の地図と章の16枚を、4枚ずつ並べた縮小の一覧で見たが、新しい不具合は無かった。等倍では見ていないので細かい字の欠けは次の回で見る。スクショは R1050 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R845・R844・R413・R503・R701・R839・R691・R695・R431・R471・R473・R825・R856・R623・R626）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "11ff531",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49490851414"
+ },
+ {
+  "at": "2026-12-15T09:47:58.336Z",
+  "branch": "claude/autodev-20261215-1821-R1246",
+  "task": "R1246 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見て、スマホの画面で舞台の下の端に明るい1pxの線が出るのを見つけた（モード選びとプロローグ）。舞台の高さが693.3pxと半端で、下の地図が端の1行に透けていた。舞台の倍率を高さが整数pxになるようにそろえ、線が消えたのを前後の写真で確かめた。tools/smoke_v5.cjs に舞台の端が整数pxにあるかの確認を足した。パソコンで呼び出しの写真の時点がずれるのは撮り方の問題で、ゲームは変えていない",
+  "summary": "確認役がスマホの画面の下の端に明るい1pxの線を見つけた\n舞台の倍率を高さが整数pxになるようにそろえ、線を消した\n舞台の端が整数pxにあるかの確認を自動確認に足した",
+  "result": "pass",
+  "shots": [
+   "shots/1933/mobile-02-mode-select.jpg",
+   "shots/1933/mobile-20-custom-og-settings.jpg",
+   "shots/1933/mobile-36-chapter-2-play.jpg",
+   "shots/1933/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "679aa14",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49509940246"
  }
 ]
