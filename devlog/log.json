@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T04:38:50.439Z",
-  "branch": "claude/autodev-20261210-1321-R1058",
-  "task": "R1058 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R655・R708・R779・R835・R857・R890・R502・R631・R675・R897・R789・R848・R621・R815・R833・R868・R828・R884・R826・R878・R867）",
-  "summary": "全章を通し、スクショを157枚とった\n確認役がパソコンのメニューとボスと戦いの12枚と正方形のタイトルと外の画面の24枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1728/mobile-02-mode-select.jpg",
-   "shots/1728/mobile-19-custom-og-credit-card.jpg",
-   "shots/1728/mobile-34-chapter-1-play.jpg",
-   "shots/1728/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2da6b21",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48472387077"
- },
- {
   "at": "2026-12-10T04:51:15.617Z",
   "branch": "claude/autodev-20261210-1339-R1059",
   "task": "R1059 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1058 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R655・R779・R596・R822・R631・R846・R502・R621・R630・R848・R907・R884・R815・R892・R979・R922・R867）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bf5f594",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49579944615"
+ },
+ {
+  "at": "2026-12-15T16:42:15.977Z",
+  "branch": "claude/autodev-20261216-0121-R1252",
+  "task": "R1252 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。地図の写真の目標「メニューのチャレンジで遊ぼう」に矢印が無いのは、行き先の無い目標だから。4章の塔の目標の行だけ青い枠なのは塔の色に合わせた見た目",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1941/mobile-02-mode-select.jpg",
+   "shots/1941/mobile-20-custom-og-settings.jpg",
+   "shots/1941/mobile-36-chapter-2-play.jpg",
+   "shots/1941/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0e03528",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49590346450"
  }
 ]
