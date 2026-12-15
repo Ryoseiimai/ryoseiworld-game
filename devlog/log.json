@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T05:44:02.597Z",
-  "branch": "claude/autodev-20261210-1421-R1060",
-  "task": "R1060 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のメニュー・ボスの8枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。2章を動いた後の右端の暗い帯は地図の端の列で、前の回でも見て直さなかった所（R834・R839・R879）。挙がった気になる所はどれも今までに決めた作り（R640・R828・R623・R929・R823・R789・R51・R798・R631・R846・R502・R390・R413・R685・R528）",
-  "summary": "全章を通し直してスクショ157枚を撮った\n確認役がスマホの地図と章と正方形のメニューとボスの24枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1730/mobile-02-mode-select.jpg",
-   "shots/1730/mobile-19-custom-og-credit-card.jpg",
-   "shots/1730/mobile-34-chapter-1-play.jpg",
-   "shots/1730/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "5249d76",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48480453428"
- },
- {
   "at": "2026-12-10T05:57:30.550Z",
   "branch": "claude/autodev-20261210-1444-R1061",
   "task": "R1061 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1060 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R924・R824・R833・R868・R960・R930・R467・R856・R535・R553・R556・R310・R458・R897・R413・R592・R528・R312・R387・R437・R490・R880・R941・R869）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "152dea0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49593332007"
+ },
+ {
+  "at": "2026-12-15T17:40:59.163Z",
+  "branch": "claude/autodev-20261216-0221-R1254",
+  "task": "R1254 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。「話す」ボタンが地図に重なるのと、呼び出しの間に敵の絵が消えるのは R1250 と同じ小さい点なので直していない。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章を通し直し、スクショ166枚を撮った。エラーは無かった\n確認役がタイトルからカスタム場面の前半を見た。新しい不具合は無かった\nゲームは変えていない。鍵の枝への push は決まりで止められた",
+  "result": "pass",
+  "shots": [
+   "shots/1943/mobile-02-mode-select.jpg",
+   "shots/1943/mobile-20-custom-og-settings.jpg",
+   "shots/1943/mobile-36-chapter-2-play.jpg",
+   "shots/1943/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "11ece03",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49603346700"
  }
 ]
