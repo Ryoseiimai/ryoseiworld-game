@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T21:40:25.589Z",
-  "branch": "claude/autodev-20261210-0621-R1048",
-  "task": "R1048 全章のスクショを通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R473・R825・R884・R857・R779・R623・R727・R1027）",
-  "summary": "確認役がスマホのタイトルからカスタム場面と外の画面の24枚を見た\nパソコンの地図と章の16枚も見た。手元のテストは全部通った\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1717/mobile-02-mode-select.jpg",
-   "shots/1717/mobile-19-custom-og-credit-card.jpg",
-   "shots/1717/mobile-34-chapter-1-play.jpg",
-   "shots/1717/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ee04607",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48410077560"
- },
- {
   "at": "2026-12-09T22:38:44.642Z",
   "branch": "claude/autodev-20261210-0721-R1049",
   "task": "R1049 全章のスクショ157枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R51・R322・R383・R857・R412・R519・R631・R482・R242・R648・R172・R621・R623・R779・R884・R640・R528・R856・R248・R727・R1027・R398・R413）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "433c999",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49471790670"
+ },
+ {
+  "at": "2026-12-15T06:41:31.402Z",
+  "branch": "claude/autodev-20261215-1521-R1243",
+  "task": "R1243 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚のうち28枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。全部通しのタイトルに「アニメを見る」が無いのは、アニメの住所が空の間はボタンを出さない作り（v5/data/outgame.js）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役がカスタム場面の後半と外の画面の28枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1930/mobile-02-mode-select.jpg",
+   "shots/1930/mobile-20-custom-og-settings.jpg",
+   "shots/1930/mobile-36-chapter-2-play.jpg",
+   "shots/1930/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f73e684",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49480014637"
  }
 ]
