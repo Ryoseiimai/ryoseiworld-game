@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-09T22:38:44.642Z",
-  "branch": "claude/autodev-20261210-0721-R1049",
-  "task": "R1049 全章のスクショ157枚を通し、確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章の16枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R51・R322・R383・R857・R412・R519・R631・R482・R242・R648・R172・R621・R623・R779・R884・R640・R528・R856・R248・R727・R1027・R398・R413）",
-  "summary": "確認役が正方形の画面のメニュー・ボス・戦いの12枚を見た\nスマホの地図と章の16枚も見た。手元のテストも流した\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1718/mobile-02-mode-select.jpg",
-   "shots/1718/mobile-19-custom-og-credit-card.jpg",
-   "shots/1718/mobile-34-chapter-1-play.jpg",
-   "shots/1718/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2c2f14f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48420530638"
- },
- {
   "at": "2026-12-10T00:37:59.924Z",
   "branch": "claude/autodev-20261210-0921-R1050",
   "task": "R1050 全章のスクショ157枚を通し、確認役がパソコンのメニュー・ボス・戦いの12枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R631・R846・R857・R836・R825・R779・R884・R473・R868・R833・R626・R564・R827・R826）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f73e684",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49480014637"
+ },
+ {
+  "at": "2026-12-15T07:42:23.782Z",
+  "branch": "claude/autodev-20261215-1621-R1244",
+  "task": "R1244 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚のうち29枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章のネオンの車道を横切る砂嵐の帯は、バグキングを倒すまで町を流れる演出（v5/index.html の1017行）。1章の目標の矢印が画面の形で ↑ と → に分かれるのは、斜めの向きで矢印を選ぶ作り（R1202）。鍵の枝への push はルーチンの決まりで止められた（R493）",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの29枚を見た\n新しい不具合は無かった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1931/mobile-02-mode-select.jpg",
+   "shots/1931/mobile-20-custom-og-settings.jpg",
+   "shots/1931/mobile-36-chapter-2-play.jpg",
+   "shots/1931/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a5d1761",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49488886201"
  }
 ]
