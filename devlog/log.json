@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T14:54:43.687Z",
-  "branch": "claude/autodev-20261210-2342-R1082",
-  "task": "R1082 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1081 と同じ通し（ゲームは変えていない）を使った。最初のカラス戦の HP 30/60 は、あとで回復を見せる場面の作り。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R839・R879・R398・R654・R708・R848・R896・R640・R388・R626・R571・R458・R528・R542・R430・R472）",
-  "summary": "確認役が正方形の地図と章とスマホの外の画面の40枚を等倍で見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\n最初のカラス戦の HP が半分なのは、回復を見せる場面の作りとした",
-  "result": "pass",
-  "shots": [
-   "shots/1754/mobile-02-mode-select.jpg",
-   "shots/1754/mobile-19-custom-og-credit-card.jpg",
-   "shots/1754/mobile-34-chapter-1-play.jpg",
-   "shots/1754/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9b33949",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48571563899"
- },
- {
   "at": "2026-12-10T15:38:56.517Z",
   "branch": "claude/autodev-20261211-0021-R1083",
   "task": "R1083 全章のスクショ156枚を通し、確認役がパソコンのタイトルからカスタム場面と外の画面の24枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作り（R623・R655・R535・R957・R869・R826・R880・R941・R473・R825・R884・R867・R913・R897・R846・R899）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6cd8533",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50326933067"
+ },
+ {
+  "at": "2026-12-18T16:39:41.117Z",
+  "branch": "claude/autodev-20261219-0121-R1278",
+  "task": "R1278 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING の頭の青い帯と赤い×は古いパソコンの窓を思わせるが、どこにでもある窓の形で、ロゴや名前は無いので変えない。倒した敵の文はどれも「おとなしくなった」だった",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1976/mobile-02-mode-select.jpg",
+   "shots/1976/mobile-20-custom-og-settings.jpg",
+   "shots/1976/mobile-36-chapter-2-play.jpg",
+   "shots/1976/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7ce68c9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50338514880"
  }
 ]
