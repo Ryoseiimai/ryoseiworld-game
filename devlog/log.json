@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T09:38:20.936Z",
-  "branch": "claude/autodev-20261210-1821-R1068",
-  "task": "R1068 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R834・R839・R879・R1027・R727・R536・R293・R701・R789・R828・R640・R708・R779・R872・R615・R780・R846・R836・R502・R631・R837・R897・R942）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ157枚を通し、スモークは合格した\n確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1738/mobile-02-mode-select.jpg",
-   "shots/1738/mobile-19-custom-og-credit-card.jpg",
-   "shots/1738/mobile-34-chapter-1-play.jpg",
-   "shots/1738/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "deb4ae9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48515044535"
- },
- {
   "at": "2026-12-10T09:50:37.988Z",
   "branch": "claude/autodev-20261210-1838-R1069",
   "task": "R1069 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1068 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R779・R823・R835・R531・R473・R825・R884・R857・R930・R38・R858・R592・R603・R175・R578・R844・R894・R528・R895・R833・R789・R430）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9353c0f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50248794396"
+ },
+ {
+  "at": "2026-12-18T07:56:23.229Z",
+  "branch": "claude/autodev-20261218-1643-R1263",
+  "task": "R1263 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1262 と同じ通し（ゲームは変えていない）を使った。体力の説明の「0になると倒れる」は主人公の話で、敵の言い方ではない。クイズの問題が写真ごとに変わるのは、出題をまぜる作り",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1262 と同じ通しを使った（エラーなし）\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1959/mobile-02-mode-select.jpg",
+   "shots/1959/mobile-20-custom-og-settings.jpg",
+   "shots/1959/mobile-36-chapter-2-play.jpg",
+   "shots/1959/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5306a14",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50250675758"
  }
 ]
