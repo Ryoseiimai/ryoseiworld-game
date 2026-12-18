@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T10:59:33.653Z",
-  "branch": "claude/autodev-20261210-1949-R1072",
-  "task": "R1072 全章のスクショ156枚を通し直し、確認役が正方形の画面の地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。3章の左端で半分切れて見える物は、歩くノイズを画面の外へ寄せた作り（R398）。挙がった気になる所はどれも今までに決めた作り（R834・R839・R879・R823・R413・R592・R528・R789・R871・R631・R846・R502・R844・R868・R640・R779）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し直し、不合格は無かった\n確認役が正方形の画面の地図と章とスマホのメニュー・ボス・戦いの28枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1743/mobile-02-mode-select.jpg",
-   "shots/1743/mobile-19-custom-og-credit-card.jpg",
-   "shots/1743/mobile-34-chapter-1-play.jpg",
-   "shots/1743/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "630b6a2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48529180679"
- },
- {
   "at": "2026-12-10T11:36:27.209Z",
   "branch": "claude/autodev-20261210-2021-R1073",
   "task": "R1073 全章のスクショ156枚を通し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R623・R779・R857・R823・R835・R626・R815・R640・R87・R648・R647・R941・R899・R912・R633・R836）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "40f7113",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50266776759"
+ },
+ {
+  "at": "2026-12-18T10:01:16.945Z",
+  "branch": "claude/autodev-20261218-1842-R1267",
+  "task": "R1267 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。正方形の精霊の場面で車道を横切るざらざらした帯は、バグキングを倒すまで町を流れる砂嵐の演出（R1244 と同じ）。戦いの「ソラ」の札が小さく見えるのは、24pxで描いた字を縮めて写したため",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1963/mobile-02-mode-select.jpg",
+   "shots/1963/mobile-20-custom-og-settings.jpg",
+   "shots/1963/mobile-36-chapter-2-play.jpg",
+   "shots/1963/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "266351a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50269955784"
  }
 ]
