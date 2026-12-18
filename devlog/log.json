@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T12:48:09.703Z",
-  "branch": "claude/autodev-20261210-2136-R1076",
-  "task": "R1076 確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1075 と同じ通し（ゲームは変えていない）を使った。BUG KING の英語の名前は STORY_V4 と SPEC_V6 のとおり。ほかの気になる所はどれも今までに決めた作り（R592・R640・R834・R839・R879・R727）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役がスマホの地図と章とパソコンのメニュー・ボス・戦いの28枚を等倍で見た\nスクショは前の件と同じ通しを使った。新しい不具合は無かった\n鍵の枝への push は決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1748/mobile-02-mode-select.jpg",
-   "shots/1748/mobile-19-custom-og-credit-card.jpg",
-   "shots/1748/mobile-34-chapter-1-play.jpg",
-   "shots/1748/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "110d2eb",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48547524099"
- },
- {
   "at": "2026-12-10T12:59:05.969Z",
   "branch": "claude/autodev-20261210-2148-R1077",
   "task": "R1077 確認役が正方形の画面の地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1075 と同じ通し（ゲームは変えていない）を使った。メニューのデバッグモードは前からある作り（R322・R365）。ほかの気になる所はどれも今までに決めた作り（R640・R834・R839・R879・R727・R398）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "59b869f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50295242233"
+ },
+ {
+  "at": "2026-12-18T12:48:31.071Z",
+  "branch": "claude/autodev-20261218-2137-R1272",
+  "task": "R1272 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1271 と同じ通し（ゲームは変えていない）を使った。外のメニューに「実績」と「戻る」だけなのは、確かめ用にわざと絞った場面（v5/index.html の openers.menu）。タイトルとメニューで実績の数が違うのは、保存済みの数と今の数を数えるため",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nスクショは前の件と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1969/mobile-02-mode-select.jpg",
+   "shots/1969/mobile-20-custom-og-settings.jpg",
+   "shots/1969/mobile-36-chapter-2-play.jpg",
+   "shots/1969/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "309988e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50297012882"
  }
 ]
