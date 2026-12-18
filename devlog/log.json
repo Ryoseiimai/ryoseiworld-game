@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T22:36:12.946Z",
-  "branch": "claude/autodev-20261211-0721-R1094",
-  "task": "R1094 全章のスクショ156枚を通し、確認役が正方形の画面の地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。メニューの「デバッグモード」はPlayables以外で出す作り（R322・R323）。ほかの気になる所はどれも今までに決めた作りか判断待ちの件（R640・R695・R691・R773・R1085・R701・R398・R631・R846・R173・R897）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し、エラーは無かった\n確認役が正方形の画面の地図と章とスマホのメニュー・ボス・戦いの28枚を見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1767/mobile-02-mode-select.jpg",
-   "shots/1767/mobile-19-custom-og-credit-card.jpg",
-   "shots/1767/mobile-34-chapter-1-play.jpg",
-   "shots/1767/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "6492d9b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48662503937"
- },
- {
   "at": "2026-12-10T22:48:00.256Z",
   "branch": "claude/autodev-20261211-0737-R1095",
   "task": "R1095 確認役がパソコンの地図と章の16枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1094 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R695・R691・R773・R705・R1085・R640・R923・R528・R721・R398・R1072・R413・R701・R322・R798・R826・R631・R846・R502・R897・R596・R779）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8212d3b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50401906641"
+ },
+ {
+  "at": "2026-12-18T22:50:02.550Z",
+  "branch": "claude/autodev-20261219-0721-R1289",
+  "task": "R1289 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章のスマホの写真で駅の屋根を横切る白い帯は、ノイズの帯を一瞬出す作り（drawNoise、R1287 と同じ）。2章の動いた後の写真で左上に建物が細く見えるのは、地図の続き",
+  "summary": "全章のスクショ166枚を通し直した（通しと手元の確認にエラーは無い）\n確認役が3つの画面の地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1990/mobile-02-mode-select.jpg",
+   "shots/1990/mobile-20-custom-og-settings.jpg",
+   "shots/1990/mobile-36-chapter-2-play.jpg",
+   "shots/1990/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fe89a35",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50402128580"
  }
 ]
