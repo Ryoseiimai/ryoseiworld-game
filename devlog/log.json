@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T14:03:22.652Z",
-  "branch": "claude/autodev-20261210-2247-R1080",
-  "task": "R1080 全章のスクショ156枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R833・R823・R768・R690・R869・R969）。スマホのボス戦の上下の暗い帯は縦長の画面を縮めた時の余白",
-  "summary": "全章のスクショ156枚を通し直し、自動確認の形でも不合格は無かった\n確認役が正方形の外の画面とスマホの戦いの36枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1752/mobile-02-mode-select.jpg",
-   "shots/1752/mobile-19-custom-og-credit-card.jpg",
-   "shots/1752/mobile-34-chapter-1-play.jpg",
-   "shots/1752/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "502416e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48561422021"
- },
- {
   "at": "2026-12-10T14:42:14.067Z",
   "branch": "claude/autodev-20261210-2321-R1081",
   "task": "R1081 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R839・R879・R939・R528・R848・R896・R779・R633・R647・R754・R596）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "625375d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50316415624"
+ },
+ {
+  "at": "2026-12-18T14:54:34.619Z",
+  "branch": "claude/autodev-20261218-2342-R1276",
+  "task": "R1276 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1275 と同じ通し（ゲームは変えていない）を使った。実績と記録の窓で12件のうち9件だけ見えるのは、残りを「▼ 続き」で送る作り。倒した敵の言い方は「静めた」などで、壊す・殺すは無かった",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nスクショは前の件と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/1973/mobile-02-mode-select.jpg",
+   "shots/1973/mobile-20-custom-og-settings.jpg",
+   "shots/1973/mobile-36-chapter-2-play.jpg",
+   "shots/1973/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "bacfdbe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50318610110"
  }
 ]
