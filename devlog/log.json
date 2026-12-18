@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T15:53:00.989Z",
-  "branch": "claude/autodev-20261211-0039-R1084",
-  "task": "R1084 確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1083 と同じ通し（ゲームは変えていない）を使った。スマホの字が小さく見える件は判断待ちの R640。ほかの気になる所はどれも今までに決めた作り（R839・R413・R844・R528・R694・R868・R798・R846・R631・R390・R392・R399・R647・R623）",
-  "summary": "確認役がスマホの地図と章とパソコンのメニュー・ボス・戦いの28枚を等倍で見た\n新しい不具合は無かった。スクショは前の件と同じ通しを使った\nスマホの字が小さく見える件は、判断待ちの R640 のままにした",
-  "result": "pass",
-  "shots": [
-   "shots/1756/mobile-02-mode-select.jpg",
-   "shots/1756/mobile-19-custom-og-credit-card.jpg",
-   "shots/1756/mobile-34-chapter-1-play.jpg",
-   "shots/1756/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "75d9384",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48583668208"
- },
- {
   "at": "2026-12-10T17:38:04.052Z",
   "branch": "claude/autodev-20261211-0221-R1085",
   "task": "R1085 全章のスクショ156枚を通し、確認役が正方形の画面の地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元の通しに不合格は無かった。ネオンの「ランク 86位」の札の字が小さく見える点は、コードで舞台の24pxで描いていると確かめた。ほかの気になる所はどれも今までに決めた作りか判断待ちの件（R640・R701・R695）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "050922b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50341360220"
+ },
+ {
+  "at": "2026-12-18T17:41:54.143Z",
+  "branch": "claude/autodev-20261219-0221-R1280",
+  "task": "R1280 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 の決まり。タイトルとメニューで実績の数が違うのは R1272 と同じ作り",
+  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1978/mobile-02-mode-select.jpg",
+   "shots/1978/mobile-20-custom-og-settings.jpg",
+   "shots/1978/mobile-36-chapter-2-play.jpg",
+   "shots/1978/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ab3d1c3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50350223655"
  }
 ]
