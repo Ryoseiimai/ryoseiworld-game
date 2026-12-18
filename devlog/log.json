@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T21:36:36.203Z",
-  "branch": "claude/autodev-20261211-0621-R1093",
-  "task": "R1093 全章のスクショ156枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R833・R912・R640・R556・R458・R914・R826・R884・R836）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し、エラーは無かった\n確認役がスマホのタイトルから外の画面とパソコンのメニュー・ボス・戦いの36枚を見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1766/mobile-02-mode-select.jpg",
-   "shots/1766/mobile-19-custom-og-credit-card.jpg",
-   "shots/1766/mobile-34-chapter-1-play.jpg",
-   "shots/1766/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "72b0f17",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48651589022"
- },
- {
   "at": "2026-12-10T22:36:12.946Z",
   "branch": "claude/autodev-20261211-0721-R1094",
   "task": "R1094 全章のスクショ156枚を通し、確認役が正方形の画面の地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。メニューの「デバッグモード」はPlayables以外で出す作り（R322・R323）。ほかの気になる所はどれも今までに決めた作りか判断待ちの件（R640・R695・R691・R773・R1085・R701・R398・R631・R846・R173・R897）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8d33f31",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50394788655"
+ },
+ {
+  "at": "2026-12-18T22:40:46.104Z",
+  "branch": "claude/autodev-20261219-0721-R1289",
+  "task": "R1289 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの写真で電気屋の棚の下段が下端で切れるのは、舞台を縮めて写したため（文字は掛かっていない）",
+  "summary": "全章のスクショ166枚を通し直した（通しと手元の確認にエラーは無い）\n確認役が3つの画面の地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1989/mobile-02-mode-select.jpg",
+   "shots/1989/mobile-20-custom-og-settings.jpg",
+   "shots/1989/mobile-36-chapter-2-play.jpg",
+   "shots/1989/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8212d3b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50401906641"
  }
 ]
