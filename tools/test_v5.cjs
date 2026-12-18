@@ -2772,7 +2772,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  result.push('R1129: コンビニの店員さんの青白の縦じまの服とレジ台の青い帯を、実在の店に似ないようラズベリー色で描く PASS');
  // R1132: 町のゲームの子の赤と白の帽子と青い上着が、ほかのゲームの有名な主人公に似ないよう、帽子の赤を緑で描く（RULES 4）。顔と体と前髪のふちは元の色のまま。
  {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
-  assert(/const \{skip,rules,keep,only\}=plan;/.test(html)&&/if\(keep\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col>=keep\[0\]&&col<keep\[1\]&&row>=keep\[2\]&&row<keep\[3\]\)continue;\}/.test(html),'recolor() leaves the keep box alone');
+  assert(/const \{skip,rules,keep,only(,grey)?\}=plan;/.test(html)&&/if\(keep\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col>=keep\[0\]&&col<keep\[1\]&&row>=keep\[2\]&&row<keep\[3\]\)continue;\}/.test(html),'recolor() leaves the keep box alone');
   const r=await runtime();const kid=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='kid');assert(kid&&kid.kind==='npc'&&kid.frame===11,'the town game kid is npc frame 11');
   const plan=RECOLOR['npc:'+Math.floor(kid.frame/4)+'_'+kid.frame%4];assert(plan&&plan.rules&&plan.skip&&plan.keep,'the kid\'s frame has a recolor rule with a keep box');
   const file=path.join(root,'assets','npc','npc_r2_c3.png'),buf=fs.readFileSync(file),W=buf.readUInt32BE(16),H=buf.readUInt32BE(20);decoded.delete(file);const data=Buffer.from(pngPixels(file).data);decoded.delete(file);/* the runtime's recolor writes into the shared decoded buffer, so read the shipped file fresh */
@@ -2789,7 +2789,7 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  result.push('R1132: 町のゲームの子の赤と白の帽子を、ほかのゲームの主人公に似ないよう緑で描き、顔と体の色はそのまま PASS');
  // R1138: ミナモの友達の家の低い机のコントローラーは、灰色の本体に赤・黄・緑・青の4色のボタンがひし形に並び、実在のゲーム機のものに似ていた（RULES 4）。ボタンを1色（ピンク）で描き、机と湯のみはそのまま。
  {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
-  assert(/const \{skip,rules,keep,only\}=plan;/.test(html)&&/if\(only\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col<only\[0\]\|\|col>=only\[1\]\|\|row<only\[2\]\|\|row>=only\[3\]\)continue;\}/.test(html),'recolor() only touches the only box when one is given');
+  assert(/const \{skip,rules,keep,only(,grey)?\}=plan;/.test(html)&&/if\(only\)\{const col=\(i\/4%c\.width\)\/c\.width;if\(col<only\[0\]\|\|col>=only\[1\]\|\|row<only\[2\]\|\|row>=only\[3\]\)continue;\}/.test(html),'recolor() only touches the only box when one is given');
   const r=await runtime();const table=r.g.GAME_DATA.maps.minamo_friend.objects.find(o=>o.id==='mf_table');assert(table&&table.kind==='friend_rug'&&table.frame===1,'the friend\'s low table is friend_rug frame 1');
   const plan=RECOLOR['friend_rug:0_1'];assert(plan&&plan.only&&plan.rules,'the table frame has a recolor rule with an only box');
   const file=path.join(root,'assets','friend_rug','friend_rug_r0_c1.png'),W=fs.readFileSync(file).readUInt32BE(16),H=fs.readFileSync(file).readUInt32BE(20);decoded.delete(file);const data=Buffer.from(pngPixels(file).data);decoded.delete(file);/* read the shipped file fresh, not the runtime's recoloured buffer */
@@ -2803,6 +2803,17 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   const paint=rgb=>{const [h,s,l]=hueOf(...rgb.map(v=>v/255));for(const [lo,hi,least,to] of plan.rules){if(s<least||(lo<hi?h<lo||h>hi:h<lo&&h>hi))continue;return fromHsl(to,s,l);}return rgb;};
   assert.deepEqual(paint([200,196,190]),[200,196,190],'the warm grey body keeps its colour');}
  result.push('R1138: 友達の家のコントローラーの4色のボタンを、実在のゲーム機に似ないよう1色のピンクで描く PASS');
+ // R1256: R1138 の後も、コントローラーの明るい灰色の本体とひし形のボタンが実在のゲーム機のものに似て見えた（RULES 4）。本体の灰色だけをミント色で描き、黒い線・つや・机・湯のみ・コースターはそのまま。
+ {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
+  const plan=RECOLOR['friend_rug:0_1'];assert(plan&&Array.isArray(plan.grey)&&plan.grey.length===6,'the pad frame has a grey box [x0,x1,y0,y1,hue,sat]');
+  assert(/const \{skip,rules,keep,only,grey\}=plan;/.test(html)&&/if\(grey\)\{/.test(html),'recolor() paints the grey box when one is given');
+  const [x0,x1,y0,y1,to,sat]=plan.grey;assert(to>=120&&to<=180&&sat>=.3,'the pad body turns mint: '+to+' '+sat);assert(x1<=.6,'the grey box stops before the mug and the coaster (they start at about .64)');
+  const file=path.join(root,'assets','friend_rug','friend_rug_r0_c1.png'),W=fs.readFileSync(file).readUInt32BE(16),H=fs.readFileSync(file).readUInt32BE(20);decoded.delete(file);const data=Buffer.from(pngPixels(file).data);decoded.delete(file);
+  let body=0;
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*4;if(data[i+3]<16)continue;const col=x/W,row=y/H,g=hueOf(data[i]/255,data[i+1]/255,data[i+2]/255),l=g?g[2]:data[i]/255;if((!g||g[1]<.2)&&l>=.3&&l<=.85&&col>=x0&&col<x1&&row>=y0&&row<y1)body++;}
+  assert(body>=500,'most of the pad body is light grey in the shipped art and gets painted: '+body);
+  const [r2,g2,b2]=fromHsl(to,sat,.7);assert(g2>r2&&g2>=b2-10,'a light body pixel comes out green-leaning, not grey');}
+ result.push('R1256: 友達の家のコントローラーの灰色の本体を、実在のゲーム機に似ないようミント色で描く PASS');
  // R1157: コンビニの外の看板の帯と白い看板の下の線の青が、R1129 で変えた店員さんの服と同じ青だったので、その段だけ紫で描く（RULES 4）。ラズベリー色では橙と赤のしまになり、別の実在の店の看板に近く見えた。窓・ドア・ポスターの色はそのまま。
  {const src=html.match(/const RECOLOR=[^\n]*\nfunction hueOf[^\n]*\nfunction fromHsl[^\n]*\n/);assert(src,'RECOLOR and the colour helpers are in index.html');const {RECOLOR,hueOf,fromHsl}=new Function(src[0]+'return {RECOLOR,hueOf,fromHsl};')();
   const r=await runtime();const store=r.g.GAME_DATA.maps.town.objects.find(o=>o.id==='store');assert(store&&store.kind==='buildings'&&store.frame===1,'the town store is buildings frame 1');
