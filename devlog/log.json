@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T18:42:57.691Z",
-  "branch": "claude/autodev-20261211-0321-R1087",
-  "task": "R1087 全章のスクショ156枚を通し、確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元の通しに不合格は無かった。挙がった気になる所はどれも今までに決めた作り",
-  "summary": "全章のスクショ156枚を通し、自動の通しは合格だった\n確認役がスマホのタイトルから外の画面とパソコンの戦いの36枚を見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められ、鍵なしで進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1759/mobile-02-mode-select.jpg",
-   "shots/1759/mobile-19-custom-og-credit-card.jpg",
-   "shots/1759/mobile-34-chapter-1-play.jpg",
-   "shots/1759/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0a40ca3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48617617402"
- },
- {
   "at": "2026-12-10T18:54:25.779Z",
   "branch": "claude/autodev-20261211-0343-R1088",
   "task": "R1088 確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1087 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c059d28",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50361761385"
+ },
+ {
+  "at": "2026-12-18T18:57:31.089Z",
+  "branch": "claude/autodev-20261219-0345-R1283",
+  "task": "R1283 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1282 と同じ通し（ゲームは変えていない）を使った。同じ HP なのに目標の矢印が ↑ と → に分かれるのは、主人公の位置で向きを決める作り（v5/index.html の arrowTo、R1275 と同じ）",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1282 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1982/mobile-02-mode-select.jpg",
+   "shots/1982/mobile-20-custom-og-settings.jpg",
+   "shots/1982/mobile-36-chapter-2-play.jpg",
+   "shots/1982/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "242ae35",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50364316151"
  }
 ]
