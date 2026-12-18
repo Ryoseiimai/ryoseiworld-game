@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T06:51:32.587Z",
-  "branch": "claude/autodev-20261210-1541-R1063",
-  "task": "R1063 確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1062 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R640・R828・R655・R779・R631・R846・R502・R621・R822・R835・R905・R504・R833・R868・R473・R825・R884・R857・R789）",
-  "summary": "確認役がスマホのメニューとボスと戦いの12枚を等倍で見た\nパソコンのタイトルと外の画面の24枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1733/mobile-02-mode-select.jpg",
-   "shots/1733/mobile-19-custom-og-credit-card.jpg",
-   "shots/1733/mobile-34-chapter-1-play.jpg",
-   "shots/1733/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "d44b5e5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48489566717"
- },
- {
   "at": "2026-12-10T07:36:49.265Z",
   "branch": "claude/autodev-20261210-1621-R1064",
   "task": "R1064 全章のスクショ157枚を通し、確認役がスマホの地図と章の16枚と正方形の画面のタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R640・R828・R839・R413・R592・R834・R879・R789・R880・R869・R941・R409・R437・R490・R798・R421・R383・R884・R960・R779・R655・R822・R835・R930・R833・R868・R473・R825・R936・R535・R542）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7ff0b65",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50218848999"
+ },
+ {
+  "at": "2026-12-18T04:40:22.623Z",
+  "branch": "claude/autodev-20261218-1321-R1257",
+  "task": "R1257 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった（ゲームは変えていない）。字はどれも24px以上で、倒した敵の文は「おとなしくなった」だった。ヒカクマオウの最初の画面に技の説明カードが無いのは、作りどおりなので直していない",
+  "summary": "全章のスクショ165枚を通し直した（エラー0）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1954/mobile-02-mode-select.jpg",
+   "shots/1954/mobile-20-custom-og-settings.jpg",
+   "shots/1954/mobile-36-chapter-2-play.jpg",
+   "shots/1954/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ab2694d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50224935084"
  }
 ]
