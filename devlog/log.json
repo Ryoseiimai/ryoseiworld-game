@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T07:47:45.774Z",
-  "branch": "claude/autodev-20261210-1637-R1065",
-  "task": "R1065 確認役がパソコンの地図と章の16枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1064 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R623・R823・R640・R828・R834・R839・R879・R621・R833・R175・R789・R822・R413・R592・R798・R868・R631・R846・R502・R655・R779・R835・R857）",
-  "summary": "確認役がパソコンの地図と章の16枚を等倍で見た\nスマホのメニュー・ボス・戦いの12枚も等倍で見た\n新しい不具合は無かった。挙がった所はどれも今までに決めた作り",
-  "result": "pass",
-  "shots": [
-   "shots/1735/mobile-02-mode-select.jpg",
-   "shots/1735/mobile-19-custom-og-credit-card.jpg",
-   "shots/1735/mobile-34-chapter-1-play.jpg",
-   "shots/1735/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a1188a8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48497399746"
- },
- {
   "at": "2026-12-10T08:40:26.415Z",
   "branch": "claude/autodev-20261210-1721-R1066",
   "task": "R1066 全章のスクショ157枚を通し、確認役が正方形の画面の地図と章の16枚とパソコンのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R857・R930・R708・R779・R640・R858・R826・R815・R824・R443・R528・R592・R839・R768・R774・R833・R727・R834・R780）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0856517",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50233119629"
+ },
+ {
+  "at": "2026-12-18T05:53:53.592Z",
+  "branch": "claude/autodev-20261218-1443-R1260",
+  "task": "R1260 確認役が3つの画面のカスタム場面の後半と外の画面の22枚を見たが、新しい不具合は無かった。スクショは R1258 と同じ通し（ゲームは変えていない）を使った。倒した敵の文はどれも「静めた」だった。章の札で「続く」が1行になるのは見出しを3行に分けた見た目。コンビニの看板の帯は色も名前も違い、R1251 と同じく実在の店には似ていないと見た",
+  "summary": "確認役がカスタム場面の後半と外の画面の22枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nナオスライムの見た目は R1259 で今井さんの判断を待つ",
+  "result": "pass",
+  "shots": [
+   "shots/1956/mobile-02-mode-select.jpg",
+   "shots/1956/mobile-20-custom-og-settings.jpg",
+   "shots/1956/mobile-36-chapter-2-play.jpg",
+   "shots/1956/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e9e6740",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50234610473"
  }
 ]
