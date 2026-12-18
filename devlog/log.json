@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T13:47:03.370Z",
-  "branch": "claude/autodev-20261210-2236-R1079",
-  "task": "R1079 確認役がスマホのタイトルからカスタム場面と外の画面の24枚とパソコンの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1078 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R768・R640・R467・R473・R833・R823・R912・R839・R503・R646・R865・R458）",
-  "summary": "確認役がスマホの外の画面とパソコンの地図と章の40枚を等倍で見た\nスクショは前の件と同じ通しを使った。新しい不具合は無かった\n鍵の枝への push は決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1751/mobile-02-mode-select.jpg",
-   "shots/1751/mobile-19-custom-og-credit-card.jpg",
-   "shots/1751/mobile-34-chapter-1-play.jpg",
-   "shots/1751/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "831c9f7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48558594771"
- },
- {
   "at": "2026-12-10T14:03:22.652Z",
   "branch": "claude/autodev-20261210-2247-R1080",
   "task": "R1080 全章のスクショ156枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面と外の画面の24枚とスマホのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R833・R823・R768・R690・R869・R969）。スマホのボス戦の上下の暗い帯は縦長の画面を縮めた時の余白",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "43e3dee",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50308549919"
+ },
+ {
+  "at": "2026-12-18T14:41:49.177Z",
+  "branch": "claude/autodev-20261218-2321-R1275",
+  "task": "R1275 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。最初の戦いが HP 30/60 で始まるのは、回復を見せるためにわざと減らした作り（v5/index.html の naming）。目標の矢印が ↑ と → に分かれるのは R1202 の作り",
+  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1972/mobile-02-mode-select.jpg",
+   "shots/1972/mobile-20-custom-og-settings.jpg",
+   "shots/1972/mobile-36-chapter-2-play.jpg",
+   "shots/1972/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "625375d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50316415624"
  }
 ]
