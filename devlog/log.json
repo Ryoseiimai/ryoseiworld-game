@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-10T14:42:14.067Z",
-  "branch": "claude/autodev-20261210-2321-R1081",
-  "task": "R1081 全章のスクショ156枚を通し、確認役がスマホの地図と章の16枚とパソコンのメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。手元のテストに不合格は無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R839・R879・R939・R528・R848・R896・R779・R633・R647・R754・R596）",
-  "summary": "全章のスクショ156枚を通し、手元のテストにも不合格は無かった\n確認役がスマホの地図と章とパソコンの戦いの28枚を等倍で見た\n新しい不具合は無かった。鍵の枝への push は決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1753/mobile-02-mode-select.jpg",
-   "shots/1753/mobile-19-custom-og-credit-card.jpg",
-   "shots/1753/mobile-34-chapter-1-play.jpg",
-   "shots/1753/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "feb872d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48569102384"
- },
- {
   "at": "2026-12-10T14:54:43.687Z",
   "branch": "claude/autodev-20261210-2342-R1082",
   "task": "R1082 確認役が正方形の画面の地図と章の16枚とスマホのタイトルからカスタム場面と外の画面の24枚を等倍で見たが、新しい不具合は無かった。スクショは R1081 と同じ通し（ゲームは変えていない）を使った。最初のカラス戦の HP 30/60 は、あとで回復を見せる場面の作り。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R839・R879・R398・R654・R708・R848・R896・R640・R388・R626・R571・R458・R528・R542・R430・R472）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bacfdbe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50318610110"
+ },
+ {
+  "at": "2026-12-18T15:40:33.992Z",
+  "branch": "claude/autodev-20261219-0021-R1277",
+  "task": "R1277 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章の目標が「0/3」なのに敵が1体しか見えないのは、残りが画面の外にいる作り（v5/data/ch3.js）。ランクの札の人の顔が灰色なのは呪いにかかった見た目で、章を終えると戻る",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1974/mobile-02-mode-select.jpg",
+   "shots/1974/mobile-20-custom-og-settings.jpg",
+   "shots/1974/mobile-36-chapter-2-play.jpg",
+   "shots/1974/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6cd8533",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50326933067"
  }
 ]
