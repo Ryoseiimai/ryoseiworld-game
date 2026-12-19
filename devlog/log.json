@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T00:52:05.630Z",
-  "branch": "claude/autodev-20261211-0940-R1100",
-  "task": "R1100 確認役がスマホのカスタム場面の後半と外の画面の12枚と正方形の画面のメニュー・ボス・戦いの12枚を等倍で見たが、新しい不具合は無かった。スクショは R1099 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R640・R884・R1086・R912・R833・R471・R322・R631・R449）",
-  "summary": "確認役がスマホのカスタム場面の後半と外の画面の12枚を等倍で見た\n正方形の画面のメニュー・ボス・戦いの12枚も見た（スクショは前の件と同じ通し）\n新しい不具合は無く、気になる所はどれも今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1773/mobile-02-mode-select.jpg",
-   "shots/1773/mobile-19-custom-og-credit-card.jpg",
-   "shots/1773/mobile-34-chapter-1-play.jpg",
-   "shots/1773/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ec9b859",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48683819738"
- },
- {
   "at": "2026-12-11T01:39:13.816Z",
   "branch": "claude/autodev-20261211-1021-R1101",
   "task": "R1101 全章のスクショ156枚を通し直し、確認役がパソコンのタイトルからカスタム場面の前半の15枚と正方形の画面の地図と章の16枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R691・R695・R701・R413・R503・R626・R655・R826・R789・R640）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f567085",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50426022544"
+ },
+ {
+  "at": "2026-12-19T01:56:02.350Z",
+  "branch": "claude/autodev-20261219-1043-R1295",
+  "task": "R1295 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1294 と同じ通し（ゲームは変えていない）を使った。きずなが深まった後の「ifバリア」の文が写っていないのは、写真が1行目で撮る作りのため。その文は tools/test_v5.cjs で確かめている",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1294 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/1997/mobile-02-mode-select.jpg",
+   "shots/1997/mobile-20-custom-og-settings.jpg",
+   "shots/1997/mobile-36-chapter-2-play.jpg",
+   "shots/1997/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8127abe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50427377592"
  }
 ]
