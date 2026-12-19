@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T18:42:12.867Z",
-  "branch": "claude/autodev-20261212-0321-R1127",
-  "task": "R1127 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R779・R835・R655・R596・R490・R292・R871・R798）",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見た\n新しい不具合は無かった。同時に動かない鍵は取れなかった（鍵の枝へ push が許されなかった）",
-  "result": "pass",
-  "shots": [
-   "shots/1801/mobile-02-mode-select.jpg",
-   "shots/1801/mobile-19-custom-og-credit-card.jpg",
-   "shots/1801/mobile-34-chapter-1-play.jpg",
-   "shots/1801/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "07b0751",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48848380525"
- },
- {
   "at": "2026-12-11T19:36:45.089Z",
   "branch": "claude/autodev-20261212-0421-R1128",
   "task": "R1128 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R826・R871・R914・R1086・R458・R473・R825・R924・R640）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "524af92",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50525641752"
+ },
+ {
+  "at": "2026-12-19T19:42:07.549Z",
+  "branch": "claude/autodev-20261220-0421-R1322",
+  "task": "R1322 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。勝った時の文の枠に「次へ」の印が無いのは、勝った後は自動で進む作り（v5/index.html の win）なので変えない",
+  "summary": "全章のスクショ165枚を通し直した（エラー0）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2027/mobile-02-mode-select.jpg",
+   "shots/2027/mobile-20-custom-og-settings.jpg",
+   "shots/2027/mobile-36-chapter-2-play.jpg",
+   "shots/2027/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "91a0454",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50530284621"
  }
 ]
