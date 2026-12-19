@@ -1,20 +1,14 @@
 {
   "version": 1,
   "current": {
-    "id": "R1308",
-    "branch": "claude/autodev-20261219-2044-R1308",
+    "id": "R1309",
+    "branch": "claude/autodev-20261219-2121-R1309",
     "attempts": 1,
     "conflicts": 0,
     "retriggers": 0,
-    "started_at": "2026-12-19T20:44:49+09:00"
+    "started_at": "2026-12-19T21:21:35+09:00"
   },
   "history": [
-    {
-      "id": "R1257",
-      "branch": "claude/autodev-20261218-1321-R1257",
-      "result": "pass",
-      "at": "2026-12-18T14:21:35+09:00"
-    },
     {
       "id": "R1258",
       "branch": "claude/autodev-20261218-1421-R1258",
@@ -308,6 +302,12 @@
       "branch": "claude/autodev-20261219-2021-R1307",
       "result": "pass",
       "at": "2026-12-19T20:44:49+09:00"
+    },
+    {
+      "id": "R1308",
+      "branch": "claude/autodev-20261219-2044-R1308",
+      "result": "pass",
+      "at": "2026-12-19T21:21:35+09:00"
     }
   ],
   "blocked": []
