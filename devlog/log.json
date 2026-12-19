@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T22:50:10.225Z",
-  "branch": "claude/autodev-20261212-0721-R1132",
-  "task": "R1132 町の公園のゲームの子の赤と白の帽子と青い上着が、ほかのゲームの有名な主人公に似ていたので、帽子の赤を緑にした（顔と体の色はそのまま）",
-  "summary": "R1132: 確認役がタイトルからカスタム場面の前半の36枚を見た\n公園のゲームの子の赤白の帽子が有名な主人公に似ていたので、帽子を緑にした\n主人公の白い帽子も少し似ていると挙がったが、本人の絵なので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1808/mobile-02-mode-select.jpg",
-   "shots/1808/mobile-19-custom-og-credit-card.jpg",
-   "shots/1808/mobile-34-chapter-1-play.jpg",
-   "shots/1808/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1d4b221",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48890998154"
- },
- {
   "at": "2026-12-11T23:38:57.133Z",
   "branch": "claude/autodev-20261212-0821-R1133",
   "task": "R1133 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R826・R871・R914・R924・R473・R825・R1086・R884・R867・R490）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f96cb51",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50547994677"
+ },
+ {
+  "at": "2026-12-19T22:51:33.332Z",
+  "branch": "claude/autodev-20261220-0739-R1328",
+  "task": "R1328 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1327 と同じ通し（ゲームは変えていない）を使った。記録の窓の「BUG KING を静めた」の空きは、英字の名前とかなの間に空きを入れる R310 の決まりと同じなので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n記録の窓の英字の後の空きは R310 の決まりどおりなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2034/mobile-02-mode-select.jpg",
+   "shots/2034/mobile-20-custom-og-settings.jpg",
+   "shots/2034/mobile-36-chapter-2-play.jpg",
+   "shots/2034/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "87d6ad4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50549241306"
  }
 ]
