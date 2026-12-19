@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T17:45:59.152Z",
-  "branch": "claude/autodev-20261212-0221-R1126",
-  "task": "R1126 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R708・R779・R835・R596・R173・R383・R310）",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のメニュー・ボス・戦いの36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1800/mobile-02-mode-select.jpg",
-   "shots/1800/mobile-19-custom-og-credit-card.jpg",
-   "shots/1800/mobile-34-chapter-1-play.jpg",
-   "shots/1800/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b7466f1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48837282562"
- },
- {
   "at": "2026-12-11T18:42:12.867Z",
   "branch": "claude/autodev-20261212-0321-R1127",
   "task": "R1127 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R779・R835・R655・R596・R490・R292・R871・R798）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3e3efe2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50524204306"
+ },
+ {
+  "at": "2026-12-19T18:58:34.184Z",
+  "branch": "claude/autodev-20261220-0344-R1321",
+  "task": "R1321 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1320 と同じ通し（ゲームは変えていない）を使った。3章の横長の写真で街灯の柱を白い粒の帯が横切るのは、BUG KING を静めるまで町に流す静電気の帯の演出（v5/index.html の drawNoise）なので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nスクショは R1320 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/2026/mobile-02-mode-select.jpg",
+   "shots/2026/mobile-20-custom-og-settings.jpg",
+   "shots/2026/mobile-36-chapter-2-play.jpg",
+   "shots/2026/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "524af92",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50525641752"
  }
 ]
