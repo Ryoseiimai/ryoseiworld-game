@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T21:57:37.811Z",
-  "branch": "claude/autodev-20261212-0645-R1131",
-  "task": "R1131 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1130 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R825）",
-  "summary": "R1131: 確認役が3つの画面のメニュー・ボス・戦いの36枚を見た\n新しい不具合は無かった。スクショは R1130 と同じ通しを使った（ゲームは変えていない）\n鍵の枝へは push が許されず、鍵は取れなかった。前の回と同じく先へ進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1807/mobile-02-mode-select.jpg",
-   "shots/1807/mobile-19-custom-og-credit-card.jpg",
-   "shots/1807/mobile-34-chapter-1-play.jpg",
-   "shots/1807/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "92be01f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48882635017"
- },
- {
   "at": "2026-12-11T22:50:10.225Z",
   "branch": "claude/autodev-20261212-0721-R1132",
   "task": "R1132 町の公園のゲームの子の赤と白の帽子と青い上着が、ほかのゲームの有名な主人公に似ていたので、帽子の赤を緑にした（顔と体の色はそのまま）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "5cfec2d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50542242470"
+ },
+ {
+  "at": "2026-12-19T22:39:07.649Z",
+  "branch": "claude/autodev-20261220-0721-R1327",
+  "task": "R1327 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンのタイトルで走る RYOSEI が左端で半分切れるのは、左から入ってくる途中で撮れたためなので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2033/mobile-02-mode-select.jpg",
+   "shots/2033/mobile-20-custom-og-settings.jpg",
+   "shots/2033/mobile-36-chapter-2-play.jpg",
+   "shots/2033/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f96cb51",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50547994677"
  }
 ]
