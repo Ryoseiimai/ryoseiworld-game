@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T20:01:37.798Z",
-  "branch": "claude/autodev-20261212-0437-R1129",
-  "task": "R1129 コンビニの店員さんの青と白の縦じまの服とレジ台の青い帯が、実在のコンビニの制服に似ていたので、青をラズベリー色にした（同じ絵のネットカフェの受付も同じ色になる）",
-  "summary": "R1128: 確認役が3つの画面のカスタム場面の後半と外の画面を見たが、新しい不具合は無かった\nR1129: コンビニの店員さんの青白の縦じまの服とレジ台の青い帯をラズベリー色にした\n新しい絵は頼まなかった（色替えで似なくなった）。店の外の看板は R924 で決めたとおり変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1805/mobile-02-mode-select.jpg",
-   "shots/1805/mobile-19-custom-og-credit-card.jpg",
-   "shots/1805/mobile-34-chapter-1-play.jpg",
-   "shots/1805/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ff1ef65",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48862207098"
- },
- {
   "at": "2026-12-11T21:45:04.781Z",
   "branch": "claude/autodev-20261212-0621-R1130",
   "task": "R1130 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R825・R871）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b3e9441",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50535894824"
+ },
+ {
+  "at": "2026-12-19T20:52:46.100Z",
+  "branch": "claude/autodev-20261220-0539-R1325",
+  "task": "R1325 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1324 と同じ通し（ゲームは変えていない）を使った。スマホの写真で札の字が小さく見え、地図の下の端が見えるのは、舞台が縦長の画面で縮む件（R640、判断待ち）と同じなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nスクショは R1324 と同じ通しを使った",
+  "result": "pass",
+  "shots": [
+   "shots/2030/mobile-02-mode-select.jpg",
+   "shots/2030/mobile-20-custom-og-settings.jpg",
+   "shots/2030/mobile-36-chapter-2-play.jpg",
+   "shots/2030/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f459544",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50537233120"
  }
 ]
