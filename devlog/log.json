@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T01:39:51.297Z",
-  "branch": "claude/autodev-20261212-1021-R1134",
-  "task": "R1134 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R871・R388・R844・R839・R38・R398）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し直し、手元のテストと通しにエラーは無かった\n確認役が3つの画面の地図と章の画面の48枚を見た\n新しい不具合は無く、気になる所は R640・R871 などの決めた件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1810/mobile-02-mode-select.jpg",
-   "shots/1810/mobile-19-custom-og-credit-card.jpg",
-   "shots/1810/mobile-34-chapter-1-play.jpg",
-   "shots/1810/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "540e413",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48913254264"
- },
- {
   "at": "2026-12-12T01:51:01.650Z",
   "branch": "claude/autodev-20261212-1040-R1135",
   "task": "R1135 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1134 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R631・R383・R708・R647・R808・R502・R14・R51）。カテイノジジョウ戦でボスの目に重なる白い丸は、R1004 と同じくボスの弾が写ったものと見て直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0fae9e6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50553853861"
+ },
+ {
+  "at": "2026-12-19T23:53:09.628Z",
+  "branch": "claude/autodev-20261220-0840-R1330",
+  "task": "R1330 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1329 と同じ通し（ゲームは変えていない）を使った。BUG KING の上の枠の「// あとで直す」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js と v5/data/ch1.js）なので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nBUG KING の「// あとで直す」はセリフの作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2036/mobile-02-mode-select.jpg",
+   "shots/2036/mobile-20-custom-og-settings.jpg",
+   "shots/2036/mobile-36-chapter-2-play.jpg",
+   "shots/2036/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6fc8304",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50555085449"
  }
 ]
