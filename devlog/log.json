@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T15:38:21.133Z",
-  "branch": "claude/autodev-20261212-0021-R1123",
-  "task": "R1123 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R655・R779・R835・R596・R871・R292・R490・R798）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1797/mobile-02-mode-select.jpg",
-   "shots/1797/mobile-19-custom-og-credit-card.jpg",
-   "shots/1797/mobile-34-chapter-1-play.jpg",
-   "shots/1797/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1826d8b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48813772676"
- },
- {
   "at": "2026-12-11T16:42:04.948Z",
   "branch": "claude/autodev-20261212-0121-R1124",
   "task": "R1124 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R871・R914・R490・R473・R825・R1086・R826・R458・R924）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7e3722e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50512838809"
+ },
+ {
+  "at": "2026-12-19T17:43:31.377Z",
+  "branch": "claude/autodev-20261220-0221-R1318",
+  "task": "R1318 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札の字が小さく見えるのは、v5/index.html の文字の大きさが24px以上で決まりどおりなので変えない",
+  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2022/mobile-02-mode-select.jpg",
+   "shots/2022/mobile-20-custom-og-settings.jpg",
+   "shots/2022/mobile-36-chapter-2-play.jpg",
+   "shots/2022/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0e92ab4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50517817141"
  }
 ]
