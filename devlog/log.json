@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T06:49:29.169Z",
-  "branch": "claude/autodev-20261211-1538-R1111",
-  "task": "R1111 確認役がスマホの地図と章の16枚と正方形の画面のカスタム場面の後半の9枚を等倍で見たが、新しい不具合は無かった。スクショは R1110 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R691・R773・R848・R869・R896・R721・R701・R414・R495・R528・R865・R490・R1086・R833・R473・R825・R884・R310・R419・R867）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役がスマホの地図と章の16枚を等倍で見た\n確認役が正方形の画面のカスタム場面の後半の9枚を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1784/mobile-02-mode-select.jpg",
-   "shots/1784/mobile-19-custom-og-credit-card.jpg",
-   "shots/1784/mobile-34-chapter-1-play.jpg",
-   "shots/1784/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "14cf038",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48730122022"
- },
- {
   "at": "2026-12-11T07:38:37.563Z",
   "branch": "claude/autodev-20261211-1621-R1112",
   "task": "R1112 全章のスクショ156枚を通し直し、確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R51・R868・R904・R934・R655・R708・R631・R557・R728・R845）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "21454b7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50471656733"
+ },
+ {
+  "at": "2026-12-19T10:43:39.501Z",
+  "branch": "claude/autodev-20261219-1921-R1306",
+  "task": "R1306 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。きずなの窓で妹のごほうびだけ「へそくり」なのは、年下の妹がお小遣いを渡さないようにした作り（R936、v5/data/ch1.js の moneyWord）",
+  "summary": "全章のスクショ165枚を通し直した（エラー無し）\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\n妹の「へそくり」は R936 の作りなので変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2009/mobile-02-mode-select.jpg",
+   "shots/2009/mobile-20-custom-og-settings.jpg",
+   "shots/2009/mobile-36-chapter-2-play.jpg",
+   "shots/2009/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "589e28a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50476780984"
  }
 ]
