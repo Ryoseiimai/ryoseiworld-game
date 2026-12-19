@@ -2804,7 +2804,8 @@
       // While a word card (ソラ's name on its right) sits between the band and the line, the tag stays, or the line would read as ソラ's.
       // R728: the boss's opening line keeps its tag too, so the first words of the fight read as the boss's (ソラ's lines have the same tag).
       var who = w.burst.speaker && (w.burst.speaker !== w.def.name || S.wordCards.length || w.burst.opening) ? w.burst.speaker : null;
-      y += drawPanelText(ctx, who, w.burst.text, y, burstWordsAlpha(w), burstPanelAlpha(w)) + 6;
+      // R1310: the notice band sat only 6px under the line's panel and read as one heading with it; leave 14px between them.
+      y += drawPanelText(ctx, who, w.burst.text, y, burstWordsAlpha(w), burstPanelAlpha(w)) + 14;
     }
     if (w.toast) {
       var tt = w.t - w.toast.t, ta = clamp(Math.min(tt * 6, (w.toast.dur - tt) * 3), 0, 1);

@@ -4657,6 +4657,9 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
  {const css=(html.match(/\.word-card\{[^}]*\}/)||[''])[0],m=css.match(/padding:(\d+)px (\d+)px/);assert(m,'R582: the word card states its padding: '+css);
   assert(Number(m[2])>=17,'R582: the word card keeps at least 17px at its sides: '+css);}
  result.push('R582: ことばカードの字が、左右の枠から前より離れている PASS');
+ // R1310: the boss fight's notice band (「BUG KING は焦りだした」) sat only 6px under the line panel and read as one heading with it; keep at least 12px.
+ {const src=fs.readFileSync(path.join(root,'js','shooter.js'),'utf8'),m=src.match(/y \+= drawPanelText\(ctx, who, w\.burst\.text[^\n]*\) \+ (\d+);/);assert(m,'R1310: the line panel adds a gap under it');assert(+m[1]>=12,'R1310: gap under the boss line panel is '+m[1]+'px (needs 12 or more)');}
+ result.push('R1310: ボス戦の知らせの帯が、上の台詞の枠から12px以上離れている PASS');
  // R583: the boss word card (shooter.js .rs-word) kept 14px at its sides while the battle card got 17px in R582; it now keeps the same 17px (measured: no card in either mode, with a two- or six-letter AI name, changes its height).
  {const src=fs.readFileSync(path.join(root,'js','shooter.js'),'utf8'),css=(src.match(/\.ryw-shooter \.rs-word\{[^}]*\}/)||[''])[0],m=css.match(/padding:(\d+)px (\d+)px/);assert(m,'R583: the boss word card states its padding: '+css);
   assert(Number(m[2])>=17,'R583: the boss word card keeps at least 17px at its sides: '+css);}
