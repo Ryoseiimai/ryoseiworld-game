@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T07:38:37.563Z",
-  "branch": "claude/autodev-20261211-1621-R1112",
-  "task": "R1112 全章のスクショ156枚を通し直し、確認役がスマホと正方形の画面のメニュー・ボス・戦いの24枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R51・R868・R904・R934・R655・R708・R631・R557・R728・R845）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がスマホと正方形のメニュー・ボス・戦いの24枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1785/mobile-02-mode-select.jpg",
-   "shots/1785/mobile-19-custom-og-credit-card.jpg",
-   "shots/1785/mobile-34-chapter-1-play.jpg",
-   "shots/1785/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "7f6c180",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48736538146"
- },
- {
   "at": "2026-12-11T07:50:20.812Z",
   "branch": "claude/autodev-20261211-1639-R1113",
   "task": "R1113 確認役がパソコンのメニュー・ボス・戦いの12枚とスマホのタイトルからカスタム場面の前半の15枚を等倍で見たが、新しい不具合は無かった。スクショは R1112 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R934・R640・R845・R631・R16・R426・R648・R836・R383・R310・R3・R292・R504・R597・R525・R51・R322・R868・R473・R825・R833・R884）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "589e28a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50476780984"
+ },
+ {
+  "at": "2026-12-19T11:44:02.366Z",
+  "branch": "claude/autodev-20261219-2021-R1307",
+  "task": "R1307 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。呼び出しの写真で敵が消えて見えるのは、仲間を主役にするため敵を薄くする作り（v5/index.html の castHide）",
+  "summary": "全章のスクショ165枚を通し直した（エラー無し）\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n呼び出しで敵が消えるのは仲間を主役にする作りなので変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2010/mobile-02-mode-select.jpg",
+   "shots/2010/mobile-20-custom-og-settings.jpg",
+   "shots/2010/mobile-36-chapter-2-play.jpg",
+   "shots/2010/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e9f471b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50482283634"
  }
 ]
