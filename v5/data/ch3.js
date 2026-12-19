@@ -88,7 +88,9 @@ maps.neon={name:'ネオンシティ',short:'ネオンシティ',w:30,h:36,outsid
  // the quest arrow turned → to nz2 off screen (mobile-38). At y 19.6 it walks 18.1 to 21.1, feet 60px above the view bottom and left of the button (about 11px clear), so the arrow stays ↓.
  // R579: after a step left the camera follows the hero, the vacuum stands right above the 調べる button, and at y 19.6 its feet sank into the button (mobile-38).
  // At y 18.5 it walks 17 to 20 (sidewalk rows only), feet about 8px above the button top. (The R425 note above gives the old y 19.6 range.)
- enemies:[{id:'nz1',type:'popup',x:7,y:17.4,axis:'x'},{id:'nz2',type:'infload',x:21,y:17.4,axis:'x'},{id:'nz3',type:'vacuum',x:16.4,y:18.5,axis:'y'},{id:'nz4',type:'hallucination',x:9,y:25.4,axis:'x'}],portals:[]};
+ // R1305: at x 21 nz2 swung 19.5 to 22.5, into the right edge of the arrival view (x 9.4 to 20.6), half cut off (mobile-37), the mirror of R398.
+ // At x 23 it walks 21.5 to 24.5, outside the view from the station.
+ enemies:[{id:'nz1',type:'popup',x:7,y:17.4,axis:'x'},{id:'nz2',type:'infload',x:23,y:17.4,axis:'x'},{id:'nz3',type:'vacuum',x:16.4,y:18.5,axis:'y'},{id:'nz4',type:'hallucination',x:9,y:25.4,axis:'x'}],portals:[]};
 // Terrain: # city tiles, = road, + sidewalk. Two streets cross the town and one road joins the station and the stadium.
 maps.neon.tiles=Array.from({length:36},(_,y)=>Array.from({length:30},(_,x)=>{
  if(y<2)return '.';

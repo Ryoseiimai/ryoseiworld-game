@@ -2732,6 +2732,14 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(edge<0,'nz1 stays outside the left edge of the arrival view: '+edge.toFixed(1));assert(!arrows.has('←')&&arrows.has('↓'),'the arrow never points left at the cut-off nz1, and points down at the vacuum: '+[...arrows]);
   assert.equal(m.tiles[Math.floor(nz1.y)][Math.floor(nz1.x)],'+','nz1 lives on the sidewalk');}
  result.push('R398: ネオンに着いた時、左端で半分切れたノイズを矢印が指さない PASS');
+ // R1305: at x 21 the loading noise nz2 swung into the right edge of the ネオン arrival view, half cut off (mobile-37).
+ {const r=await runtime();r.tick();r.start();r.tick(1000);r.g.debugWin();r.tick(2100);while(r.g.dialogue)r.dialogue();
+  assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon;r.g.debugWarp('neon',m.spawn[0],m.spawn[1]);r.tick(16);
+  const nz2=m.enemies.find(e=>e.id==='nz2');let edge=1e9,moved=0,x0=r.g.enemyPos('nz2').x;
+  for(let i=0;i<300;i++){r.tick(50);const p=r.g.enemyPos('nz2');edge=Math.min(edge,p.x-30-r.g.camera.x);moved=Math.max(moved,Math.abs(p.x-x0));}
+  assert(edge>540,'nz2 stays outside the right edge of the arrival view: '+edge.toFixed(1));assert(moved>10,'nz2 still walks: '+moved.toFixed(1));
+  for(const x of [nz2.x-1.5,nz2.x+1.5])assert.equal(m.tiles[Math.floor(nz2.y)][Math.floor(x)],'+','nz2 swing stays on the sidewalk at x '+x);}
+ result.push('R1305: ネオンに着いた時、右端で半分切れたノイズが写らない PASS');
  // R425: the vacuum nz3 swung down past the bottom of the ネオン arrival view beside the 話す button, and while it was low the arrow turned → to nz2 off screen.
  {const r=await runtime();r.tick();r.start();r.tick(1000);r.g.debugWin();r.tick(2100);while(r.g.dialogue)r.dialogue();
   assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon;r.g.debugWarp('neon',m.spawn[0],m.spawn[1]);r.tick(16);
