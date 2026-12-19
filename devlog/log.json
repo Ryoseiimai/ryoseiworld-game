@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T09:37:22.639Z",
-  "branch": "claude/autodev-20261211-1821-R1116",
-  "task": "R1116 全章のスクショ156枚を通し直し、確認役が正方形とパソコンの地図の後半と章の画面の24枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R701・R38・R654・R708・R761・R797・R727・R789・R834・R839・R1027・R1072・R815・R833・R691・R695）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が正方形とパソコンの地図の後半と章の画面の24枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1789/mobile-02-mode-select.jpg",
-   "shots/1789/mobile-19-custom-og-credit-card.jpg",
-   "shots/1789/mobile-34-chapter-1-play.jpg",
-   "shots/1789/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a3437ff",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48754329432"
- },
- {
   "at": "2026-12-11T09:49:56.053Z",
   "branch": "claude/autodev-20261211-1838-R1117",
   "task": "R1117 確認役がスマホの地図の後半と章の画面の12枚を等倍で見たが、新しい不具合は無かった。スクショは R1116 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R836・R845・R839・R614・R38・R761・R939・R503・R592・R603・R701・R789・R871・R388・R797・R578・R844・R822・R184・R685・R694・R713・R558）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "671f01d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50489852206"
+ },
+ {
+  "at": "2026-12-19T13:41:13.819Z",
+  "branch": "claude/autodev-20261219-2221-R1311",
+  "task": "R1311 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。町の地図で「話す」ボタンが子どもの絵に重なるのは、ボタンが地図の上に浮く作りなので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、通しと手元の確認も通った",
+  "result": "pass",
+  "shots": [
+   "shots/2015/mobile-02-mode-select.jpg",
+   "shots/2015/mobile-20-custom-og-settings.jpg",
+   "shots/2015/mobile-36-chapter-2-play.jpg",
+   "shots/2015/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a4dfd50",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50493339695"
  }
 ]
