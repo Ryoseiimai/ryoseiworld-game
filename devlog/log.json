@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T13:38:56.523Z",
-  "branch": "claude/autodev-20261211-2221-R1121",
-  "task": "R1121 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R691・R695・R773・R742・R597・R701・R963・R959・R906・R972・R988・R721・R388・R973）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役が3つの画面の地図と章の画面の48枚を等倍で見た\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1795/mobile-02-mode-select.jpg",
-   "shots/1795/mobile-19-custom-og-credit-card.jpg",
-   "shots/1795/mobile-34-chapter-1-play.jpg",
-   "shots/1795/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "3cbac5d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48792369484"
- },
- {
   "at": "2026-12-11T14:37:05.853Z",
   "branch": "claude/autodev-20261211-2321-R1122",
   "task": "R1122 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R708・R779・R835・R596・R173・R383・R310）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3873bfe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50505297550"
+ },
+ {
+  "at": "2026-12-19T16:41:50.729Z",
+  "branch": "claude/autodev-20261220-0121-R1316",
+  "task": "R1316 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。記録の窓の「言葉を10個集めた（未達成）」は、実績の名前を達成の形で書き、まだの印を後ろに付ける作り（R419、v5/js/outgame.js の records）なので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2020/mobile-02-mode-select.jpg",
+   "shots/2020/mobile-20-custom-og-settings.jpg",
+   "shots/2020/mobile-36-chapter-2-play.jpg",
+   "shots/2020/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7b5ab34",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50511506419"
  }
 ]
