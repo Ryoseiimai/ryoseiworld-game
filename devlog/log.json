@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T05:37:21.174Z",
-  "branch": "claude/autodev-20261211-1421-R1107",
-  "task": "R1107 全章のスクショ156枚を通し直し、確認役がスマホのメニュー・ボス・戦いの12枚とパソコンのタイトルからカスタム場面の前半の15枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無く、手元の確認も全部通った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R779・R835・R158・R502・R1076・R1077・R1086・R1082・R490・R388・R869）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がスマホのメニュー・ボス・戦いとパソコンのカスタム場面の前半を等倍で見た\n新しい不具合は無く、気になる所はどれも今までに決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1780/mobile-02-mode-select.jpg",
-   "shots/1780/mobile-19-custom-og-credit-card.jpg",
-   "shots/1780/mobile-34-chapter-1-play.jpg",
-   "shots/1780/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1554d87",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48720867741"
- },
- {
   "at": "2026-12-11T05:49:08.695Z",
   "branch": "claude/autodev-20261211-1437-R1108",
   "task": "R1108 確認役が正方形の画面のメニュー・ボス・戦いの12枚とスマホの地図と章の16枚を等倍で見たが、新しい不具合は無かった。スクショは R1107 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R839・R822・R631・R846・R502・R621・R829・R872・R349・R909・R422・R427・R469・R789・R827・R51・R798・R895）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9f8e9c4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50456073078"
+ },
+ {
+  "at": "2026-12-19T07:39:46.684Z",
+  "branch": "claude/autodev-20261219-1621-R1302",
+  "task": "R1302 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。半分の写真で75%の台詞が出るのは、撮るためにHPを一気に減らしたためで、前の回と同じ判断にした。ヒカクマオウ戦のビートのボタンが暗いのは、拍で明るさが変わる瞬間を撮ったためと見た",
+  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2005/mobile-02-mode-select.jpg",
+   "shots/2005/mobile-20-custom-og-settings.jpg",
+   "shots/2005/mobile-36-chapter-2-play.jpg",
+   "shots/2005/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3d8d444",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50460027921"
  }
 ]
