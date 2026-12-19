@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T21:45:04.781Z",
-  "branch": "claude/autodev-20261212-0621-R1130",
-  "task": "R1130 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R825・R871）",
-  "summary": "R1130: 全章を通し直し、確認役が3つの画面の地図と章の画面の48枚を見た\n新しい不具合は無かった。挙がった所は判断済みか判断待ちの件だった\n鍵の枝へは push が許されず、鍵は取れなかった。前の回と同じく先へ進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1806/mobile-02-mode-select.jpg",
-   "shots/1806/mobile-19-custom-og-credit-card.jpg",
-   "shots/1806/mobile-34-chapter-1-play.jpg",
-   "shots/1806/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "a2b3a14",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48880760406"
- },
- {
   "at": "2026-12-11T21:57:37.811Z",
   "branch": "claude/autodev-20261212-0645-R1131",
   "task": "R1131 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1130 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R825）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f459544",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50537233120"
+ },
+ {
+  "at": "2026-12-19T21:40:52.732Z",
+  "branch": "claude/autodev-20261220-0621-R1326",
+  "task": "R1326 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューに「デバッグモード」が出るのは、Web 版だけで出してお金を動かさないテスト用の作り（v5/index.html の menu と openCheats）なので変えない",
+  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2031/mobile-02-mode-select.jpg",
+   "shots/2031/mobile-20-custom-og-settings.jpg",
+   "shots/2031/mobile-36-chapter-2-play.jpg",
+   "shots/2031/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5cfec2d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50542242470"
  }
 ]
