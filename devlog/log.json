@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-11T10:48:02.666Z",
-  "branch": "claude/autodev-20261211-1938-R1119",
-  "task": "R1119 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見たが、新しい不具合は無かった。スクショは R1118 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R845・R175・R3・R292・R655・R798・R383・R822・R789・R551・R628・R487）",
-  "summary": "確認役が3つの画面のタイトルからカスタム場面の前半の36枚を等倍で見た\nスクショは R1118 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無く、気になる所はどれも決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1793/mobile-02-mode-select.jpg",
-   "shots/1793/mobile-19-custom-og-credit-card.jpg",
-   "shots/1793/mobile-34-chapter-1-play.jpg",
-   "shots/1793/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f5b4411",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48765778752"
- },
- {
   "at": "2026-12-11T12:42:37.190Z",
   "branch": "claude/autodev-20261211-2121-R1120",
   "task": "R1120 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を等倍で見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R1086・R871・R914・R640・R490）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "dbefa2b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50499205177"
+ },
+ {
+  "at": "2026-12-19T14:54:25.024Z",
+  "branch": "claude/autodev-20261219-2341-R1314",
+  "task": "R1314 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1313 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の半分の写真で本音の台詞と口ぐせの吹き出しが同時に出るのは、上の帯と吹き出しを別々に出す作り（v5/js/shooter.js の bursts）なので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（スクショは R1313 の通しを使った）\n本音と口ぐせが同時に出るのは作りどおりと判断した",
+  "result": "pass",
+  "shots": [
+   "shots/2018/mobile-02-mode-select.jpg",
+   "shots/2018/mobile-20-custom-og-settings.jpg",
+   "shots/2018/mobile-36-chapter-2-play.jpg",
+   "shots/2018/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "53b48d4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50500468222"
  }
 ]
