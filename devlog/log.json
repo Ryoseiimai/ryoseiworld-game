@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T08:51:51.799Z",
-  "branch": "claude/autodev-20261212-1741-R1146",
-  "task": "R1146",
-  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、ゲームは変えていない\nスクショは前の件と同じ通し（156枚・エラー無し）を使った",
-  "result": "pass",
-  "shots": [
-   "shots/1823/mobile-02-mode-select.jpg",
-   "shots/1823/mobile-19-custom-og-credit-card.jpg",
-   "shots/1823/mobile-34-chapter-1-play.jpg",
-   "shots/1823/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "1cbaa75",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48953779970"
- },
- {
   "at": "2026-12-12T09:45:15.966Z",
   "branch": "claude/autodev-20261212-1821-R1147",
   "task": "R1147 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R891・R868・R728・R631・R779・R796・R647・R383）。ROADMAP で1行につながっていた R1145 と R1146 の行を分けた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "36d3606",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50587754880"
+ },
+ {
+  "at": "2026-12-20T06:43:26.024Z",
+  "branch": "claude/autodev-20261220-1521-R1342",
+  "task": "R1342 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。HPが半分の画面で75%の時の台詞が出ているのは、越えた区切りの台詞を順に出す作り（v5/js/shooter.js の burst）で、50%の分は後に出るので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2049/mobile-02-mode-select.jpg",
+   "shots/2049/mobile-20-custom-og-settings.jpg",
+   "shots/2049/mobile-36-chapter-2-play.jpg",
+   "shots/2049/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "cc6dc18",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50591744077"
  }
 ]
