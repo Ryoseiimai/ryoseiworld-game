@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T12:38:53.061Z",
-  "branch": "claude/autodev-20261212-2121-R1154",
-  "task": "R1154 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった。町の歩道を横切る白いノイズの帯は、BUG KING を倒すまで出す作りだった。挙がった気になる所はどれも判断待ちの件（R691・R695・R701・R388）",
-  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役が地図と章の画面の48枚を見たが、新しい不具合は無かった\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1831/mobile-02-mode-select.jpg",
-   "shots/1831/mobile-19-custom-og-credit-card.jpg",
-   "shots/1831/mobile-34-chapter-1-play.jpg",
-   "shots/1831/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b19d889",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48974190366"
- },
- {
   "at": "2026-12-12T12:48:51.094Z",
   "branch": "claude/autodev-20261212-2139-R1155",
   "task": "R1155 確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。スクショは R1154 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。square のカテイノジジョウが白く見えたのは、当たった時に光る演出が写っただけだった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "144f89b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50613629305"
+ },
+ {
+  "at": "2026-12-20T11:43:26.617Z",
+  "branch": "claude/autodev-20261220-2021-R1350",
+  "task": "R1350 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの始まりで「ビート」のボタンが暗い写真と光る写真があるのは、拍に合わせて光る途中を撮った瞬間の差なので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2058/mobile-02-mode-select.jpg",
+   "shots/2058/mobile-20-custom-og-settings.jpg",
+   "shots/2058/mobile-36-chapter-2-play.jpg",
+   "shots/2058/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2723978",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50619677174"
  }
 ]
