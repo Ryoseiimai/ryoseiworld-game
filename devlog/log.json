@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T07:49:45.827Z",
-  "branch": "claude/autodev-20261212-1638-R1144",
-  "task": "R1144 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、直すほどの新しい不具合は無かった。スクショは R1143 の直しの後の通し（156枚・エラー無し）を使った。プロローグ1行目「せんぷうきだけが はたらいていた」の間もパソコンの画面が小さく光るのは、テレビも同じ時に点いていて、光はソラが目を覚ます前の小さな光（3行目から大きくなる作り）なので、言い回しとして残した。ほかに挙がった件は今までに決めた作り（R907・R896・R640・R621・R888）",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n直すほどの新しい不具合は無かった（ゲームは変えていない）\nプロローグでパソコンが光るのは、ソラの小さな光として残した",
-  "result": "pass",
-  "shots": [
-   "shots/1821/mobile-02-mode-select.jpg",
-   "shots/1821/mobile-19-custom-og-credit-card.jpg",
-   "shots/1821/mobile-34-chapter-1-play.jpg",
-   "shots/1821/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "45a61a4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48948205456"
- },
- {
   "at": "2026-12-12T08:40:20.747Z",
   "branch": "claude/autodev-20261212-1721-R1145",
   "task": "R1145",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bdb531a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50581579327"
+ },
+ {
+  "at": "2026-12-20T05:37:40.001Z",
+  "branch": "claude/autodev-20261220-1426-R1340",
+  "task": "R1340 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは全章を通し直した166枚（エラーなし、ゲームは変えていない）を使った。お礼の札の「GoogleのLyria」と共有の窓の「Xで投稿」に会社の名前が出るのは、SPEC_V9_MUSIC.md と R473・R825 で決めた作り（v5/data/outgame.js）なので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2047/mobile-02-mode-select.jpg",
+   "shots/2047/mobile-20-custom-og-settings.jpg",
+   "shots/2047/mobile-36-chapter-2-play.jpg",
+   "shots/2047/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d49fea8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50586072462"
  }
 ]
