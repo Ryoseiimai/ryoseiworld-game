@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T18:42:12.230Z",
-  "branch": "claude/autodev-20261213-0321-R1161",
-  "task": "R1161 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R473・R825・R884・R833・R868・R912・R857・R960・R880・R826・R430・R626・R518）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった。鍵の枝への push は止められた",
-  "result": "pass",
-  "shots": [
-   "shots/1840/mobile-02-mode-select.jpg",
-   "shots/1840/mobile-19-custom-og-credit-card.jpg",
-   "shots/1840/mobile-34-chapter-1-play.jpg",
-   "shots/1840/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "b8b9dcc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49010581857"
- },
- {
   "at": "2026-12-12T18:55:53.047Z",
   "branch": "claude/autodev-20261213-0342-R1162",
   "task": "R1162 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1161 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R797・R413・R592・R603・R494・R674・R789・R528・R774・R232・R823）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6a5b42b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50639394982"
+ },
+ {
+  "at": "2026-12-20T15:45:32.841Z",
+  "branch": "claude/autodev-20261221-0021-R1358",
+  "task": "R1358 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウの HP が半分の場面の「…ほんとは しんぱいなだけ」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js の bursts）で、R1334 と同じ作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2067/mobile-02-mode-select.jpg",
+   "shots/2067/mobile-20-custom-og-settings.jpg",
+   "shots/2067/mobile-36-chapter-2-play.jpg",
+   "shots/2067/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "57cc7f5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50644754675"
  }
 ]
