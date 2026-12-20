@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T06:51:25.065Z",
-  "branch": "claude/autodev-20261212-1541-R1142",
-  "task": "R1142 確認役が3つの画面の地図と章の画面の48枚を見たが、新しい不具合は無かった。スクショは R1141 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R742・R869・R691・R695・R773・R388・R701・R578・R844・R839・R705・R510）",
-  "summary": "確認役が3つの画面の地図と章の画面の48枚を見た\n新しい不具合は無く、挙がった件はどれも今までに決めた作りだった\nスクショは R1141 と同じ通しを使った（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1819/mobile-02-mode-select.jpg",
-   "shots/1819/mobile-19-custom-og-credit-card.jpg",
-   "shots/1819/mobile-34-chapter-1-play.jpg",
-   "shots/1819/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "8ca6d28",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48943049363"
- },
- {
   "at": "2026-12-12T07:38:34.922Z",
   "branch": "claude/autodev-20261212-1621-R1143",
   "task": "R1143 ヒカクマオウの絵のコマのうち2枚（待つ時の3枚目と当たった時の1枚目）が杖を反対の手に持っていて、戦いの間0.6秒ごとに左右が入れ替わって見えたので、その2枚を左右を返して描くようにした（絵のファイルはそのまま）。全章のスクショ156枚を通し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見て見つけた。ほかに挙がった気になる所は今までに決めた作り（R640・R502・R796）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "46acb22",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50576109758"
+ },
+ {
+  "at": "2026-12-20T03:55:59.346Z",
+  "branch": "claude/autodev-20261220-1242-R1338",
+  "task": "R1338 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1337 と同じ通し（ゲームは変えていない）を使った。勝った後の自販機と BUG KING が怒り顔の絵のままなのは、同じ絵を灰色にして Zzz を付けて静まったことを見せる作りで、新しい絵が要るので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た（スクショは R1337 の通し）\n新しい不具合は無かった（ゲームは変えていない）\n勝った後の敵が怒り顔のままなのは、灰色と Zzz で見せる作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2045/mobile-02-mode-select.jpg",
+   "shots/2045/mobile-20-custom-og-settings.jpg",
+   "shots/2045/mobile-36-chapter-2-play.jpg",
+   "shots/2045/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4c481db",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50577144477"
  }
 ]
