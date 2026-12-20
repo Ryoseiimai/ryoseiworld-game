@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T00:43:04.705Z",
-  "branch": "claude/autodev-20261213-0921-R1172",
-  "task": "R1172 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R845・R835・R779・R829・R564・R827・R542・R621・R597・R630・R519）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n挙がった気になる所はどれも今までに決めた作りか判断待ちの件だった",
-  "result": "pass",
-  "shots": [
-   "shots/1852/mobile-02-mode-select.jpg",
-   "shots/1852/mobile-19-custom-og-credit-card.jpg",
-   "shots/1852/mobile-34-chapter-1-play.jpg",
-   "shots/1852/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ee996e0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49046159314"
- },
- {
   "at": "2026-12-13T02:39:30.950Z",
   "branch": "claude/autodev-20261213-1121-R1173",
   "task": "R1173 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作り（R1165・R826・R858・R941・R960・R473・R825・R430）。鍵の枝への push はルーチンの決まりで止められた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c028711",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50688756503"
+ },
+ {
+  "at": "2026-12-20T22:52:49.008Z",
+  "branch": "claude/autodev-20261221-0740-R1369",
+  "task": "R1369 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1368 と同じ通し（ゲームは変えていない）を使った。パソコンのミナモとましかくのネオンだけ道に白い砂嵐の帯が出るのは、外の地図で数秒おきに一瞬出るノイズの演出（v5/index.html の noiseBandY）を撮ったためで、スマホのネオンだけ「調べる」なのは主人公が看板の隣にいたためなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1368 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2080/mobile-02-mode-select.jpg",
+   "shots/2080/mobile-20-custom-og-settings.jpg",
+   "shots/2080/mobile-36-chapter-2-play.jpg",
+   "shots/2080/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "16e0f18",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50690127284"
  }
 ]
