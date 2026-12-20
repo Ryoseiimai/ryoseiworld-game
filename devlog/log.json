@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T01:51:01.650Z",
-  "branch": "claude/autodev-20261212-1040-R1135",
-  "task": "R1135 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1134 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R631・R383・R708・R647・R808・R502・R14・R51）。カテイノジジョウ戦でボスの目に重なる白い丸は、R1004 と同じくボスの弾が写ったものと見て直さなかった",
-  "summary": "確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見た\n新しい不具合は無く、気になる所は R640・R647 などの決めた件だった\nボスの目に重なる白い丸は R1004 と同じくボスの弾と見て直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1811/mobile-02-mode-select.jpg",
-   "shots/1811/mobile-19-custom-og-credit-card.jpg",
-   "shots/1811/mobile-34-chapter-1-play.jpg",
-   "shots/1811/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "61f2e0b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48914531909"
- },
- {
   "at": "2026-12-12T02:38:47.671Z",
   "branch": "claude/autodev-20261212-1121-R1136",
   "task": "R1136 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の前半36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。話すボタンが砂場の子に重なる（R896）、召喚の間に敵の絵が消える（R907）、おとなモードのきずなのお知らせが漢字（R352）は、どれも今までに決めた作りなので直さなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6fc8304",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50555085449"
+ },
+ {
+  "at": "2026-12-20T00:38:36.088Z",
+  "branch": "claude/autodev-20261220-0921-R1331",
+  "task": "R1331 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの町の画面で右下の「話す」ボタンが近くの子どもの絵に少しかかるのは、押す場所を画面の隅に固定する作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2037/mobile-02-mode-select.jpg",
+   "shots/2037/mobile-20-custom-og-settings.jpg",
+   "shots/2037/mobile-36-chapter-2-play.jpg",
+   "shots/2037/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "1efcd45",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50559488377"
  }
 ]
