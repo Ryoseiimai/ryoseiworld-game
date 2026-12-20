@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T22:59:46.797Z",
-  "branch": "claude/autodev-20261213-0750-R1169",
-  "task": "R1169 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1167 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R1165・R833・R868・R912・R884・R960・R880・R826・R430・R626・R473・R825）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスクショは R1167 と同じ通しを使った（ゲームは変えていない）\n鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1849/mobile-02-mode-select.jpg",
-   "shots/1849/mobile-19-custom-og-credit-card.jpg",
-   "shots/1849/mobile-34-chapter-1-play.jpg",
-   "shots/1849/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0f5dc71",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49036714167"
- },
- {
   "at": "2026-12-12T23:38:53.950Z",
   "branch": "claude/autodev-20261213-0821-R1170",
   "task": "R1170 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R388・R789・R822・R640・R823・R413・R592・R797・R973・R1072・R879・R900・R1150・R528・R898・R674・R494）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ff4deef",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50676399326"
+ },
+ {
+  "at": "2026-12-20T21:39:47.064Z",
+  "branch": "claude/autodev-20261221-0621-R1366",
+  "task": "R1366 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ましかくの画面でボスの色が違うのは、弾が当たった時の白い点滅（v5/js/shooter.js の b.flash）を撮ったためで、メニューの「デバッグモード」は Playables 以外で出す作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2076/mobile-02-mode-select.jpg",
+   "shots/2076/mobile-20-custom-og-settings.jpg",
+   "shots/2076/mobile-36-chapter-2-play.jpg",
+   "shots/2076/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dd2f947",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50682581573"
  }
 ]
