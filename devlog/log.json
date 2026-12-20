@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T05:38:06.778Z",
-  "branch": "claude/autodev-20261212-1421-R1139",
-  "task": "R1139 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。BUG KING の頭の窓の飾り（青い帯と×）はどのパソコンにもある形で、会社の名前やロゴが無いので直さなかった。メニューの窓の上の縁に見える帯は、後ろの塔の地図の線が写ったもの。BUG KING 戦の出だしの白い横線は速さの線の残りで、どちらも小さいので直さなかった。挙がったほかの件は判断待ち（R640・R825・R647）",
-  "summary": "全章を通し直し、確認役がメニュー・ボス・戦いの36枚を見た\n新しい不具合は無かった。小さい気になる所3つは直さなかった\n手元のテストと全章の通しは通った",
-  "result": "pass",
-  "shots": [
-   "shots/1816/mobile-02-mode-select.jpg",
-   "shots/1816/mobile-19-custom-og-credit-card.jpg",
-   "shots/1816/mobile-34-chapter-1-play.jpg",
-   "shots/1816/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "291215a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48936397272"
- },
- {
   "at": "2026-12-12T05:51:34.477Z",
   "branch": "claude/autodev-20261212-1438-R1140",
   "task": "R1140 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1139 と同じ通し（ゲームは変えていない）を使った。町の赤いポストの〒の印は、国が決めた郵便の記号で会社のロゴではないので、絵は変えなかった。ほかに挙がった件は今までに決めた作り（R896・R907・R648・R826・R640）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "62539fb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50566703816"
+ },
+ {
+  "at": "2026-12-20T02:41:40.023Z",
+  "branch": "claude/autodev-20261220-1121-R1335",
+  "task": "R1335 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。母のきずなが♥3で「次は♥5で新しい武器」と出て♥4を飛ばすのは、ごほうびのある次の♥を出す作り（v5/index.html の bondHint）なので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2042/mobile-02-mode-select.jpg",
+   "shots/2042/mobile-20-custom-og-settings.jpg",
+   "shots/2042/mobile-36-chapter-2-play.jpg",
+   "shots/2042/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "aa3c205",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50570807682"
  }
 ]
