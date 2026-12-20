@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T08:40:20.747Z",
-  "branch": "claude/autodev-20261212-1721-R1145",
-  "task": "R1145",
-  "summary": "全章のスクショ156枚を通し直した。エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1822/mobile-02-mode-select.jpg",
-   "shots/1822/mobile-19-custom-og-credit-card.jpg",
-   "shots/1822/mobile-34-chapter-1-play.jpg",
-   "shots/1822/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ac5a99c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48952632417"
- },
- {
   "at": "2026-12-12T08:51:51.799Z",
   "branch": "claude/autodev-20261212-1741-R1146",
   "task": "R1146",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d49fea8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50586072462"
+ },
+ {
+  "at": "2026-12-20T05:56:57.013Z",
+  "branch": "claude/autodev-20261220-1441-R1341",
+  "task": "R1341 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。正方形の画面の34で目標の矢印が「↑」のまま残るのは、縦と横の差が近い間は前の矢印を出し続けてちらつかせない作り（v5/index.html の arrowTo）なので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2048/mobile-02-mode-select.jpg",
+   "shots/2048/mobile-20-custom-og-settings.jpg",
+   "shots/2048/mobile-36-chapter-2-play.jpg",
+   "shots/2048/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "36d3606",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50587754880"
  }
 ]
