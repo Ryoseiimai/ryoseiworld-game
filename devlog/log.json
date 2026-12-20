@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T04:56:53.476Z",
-  "branch": "claude/autodev-20261212-1321-R1138",
-  "task": "R1138 友達の家の低い机のコントローラーの赤・黄・緑・青の4色のボタンが、実在のゲーム機のものに似ていたので、ボタンを1色のピンクにした（机・湯のみ・コースターの色はそのまま）。全章のスクショ156枚を通し、確認役が3つの画面の地図と章の画面の48枚を見て見つけた。ほかに挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R691・R695・R773・R742・R701・R388・R666）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役が地図と章の画面の48枚を見て、友達の家の机のコントローラーを見つけた\n4色のボタンが実在のゲーム機に似ていたので、ボタンを1色のピンクにした\n手元のテストと全章の通しは通った。鍵の枝への push は止められた（R493）",
-  "result": "pass",
-  "shots": [
-   "shots/1815/mobile-02-mode-select.jpg",
-   "shots/1815/mobile-19-custom-og-credit-card.jpg",
-   "shots/1815/mobile-34-chapter-1-play.jpg",
-   "shots/1815/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f8f1518",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48932538960"
- },
- {
   "at": "2026-12-12T05:38:06.778Z",
   "branch": "claude/autodev-20261212-1421-R1139",
   "task": "R1139 全章のスクショ156枚を通し直し、確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。BUG KING の頭の窓の飾り（青い帯と×）はどのパソコンにもある形で、会社の名前やロゴが無いので直さなかった。メニューの窓の上の縁に見える帯は、後ろの塔の地図の線が写ったもの。BUG KING 戦の出だしの白い横線は速さの線の残りで、どちらも小さいので直さなかった。挙がったほかの件は判断待ち（R640・R825・R647）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "93fd6fd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50565617011"
+ },
+ {
+  "at": "2026-12-20T01:56:00.725Z",
+  "branch": "claude/autodev-20261220-1044-R1334",
+  "task": "R1334 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1333 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウの「きのうの じぶんより すすんでる」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js の bursts）で、R1330 の BUG KING と同じ作りなので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nヒカクマオウの名札の無い台詞は決まったセリフなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2041/mobile-02-mode-select.jpg",
+   "shots/2041/mobile-20-custom-og-settings.jpg",
+   "shots/2041/mobile-36-chapter-2-play.jpg",
+   "shots/2041/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "62539fb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50566703816"
  }
 ]
