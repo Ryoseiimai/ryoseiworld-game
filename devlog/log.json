@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T05:51:34.477Z",
-  "branch": "claude/autodev-20261212-1438-R1140",
-  "task": "R1140 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1139 と同じ通し（ゲームは変えていない）を使った。町の赤いポストの〒の印は、国が決めた郵便の記号で会社のロゴではないので、絵は変えなかった。ほかに挙がった件は今までに決めた作り（R896・R907・R648・R826・R640）",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった。ポストの〒の印は郵便の記号なので変えなかった\nスクショは R1139 と同じ通しを使った（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/1817/mobile-02-mode-select.jpg",
-   "shots/1817/mobile-19-custom-og-credit-card.jpg",
-   "shots/1817/mobile-34-chapter-1-play.jpg",
-   "shots/1817/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f0c5aa6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48937508576"
- },
- {
   "at": "2026-12-12T06:40:35.054Z",
   "branch": "claude/autodev-20261212-1521-R1141",
   "task": "R1141 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R884・R923・R912・R924・R473・R825・R626・R826・R858・R914・R640・R761・R310）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "aa3c205",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50570807682"
+ },
+ {
+  "at": "2026-12-20T02:53:06.139Z",
+  "branch": "claude/autodev-20261220-1141-R1336",
+  "task": "R1336 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1335 と同じ通し（ゲームは変えていない）を使った。2章を終えた札の上に1章の家とコンビニが見えるのは、THE END と同じ終わりの画面と背景を使う作り（v5/index.html の endingCard）なので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n2章を終えた札の上の1章の町は、終わりの画面と同じ作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2043/mobile-02-mode-select.jpg",
+   "shots/2043/mobile-20-custom-og-settings.jpg",
+   "shots/2043/mobile-36-chapter-2-play.jpg",
+   "shots/2043/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2b7018f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50571834343"
  }
 ]
