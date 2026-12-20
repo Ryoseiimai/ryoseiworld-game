@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T02:38:47.671Z",
-  "branch": "claude/autodev-20261212-1121-R1136",
-  "task": "R1136 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の前半36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。話すボタンが砂場の子に重なる（R896）、召喚の間に敵の絵が消える（R907）、おとなモードのきずなのお知らせが漢字（R352）は、どれも今までに決めた作りなので直さなかった",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が3つの画面のカスタム場面の前半36枚を見た\n挙がった3つは R896・R907・R352 で決めた作りなので直さなかった",
-  "result": "pass",
-  "shots": [
-   "shots/1812/mobile-02-mode-select.jpg",
-   "shots/1812/mobile-19-custom-og-credit-card.jpg",
-   "shots/1812/mobile-34-chapter-1-play.jpg",
-   "shots/1812/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "df66fca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48919351440"
- },
- {
   "at": "2026-12-12T02:50:49.813Z",
   "branch": "claude/autodev-20261212-1139-R1137",
   "task": "R1137 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1136 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R884・R826・R858・R914・R633・R924・R473・R825・R310）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1efcd45",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50559488377"
+ },
+ {
+  "at": "2026-12-20T00:50:48.608Z",
+  "branch": "claude/autodev-20261220-0939-R1332",
+  "task": "R1332 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1331 と同じ通し（ゲームは変えていない）を使った。21のメニューに実績と戻るしか無いのは、外の画面の差し込み口だけを開いて撮る場面（v5/js/outgame.js の og-menu）で、本当のメニューは41で撮っているので変えない。実績の数が場面ごとに増えるのは、撮る順に実績が解けるためなので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n21のメニューが2つだけなのは撮るための場面なので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2038/mobile-02-mode-select.jpg",
+   "shots/2038/mobile-20-custom-og-settings.jpg",
+   "shots/2038/mobile-36-chapter-2-play.jpg",
+   "shots/2038/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9ba6941",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50560633611"
  }
 ]
