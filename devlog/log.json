@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T20:37:41.621Z",
-  "branch": "claude/autodev-20261213-0521-R1164",
-  "task": "R1164 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作り（R621・R597・R542・R519・R183）",
-  "summary": "全章の通しを流し直し、156枚のスクショにエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n挙がった所は町の砂嵐の演出やきずなのハートの色など、今までに決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/1844/mobile-02-mode-select.jpg",
-   "shots/1844/mobile-19-custom-og-credit-card.jpg",
-   "shots/1844/mobile-34-chapter-1-play.jpg",
-   "shots/1844/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2751052",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49022388386"
- },
- {
   "at": "2026-12-12T21:40:59.524Z",
   "branch": "claude/autodev-20261213-0621-R1165",
   "task": "R1165 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。実績と記録の窓の上の縁が後ろの目標の帯に付いて見えたが、暗くした画面の上に出す窓で、どちらの字も読めたので変えなかった。ほかに挙がった気になる所はどれも今までに決めた作り（R473・R825・R884・R912・R833・R868・R292・R644・R746）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fbce293",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50651911348"
+ },
+ {
+  "at": "2026-12-20T17:43:09.480Z",
+  "branch": "claude/autodev-20261221-0221-R1361",
+  "task": "R1361 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンとましかくの2章で右端の縦の道が途中で切れるのは、R248 で決めた地図の端なので変えない",
+  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2070/mobile-02-mode-select.jpg",
+   "shots/2070/mobile-20-custom-og-settings.jpg",
+   "shots/2070/mobile-36-chapter-2-play.jpg",
+   "shots/2070/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5822727",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50657163186"
  }
 ]
