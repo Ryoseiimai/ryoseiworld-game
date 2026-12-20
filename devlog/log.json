@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-12T10:59:42.836Z",
-  "branch": "claude/autodev-20261212-1948-R1151",
-  "task": "R1151 確認役が3つの画面のメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった。スクショは R1149 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作り（R868・R383・R631・R836・R502・R209・R640）。鍵の枝を返す push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役がメニュー・ボス・戦いの画面の36枚を見たが、新しい不具合は無かった\n今回の起動で R1149〜R1151 の3件を見た。どれも直す所は無かった\n鍵の枝を返す push は止められた。鍵は55分たつと次の回が取れる",
-  "result": "pass",
-  "shots": [
-   "shots/1828/mobile-02-mode-select.jpg",
-   "shots/1828/mobile-19-custom-og-credit-card.jpg",
-   "shots/1828/mobile-34-chapter-1-play.jpg",
-   "shots/1828/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "470f520",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/48965311452"
- },
- {
   "at": "2026-12-12T11:41:39.341Z",
   "branch": "claude/autodev-20261212-2021-R1152",
   "task": "R1152 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった。R1148 の直しでグリッチカラスが RYOSEI の側を向いていることも確かめた。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R845・R826・R292・R907・R648・R896・R888・R779・R835）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "29804ae",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50603318833"
+ },
+ {
+  "at": "2026-12-20T09:37:44.761Z",
+  "branch": "claude/autodev-20261220-1821-R1347",
+  "task": "R1347 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。パソコンの9と10で主人公が同じ場所なのに目標の矢印が「↑」から「→」に変わるのは、ノイズが動いた分の差で、一番近いノイズを指す作りなので変えない",
+  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2055/mobile-02-mode-select.jpg",
+   "shots/2055/mobile-20-custom-og-settings.jpg",
+   "shots/2055/mobile-36-chapter-2-play.jpg",
+   "shots/2055/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3aaf3a5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50607612758"
  }
 ]
