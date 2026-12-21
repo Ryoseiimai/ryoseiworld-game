@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T17:40:03.049Z",
-  "branch": "claude/autodev-20261214-0221-R1196",
-  "task": "R1196 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった点は R1188・R1192 と同じもの。続きからのタイトルでスクーターの主人公が左端で切れて見えるのは、走って入ってくる途中を撮ったため",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n主人公が左端で切れて見えたのは、走って入ってくる途中を撮ったため",
-  "result": "pass",
-  "shots": [
-   "shots/1877/mobile-02-mode-select.jpg",
-   "shots/1877/mobile-19-custom-og-credit-card.jpg",
-   "shots/1877/mobile-34-chapter-1-play.jpg",
-   "shots/1877/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "48b3afb",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49140785775"
- },
- {
   "at": "2026-12-13T17:51:58.317Z",
   "branch": "claude/autodev-20261214-0241-R1197",
   "task": "R1197 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1196 と同じ通し（ゲームは変えていない）を使った。共有の窓の「Xで投稿」は R825 で決めた作り。ほかに挙がった点も R826・R858・R884・R473・R1193 と同じもの",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "00792d3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50837799569"
+ },
+ {
+  "at": "2026-12-21T16:42:06.627Z",
+  "branch": "claude/autodev-20261222-0121-R1393",
+  "task": "R1393 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章でネオンの人の顔が灰色なのはヒカクマオウを静める前の作り（R654）で、4章の塔でだけ目標の帯が青い枠なのは塔の部屋の作りなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n全章を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）\nネオンの人の灰色の顔は3章のボスを静める前の作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2106/mobile-02-mode-select.jpg",
+   "shots/2106/mobile-20-custom-og-settings.jpg",
+   "shots/2106/mobile-36-chapter-2-play.jpg",
+   "shots/2106/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c822ad8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50847020802"
  }
 ]
