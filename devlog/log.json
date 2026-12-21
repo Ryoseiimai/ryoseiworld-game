@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T07:49:26.949Z",
-  "branch": "claude/autodev-20261213-1638-R1184",
-  "task": "R1184 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1183 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R742・R789・R1148・R768・R715・R292・R467・R856・R930・R957・R932・R388・R691・R695・R495・R490・R798）",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、スクショは R1183 と同じ通しを使った\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1864/mobile-02-mode-select.jpg",
-   "shots/1864/mobile-19-custom-og-credit-card.jpg",
-   "shots/1864/mobile-34-chapter-1-play.jpg",
-   "shots/1864/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "0a6bbf8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49082966492"
- },
- {
   "at": "2026-12-13T08:00:42.059Z",
   "branch": "claude/autodev-20261213-1650-R1185",
   "task": "R1185 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1183 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R458・R826・R858・R430・R626・R857・R630・R473・R825・R798・R306）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8929ce6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50744070468"
+ },
+ {
+  "at": "2026-12-21T07:44:51.315Z",
+  "branch": "claude/autodev-20261221-1621-R1381",
+  "task": "R1381 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。上の情報の枠の後ろに地図の物が透けて見えるのは半透明の枠の作りで、部屋の中で相手がいなくても「話す」ボタンが出るのは3つの画面で同じ作りなので変えない",
+  "summary": "全章を通し直し、確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（通しにエラーは無い）\n上の情報の枠に地図が透けるのは半透明の作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2093/mobile-02-mode-select.jpg",
+   "shots/2093/mobile-20-custom-og-settings.jpg",
+   "shots/2093/mobile-36-chapter-2-play.jpg",
+   "shots/2093/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d9988d0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50752472684"
  }
 ]
