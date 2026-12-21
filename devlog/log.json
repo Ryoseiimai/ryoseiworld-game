@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T08:39:28.201Z",
-  "branch": "claude/autodev-20261213-1721-R1186",
-  "task": "R1186 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。1章の目標の矢印がスマホだけ↑だったのは、撮った時の主人公の位置で向きが決まるためで、画面の大きさのせいではない。ほかの気になる所はボタンや HUD が地図に重なる見た目だけ",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役が地図と章の48枚を見たが、新しい不具合は無かった\n1章の矢印のちがいは、主人公の位置で向きが変わるためだった",
-  "result": "pass",
-  "shots": [
-   "shots/1866/mobile-02-mode-select.jpg",
-   "shots/1866/mobile-19-custom-og-credit-card.jpg",
-   "shots/1866/mobile-34-chapter-1-play.jpg",
-   "shots/1866/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "196ba05",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49087219076"
- },
- {
   "at": "2026-12-13T10:39:26.091Z",
   "branch": "claude/autodev-20261213-1921-R1187",
   "task": "R1187 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。気になった小さい点は、正方形の画面でボス戦の下のボタンが下端に近いこと、スマホの案内が「ドラッグで動く」だけなこと",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4caaf8a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50754382744"
+ },
+ {
+  "at": "2026-12-21T08:43:37.206Z",
+  "branch": "claude/autodev-20261221-1721-R1383",
+  "task": "R1383 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札は細い字なので小さく見えるが、コードで24pxと確かめ、手元の確認もそれを調べているので変えない",
+  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n戦いの「ソラ」の名札はコードで24pxと確かめた（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2095/mobile-02-mode-select.jpg",
+   "shots/2095/mobile-20-custom-og-settings.jpg",
+   "shots/2095/mobile-36-chapter-2-play.jpg",
+   "shots/2095/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6d3dc7e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50760916070"
  }
 ]
