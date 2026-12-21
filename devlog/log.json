@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T20:40:55.997Z",
-  "branch": "claude/autodev-20261214-0521-R1200",
-  "task": "R1200 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。最初の戦いが体力30で始まるのは、次の呼び出しで戻る作り。おとなモードでも物語の地の文がひらがななのは、モード選択の画面に書いた決まりどおり",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n「話す」ボタンが公園の地図に少し重なるが、押すのに困らないので直していない",
-  "result": "pass",
-  "shots": [
-   "shots/1881/mobile-02-mode-select.jpg",
-   "shots/1881/mobile-19-custom-og-credit-card.jpg",
-   "shots/1881/mobile-34-chapter-1-play.jpg",
-   "shots/1881/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ba64967",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49160042261"
- },
- {
   "at": "2026-12-13T21:38:58.461Z",
   "branch": "claude/autodev-20261214-0621-R1201",
   "task": "R1201 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。タイトルの実績5/12とメニューの7/12が違うのは、撮影の途中で記録が保存に入る順のため。記録の窓が目標の帯とすき間なく接するのは小さいので直していない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "14cabc1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50869856725"
+ },
+ {
+  "at": "2026-12-21T18:55:07.730Z",
+  "branch": "claude/autodev-20261222-0343-R1397",
+  "task": "R1397 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1396 と同じ通し（ゲームは変えていない）を使った。スマホで地図の下端から下が地面の色だけになるのは、カメラが地図の最後の行をボタンの帯の真上で止める作り（R248）で、3章のノイズの帯が街灯の柱を横切るのは町のノイズの演出なので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1396 と同じ通しを使った（ゲームは変えていない）\nスマホで地図の下が地面の色だけなのはカメラの止め方なので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2110/mobile-02-mode-select.jpg",
+   "shots/2110/mobile-20-custom-og-settings.jpg",
+   "shots/2110/mobile-36-chapter-2-play.jpg",
+   "shots/2110/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a372582",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50872809142"
  }
 ]
