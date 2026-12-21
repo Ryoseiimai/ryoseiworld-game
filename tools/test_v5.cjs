@@ -1469,8 +1469,10 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
  // R559: with a save, the chapter line and the hint were two plates of different widths stacked with a gap; they now join as one plate.
  {const w=html.match(/#title-actions\.with-hint>#title-caption,#title-actions\.with-hint>#title-hint\{width:(\d+)px;max-width:100%\}/);assert(w,'R559: both lines take one width when the hint shows');
   const col=Number((html.match(/\.title-actions\{position:absolute;left:(\d+)px;/)||[])[1]);assert(Number(w[1])<540-2*col,'R559: the joined plate stays narrower than the buttons (R299)');
-  const gap=Number((html.match(/\.title-actions\.with-hint\{top:\d+px;bottom:auto;gap:(\d+)px\}/)||[])[1]);assert(new RegExp('#title-actions\\.with-hint>#title-hint\\{margin-top:-'+gap+'px;border-radius:0 0 10px 10px\\}').test(html),'R559: the hint sits right under the chapter line with no gap');
-  assert(/#title-actions\.with-hint>#title-caption\{border-radius:10px 10px 0 0\}/.test(html),'R559: the chapter line is the top of the plate');}
+  const gap=Number((html.match(/\.title-actions\.with-hint\{top:\d+px;bottom:auto;gap:(\d+)px\}/)||[])[1]);const pad=Number((html.match(/\.caption\{[^}]*padding:(\d+)px 10px/)||[])[1]);assert(gap>0&&pad>0,'R559: gap and caption padding found');
+  /* R1372: the hint plate now reaches up behind the chapter line by gap + its height (1.65em + 2*pad), so the two lines still read as one plate with no gap, now without a seam */
+  assert(html.includes('#title-actions.with-hint>#title-hint{margin-top:calc(-'+(gap+2*pad)+'px - 1.65em);padding-top:calc('+(3*pad)+'px + 1.65em);border-radius:10px}'),'R559: the hint plate starts at the top of the chapter line, so there is no gap');
+  assert(/#title-actions\.with-hint>#title-caption\{position:relative;z-index:1;background:none\}/.test(html),'R559: the chapter line sits on the top of the one plate');}
  result.push('R559: タイトルの章の行と案内が、1枚の同じ幅の板になった PASS');
  // R79: the title moon sat on 「A LITTLE LIGHT」 (top 110px) on the right; it now hangs in the top left, clear of that line and of 「♪ タップで音楽」 (top right).
  {const m=html.match(/function drawTitle\(\)\{[^]*?ellipse\((\d+),(\d+),(\d+),(\d+),'#f6dda2'\)/);assert(m,'the title draws a moon');const [x,y,rx,ry]=m.slice(1).map(Number);
@@ -5148,6 +5150,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
  {assert(html.includes("label(menuLabel('HP保存','HP ほぞん'),270,summonNameY()+45"),'R1218: the whale label uses menuLabel');
   assert(!html.includes("label('HP ほぞん'"),'R1218: no kids-only whale label is left');
   result.push('R1218: サーバークジラの「HP保存」の札は、おとなモードでは漢字で出る PASS');}
+ // R1372: the chapter line and the hint under it on the title are one see-through plate; edge-to-edge plates left a 1px light seam when the stage is scaled.
+ {assert(html.includes('#title-actions.with-hint>#title-caption{position:relative;z-index:1;background:none}'),'R1372: with a hint, the chapter line has no plate of its own and sits on top');
+  assert(html.includes('#title-actions.with-hint>#title-hint{margin-top:calc(-16px - 1.65em);padding-top:calc(6px + 1.65em);border-radius:10px}'),'R1372: the hint plate reaches up behind the chapter line and its words stay where they were');
+  assert(/\.title-actions\.with-hint\{[^}]*gap:12px/.test(html)&&/\.caption\{[^}]*line-height:1\.65;[^}]*padding:2px 10px/.test(html),'R1372: the reach (12px gap + 1.65em + 4px) matches the caption size');
+  result.push('R1372: タイトルの章の行と案内は1枚の板で、縮小してもすき間の線が出ない PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
