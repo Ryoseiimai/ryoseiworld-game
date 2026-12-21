@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T12:39:22.181Z",
-  "branch": "claude/autodev-20261213-2121-R1189",
-  "task": "R1189 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R1177・R626・R826・R858・R857・R884・R912・R473・R825・R833・R630・R1165・R798・R458・R430・R306）",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1870/mobile-02-mode-select.jpg",
-   "shots/1870/mobile-19-custom-og-credit-card.jpg",
-   "shots/1870/mobile-34-chapter-1-play.jpg",
-   "shots/1870/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "9f11d27",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49109746369"
- },
- {
   "at": "2026-12-13T12:52:33.134Z",
   "branch": "claude/autodev-20261213-2139-R1190",
   "task": "R1190 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1189 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R789・R797・R1154・R398・R592・R413・R701・R691・R695・R528・R388・R1186）。4章の塔1階で目標の矢印が上の階を指すのは、決まりどおりの向き",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "cf40924",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50773179039"
+ },
+ {
+  "at": "2026-12-21T10:45:11.718Z",
+  "branch": "claude/autodev-20261221-1921-R1386",
+  "task": "R1386 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札が小さく見えるのはスクショが縮んでいるためで、R1383 でコードの24pxを確かめ済み。パソコンの55だけ「Zzz」が無いのは点滅の途中を撮ったため",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\n全章のスクショ165枚を通し直し、通しにエラーは無かった（ゲームは変えていない）\nソラの名札が小さく見えるのは縮んだスクショのためで、コードは24pxのまま",
+  "result": "pass",
+  "shots": [
+   "shots/2099/mobile-02-mode-select.jpg",
+   "shots/2099/mobile-20-custom-og-settings.jpg",
+   "shots/2099/mobile-36-chapter-2-play.jpg",
+   "shots/2099/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "bab6df5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50781689066"
  }
 ]
