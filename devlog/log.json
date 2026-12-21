@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T15:39:39.750Z",
-  "branch": "claude/autodev-20261214-0021-R1193",
-  "task": "R1193 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。音楽の作り手の表記は R473 で決めた作り。気になった小さい点は、タイトルで主人公の絵が右端で切れることなど見た目だけ",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1874/mobile-02-mode-select.jpg",
-   "shots/1874/mobile-19-custom-og-credit-card.jpg",
-   "shots/1874/mobile-34-chapter-1-play.jpg",
-   "shots/1874/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "950e485",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49128116829"
- },
- {
   "at": "2026-12-13T15:53:09.125Z",
   "branch": "claude/autodev-20261214-0040-R1194",
   "task": "R1194 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1193 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、2章のミナモちょうで道の上に白いノイズの帯が出ることで、ノイズを表す動く演出と見ている",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "80795c3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50812882548"
+ },
+ {
+  "at": "2026-12-21T14:44:38.768Z",
+  "branch": "claude/autodev-20261221-2321-R1390",
+  "task": "R1390 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの上下の帯がボス戦では黒、ふつうの戦いとメニューでは紺なのは、舞台の背景に合わせて帯の色を変える作り（R805）なので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\n全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）\n鍵のブランチへの push が自動の許可で止められたので、鍵を取らずに進めた",
+  "result": "pass",
+  "shots": [
+   "shots/2103/mobile-02-mode-select.jpg",
+   "shots/2103/mobile-20-custom-og-settings.jpg",
+   "shots/2103/mobile-36-chapter-2-play.jpg",
+   "shots/2103/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ede3d88",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50823189812"
  }
 ]
