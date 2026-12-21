@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T05:38:24.750Z",
-  "branch": "claude/autodev-20261213-1421-R1179",
-  "task": "R1179 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R868・R961・R615・R910・R631・R846・R502・R626・R798・R640）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見て、新しい不具合は無かった\n鍵の枝への push はルーチンの決まりで止められた",
-  "result": "pass",
-  "shots": [
-   "shots/1859/mobile-02-mode-select.jpg",
-   "shots/1859/mobile-19-custom-og-credit-card.jpg",
-   "shots/1859/mobile-34-chapter-1-play.jpg",
-   "shots/1859/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "88d351f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49071898857"
- },
- {
   "at": "2026-12-13T05:49:47.639Z",
   "branch": "claude/autodev-20261213-1439-R1180",
   "task": "R1180 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1179 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R779・R845・R542・R826・R292・R564・R827・R829・R907・R896・R848・R1136・R843・R388・R888・R905・R467・R856）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fb5a0d5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50722312911"
+ },
+ {
+  "at": "2026-12-21T04:43:32.091Z",
+  "branch": "claude/autodev-20261221-1321-R1376",
+  "task": "R1376 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニュー（21）の窓に実績と戻るしか無いのは実績の行だけを調べる確認用の窓のためで、スマホのタイトル（15・16）だけスクーターの主人公が写らないのは走る動きの途中を撮ったためなので変えない",
+  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、不具合は無かった\nスマホのタイトルで主人公が写らないのは動きの途中を撮ったためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2088/mobile-02-mode-select.jpg",
+   "shots/2088/mobile-20-custom-og-settings.jpg",
+   "shots/2088/mobile-36-chapter-2-play.jpg",
+   "shots/2088/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5ae87c9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50729047237"
  }
 ]
