@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T15:53:09.125Z",
-  "branch": "claude/autodev-20261214-0040-R1194",
-  "task": "R1194 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1193 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、2章のミナモちょうで道の上に白いノイズの帯が出ることで、ノイズを表す動く演出と見ている",
-  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、スクショは R1193 と同じ通しを使った\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1875/mobile-02-mode-select.jpg",
-   "shots/1875/mobile-19-custom-og-credit-card.jpg",
-   "shots/1875/mobile-34-chapter-1-play.jpg",
-   "shots/1875/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "15e2fa9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49129347615"
- },
- {
   "at": "2026-12-13T16:42:18.445Z",
   "branch": "claude/autodev-20261214-0121-R1195",
   "task": "R1195 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホで「ソラ」の札や名前の札の字が小さく見えるのは、24px の字を390幅に縮めた大きさで、コードの字はどれも24px以上。R1191 で挙がったヒカクマオウ戦の案内板は、ボスの足元から離れていた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ede3d88",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50823189812"
+ },
+ {
+  "at": "2026-12-21T15:42:47.086Z",
+  "branch": "claude/autodev-20261222-0021-R1391",
+  "task": "R1391 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。05でスマホが「不正解」、正方形が「正解！」と結果がちがうのは、撮った場面のちがいで表示は崩れていないので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）\n05の正解と不正解のちがいは撮った場面のちがいなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2104/mobile-02-mode-select.jpg",
+   "shots/2104/mobile-20-custom-og-settings.jpg",
+   "shots/2104/mobile-36-chapter-2-play.jpg",
+   "shots/2104/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "98f8bbe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50834986228"
  }
 ]
