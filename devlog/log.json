@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T23:54:22.957Z",
-  "branch": "claude/autodev-20261214-0843-R1204",
-  "task": "R1204 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1203 と同じ通し（ゲームは変えていない）を使った。挙がった点は R1188・R1192・R1196・R1198・R1200 と同じもの。PCだけ呼び出しの1つ前の場面を撮っているのは、撮った時の違い",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、挙がった点は前に確認したものと同じ\nスクショは R1203 の通しを使い、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1885/mobile-02-mode-select.jpg",
-   "shots/1885/mobile-19-custom-og-credit-card.jpg",
-   "shots/1885/mobile-34-chapter-1-play.jpg",
-   "shots/1885/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "2ffbb8e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49180629517"
- },
- {
   "at": "2026-12-14T00:38:46.548Z",
   "branch": "claude/autodev-20261214-0921-R1205",
   "task": "R1205 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。パソコンで全章クリアの札の見出しと本文の間に線が見えないのは、2枚の札を1枚に見せる作りのとおり。コンビニの帯とクレジットの会社名は R924・R926 で確かめたもの",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c2d4704",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50893458105"
+ },
+ {
+  "at": "2026-12-21T21:43:41.617Z",
+  "branch": "claude/autodev-20261222-0621-R1401",
+  "task": "R1401 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。2章の始まりで矢印が近くの灰色のもやと逆の右を向くのは、もやが敵ではない飾りで、矢印は一番近い敵を指す作りなので変えない",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n2章の矢印がもやと逆を向くのは、もやが飾りで敵ではないためで変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2115/mobile-02-mode-select.jpg",
+   "shots/2115/mobile-20-custom-og-settings.jpg",
+   "shots/2115/mobile-36-chapter-2-play.jpg",
+   "shots/2115/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e0784b6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50904266396"
  }
 ]
