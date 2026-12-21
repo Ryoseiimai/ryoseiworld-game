@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T19:39:46.988Z",
-  "branch": "claude/autodev-20261214-0421-R1199",
-  "task": "R1199 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。勝った後にボタンが暗いまま案内が無いのは、勝つと自動で次へ進む作りのため",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見て、新しい不具合は無かった\n勝った後の暗いボタンは、自動で次へ進む作りのためで直していない",
-  "result": "pass",
-  "shots": [
-   "shots/1880/mobile-02-mode-select.jpg",
-   "shots/1880/mobile-19-custom-og-credit-card.jpg",
-   "shots/1880/mobile-34-chapter-1-play.jpg",
-   "shots/1880/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "325ac67",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49153638160"
- },
- {
   "at": "2026-12-13T20:40:55.997Z",
   "branch": "claude/autodev-20261214-0521-R1200",
   "task": "R1200 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。最初の戦いが体力30で始まるのは、次の呼び出しで戻る作り。おとなモードでも物語の地の文がひらがななのは、モード選択の画面に書いた決まりどおり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "023f65b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50858164457"
+ },
+ {
+  "at": "2026-12-21T18:40:23.739Z",
+  "branch": "claude/autodev-20261222-0321-R1396",
+  "task": "R1396 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホの15と16でタイトルにキックボードの子がいないのは、約6秒で画面の外を通って一周する作りで撮った時刻のちがいなので変えない",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスマホでタイトルの子がいないのは一周の途中を撮ったためなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2109/mobile-02-mode-select.jpg",
+   "shots/2109/mobile-20-custom-og-settings.jpg",
+   "shots/2109/mobile-36-chapter-2-play.jpg",
+   "shots/2109/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "14cabc1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50869856725"
  }
 ]
