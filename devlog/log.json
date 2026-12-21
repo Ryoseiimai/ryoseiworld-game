@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T23:41:44.013Z",
-  "branch": "claude/autodev-20261214-0821-R1203",
-  "task": "R1203 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった点は R1187・R1191・R1195・R1199 と同じもの。PCの自販機の勝った画面だけ「z」が無いのは、印の濃さが周期で変わり薄い時に撮ったため",
-  "summary": "全章のスクショ156枚を通し直した。通しにエラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった\n挙がった点は前に確認したものと同じで、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1884/mobile-02-mode-select.jpg",
-   "shots/1884/mobile-19-custom-og-credit-card.jpg",
-   "shots/1884/mobile-34-chapter-1-play.jpg",
-   "shots/1884/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c7d7be4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49179283431"
- },
- {
   "at": "2026-12-13T23:54:22.957Z",
   "branch": "claude/autodev-20261214-0843-R1204",
   "task": "R1204 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1203 と同じ通し（ゲームは変えていない）を使った。挙がった点は R1188・R1192・R1196・R1198・R1200 と同じもの。PCだけ呼び出しの1つ前の場面を撮っているのは、撮った時の違い",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ac8542a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50883379785"
+ },
+ {
+  "at": "2026-12-21T20:48:06.617Z",
+  "branch": "claude/autodev-20261222-0521-R1400",
+  "task": "R1400 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。実績の数がタイトルとメニューで違うのは、セーブの中身と今の遊びの状態を数えているためで不具合ではない",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n実績の数がタイトルとメニューで違うのは数える元が違うためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2114/mobile-02-mode-select.jpg",
+   "shots/2114/mobile-20-custom-og-settings.jpg",
+   "shots/2114/mobile-36-chapter-2-play.jpg",
+   "shots/2114/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c2d4704",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50893458105"
  }
 ]
