@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T06:52:23.844Z",
-  "branch": "claude/autodev-20261213-1541-R1182",
-  "task": "R1182 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1181 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R528・R973・R1154・R834・R959・R398・R413・R789・R797・R1157）",
-  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、スクショは R1181 と同じ通しを使った\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1862/mobile-02-mode-select.jpg",
-   "shots/1862/mobile-19-custom-og-credit-card.jpg",
-   "shots/1862/mobile-34-chapter-1-play.jpg",
-   "shots/1862/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "439c85f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49078054939"
- },
- {
   "at": "2026-12-13T07:37:25.058Z",
   "branch": "claude/autodev-20261213-1621-R1183",
   "task": "R1183 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R891・R836・R857・R626・R624・R798・R383・R631・R502・R621・R392・R822）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e0c47f4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50736318692"
+ },
+ {
+  "at": "2026-12-21T05:57:52.039Z",
+  "branch": "claude/autodev-20261221-1445-R1379",
+  "task": "R1379 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1378 と同じ通し（ゲームは変えていない）を使った。ましかくの10だけ道に白いざらざらの帯が出るのは町のノイズの帯の演出（R168）がたまたま写ったためで、08で呼び出しの間に敵の絵が仲間に隠れるのは3つの画面で同じ呼び出しの演出の途中なので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（スクショは R1378 と同じ通しを使った）\nましかくの10の白い帯は町のノイズの演出が写ったもので、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2091/mobile-02-mode-select.jpg",
+   "shots/2091/mobile-20-custom-og-settings.jpg",
+   "shots/2091/mobile-36-chapter-2-play.jpg",
+   "shots/2091/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "746dd9b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50737914875"
  }
 ]
