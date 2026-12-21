@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T14:40:00.200Z",
-  "branch": "claude/autodev-20261213-2321-R1191",
-  "task": "R1191 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。気になった小さい点は、ヒカクマオウ戦の後半で動き方の案内板がボスの足元に少し重なること",
-  "summary": "全章のスクショ156枚を通し直した。エラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1872/mobile-02-mode-select.jpg",
-   "shots/1872/mobile-19-custom-og-credit-card.jpg",
-   "shots/1872/mobile-34-chapter-1-play.jpg",
-   "shots/1872/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "357d359",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49121822123"
- },
- {
   "at": "2026-12-13T14:52:05.408Z",
   "branch": "claude/autodev-20261213-2340-R1192",
   "task": "R1192 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1191 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、町で「話す」ボタンが帽子の男の子に少し重なること、呼び出しの演出中に敵の絵が隠れることなど見た目だけ",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f8cce0d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50790657689"
+ },
+ {
+  "at": "2026-12-21T12:39:36.246Z",
+  "branch": "claude/autodev-20261221-2121-R1388",
+  "task": "R1388 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。実績の「BUG KING を静めた」だけ「を」の前に空白があるのは、英字の名前と仮名の間を空ける書き方なので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n全章のスクショ166枚を通し直し、通しにエラーは無かった（ゲームは変えていない）\n「BUG KING を静めた」の空白は英字の後を空ける書き方なので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2101/mobile-02-mode-select.jpg",
+   "shots/2101/mobile-20-custom-og-settings.jpg",
+   "shots/2101/mobile-36-chapter-2-play.jpg",
+   "shots/2101/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dbc68ec",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50800660880"
  }
 ]
