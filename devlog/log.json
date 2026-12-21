@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T10:51:06.116Z",
-  "branch": "claude/autodev-20261213-1940-R1188",
-  "task": "R1188 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1187 と同じ通し（ゲームは変えていない）を使った。HP の説明の「倒れる」は主人公のことなので、敵の言い方の決まりには当たらない。ほかの気になる所は、スマホの画面の下に何も描かれない帯があることなど見た目だけ",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（スクショは R1187 と同じ通しを使った）\nHP の説明の「倒れる」は主人公のことで、決まりには当たらない",
-  "result": "pass",
-  "shots": [
-   "shots/1869/mobile-02-mode-select.jpg",
-   "shots/1869/mobile-19-custom-og-credit-card.jpg",
-   "shots/1869/mobile-34-chapter-1-play.jpg",
-   "shots/1869/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "89d139e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49099652747"
- },
- {
   "at": "2026-12-13T12:39:22.181Z",
   "branch": "claude/autodev-20261213-2121-R1189",
   "task": "R1189 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R1177・R626・R826・R858・R857・R884・R912・R473・R825・R833・R630・R1165・R798・R458・R430・R306）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7eca8a4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50770876621"
+ },
+ {
+  "at": "2026-12-21T09:55:42.104Z",
+  "branch": "claude/autodev-20261221-1842-R1385",
+  "task": "R1385 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1384 と同じ通し（ゲームは変えていない）を使った。1章の矢印がパソコンだけ上向きなのは近くのカラスが斜めの境目にいたためで、3章でパソコンだけ看板の手前で止まるのは撮影の道具が決まった時間だけキーを押すためなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1384 と同じ通しを使った（ゲームは変えていない）\n3つの画面の差は撮影の時間と敵の位置によるものと確かめた",
+  "result": "pass",
+  "shots": [
+   "shots/2098/mobile-02-mode-select.jpg",
+   "shots/2098/mobile-20-custom-og-settings.jpg",
+   "shots/2098/mobile-36-chapter-2-play.jpg",
+   "shots/2098/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "cf40924",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50773179039"
  }
 ]
