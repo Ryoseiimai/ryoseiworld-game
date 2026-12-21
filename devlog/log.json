@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T08:00:42.059Z",
-  "branch": "claude/autodev-20261213-1650-R1185",
-  "task": "R1185 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1183 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R458・R826・R858・R430・R626・R857・R630・R473・R825・R798・R306）",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、スクショは R1183 と同じ通しを使った\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1865/mobile-02-mode-select.jpg",
-   "shots/1865/mobile-19-custom-og-credit-card.jpg",
-   "shots/1865/mobile-34-chapter-1-play.jpg",
-   "shots/1865/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "31ca1ee",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49083982043"
- },
- {
   "at": "2026-12-13T08:39:28.201Z",
   "branch": "claude/autodev-20261213-1721-R1186",
   "task": "R1186 全章のスクショ156枚を通し直し、確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。1章の目標の矢印がスマホだけ↑だったのは、撮った時の主人公の位置で向きが決まるためで、画面の大きさのせいではない。ほかの気になる所はボタンや HUD が地図に重なる見た目だけ",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d9988d0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50752472684"
+ },
+ {
+  "at": "2026-12-21T08:00:09.270Z",
+  "branch": "claude/autodev-20261221-1645-R1382",
+  "task": "R1382 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1381 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の48で上下に茶色い帯が出るのはボスの壁の演出で、勝った画面でボタンが暗いのは勝ちの演出の途中を撮ったためなので変えない",
+  "summary": "確認役がメニューとボス戦と戦いの45枚を見た（R1381 と同じ通し）\n新しい不具合は無かった（ゲームは変えていない）\n迷った点: 戦いの「ソラ」の名札が24pxより少し小さく見えると確認役が言った",
+  "result": "pass",
+  "shots": [
+   "shots/2094/mobile-02-mode-select.jpg",
+   "shots/2094/mobile-20-custom-og-settings.jpg",
+   "shots/2094/mobile-36-chapter-2-play.jpg",
+   "shots/2094/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4caaf8a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50754382744"
  }
 ]
