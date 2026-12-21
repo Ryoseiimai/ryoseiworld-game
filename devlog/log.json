@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T12:52:33.134Z",
-  "branch": "claude/autodev-20261213-2139-R1190",
-  "task": "R1190 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1189 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R789・R797・R1154・R398・R592・R413・R701・R691・R695・R528・R388・R1186）。4章の塔1階で目標の矢印が上の階を指すのは、決まりどおりの向き",
-  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、スクショは R1189 と同じ通しを使った\nゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1871/mobile-02-mode-select.jpg",
-   "shots/1871/mobile-19-custom-og-credit-card.jpg",
-   "shots/1871/mobile-34-chapter-1-play.jpg",
-   "shots/1871/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "794799f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49110822346"
- },
- {
   "at": "2026-12-13T14:40:00.200Z",
   "branch": "claude/autodev-20261213-2321-R1191",
   "task": "R1191 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。気になった小さい点は、ヒカクマオウ戦の後半で動き方の案内板がボスの足元に少し重なること",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bab6df5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50781689066"
+ },
+ {
+  "at": "2026-12-21T11:40:24.005Z",
+  "branch": "claude/autodev-20261221-2021-R1387",
+  "task": "R1387 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。10で右下の「話す」ボタンが公園の子の下半身に重なるのは、ボタンが決まった場所にある作りで3つの画面で同じなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n全章のスクショ166枚を通し直し、通しにエラーは無かった（ゲームは変えていない）\n「話す」ボタンが公園の子に重なるのは決まった場所の作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2100/mobile-02-mode-select.jpg",
+   "shots/2100/mobile-20-custom-og-settings.jpg",
+   "shots/2100/mobile-36-chapter-2-play.jpg",
+   "shots/2100/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f8cce0d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50790657689"
  }
 ]
