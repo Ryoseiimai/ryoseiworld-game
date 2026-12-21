@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T10:39:26.091Z",
-  "branch": "claude/autodev-20261213-1921-R1187",
-  "task": "R1187 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。気になった小さい点は、正方形の画面でボス戦の下のボタンが下端に近いこと、スマホの案内が「ドラッグで動く」だけなこと",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった\n勝った画面はどれも「おとなしくなった」だった",
-  "result": "pass",
-  "shots": [
-   "shots/1868/mobile-02-mode-select.jpg",
-   "shots/1868/mobile-19-custom-og-credit-card.jpg",
-   "shots/1868/mobile-34-chapter-1-play.jpg",
-   "shots/1868/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "bbaa351",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49098560239"
- },
- {
   "at": "2026-12-13T10:51:06.116Z",
   "branch": "claude/autodev-20261213-1940-R1188",
   "task": "R1188 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1187 と同じ通し（ゲームは変えていない）を使った。HP の説明の「倒れる」は主人公のことなので、敵の言い方の決まりには当たらない。ほかの気になる所は、スマホの画面の下に何も描かれない帯があることなど見た目だけ",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6d3dc7e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50760916070"
+ },
+ {
+  "at": "2026-12-21T09:41:46.960Z",
+  "branch": "claude/autodev-20261221-1821-R1384",
+  "task": "R1384 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルの実績が5/12でメニューが7/12なのは、確認用の場面が記録を保存せずに書き換えたためで、パソコンとましかくだけボタンが1つ明るいのはマウスの位置の色なので変えない",
+  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n実績の数の差は確認用の場面の作りなので変えない（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2097/mobile-02-mode-select.jpg",
+   "shots/2097/mobile-20-custom-og-settings.jpg",
+   "shots/2097/mobile-36-chapter-2-play.jpg",
+   "shots/2097/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7eca8a4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50770876621"
  }
 ]
