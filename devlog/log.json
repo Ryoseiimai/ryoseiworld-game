@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T21:38:58.461Z",
-  "branch": "claude/autodev-20261214-0621-R1201",
-  "task": "R1201 全章のスクショ156枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。タイトルの実績5/12とメニューの7/12が違うのは、撮影の途中で記録が保存に入る順のため。記録の窓が目標の帯とすき間なく接するのは小さいので直していない",
-  "summary": "全章のスクショ156枚を通し直し、通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n鍵の枝への push は決まりで止められたので、鍵を取らずに進めた",
-  "result": "pass",
-  "shots": [
-   "shots/1882/mobile-02-mode-select.jpg",
-   "shots/1882/mobile-19-custom-og-credit-card.jpg",
-   "shots/1882/mobile-34-chapter-1-play.jpg",
-   "shots/1882/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "55da669",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49166201253"
- },
- {
   "at": "2026-12-13T22:54:17.264Z",
   "branch": "claude/autodev-20261214-0721-R1202",
   "task": "R1202 確認役が3つの画面の地図と章の48枚を見て、1章の目標の矢印が同じ場面で↑と→に分かれていたのを見つけた。目標が斜め45度の近くにある間は前の矢印を保つようにした",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a372582",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50872809142"
+ },
+ {
+  "at": "2026-12-21T19:38:17.995Z",
+  "branch": "claude/autodev-20261222-0421-R1398",
+  "task": "R1398 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。メニューの後ろが紺一色に見えるのは塔1階の暗い床に窓の影を重ねた作りで、53と55で勝った後の主人公の姿が画面ごとにちがうのは撮った瞬間のアニメの差なので変えない",
+  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\nメニューの後ろが紺一色なのは塔1階の暗い床と影の作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2112/mobile-02-mode-select.jpg",
+   "shots/2112/mobile-20-custom-og-settings.jpg",
+   "shots/2112/mobile-36-chapter-2-play.jpg",
+   "shots/2112/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f5806d9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50880736483"
  }
 ]
