@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T05:00:39.046Z",
-  "branch": "claude/autodev-20261213-1348-R1178",
-  "task": "R1178 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1176 と同じ通し（ゲームは変えていない）を使った。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R640・R789・R822・R900・R839・R797・R168・R398・R1072・R413・R592・R701・R528・R895・R388・R2）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役が地図と章の48枚を見て、新しい不具合は無かった\nスクショは R1176 と同じ通しを使い、ゲームは変えていない\n鍵の枝への push はルーチンの決まりで止められた",
-  "result": "pass",
-  "shots": [
-   "shots/1858/mobile-02-mode-select.jpg",
-   "shots/1858/mobile-19-custom-og-credit-card.jpg",
-   "shots/1858/mobile-34-chapter-1-play.jpg",
-   "shots/1858/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "92e16e7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49068535009"
- },
- {
   "at": "2026-12-13T05:38:24.750Z",
   "branch": "claude/autodev-20261213-1421-R1179",
   "task": "R1179 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった気になる所はどれも今までに決めた作りか判断待ちの件（R868・R961・R615・R910・R631・R846・R502・R626・R798・R640）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b8ed826",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50716650151"
+ },
+ {
+  "at": "2026-12-21T03:46:05.438Z",
+  "branch": "claude/autodev-20261221-1221-R1375",
+  "task": "R1375 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンの09だけ画面が白っぽいのは場面が切り替わる途中を撮ったためで、10の「話す」ボタンが男の子の足に少しかかるのは3つの画面で同じで押すのに困らないので変えない",
+  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、不具合は無かった\nパソコンの09が白っぽいのは切り替えの途中を撮ったためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2087/mobile-02-mode-select.jpg",
+   "shots/2087/mobile-20-custom-og-settings.jpg",
+   "shots/2087/mobile-36-chapter-2-play.jpg",
+   "shots/2087/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fb5a0d5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50722312911"
  }
 ]
