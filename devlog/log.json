@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T02:37:13.906Z",
-  "branch": "claude/autodev-20261214-1121-R1208",
-  "task": "R1208 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。HP の説明の「倒れる」は主人公のことで R1188 で確かめたもの。きずなの場面は1行目だけを撮っていて、もらう文の行は撮っていない",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、挙がった点は前に確かめたもの",
-  "result": "pass",
-  "shots": [
-   "shots/1890/mobile-02-mode-select.jpg",
-   "shots/1890/mobile-19-custom-og-credit-card.jpg",
-   "shots/1890/mobile-34-chapter-1-play.jpg",
-   "shots/1890/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "cbcbfae",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49198557175"
- },
- {
   "at": "2026-12-14T02:48:47.452Z",
   "branch": "claude/autodev-20261214-1137-R1209",
   "task": "R1209 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1208 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、窓を開いた時に光るボタンが窓ごとに違うこと（マウスの位置が残っている見込み）と、記録の窓で12個のうち9行しか見えず「続き」で送ること",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4456a65",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50925347390"
+ },
+ {
+  "at": "2026-12-21T23:55:06.413Z",
+  "branch": "claude/autodev-20261222-0841-R1405",
+  "task": "R1405 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1404 と同じ通し（ゲームは変えていない）を使った。38で画面の左端に敵の絵が数ピクセル見えるのは、画面の外の敵が動いて少し入ったところを撮ったためで、3章の「86位」の札はおとなモードで「86い」を書き換える作りなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1404 と同じ通しを使い、ゲームは変えていない\n38で左端に敵が少し見えるのは画面の外の敵が動いたためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2119/mobile-02-mode-select.jpg",
+   "shots/2119/mobile-20-custom-og-settings.jpg",
+   "shots/2119/mobile-36-chapter-2-play.jpg",
+   "shots/2119/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "315157d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50927930853"
  }
 ]
