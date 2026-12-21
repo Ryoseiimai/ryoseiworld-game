@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T16:42:18.445Z",
-  "branch": "claude/autodev-20261214-0121-R1195",
-  "task": "R1195 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホで「ソラ」の札や名前の札の字が小さく見えるのは、24px の字を390幅に縮めた大きさで、コードの字はどれも24px以上。R1191 で挙がったヒカクマオウ戦の案内板は、ボスの足元から離れていた",
-  "summary": "全章のスクショ156枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの36枚を見て、新しい不具合は無かった\n小さく見えた名前の札は24pxの字を縮めた大きさで、決まりどおり",
-  "result": "pass",
-  "shots": [
-   "shots/1876/mobile-02-mode-select.jpg",
-   "shots/1876/mobile-19-custom-og-credit-card.jpg",
-   "shots/1876/mobile-34-chapter-1-play.jpg",
-   "shots/1876/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "7d41420",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49134700753"
- },
- {
   "at": "2026-12-13T17:40:03.049Z",
   "branch": "claude/autodev-20261214-0221-R1196",
   "task": "R1196 全章のスクショ156枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった点は R1188・R1192 と同じもの。続きからのタイトルでスクーターの主人公が左端で切れて見えるのは、走って入ってくる途中を撮ったため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "98f8bbe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50834986228"
+ },
+ {
+  "at": "2026-12-21T15:55:27.804Z",
+  "branch": "claude/autodev-20261222-0044-R1392",
+  "task": "R1392 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1391 と同じ通し（ゲームは変えていない）を使った。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 で決めた音楽の出どころと投稿のボタンなので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスクショは R1391 と同じ通しを使った（ゲームは変えていない）\n終わりの札の会社名は R473 で決めた音楽の出どころなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2105/mobile-02-mode-select.jpg",
+   "shots/2105/mobile-20-custom-og-settings.jpg",
+   "shots/2105/mobile-36-chapter-2-play.jpg",
+   "shots/2105/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "00792d3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50837799569"
  }
 ]
