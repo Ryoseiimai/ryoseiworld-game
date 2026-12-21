@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-13T22:54:17.264Z",
-  "branch": "claude/autodev-20261214-0721-R1202",
-  "task": "R1202 確認役が3つの画面の地図と章の48枚を見て、1章の目標の矢印が同じ場面で↑と→に分かれていたのを見つけた。目標が斜め45度の近くにある間は前の矢印を保つようにした",
-  "summary": "全章のスクショ156枚を通し直し、確認役が地図と章の48枚を見た\n1章で目標が斜め右上にあると、矢印が↑と→で入れ替わっていた\n斜め45度の近くでは前の矢印を保つようにし、確認を足した",
-  "result": "pass",
-  "shots": [
-   "shots/1883/mobile-02-mode-select.jpg",
-   "shots/1883/mobile-19-custom-og-credit-card.jpg",
-   "shots/1883/mobile-34-chapter-1-play.jpg",
-   "shots/1883/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "c332c3f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49174352571"
- },
- {
   "at": "2026-12-13T23:41:44.013Z",
   "branch": "claude/autodev-20261214-0821-R1203",
   "task": "R1203 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。挙がった点は R1187・R1191・R1195・R1199 と同じもの。PCの自販機の勝った画面だけ「z」が無いのは、印の濃さが周期で変わり薄い時に撮ったため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f5806d9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50880736483"
+ },
+ {
+  "at": "2026-12-21T19:53:08.110Z",
+  "branch": "claude/autodev-20261222-0440-R1399",
+  "task": "R1399 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1398 と同じ通し（ゲームは変えていない）を使った。スマホで地図と部屋の場面だけ上下に暗い帯が出るのは舞台を540x960のまま縦長の画面に置く作り（R1390 の帯と同じ）で、10で「話す」ボタンが住人に重なるのはボタンの置き場が決まっている作りなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nスクショは R1398 と同じ通しを使った（ゲームは変えていない）\nスマホの地図の場面の上下の暗い帯は画面の置き方の作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2113/mobile-02-mode-select.jpg",
+   "shots/2113/mobile-20-custom-og-settings.jpg",
+   "shots/2113/mobile-36-chapter-2-play.jpg",
+   "shots/2113/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ac8542a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50883379785"
  }
 ]
