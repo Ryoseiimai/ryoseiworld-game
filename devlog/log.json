@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T13:43:41.528Z",
-  "branch": "claude/autodev-20261214-2221-R1223",
-  "task": "R1223 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。記録の窓の「言葉を10個集めた（未達成）」は R419 で決めた形。タイトルに「アニメを見る」が無い画面があるのは、アニメのリンクが空の間は出さない作り",
-  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1908/mobile-02-mode-select.jpg",
-   "shots/1908/mobile-20-custom-og-settings.jpg",
-   "shots/1908/mobile-36-chapter-2-play.jpg",
-   "shots/1908/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "3c71b26",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49298029042"
- },
- {
   "at": "2026-12-14T13:56:35.852Z",
   "branch": "claude/autodev-20261214-2244-R1224",
   "task": "R1224 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1223 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、1章で話す相手がいるのに「話す」ボタンが半透明に見えること。ボタンが後ろの物に重なると薄くする作りのためで、変えるかは見た目の判断なので直していない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ce0bfef",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51036961913"
+ },
+ {
+  "at": "2026-12-22T11:45:31.040Z",
+  "branch": "claude/autodev-20261222-2021-R1422",
+  "task": "R1422 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。45と48と51で体力が半分を切っても75%の台詞が出るのは、撮影で体力を一気に減らし区切りの台詞を順番に出す作り（shooter.js）で、54の BUG KING のコマンド戦闘は撮影の呼び出しで作った戦い（ch1.js の敵の表）なので変えない",
+  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2138/mobile-02-mode-select.jpg",
+   "shots/2138/mobile-20-custom-og-settings.jpg",
+   "shots/2138/mobile-36-chapter-2-play.jpg",
+   "shots/2138/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9cf6f95",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51047241857"
  }
 ]
