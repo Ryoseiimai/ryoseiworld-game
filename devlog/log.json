@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T10:37:59.850Z",
-  "branch": "claude/autodev-20261214-1921-R1219",
-  "task": "R1219 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。タイトルとメニューで実績の数が違うのは R960、スマホのタイトルで主人公が左の端で切れるのは R914 で決めた作り",
-  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1901/mobile-02-mode-select.jpg",
-   "shots/1901/mobile-20-custom-og-settings.jpg",
-   "shots/1901/mobile-36-chapter-2-play.jpg",
-   "shots/1901/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "19866bf",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49265227828"
- },
- {
   "at": "2026-12-14T10:51:12.326Z",
   "branch": "claude/autodev-20261214-1938-R1220",
   "task": "R1220 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1219 と同じ通し（ゲームは変えていない）を使った。正方形の2章で横に走る白い帯は、R1214 と同じ町のノイズの演出。1章の矢印が正方形だけ↑なのは R1202 の決まり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "93800b1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50983458950"
+ },
+ {
+  "at": "2026-12-22T06:48:40.821Z",
+  "branch": "claude/autodev-20261222-1521-R1416",
+  "task": "R1416 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。13と14のHPは今回は3つの画面とも60で、チャレンジの記録と実績の数も画面どうしで合っていた",
+  "summary": "全章を通し直し、166枚のスクショを撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2131/mobile-02-mode-select.jpg",
+   "shots/2131/mobile-20-custom-og-settings.jpg",
+   "shots/2131/mobile-36-chapter-2-play.jpg",
+   "shots/2131/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9057e2b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50992134436"
  }
 ]
