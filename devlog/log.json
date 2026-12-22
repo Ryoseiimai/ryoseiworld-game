@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T07:47:44.356Z",
-  "branch": "claude/autodev-20261214-1621-R1217",
-  "task": "R1217 確認役がボスの体力を45%にした写真27枚を見て、減った分の名残りの淡い黄色が黄色やだいだい色のボスのゲージと見分けにくいのを見つけた。名残りを白にし、残りの体力の端に暗い線を引いた。ゲージを帯が1秒隠すのは R298 で決めた作り",
-  "summary": "ボス戦の体力ゲージで、減った分の名残りを淡い黄色から白にした\n残りの体力の端に暗い線を引き、黄色やだいだい色のボスでも境目が見えるようにした\n確認役が挙げたゲージを帯が隠す件は R298 で決めた作りなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1899/mobile-02-mode-select.jpg",
-   "shots/1899/mobile-20-custom-og-settings.jpg",
-   "shots/1899/mobile-36-chapter-2-play.jpg",
-   "shots/1899/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "eac82b5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49236629177"
- },
- {
   "at": "2026-12-14T08:50:40.466Z",
   "branch": "claude/autodev-20261214-1721-R1218",
   "task": "R1218 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見た。通しにエラーは無かった。確認役がコードで見つけた、サーバークジラを呼んだ時の札「HP ほぞん」がおとなモードでもひらがなだった件を直し、おとなモードでは「HP保存」と出るようにした。矢印が画面ごとに違うのは R1202 の決まり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "89cbd03",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50973801467"
+ },
+ {
+  "at": "2026-12-22T05:40:19.130Z",
+  "branch": "claude/autodev-20261222-1421-R1414",
+  "task": "R1414 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。47でボスの台詞の枠が少し下なのは出てくる途中を撮ったためで、スマホだけ「矢印・WASDでも動く」が無いのはタッチの画面ではキーの案内を出さない作りなので変えない",
+  "summary": "全章を通し直し、確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない\n47で台詞の枠が少し下なのは出てくる途中を撮ったためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2129/mobile-02-mode-select.jpg",
+   "shots/2129/mobile-20-custom-og-settings.jpg",
+   "shots/2129/mobile-36-chapter-2-play.jpg",
+   "shots/2129/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "584fa7b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50981536346"
  }
 ]
