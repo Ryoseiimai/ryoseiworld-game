@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T12:52:33.200Z",
-  "branch": "claude/autodev-20261214-2121-R1222",
-  "task": "R1222 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。プロローグの話の枠で「Z / Enter / タップ ▼」が本文の3行目のすぐ下にあるが、重なってはいない。呼び出しの間にカラスの絵が消えるのは演出の見込み",
-  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1906/mobile-02-mode-select.jpg",
-   "shots/1906/mobile-20-custom-og-settings.jpg",
-   "shots/1906/mobile-36-chapter-2-play.jpg",
-   "shots/1906/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ff5f80d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49287026459"
- },
- {
   "at": "2026-12-14T13:30:59.051Z",
   "branch": "claude/autodev-20261214-2221-R1223",
   "task": "R1223 遊んで一番気になる所を1つ直す",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "03fff8b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51014097780"
+ },
+ {
+  "at": "2026-12-22T09:50:29.806Z",
+  "branch": "claude/autodev-20261222-1821-R1420",
+  "task": "R1420 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。13と14でスマホだけHPが60なのは前の戦いで受けた傷の差で、24の「言葉を10個集めた（未達成）」は R419 で決めた書き方なので変えない",
+  "summary": "全章のスクショ166枚を通し直した\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2136/mobile-02-mode-select.jpg",
+   "shots/2136/mobile-20-custom-og-settings.jpg",
+   "shots/2136/mobile-36-chapter-2-play.jpg",
+   "shots/2136/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "83bf9dc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51024407588"
  }
 ]
