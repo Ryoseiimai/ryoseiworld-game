@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T21:51:48.878Z",
-  "branch": "claude/autodev-20261215-0641-R1239",
-  "task": "R1239 確認役が3つの画面のカスタム場面の後半と外の画面の36枚のうち22枚を見たが、新しい不具合は無かった。スクショは R1238 と同じ通し（ゲームは変えていない）を使った。終わりの札の「GoogleのLyria」は R473 で決めた音楽の出どころ。残りの14枚はパソコンと同じ場面の窓",
-  "summary": "確認役がカスタム場面の後半と外の画面の写真を見た\n終わりの札の「GoogleのLyria」は R473 で決めた音楽の出どころ\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1926/mobile-02-mode-select.jpg",
-   "shots/1926/mobile-20-custom-og-settings.jpg",
-   "shots/1926/mobile-36-chapter-2-play.jpg",
-   "shots/1926/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "714af3f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49400083613"
- },
- {
   "at": "2026-12-15T04:36:46.829Z",
   "branch": "claude/autodev-20261215-1326-R1240",
   "task": "R1240 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの51枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ミナモのバス停の看板が車道にかかるのは R869 で決めた町の飾り。2章で左上の砂場が上の帯の下に入るのは地図が帯の下へ続く作り（R864）。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fd2a6ea",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51177210142"
+ },
+ {
+  "at": "2026-12-22T22:38:00.890Z",
+  "branch": "claude/autodev-20261223-0721-R1438",
+  "task": "R1438 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは導入にことばカードが無い作り（R1406）で、53と55で勝った敵の顔が変わらないのは敵の絵が1枚の作りなので変えない",
+  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2156/mobile-02-mode-select.jpg",
+   "shots/2156/mobile-20-custom-og-settings.jpg",
+   "shots/2156/mobile-36-chapter-2-play.jpg",
+   "shots/2156/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7bb4c69",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51186646904"
  }
 ]
