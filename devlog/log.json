@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T15:51:36.788Z",
-  "branch": "claude/autodev-20261215-0038-R1228",
-  "task": "R1228 確認役が2つの画面の地図と章の32枚を見たが、新しい不具合は無かった。スクショは R1227 と同じ通し（ゲームは変えていない）を使った。地図の上の文字は24pxで、目標と矢印は1〜4章のどの画面にも出ていた",
-  "summary": "確認役がスマホと正方形の画面の地図と章の32枚を見たが、新しい不具合は無かった\nスクショは R1227 と同じ通しを使った。ゲームは変えていない\n話す相手がいない場面でも「話す」ボタンが出るのは、いつも出す作りなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1914/mobile-02-mode-select.jpg",
-   "shots/1914/mobile-20-custom-og-settings.jpg",
-   "shots/1914/mobile-36-chapter-2-play.jpg",
-   "shots/1914/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6129b91",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49324658519"
- },
- {
   "at": "2026-12-14T16:40:01.384Z",
   "branch": "claude/autodev-20261215-0121-R1229",
   "task": "R1229 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ヒカクのボス戦の始めだけビートのボタンが暗いのは、ことばカードが出ていない間は押せなくする作り（js/shooter.js の disabled の決まり）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "dddb99d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51069589313"
+ },
+ {
+  "at": "2026-12-22T13:55:38.563Z",
+  "branch": "claude/autodev-20261222-2241-R1427",
+  "task": "R1427 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1426 と同じ通し（ゲームは変えていない）を使った。05でパソコンだけ不正解なのは、おさらいの問題と答えの順が毎回変わり撮影は最初のボタンを押す作り（index.html の smokeScenes）で、06のヒントの文の語尾がやわらかいのは大人用に書いた文なので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1426 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2143/mobile-02-mode-select.jpg",
+   "shots/2143/mobile-20-custom-og-settings.jpg",
+   "shots/2143/mobile-36-chapter-2-play.jpg",
+   "shots/2143/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6d4c116",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51072681457"
  }
 ]
