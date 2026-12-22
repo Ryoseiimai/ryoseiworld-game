@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T13:56:35.852Z",
-  "branch": "claude/autodev-20261214-2244-R1224",
-  "task": "R1224 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1223 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、1章で話す相手がいるのに「話す」ボタンが半透明に見えること。ボタンが後ろの物に重なると薄くする作りのためで、変えるかは見た目の判断なので直していない",
-  "summary": "確認役が地図と章の48枚を見たが、新しい不具合は無かった\n1章で「話す」ボタンが半透明に見えるのは、重なると薄くする作り\nゲームは変えていない。スクショは R1223 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1909/mobile-02-mode-select.jpg",
-   "shots/1909/mobile-20-custom-og-settings.jpg",
-   "shots/1909/mobile-36-chapter-2-play.jpg",
-   "shots/1909/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "cb61b02",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49300845573"
- },
- {
   "at": "2026-12-14T14:42:11.986Z",
   "branch": "claude/autodev-20261214-2321-R1225",
   "task": "R1225 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスの途中の台詞に名前の札が無いのは、上の帯がボスの名前を出しているので札を省く R557 の決まり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9cf6f95",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51047241857"
+ },
+ {
+  "at": "2026-12-22T11:59:21.689Z",
+  "branch": "claude/autodev-20261222-2046-R1423",
+  "task": "R1423 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1422 と同じ通し（ゲームは変えていない）を使った。10で妹がハート1つなのに守護霊に色があるのは、撮影の場面で3つの段階（光る・色・灰色）を並べて見せる作り（test_v5.cjs）で、08の「デバッグ！HPが戻った」は R535 で決めた文なので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1422 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2139/mobile-02-mode-select.jpg",
+   "shots/2139/mobile-20-custom-og-settings.jpg",
+   "shots/2139/mobile-36-chapter-2-play.jpg",
+   "shots/2139/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f31e2d8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51049885270"
  }
 ]
