@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T19:41:06.540Z",
-  "branch": "claude/autodev-20261215-0421-R1235",
-  "task": "R1235 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホのタイトルで主人公が写らないのは、主人公が時間で横に走る作りで撮った時に画面の外にいたため。「BUG KING を静めた」の空白は英字の後の書き方",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1922/mobile-02-mode-select.jpg",
-   "shots/1922/mobile-20-custom-og-settings.jpg",
-   "shots/1922/mobile-36-chapter-2-play.jpg",
-   "shots/1922/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "b5eed42",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49373607118"
- },
- {
   "at": "2026-12-14T19:54:03.419Z",
   "branch": "claude/autodev-20261215-0441-R1236",
   "task": "R1236 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1235 と同じ通し（ゲームは変えていない）を使った。スマホの町などで道路が下の方で草の中で切れて見えるのは、地図の下の端より画面が縦に長いためと見た",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0a6885b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51137679357"
+ },
+ {
+  "at": "2026-12-22T19:44:52.742Z",
+  "branch": "claude/autodev-20261223-0421-R1434",
+  "task": "R1434 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。45で「あとで直す」の枠とボスの帯が近いのは重なっておらず、勝った画面でコマンドが薄いのは戦いが終わって押せない作りなので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2151/mobile-02-mode-select.jpg",
+   "shots/2151/mobile-20-custom-og-settings.jpg",
+   "shots/2151/mobile-36-chapter-2-play.jpg",
+   "shots/2151/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "71bbcdc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51150215982"
  }
 ]
