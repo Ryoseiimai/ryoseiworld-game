@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T17:37:21.697Z",
-  "branch": "claude/autodev-20261215-0226-R1231",
-  "task": "R1231 全章のスクショ166枚を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。外の画面のメニューが「実績」と「戻る」だけなのは、外の部品だけを開く確かめ用の窓（js/outgame.js の smokeScenes）だから。実績の数が5と7で違うのは、間の場面で実績が増えたため",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった\n外の画面のメニューが2つだけなのは確かめ用の窓の作りなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1918/mobile-02-mode-select.jpg",
-   "shots/1918/mobile-20-custom-og-settings.jpg",
-   "shots/1918/mobile-36-chapter-2-play.jpg",
-   "shots/1918/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "abda86f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49348084579"
- },
- {
   "at": "2026-12-14T17:50:12.695Z",
   "branch": "claude/autodev-20261215-0238-R1232",
   "task": "R1232 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1231 と同じ通し（ゲームは変えていない）を使った。3章の左上の木が目標の行の裏に少し隠れるのは、目標の行が地図の上に重なる作りのため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "46dfa30",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51086944847"
+ },
+ {
+  "at": "2026-12-22T15:45:56.031Z",
+  "branch": "claude/autodev-20261223-0021-R1430",
+  "task": "R1430 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。44〜51でスマホだけ「矢印・WASDでも動く」が無いのはタッチの画面ではキーの案内を出さない作り（.touch-only）で、47でスマホだけ台詞の枠が少し上なのは撮った瞬間の動きの差なので変えない",
+  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2146/mobile-02-mode-select.jpg",
+   "shots/2146/mobile-20-custom-og-settings.jpg",
+   "shots/2146/mobile-36-chapter-2-play.jpg",
+   "shots/2146/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "bb0abf7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51097734958"
  }
 ]
