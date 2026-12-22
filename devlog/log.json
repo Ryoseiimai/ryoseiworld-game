@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T06:36:03.615Z",
-  "branch": "claude/autodev-20261214-1521-R1215",
-  "task": "R1215 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボス戦の later の写真は開始から1.5秒後なので、ボスの体力が減った所はまだ誰も見ていない",
-  "summary": "確認役がメニューとボス戦と戦いの36枚を見た\n全章の通しは156枚でエラーは無く、ゲームは変えていない\nボス戦の途中の写真が無いので、撮る件を R1216 に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1897/mobile-02-mode-select.jpg",
-   "shots/1897/mobile-19-custom-og-credit-card.jpg",
-   "shots/1897/mobile-34-chapter-1-play.jpg",
-   "shots/1897/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "ea684fa",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49227189355"
- },
- {
   "at": "2026-12-14T06:57:56.462Z",
   "branch": "claude/autodev-20261214-1536-R1216",
   "task": "R1216 ボス戦の途中（ボスの体力が減った所）をスクショに撮る。tools/smoke_v5.cjs が3体のボスの体力を45%にして3つの画面で撮る（9枚）。速さが上がった時の「BPM」の帯がゲージを隠すので、帯が消えてから撮る",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d102242",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50956107410"
+ },
+ {
+  "at": "2026-12-22T03:49:12.844Z",
+  "branch": "claude/autodev-20261222-1221-R1412",
+  "task": "R1412 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。13と14でスマホだけHPが60なのは最初の戦いで減らしたHPが戻った後を撮ったためで、実績の数がタイトルとメニューで違うのはセーブと今の遊びを数えているため（R1400）なので変えない",
+  "summary": "全章を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない\n13と14でスマホだけHPが60なのは撮った時の差で、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2127/mobile-02-mode-select.jpg",
+   "shots/2127/mobile-20-custom-og-settings.jpg",
+   "shots/2127/mobile-36-chapter-2-play.jpg",
+   "shots/2127/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dfca39f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50964896256"
  }
 ]
