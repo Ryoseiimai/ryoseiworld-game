@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T15:38:11.912Z",
-  "branch": "claude/autodev-20261215-0021-R1227",
-  "task": "R1227 全章のスクショ166枚を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。終わりの札の音楽の出どころの会社名と「Xで投稿」は R473・R825 の決まり",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった\n終わりの札の会社名と「Xで投稿」は前に決めた形なので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1913/mobile-02-mode-select.jpg",
-   "shots/1913/mobile-20-custom-og-settings.jpg",
-   "shots/1913/mobile-36-chapter-2-play.jpg",
-   "shots/1913/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2ef317d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49322064690"
- },
- {
   "at": "2026-12-14T15:51:36.788Z",
   "branch": "claude/autodev-20261215-0038-R1228",
   "task": "R1228 確認役が2つの画面の地図と章の32枚を見たが、新しい不具合は無かった。スクショは R1227 と同じ通し（ゲームは変えていない）を使った。地図の上の文字は24pxで、目標と矢印は1〜4章のどの画面にも出ていた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e09113a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51060416260"
+ },
+ {
+  "at": "2026-12-22T13:38:58.604Z",
+  "branch": "claude/autodev-20261222-2221-R1426",
+  "task": "R1426 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。47と49のボスの最初の台詞にだけ名札があるのは R728 で残した作りで、square-47 でカテイノジジョウが白っぽいのは当たった瞬間の光（R796・R821）を撮ったものなので変えない",
+  "summary": "全章を通し直し、スクショ165枚にエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2142/mobile-02-mode-select.jpg",
+   "shots/2142/mobile-20-custom-og-settings.jpg",
+   "shots/2142/mobile-36-chapter-2-play.jpg",
+   "shots/2142/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dddb99d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51069589313"
  }
 ]
