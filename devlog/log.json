@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T02:48:47.452Z",
-  "branch": "claude/autodev-20261214-1137-R1209",
-  "task": "R1209 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1208 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、窓を開いた時に光るボタンが窓ごとに違うこと（マウスの位置が残っている見込み）と、記録の窓で12個のうち9行しか見えず「続き」で送ること",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、挙がった点は見た目の小さなもの\nスクショは R1208 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1891/mobile-02-mode-select.jpg",
-   "shots/1891/mobile-19-custom-og-credit-card.jpg",
-   "shots/1891/mobile-34-chapter-1-play.jpg",
-   "shots/1891/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "f367371",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49199930566"
- },
- {
   "at": "2026-12-14T03:00:53.241Z",
   "branch": "claude/autodev-20261214-1149-R1210",
   "task": "R1210 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1208 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、3章でパソコンだけ主人公が看板から離れて「調べる」の状態を撮れていないこと（撮った時の立ち位置の違い）と、守護霊の影が人の頭に少し重なること（R388 と同じもの）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "315157d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50927930853"
+ },
+ {
+  "at": "2026-12-22T00:43:45.540Z",
+  "branch": "claude/autodev-20261222-0934-R1406",
+  "task": "R1406 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの導入の間だけ「ビート」が暗いのは、導入にことばカードが無いときは押せなくする作り（shooter.js）で、カテイノジジョウが白っぽい画面があるのは当たった瞬間に光る演出を撮ったためなので変えない",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\nヒカクマオウの導入中に「ビート」が暗いのは作りどおりで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2120/mobile-02-mode-select.jpg",
+   "shots/2120/mobile-20-custom-og-settings.jpg",
+   "shots/2120/mobile-36-chapter-2-play.jpg",
+   "shots/2120/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ea958a4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50936403019"
  }
 ]
