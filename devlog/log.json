@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T04:47:58.061Z",
-  "branch": "claude/autodev-20261215-1337-R1241",
-  "task": "R1241 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1240 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。カテイノジジョウ戦のボスの横の白い丸は R626 で決めた照準",
-  "summary": "確認役がメニューとボス戦と戦いの45枚の写真を見た\n勝った画面はどれも「おとなしくなった」だった\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1928/mobile-02-mode-select.jpg",
-   "shots/1928/mobile-20-custom-og-settings.jpg",
-   "shots/1928/mobile-36-chapter-2-play.jpg",
-   "shots/1928/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c8cca0e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49464641541"
- },
- {
   "at": "2026-12-15T05:43:17.008Z",
   "branch": "claude/autodev-20261215-1421-R1242",
   "task": "R1242 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の30枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。全部通しの写真でタイトルの左端にスクーターの切れ端が写るのは、主人公が画面に走りこむ途中の1コマ。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "635ab67",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51188933140"
+ },
+ {
+  "at": "2026-12-22T23:39:55.713Z",
+  "branch": "claude/autodev-20261223-0821-R1440",
+  "task": "R1440 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。square の15と16でキックボードの主人公が写らないのは左から右へ走り抜ける動きの撮った瞬間の差で、14で Lv1 なのに最高ステージ12の記録があるのは撮影用に作った状態なので変えない",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2158/mobile-02-mode-select.jpg",
+   "shots/2158/mobile-20-custom-og-settings.jpg",
+   "shots/2158/mobile-36-chapter-2-play.jpg",
+   "shots/2158/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8ba0cc0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51198094456"
  }
 ]
