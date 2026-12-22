@@ -4498,6 +4498,9 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert.equal(r.g.map,'tower2','R494: the scene warps to tower2');assert.equal(r.g.chapter,4,'R494: tower shot is chapter 4');assert.equal(r.g.level,13,'R494: tower shot is Lv13');
   Promise.resolve(sc('summon-cast').run()).catch(()=>{});assert.equal(r.g.chapter,ch,'R494: chapter is back after the tower shot');assert.equal(r.g.level,lv,'R494: level is back');assert.equal(r.g.hp.maxHp,hp,'R494: max HP is back');}
  result.push('R494: 確かめ用の塔の場面が4章をあとの場面に持ち越さず、塔は Lv13 で写る PASS');
+ // R1431: the summon-cast shot waited a fixed 850ms, so on desktop it was taken before the heal and HP 30 carried into the next shots; it now waits for the heal line and the HP roll.
+ {const m=html.match(/\{name:'summon-cast',async run\(\)\{([\s\S]*?)\}\}/);assert(m,'R1431: summon-cast scene found');assert(!/await sleep\(850\)/.test(m[1]),'R1431: no fixed 850ms wait');assert(/呼んだ\|よんだ/.test(m[1])&&/g\.hero\.rolling/.test(m[1]),'R1431: waits for the heal line and the HP roll');}
+ result.push('R1431: 呼び出しの撮影が回復の台詞を待ってから写す PASS');
  // R499: the light text of the see-through 話す/調べる and メニュー buttons needs its dark outline; the outline used to switch with no fade
  // while the colour faded .3s, so for that moment the label was pale and unoutlined. Into idle/behind the outline comes at once; back out メニュー waits for the fade (調べる/話す fades it with the colour, R513).
  {const rule=sel=>(html.match(new RegExp(sel.replace(/[.#]/g,m=>'\\'+m)+'\\{transition:([^}]*)\\}'))||[])[1]||'';
