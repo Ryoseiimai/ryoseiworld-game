@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T08:50:40.466Z",
-  "branch": "claude/autodev-20261214-1721-R1218",
-  "task": "R1218 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見た。通しにエラーは無かった。確認役がコードで見つけた、サーバークジラを呼んだ時の札「HP ほぞん」がおとなモードでもひらがなだった件を直し、おとなモードでは「HP保存」と出るようにした。矢印が画面ごとに違うのは R1202 の決まり",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nサーバークジラの札「HP ほぞん」を、おとなモードでは「HP保存」にした\n前と後のスクショを撮り、テストに確かめを1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/1900/mobile-02-mode-select.jpg",
-   "shots/1900/mobile-20-custom-og-settings.jpg",
-   "shots/1900/mobile-36-chapter-2-play.jpg",
-   "shots/1900/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "5b64ddc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49246446052"
- },
- {
   "at": "2026-12-14T10:37:59.850Z",
   "branch": "claude/autodev-20261214-1921-R1219",
   "task": "R1219 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。タイトルとメニューで実績の数が違うのは R960、スマホのタイトルで主人公が左の端で切れるのは R914 で決めた作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "584fa7b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50981536346"
+ },
+ {
+  "at": "2026-12-22T05:52:36.531Z",
+  "branch": "claude/autodev-20261222-1440-R1415",
+  "task": "R1415 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1414 と同じ通し（ゲームは変えていない）を使った。パソコンの10で道路に白い砂嵐の帯が出るのは数秒ごとに一瞬出るノイズの演出（R168）を撮ったためで、10で「話す」のボタンが町の子の足元に重なるのは半透明のボタンを画面に浮かせる作りなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えていない\n10の白い砂嵐の帯はノイズの演出を撮ったためで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2130/mobile-02-mode-select.jpg",
+   "shots/2130/mobile-20-custom-og-settings.jpg",
+   "shots/2130/mobile-36-chapter-2-play.jpg",
+   "shots/2130/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "93800b1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50983458950"
  }
 ]
