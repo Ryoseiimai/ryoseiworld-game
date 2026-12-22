@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T17:50:12.695Z",
-  "branch": "claude/autodev-20261215-0238-R1232",
-  "task": "R1232 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1231 と同じ通し（ゲームは変えていない）を使った。3章の左上の木が目標の行の裏に少し隠れるのは、目標の行が地図の上に重なる作りのため",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった\nスクショは R1231 と同じ通しを使った。ゲームは変えていない\n3章で木が目標の行の裏に少し隠れるのは、行が地図に重なる作りなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1919/mobile-02-mode-select.jpg",
-   "shots/1919/mobile-20-custom-og-settings.jpg",
-   "shots/1919/mobile-36-chapter-2-play.jpg",
-   "shots/1919/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "cd56f95",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49350559938"
- },
- {
   "at": "2026-12-14T18:37:47.438Z",
   "branch": "claude/autodev-20261215-0321-R1233",
   "task": "R1233 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。スマホで小さく見えたボス戦の上の帯の文字は、コードで24pxと確かめた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bb0abf7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51097734958"
+ },
+ {
+  "at": "2026-12-22T16:50:04.650Z",
+  "branch": "claude/autodev-20261223-0121-R1431",
+  "task": "R1431 全章のスクショ166枚を通し直し、確認役がタイトルからカスタム場面の前半の36枚を見た。デスクトップだけ呼び出しの場面（08）を回復の前に撮り、09〜12で HP 30 のまま写っていたので、撮影が回復の台詞を待つように直した（index.html の smokeScenes）。01と06でデスクトップだけスクーターの主人公が写らないのは走り抜ける動きの撮った瞬間の差なので変えない。前と後は docs/shots/R1431",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n呼び出しの撮影がデスクトップだけ回復の前で、HP 30 が後の4枚に残っていた\n撮影が回復の台詞を待つように直し、確認を1つ足した",
+  "result": "pass",
+  "shots": [
+   "shots/2147/mobile-02-mode-select.jpg",
+   "shots/2147/mobile-20-custom-og-settings.jpg",
+   "shots/2147/mobile-36-chapter-2-play.jpg",
+   "shots/2147/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3fcc4e3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51112022650"
  }
 ]
