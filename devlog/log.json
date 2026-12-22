@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T03:00:53.241Z",
-  "branch": "claude/autodev-20261214-1149-R1210",
-  "task": "R1210 確認役が3つの画面の地図と章の48枚を見たが、新しい不具合は無かった。スクショは R1208 と同じ通し（ゲームは変えていない）を使った。気になった小さい点は、3章でパソコンだけ主人公が看板から離れて「調べる」の状態を撮れていないこと（撮った時の立ち位置の違い）と、守護霊の影が人の頭に少し重なること（R388 と同じもの）",
-  "summary": "確認役が地図と章の画面の48枚を見た\n新しい不具合は無く、挙がった点は見た目の小さなもの\nスクショは R1208 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1892/mobile-02-mode-select.jpg",
-   "shots/1892/mobile-19-custom-og-credit-card.jpg",
-   "shots/1892/mobile-34-chapter-1-play.jpg",
-   "shots/1892/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "10a0215",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49201239399"
- },
- {
   "at": "2026-12-14T03:37:22.029Z",
   "branch": "claude/autodev-20261214-1221-R1211",
   "task": "R1211 全章のスクショ156枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。スマホのボス戦で操作の説明が「ドラッグで動く」だけなのは、タッチの画面に合わせた出し分け",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ea958a4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50936403019"
+ },
+ {
+  "at": "2026-12-22T00:58:08.121Z",
+  "branch": "claude/autodev-20261222-0946-R1407",
+  "task": "R1407 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1406 と同じ通し（ゲームは変えていない）を使った。11でパソコンだけ案内の矢印が「→」なのは、斜め45度の近くでは前の矢印をそのまま使う作りで、スマホの戦いの画面にも上下に暗い帯が出るのは地図と同じく舞台を540x960のまま置く作りなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nスクショは R1406 と同じ通しを使い、ゲームは変えていない\n11でパソコンだけ矢印が「→」なのは前の向きを使う作りで、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2121/mobile-02-mode-select.jpg",
+   "shots/2121/mobile-20-custom-og-settings.jpg",
+   "shots/2121/mobile-36-chapter-2-play.jpg",
+   "shots/2121/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f0165c8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50938280137"
  }
 ]
