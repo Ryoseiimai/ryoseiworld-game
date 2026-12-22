@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T19:54:03.419Z",
-  "branch": "claude/autodev-20261215-0441-R1236",
-  "task": "R1236 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1235 と同じ通し（ゲームは変えていない）を使った。スマホの町などで道路が下の方で草の中で切れて見えるのは、地図の下の端より画面が縦に長いためと見た",
-  "summary": "確認役が3つの画面の地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった。写真は R1235 と同じ通しを使った\nスマホで道路が地図の下の端で切れて見える所を確認役が挙げた",
-  "result": "pass",
-  "shots": [
-   "shots/1923/mobile-02-mode-select.jpg",
-   "shots/1923/mobile-20-custom-og-settings.jpg",
-   "shots/1923/mobile-36-chapter-2-play.jpg",
-   "shots/1923/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "7f0dc17",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49376125193"
- },
- {
   "at": "2026-12-14T20:39:41.459Z",
   "branch": "claude/autodev-20261215-0521-R1237",
   "task": "R1237 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。BUG KING の半分の場面の札と帯は、拡大して離れていると確かめた",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "71bbcdc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51150215982"
+ },
+ {
+  "at": "2026-12-22T20:45:27.831Z",
+  "branch": "claude/autodev-20261223-0521-R1435",
+  "task": "R1435 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。デスクトップの11と12だけ目標の矢印が「→」なのは、動くノイズの敵の一番近いものを指し、斜めのときに前の向きを保つ作り（index.html の arrowTo）で、square-10の白い帯はノイズの演出なので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2152/mobile-02-mode-select.jpg",
+   "shots/2152/mobile-20-custom-og-settings.jpg",
+   "shots/2152/mobile-36-chapter-2-play.jpg",
+   "shots/2152/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ba248be",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51163021962"
  }
 ]
