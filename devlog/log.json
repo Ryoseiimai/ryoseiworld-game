@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T14:42:11.986Z",
-  "branch": "claude/autodev-20261214-2321-R1225",
-  "task": "R1225 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスの途中の台詞に名前の札が無いのは、上の帯がボスの名前を出しているので札を省く R557 の決まり",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった\nボスの途中の台詞に名前の札が無いのは R557 の決まりなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1911/mobile-02-mode-select.jpg",
-   "shots/1911/mobile-20-custom-og-settings.jpg",
-   "shots/1911/mobile-36-chapter-2-play.jpg",
-   "shots/1911/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f4a9e02",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49310289757"
- },
- {
   "at": "2026-12-14T14:54:07.431Z",
   "branch": "claude/autodev-20261214-2342-R1226",
   "task": "R1226 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1225 と同じ通し（ゲームは変えていない）を使った。目標の行の矢印の向きが変わるのは、動く敵の向きを指す作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f31e2d8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51049885270"
+ },
+ {
+  "at": "2026-12-22T12:37:25.796Z",
+  "branch": "claude/autodev-20261222-2121-R1424",
+  "task": "R1424 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。21のメニューに実績と戻るしか無いのは外の画面の行だけを撮る仮の窓（index.html の openers）で、15と16が実績5、21と24が7なのは撮影の途中で実績が増えるため（R1086・R1201）なので変えない",
+  "summary": "全章を通し直し、スクショ165枚にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2140/mobile-02-mode-select.jpg",
+   "shots/2140/mobile-20-custom-og-settings.jpg",
+   "shots/2140/mobile-36-chapter-2-play.jpg",
+   "shots/2140/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6048e87",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51057475489"
  }
 ]
