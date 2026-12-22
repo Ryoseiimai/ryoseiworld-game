@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T12:41:59.392Z",
-  "branch": "claude/autodev-20261214-2121-R1222",
-  "task": "R1222 遊んで一番気になる所を1つ直す",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\nきずなの枠が目標の札に重なるので、窓を下げた\n重なりを調べる確認を通しのテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1904/mobile-02-mode-select.jpg",
-   "shots/1904/mobile-20-custom-og-settings.jpg",
-   "shots/1904/mobile-36-chapter-2-play.jpg",
-   "shots/1904/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "265c610",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49286904477"
- },
- {
   "at": "2026-12-14T12:52:33.200Z",
   "branch": "claude/autodev-20261214-2121-R1222",
   "task": "R1222 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。プロローグの話の枠で「Z / Enter / タップ ▼」が本文の3行目のすぐ下にあるが、重なってはいない。呼び出しの間にカラスの絵が消えるのは演出の見込み",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4f35023",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51011103980"
+ },
+ {
+  "at": "2026-12-22T08:54:34.972Z",
+  "branch": "claude/autodev-20261222-1740-R1419",
+  "task": "R1419 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1418 と同じ通し（ゲームは変えていない）を使った。手元の確認にエラーは無かった。11でお母さんがハート3つなのに次が「❤5で新しい武器」なのは、ハート4にごほうびが無い作り（ch1.js）で、04の戦いがHP30で始まるのは回復の練習のためなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えていない\nハート4にごほうびが無いのは作りどおりなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2134/mobile-02-mode-select.jpg",
+   "shots/2134/mobile-20-custom-og-settings.jpg",
+   "shots/2134/mobile-36-chapter-2-play.jpg",
+   "shots/2134/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "03fff8b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51014097780"
  }
 ]
