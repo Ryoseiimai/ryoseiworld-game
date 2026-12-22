@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T14:54:07.431Z",
-  "branch": "claude/autodev-20261214-2342-R1226",
-  "task": "R1226 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1225 と同じ通し（ゲームは変えていない）を使った。目標の行の矢印の向きが変わるのは、動く敵の向きを指す作り",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった\nスクショは R1225 と同じ通しを使った。ゲームは変えていない\n目標の矢印の向きが変わるのは、動く敵を指す作りなので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1912/mobile-02-mode-select.jpg",
-   "shots/1912/mobile-20-custom-og-settings.jpg",
-   "shots/1912/mobile-36-chapter-2-play.jpg",
-   "shots/1912/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "92ca6e1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49312600393"
- },
- {
   "at": "2026-12-14T15:38:11.912Z",
   "branch": "claude/autodev-20261215-0021-R1227",
   "task": "R1227 全章のスクショ166枚を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。終わりの札の音楽の出どころの会社名と「Xで投稿」は R473・R825 の決まり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6048e87",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51057475489"
+ },
+ {
+  "at": "2026-12-22T12:54:43.388Z",
+  "branch": "claude/autodev-20261222-2141-R1425",
+  "task": "R1425 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1424 と同じ通し（ゲームは変えていない）を使った。34で desktop だけ矢印が「↑」なのは斜め45度の近くで前の矢印を使う作り（R1407）で、36と38の白い砂嵐の帯はノイズの演出（R168）を撮ったものなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1424 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2141/mobile-02-mode-select.jpg",
+   "shots/2141/mobile-20-custom-og-settings.jpg",
+   "shots/2141/mobile-36-chapter-2-play.jpg",
+   "shots/2141/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e09113a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51060416260"
  }
 ]
