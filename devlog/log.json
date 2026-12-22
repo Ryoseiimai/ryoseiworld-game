@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T20:39:41.459Z",
-  "branch": "claude/autodev-20261215-0521-R1237",
-  "task": "R1237 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。勝った画面はどれも「おとなしくなった」だった。BUG KING の半分の場面の札と帯は、拡大して離れていると確かめた",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役が3つの画面のメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1924/mobile-02-mode-select.jpg",
-   "shots/1924/mobile-20-custom-og-settings.jpg",
-   "shots/1924/mobile-36-chapter-2-play.jpg",
-   "shots/1924/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "978c81c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49385059223"
- },
- {
   "at": "2026-12-14T21:40:18.655Z",
   "branch": "claude/autodev-20261215-0621-R1238",
   "task": "R1238 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の札が小さく見えるのは、24pxの文字を縮めて写したため（v5/index.html の soraTag）。召喚の間に主人公の欄が薄いのは、ナオスライムを目立たせる演出",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ba248be",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51163021962"
+ },
+ {
+  "at": "2026-12-22T21:38:17.692Z",
+  "branch": "claude/autodev-20261223-0621-R1436",
+  "task": "R1436 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。19の「GoogleのLyria」は R473 で決めた音楽の出どころの表記で、タイトルとメニューで実績の数が違うのはタイトルが保存した分を数える作り（R878）なので変えない",
+  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2153/mobile-02-mode-select.jpg",
+   "shots/2153/mobile-20-custom-og-settings.jpg",
+   "shots/2153/mobile-36-chapter-2-play.jpg",
+   "shots/2153/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6202fe9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51174628509"
  }
 ]
