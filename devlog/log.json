@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T11:50:38.290Z",
-  "branch": "claude/autodev-20261214-2021-R1221",
-  "task": "R1221 確認役が3つの画面のメニューとボス戦と戦いの45枚を見て、きずなのメニューの枠の上の端が目標の札の下の縁に1〜2px重なるのを見つけた。メニューの窓の上の余白を150pxから190pxにし、窓の高さの上限を760pxから735pxにした。tools/smoke_v5.cjs に、きずなの枠が目標の札に重ならないかの確認を足した。正方形のカテイノジジョウが白く写ったのは当たった瞬間の光り",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\nきずなの枠が目標の札に重なるので、窓を下げた\n重なりを調べる確認を通しのテストに足した",
-  "result": "pass",
-  "shots": [
-   "shots/1903/mobile-02-mode-select.jpg",
-   "shots/1903/mobile-20-custom-og-settings.jpg",
-   "shots/1903/mobile-36-chapter-2-play.jpg",
-   "shots/1903/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2f289a0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49277949405"
- },
- {
   "at": "2026-12-14T12:41:59.392Z",
   "branch": "claude/autodev-20261214-2121-R1222",
   "task": "R1222 遊んで一番気になる所を1つ直す",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "07af698",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51001386017"
+ },
+ {
+  "at": "2026-12-22T08:40:13.231Z",
+  "branch": "claude/autodev-20261222-1721-R1418",
+  "task": "R1418 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。48と51で体力が減った時のボスの台詞に名札が無いのは、上の帯にボスの名前があるので台詞の札を外す作り（R557）で、ヒカクマオウの導入にルールの札が無いのは導入にことばカードが無い作り（R1406）なので変えない",
+  "summary": "全章を通し直し、確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない\nボスの台詞に名札が無い所は、上の帯に名前がある作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2133/mobile-02-mode-select.jpg",
+   "shots/2133/mobile-20-custom-og-settings.jpg",
+   "shots/2133/mobile-36-chapter-2-play.jpg",
+   "shots/2133/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4f35023",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51011103980"
  }
 ]
