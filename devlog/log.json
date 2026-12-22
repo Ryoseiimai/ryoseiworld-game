@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T16:51:30.396Z",
-  "branch": "claude/autodev-20261215-0140-R1230",
-  "task": "R1230 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1229 と同じ通し（ゲームは変えていない）を使った。おとなモードのタイトルの案内「〜できるよ」は R409 で決めた言い方。道路の白い帯は町のノイズの演出",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった\nスクショは R1229 と同じ通しを使った。ゲームは変えていない\nおとなモードのタイトルの「〜できるよ」は R409 で決めた言い方なので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1917/mobile-02-mode-select.jpg",
-   "shots/1917/mobile-20-custom-og-settings.jpg",
-   "shots/1917/mobile-36-chapter-2-play.jpg",
-   "shots/1917/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d9c094c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49338289395"
- },
- {
   "at": "2026-12-14T17:37:21.697Z",
   "branch": "claude/autodev-20261215-0226-R1231",
   "task": "R1231 全章のスクショ166枚を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。外の画面のメニューが「実績」と「戻る」だけなのは、外の部品だけを開く確かめ用の窓（js/outgame.js の smokeScenes）だから。実績の数が5と7で違うのは、間の場面で実績が増えたため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e1255c0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51083629056"
+ },
+ {
+  "at": "2026-12-22T15:00:28.980Z",
+  "branch": "claude/autodev-20261222-2345-R1429",
+  "task": "R1429 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1428 と同じ通し（ゲームは変えていない）を使った。スマホで地図の上下に暗い帯が出るのは540x960の画面を縦横比を保って縮めた余白（R746）で、square-38でおばけの敵が半分切れるのは画面の端にいるためなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1428 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2145/mobile-02-mode-select.jpg",
+   "shots/2145/mobile-20-custom-og-settings.jpg",
+   "shots/2145/mobile-36-chapter-2-play.jpg",
+   "shots/2145/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "46dfa30",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51086944847"
  }
 ]
