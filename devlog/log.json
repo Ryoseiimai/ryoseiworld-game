@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-14T06:57:56.462Z",
-  "branch": "claude/autodev-20261214-1536-R1216",
-  "task": "R1216 ボス戦の途中（ボスの体力が減った所）をスクショに撮る。tools/smoke_v5.cjs が3体のボスの体力を45%にして3つの画面で撮る（9枚）。速さが上がった時の「BPM」の帯がゲージを隠すので、帯が消えてから撮る",
-  "summary": "全章の通しで、ボスの体力を45%にした写真を9枚撮るようにした\n確認役の指摘で、BPM の帯が消えてから撮るように直した\n通しは165枚でエラーは無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1898/mobile-02-mode-select.jpg",
-   "shots/1898/mobile-19-custom-og-credit-card.jpg",
-   "shots/1898/mobile-34-chapter-1-play.jpg",
-   "shots/1898/mobile-51-battle-bugking.jpg"
-  ],
-  "sha": "21cbac9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49229956896"
- },
- {
   "at": "2026-12-14T07:47:44.356Z",
   "branch": "claude/autodev-20261214-1621-R1217",
   "task": "R1217 確認役がボスの体力を45%にした写真27枚を見て、減った分の名残りの淡い黄色が黄色やだいだい色のボスのゲージと見分けにくいのを見つけた。名残りを白にし、残りの体力の端に暗い線を引いた。ゲージを帯が1秒隠すのは R298 で決めた作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "dfca39f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50964896256"
+ },
+ {
+  "at": "2026-12-22T04:48:13.948Z",
+  "branch": "claude/autodev-20261222-1321-R1413",
+  "task": "R1413 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。38でスマホだけ右下が「調べる」なのは主人公がネオンの看板の横で止まったためで、34でスマホだけ矢印が「→」なのは斜め45度の近くで前の矢印を使う作り（R1407）なので変えない",
+  "summary": "全章を通し直し、確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えていない\n38でスマホだけ「調べる」なのは止まった位置の差で、変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2128/mobile-02-mode-select.jpg",
+   "shots/2128/mobile-20-custom-og-settings.jpg",
+   "shots/2128/mobile-36-chapter-2-play.jpg",
+   "shots/2128/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "89cbd03",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50973801467"
  }
 ]
