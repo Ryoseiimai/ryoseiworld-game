@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T11:56:24.872Z",
-  "branch": "claude/autodev-20261218-2043-R1270",
-  "task": "R1270 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1269 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウ戦の途中でスマホとパソコンの「ビート」が暗いのは、戦いの状態が「遊ぶ」の間だけ押せる作り（v5/js/shooter.js の beatBtn.disabled）。倒した敵の文はどれも「おとなしくなった」だった",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nスクショは前の件と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1967/mobile-02-mode-select.jpg",
-   "shots/1967/mobile-20-custom-og-settings.jpg",
-   "shots/1967/mobile-36-chapter-2-play.jpg",
-   "shots/1967/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "adec891",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50288475638"
- },
- {
   "at": "2026-12-18T12:36:53.710Z",
   "branch": "claude/autodev-20261218-2121-R1271",
   "task": "R1271 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。呼び出しの演出中にボタンが薄くなるのは、操作を止めている間の表示",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "bd10785",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51435262760"
+ },
+ {
+  "at": "2026-12-23T21:59:08.614Z",
+  "branch": "claude/autodev-20261224-0621-R1469",
+  "task": "R1469 カテイノジジョウ戦で、ボスが石垣の足もとより下へ動くと川の水の上に床のように立って見えたのを直した。水の中では足もとの影と光の円を消し、水の輪を出す。前と後は docs/shots/R1469。確認役が挙げたヒカクマオウの足元に影が無いのは R241 で浮くボスと決めた形なので変えていない",
+  "summary": "カテイノジジョウが川の水の上に立って見えたのを直した\n水の中では足もとの影と光の円を消し、水の輪を出した\n確認役の指摘で、輪の大きさと浅い所の濃さを合わせた",
+  "result": "pass",
+  "shots": [
+   "shots/2190/mobile-02-mode-select.jpg",
+   "shots/2190/mobile-20-custom-og-settings.jpg",
+   "shots/2190/mobile-36-chapter-2-play.jpg",
+   "shots/2190/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2381be9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51446295873"
  }
 ]
