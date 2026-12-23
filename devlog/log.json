@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T04:40:22.623Z",
-  "branch": "claude/autodev-20261218-1321-R1257",
-  "task": "R1257 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった（ゲームは変えていない）。字はどれも24px以上で、倒した敵の文は「おとなしくなった」だった。ヒカクマオウの最初の画面に技の説明カードが無いのは、作りどおりなので直していない",
-  "summary": "全章のスクショ165枚を通し直した（エラー0）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1954/mobile-02-mode-select.jpg",
-   "shots/1954/mobile-20-custom-og-settings.jpg",
-   "shots/1954/mobile-36-chapter-2-play.jpg",
-   "shots/1954/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ab2694d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50224935084"
- },
- {
   "at": "2026-12-18T05:43:18.940Z",
   "branch": "claude/autodev-20261218-1421-R1258",
   "task": "R1258 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の27枚を見たが、文字の重なりや画面の壊れは無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。確認役が、呼び出しの場面のナオスライム（青いしずく形の笑ったスライム）がほかの会社のゲームのスライムを思わせると挙げた。工具と回路の模様で別物とも言えるので、変えるかは R1259 で今井さんの判断を待つ",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "416fe1d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51310388486"
+ },
+ {
+  "at": "2026-12-23T10:58:25.157Z",
+  "branch": "claude/autodev-20261223-1945-R1457",
+  "task": "R1457 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1456 と同じ通し（ゲームは変えていない）を使った。「ランク 86位」の札が小さく見えるのは看板の24pxの字（index.html の drawSign）で、desktop-38 の左端の切れ端は画面の端の物が切れる作りなので変えない",
+  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1456 と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2177/mobile-02-mode-select.jpg",
+   "shots/2177/mobile-20-custom-og-settings.jpg",
+   "shots/2177/mobile-36-chapter-2-play.jpg",
+   "shots/2177/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "41644c8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51313200873"
  }
 ]
