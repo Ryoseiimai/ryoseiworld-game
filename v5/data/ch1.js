@@ -31,7 +31,7 @@ maps.town={name:'ヒダマリちょう',short:'ヒダマリちょう',w:30,h:36,
  // The sign stands at the south edge of its sidewalk and the pole 0.1 tile north, so the pole keeps 40px over the board and 40px under the signal above.
  // Only the posts' feet block, so the sidewalk in front of the home (y 25.5, the start row) stays open to walk east past the sign.
  prop('sign',11,10.4,25.9,104,{dialogue:'signs',sign:'ちず',collider:{left:.15,right:.85,top:.9,bottom:1}}),prop('machine',3,18.8,23.3,80,{dialogue:'vending'}),prop('post',6,8.8,22.6,70),prop('bus',13,12,16,90,{label:'バスてい',labelAdult:'バス停',event:'busStop'}),prop('bike',8,1.6,24.7,80),prop('car',9,23.7,35.3,120),
- prop('flowers',10,1.8,21.4,100),prop('bench',4,6.63,34.28,90),prop('neko',15,27.6,34.6,70),prop('parksign',11,6.63,32.78,224,{sign:'こうえん',wAdult:200,collider:{left:.22,right:.32,top:.85,bottom:1}}),
+ prop('flowers',10,1.5,21.4,100),prop('bench',4,6.63,34.28,90),prop('neko',15,27.6,34.6,70),prop('parksign',11,6.63,32.78,224,{sign:'こうえん',wAdult:200,collider:{left:.22,right:.32,top:.85,bottom:1}}),
  // R687: grandpa's back was only about 16px from the sign's left post and read as leaning on it (mobile-25), so the sign and its bench stand 0.18 tile (about 9px) east, which leaves about 24px between him and the post. Grandpa cannot step west (at x 4.4 the R263 test found his spirit over the pond) and the sign cannot go further east (its right post would stand on the sandbox's rim).
  // R692: on arrival the view ends at about y 34.2, and the flower bed below the pond (flowers2, feet y 35.3) showed only its tips at the bottom edge (mobile-25/33).
  // It cannot move up (the pond) or sideways out of the view (the road is east), so it is gone, like the cut-off cherry tree in R688.
@@ -77,10 +77,12 @@ maps.town={name:'ヒダマリちょう',short:'ヒダマリちょう',w:30,h:36,
  // R270: at the start of 1しょう (mobile-24) the police officer and his grey spirit stood under the menu button, and the whole sidewalk row by the police box lies under the status panel or that button,
  // so he stands on the sidewalk across the road from the police box, far enough east that his spirit floats right of the quest line.
  // R607: after R577 slid the officer's grey spirit further out, it sat on the shiba dog's head on his right (mobile-33). The dog sits on his left now, still on screen, and the spirit floats over clear sidewalk.
+ // R1466: after R1465 the mother's spirit floated over her head, but grandma stood only 1.4 times as far from it as the mother, so it still read as grandma's second spirit (mobile-25).
+ // Grandma stands a tile north and a little east (left of the home), and the flower bed sits 0.3 tile west (still whole in the arrival view), so the mother's spirit is clearly hers and grandma's spirit (now on her left) clears the flower bed.
  // R230: mother stood under the home's gate, so Nao (her grey spirit) floated on the gate wall and read as a town noise (mobile-25).
  // She stands a little west, past the gate, and the bike parks further west so Nao has clear air above her head.
  // R231: the student's grey spirit floats on her left, and at x 20 it sat on the lamps of the signal by the store (mobile-16), so she stands half a tile east, still clear of the store's corner.
- ...[['mother',3.7,25.3,{event:'mother'}],['sister',8.5,25.3,{event:'sister'}],['grandpa',4.45,32.8],['worker',19.4,34.6],['student',20.5,25.4],['police',9.5,19.6,{event:'police'}],['dog',8.4,20],['cat',26,25],['grandma',3,22.6],['delivery',20,19.3],['kid',9.9,31.5,{event:'kid'}],['hacker',20,11.3,{event:'hacker'}],['shrine',24.4,34.4],['musician',12.5,34.9]].map(([id,x,y,extra])=>person(id,x,y,extra))],
+ ...[['mother',3.7,25.3,{event:'mother'}],['sister',8.5,25.3,{event:'sister'}],['grandpa',4.45,32.8],['worker',19.4,34.6],['student',20.5,25.4],['police',9.5,19.6,{event:'police'}],['dog',8.4,20],['cat',26,25],['grandma',3.6,21.6],['delivery',20,19.3],['kid',9.9,31.5,{event:'kid'}],['hacker',20,11.3,{event:'hacker'}],['shrine',24.4,34.4],['musician',12.5,34.9]].map(([id,x,y,extra])=>person(id,x,y,extra))],
  enemies:[{id:'v1',type:'vending',x:19,y:21.6,axis:'y'},{id:'c1',type:'crow',x:9.7,y:21.4,axis:'y'},{id:'p1',type:'popup',x:19.4,y:13.6,axis:'y'},{id:'c2',type:'crow',x:10.3,y:13.6,axis:'y'},{id:'v2',type:'vending',x:25.5,y:21.6,axis:'y'}],portals:[]};
 // Terrain grid: . grass, = road, + sidewalk, : sand, ~ water. Rows 0-1 are the hedge edge; rows 30-35 hold the park and the apartments.
 // Later towns can supply their own tile rows without changing movement/rendering.
