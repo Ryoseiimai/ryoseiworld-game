@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T11:41:38.604Z",
-  "branch": "claude/autodev-20261215-2021-R1248",
-  "task": "R1248 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。確認役が挙げた灰色の塊は人のそばの灰色の守護霊で、見た目を変えるかは R388 で判断待ち。ネオンの街灯の所で車線の破線が1本抜けて見えるのは小さい点なので直していない",
-  "summary": "全章のスクショ165枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1935/mobile-02-mode-select.jpg",
-   "shots/1935/mobile-20-custom-og-settings.jpg",
-   "shots/1935/mobile-36-chapter-2-play.jpg",
-   "shots/1935/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "99288cd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49529895461"
- },
- {
   "at": "2026-12-15T11:53:41.860Z",
   "branch": "claude/autodev-20261215-2021-R1248",
   "task": "R1248 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。確認役が挙げた灰色の塊は人のそばの灰色の守護霊で、見た目を変えるかは R388 で判断待ち。ネオンの街灯の所で車線の破線が1本抜けて見えるのは小さい点なので直していない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "85913fe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51238279272"
+ },
+ {
+  "at": "2026-12-23T03:57:20.999Z",
+  "branch": "claude/autodev-20261223-1243-R1447",
+  "task": "R1447 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1446 と同じ通し（ゲームは変えていない）を使った。10で「話す」ボタンが人の足元に重なるのは、外では重なったときだけ薄くする作り（R520・R521 の behind）で、square-10 の白い横帯は町のノイズがランダムに出る作り（drawNoise）なので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使い、エラーは無かった\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2166/mobile-02-mode-select.jpg",
+   "shots/2166/mobile-20-custom-og-settings.jpg",
+   "shots/2166/mobile-36-chapter-2-play.jpg",
+   "shots/2166/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9ad4507",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51240650769"
  }
 ]
