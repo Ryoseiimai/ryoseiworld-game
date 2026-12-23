@@ -5165,6 +5165,15 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   const sp=r.g.spirits.find(s=>s.id==='neon_mio');assert(sp,'R1461: ミオ in ネオン has a spirit drawn: '+JSON.stringify(r.g.spirits));
   assert.equal(sp.frame,12,'R1461: it is the mio spirit (frame 12)');
   result.push('R1461: ネオンシティのミオにも、1章のミオと同じ守護霊が出る PASS');}
+ // R1462: ネオンの「かずの ひと」にも守護霊が出る。頭の上は数の札なので、守護霊は横に出る。
+ {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon;
+  if(!r.g.summons.length)r.g.state.summons=['nao'];
+  for(const id of ['neon_num1','neon_num2','neon_num3','neon_num4']){const o=m.objects.find(x=>x.id===id);r.g.debugWarp('neon',o.x,o.y+1.1);r.tick(32);
+   const sp=r.g.spirits.find(s=>s.id===id);assert(sp,'R1462: '+id+' has a spirit drawn: '+JSON.stringify(r.g.spirits));
+   assert.notEqual(sp.side,0,'R1462: '+id+' spirit is not over the head (the number sign is there)');assert.equal(sp.stage,'gray','R1462: '+id+' spirit is gray');}
+  {const o=m.objects.find(x=>x.id==='neon_num2');r.g.debugWarp('neon',o.x+1.5,o.y+1.4);r.tick(32);const a=r.g.spirits.find(s=>s.id==='neon_num4'),b=r.g.spirits.find(s=>s.id==='neon_painter');
+   if(a&&b)assert(Math.abs(a.x-b.x)>=68||Math.abs(a.y-b.y)>=68,'R1462: the ランク 99位 spirit and the painter spirit halos do not run into one: '+JSON.stringify([a,b]));}
+  result.push('R1462: ネオンシティの「かずの ひと」4人にも、灰色の守護霊が横に出て、近くの人の守護霊と重ならない PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));

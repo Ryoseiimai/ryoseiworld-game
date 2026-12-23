@@ -149,6 +149,8 @@ RYW.registerChapter({id:3,title:'ネオンシティ',town:'neon',zakoGoal:3,
   whale:{name:'サーバークジラ',frame:5,cost:30,backup:true,desc:'いまの HPを ほぞん。\n3ターンの うちに たおれたら\n1かい もどれる。',descAdult:'今のHPを保存。\n3ターン以内に倒れたら\n1回戻れる。'},
   // R25: ことばが わかって、てきが 1かい やすむ（SPEC_V7_MANABU.md 3.2 ほんやく）。
   kotoba:{name:'コトバイルカ',frame:4,cost:20,rest:true,desc:'てきの ことばが わかる。\nつぎの てきの ターンを\n1かい やすませる。',descAdult:'敵の言葉が分かる。\n次の敵のターンを\n1回休ませる。'}},
+ // R1462: かずの ひと also have guardian spirits (gray: the numbers cut their ties). 3 fox, 9 ghost, 8 sparrow, 5 wisp.
+ spirits:{neon_num1:3,neon_num2:9,neon_num3:8,neon_num4:5},
  bonds:{neon_painter:{name:'えを かく こ',adultName:'絵を描く子',kind:'friend',spirit:'paint',likes:['drink'],rewards:{2:{money:90}}}},
  events:{
   netCafe:[{say:'cafeAsk'},{choice:'とまって いく？',options:[{text:'とまる',then:[{say:'cafeSleep'},{flash:'#c9b8ff',ms:500},{wait:500},{inn:true},{say:'cafeMorning'},{save:true}]},{text:'やめておく',then:[{say:'cafeBye'}]}]}],
