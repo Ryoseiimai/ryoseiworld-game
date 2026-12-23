@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T11:53:41.860Z",
-  "branch": "claude/autodev-20261215-2021-R1248",
-  "task": "R1248 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。確認役が挙げた灰色の塊は人のそばの灰色の守護霊で、見た目を変えるかは R388 で判断待ち。ネオンの街灯の所で車線の破線が1本抜けて見えるのは小さい点なので直していない",
-  "summary": "全章のスクショ165枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1936/mobile-02-mode-select.jpg",
-   "shots/1936/mobile-20-custom-og-settings.jpg",
-   "shots/1936/mobile-36-chapter-2-play.jpg",
-   "shots/1936/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "a2e55aa",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49532022626"
- },
- {
   "at": "2026-12-15T14:40:22.598Z",
   "branch": "claude/autodev-20261215-2321-R1249",
   "task": "R1249 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。メニューの「デバッグモード」は SPEC_V8_RHYTHM.md の6でブラウザ版に出す決まり。カテイノジジョウ戦の上と下の木の帯は R22 の上下からせまる壁。おとなしくなった敵が灰色になるだけで寝顔にならないのは小さい点なので直していない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9ad4507",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51240650769"
+ },
+ {
+  "at": "2026-12-23T04:41:15.040Z",
+  "branch": "claude/autodev-20261223-1321-R1448",
+  "task": "R1448 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトル（15・16）の実績5/12がメニュー（21・24）で7/12になるのは、18の撮影でチャレンジの最高ステージを12にしたためで、19の「GoogleのLyria」は音楽を作った道具の表記（R473）なので変えない",
+  "summary": "全章を通し直し、166枚のスクショを撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2167/mobile-02-mode-select.jpg",
+   "shots/2167/mobile-20-custom-og-settings.jpg",
+   "shots/2167/mobile-36-chapter-2-play.jpg",
+   "shots/2167/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a0617c6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51247843469"
  }
 ]
