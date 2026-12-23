@@ -4612,6 +4612,15 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(bd.includes("backdrop.classList.remove('wide');backdrop.classList.add('tall')")&&bd.includes("backdrop.classList.add('wide');backdrop.classList.remove('tall')"),'R805: tall and wide classes switch together');
   assert(/top=Math\.min\(bh,Math\.max\(0,Math\.ceil\([^;]*\)\+1\)\)/.test(bd)&&/bot=Math\.max\(top,Math\.min\(bh,Math\.floor\([^;]*\)-1\)\)/.test(bd),'R805: the bands start one pixel inside the stage');}
  result.push('R738: 縦長の画面の上下の帯を暗くせず、地面との境目が出ないようにした PASS');
+ // R1468: on an outdoor map the band below the stage continues the ground tiles of the stage's last row (roads do not stop at the stage's edge), through the 1.1 zoom, with the not-fixed town's tint.
+ {const gb=(html.match(/function groundBand\([^\n]*/)||[''])[0],band=(html.match(/function backdropBand\([^\n]*/)||[''])[0],bd=(html.match(/function drawBackdrop\(\)\{[^\n]*/)||[''])[0];
+  assert(gb&&/if\(groundBand\(sy,y,h\)\)return;/.test(band)&&band.indexOf('groundBand')>band.indexOf('battleBandColor()'),'R1468: the bottom band tries the ground first, after the battle colour');
+  assert(/g\.screen!=='field'\|\|sy<=0\)return false/.test(gb)&&/!m\.outside/.test(gb),'R1468: only the band below the stage on an outdoor field');
+  assert(/m\.tiles\[ty\]/.test(gb)&&!/getImageData|drawImage/.test(gb),'R1468: the band reads the map tiles, not the drawn pixels (R566)');
+  assert(/\/1\.1\)/.test(gb)&&/#10204a55/.test(gb),'R1468: the columns go through the 1.1 zoom and get the noise tint');
+  const road=(html.match(/const GROUND_BAND=\{[^}]*\}/)||[''])[0];assert(/'=':'#5e7275'/.test(road)&&/'\+':'#c5c8a6'/.test(road),'R1468: road and walk colours match ground()');
+  assert(/BACKDROP_TALL_W=(\d+)/.test(html)&&+html.match(/BACKDROP_TALL_W=(\d+)/)[1]>=162&&/bw0=tall\?BACKDROP_TALL_W:54/.test(bd),'R1468: the tall backdrop is wide enough for sharp road edges');}
+ result.push('R1468: 縦長のスマホで、外の地図の道と歩道が画面の下の帯に続くようにした PASS');
  // R567: the greyed 「続きから」 on the title keeps a solid plate (no 45% opacity), so the ground does not show through its faint words.
  {const m=/#title-actions button:disabled\{([^}]*)\}/.exec(html);assert(m&&/opacity:1\b/.test(m[1])&&/background:#[0-9a-f]{6}(;|$)/.test(m[1]),'R567: greyed title buttons keep an opaque plate: '+(m&&m[1]));
   assert(html.indexOf(m[0])>html.indexOf('button:disabled{opacity:.45'),'R567: the title rule comes after the generic see-through rule');}
