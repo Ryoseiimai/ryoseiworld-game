@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T10:01:16.945Z",
-  "branch": "claude/autodev-20261218-1842-R1267",
-  "task": "R1267 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。正方形の精霊の場面で車道を横切るざらざらした帯は、バグキングを倒すまで町を流れる砂嵐の演出（R1244 と同じ）。戦いの「ソラ」の札が小さく見えるのは、24pxで描いた字を縮めて写したため",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1963/mobile-02-mode-select.jpg",
-   "shots/1963/mobile-20-custom-og-settings.jpg",
-   "shots/1963/mobile-36-chapter-2-play.jpg",
-   "shots/1963/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "266351a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50269955784"
- },
- {
   "at": "2026-12-18T10:46:33.393Z",
   "branch": "claude/autodev-20261218-1921-R1268",
   "task": "R1268 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。正方形の画面で主人公がタイトルの街灯に重なるのは、走って入る途中の一枚（R914 と同じ）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6c5d100",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51397578837"
+ },
+ {
+  "at": "2026-12-23T19:06:13.549Z",
+  "branch": "claude/autodev-20261224-0321-R1466",
+  "task": "R1466 町の母の守護霊が、R1465 の後も上のおばあさんの霊に見えたのを直した。おばあさんを1マス上と少し右に、花だんを少し左に動かした。母の霊は母の左上に出て、おばあさんの霊は花だんにかからない。前と後は docs/shots/R1466",
+  "summary": "町の母の守護霊が、上のおばあさんの霊に見えたのを直した\nおばあさんを1マス上と少し右に、花だんを少し左に動かした\n母の霊は母の左上に出て、おばあさんの霊は花だんにかからない",
+  "result": "pass",
+  "shots": [
+   "shots/2187/mobile-02-mode-select.jpg",
+   "shots/2187/mobile-20-custom-og-settings.jpg",
+   "shots/2187/mobile-36-chapter-2-play.jpg",
+   "shots/2187/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f10bb1f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51412421931"
  }
 ]
