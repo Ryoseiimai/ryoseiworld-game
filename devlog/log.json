@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T07:42:23.782Z",
-  "branch": "claude/autodev-20261215-1621-R1244",
-  "task": "R1244 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚のうち29枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章のネオンの車道を横切る砂嵐の帯は、バグキングを倒すまで町を流れる演出（v5/index.html の1017行）。1章の目標の矢印が画面の形で ↑ と → に分かれるのは、斜めの向きで矢印を選ぶ作り（R1202）。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの29枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1931/mobile-02-mode-select.jpg",
-   "shots/1931/mobile-20-custom-og-settings.jpg",
-   "shots/1931/mobile-36-chapter-2-play.jpg",
-   "shots/1931/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "a5d1761",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49488886201"
- },
- {
   "at": "2026-12-15T07:55:06.927Z",
   "branch": "claude/autodev-20261215-1643-R1245",
   "task": "R1245 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1244 と同じ通し（ゲームは変えていない）を使った。文字が16〜18pxに見えるのは、540幅の24pxの文字を390幅に縮めて写したため。勝った画面のボタンが灰色なのは、勝ちの文が出ている間は押せない作り。倒した敵の言い方はどれも「おとなしくなった」だった。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a146dcd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51208620806"
+ },
+ {
+  "at": "2026-12-23T00:53:14.255Z",
+  "branch": "claude/autodev-20261223-0939-R1443",
+  "task": "R1443 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1442 と同じ通し（ゲームは変えていない）を使った。08で敵の絵が見えないのは呼び出したナオスライムを中央に出す見せ方で、敵の名前と HP の帯は上に残っており、05でスクエアだけ答えの改行が違うのは答えの文が毎回変わるためなので変えない",
+  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2161/mobile-02-mode-select.jpg",
+   "shots/2161/mobile-20-custom-og-settings.jpg",
+   "shots/2161/mobile-36-chapter-2-play.jpg",
+   "shots/2161/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "09f73ed",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51210759483"
  }
 ]
