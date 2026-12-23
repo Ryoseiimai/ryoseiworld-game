@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T06:44:36.925Z",
-  "branch": "claude/autodev-20261218-1521-R1261",
-  "task": "R1261 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。2章と3章の白い砂嵐の帯は、バグキングを倒すまで流れるわざと入れた演出。外の町でキックボードに乗る絵は乗り物の切り替えで、意図した作り",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1957/mobile-02-mode-select.jpg",
-   "shots/1957/mobile-20-custom-og-settings.jpg",
-   "shots/1957/mobile-36-chapter-2-play.jpg",
-   "shots/1957/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "b977ad8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50241077085"
- },
- {
   "at": "2026-12-18T07:42:58.294Z",
   "branch": "claude/autodev-20261218-1621-R1262",
   "task": "R1262 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ボス戦の「壁が固く、ボスへのダメージは半分」の字は24pxで描いている（v5/js/shooter.js）。正方形の画面でカテイノジジョウが白っぽく写ったのは、攻撃が当たった時の光",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "5428a44",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51332712223"
+ },
+ {
+  "at": "2026-12-23T12:54:46.855Z",
+  "branch": "claude/autodev-20261223-2140-R1460",
+  "task": "R1460 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1459 と同じ通し（ゲームは変えていない）を使った。メニューの窓に「実績」と「戻る」しか無いのは自動確認用の窓（index.html の openers.menu）で、実績の数が場面で違うのは撮る順番のためなので変えない",
+  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\nスクショは R1459 と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2180/mobile-02-mode-select.jpg",
+   "shots/2180/mobile-20-custom-og-settings.jpg",
+   "shots/2180/mobile-36-chapter-2-play.jpg",
+   "shots/2180/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "961964e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51335041636"
  }
 ]
