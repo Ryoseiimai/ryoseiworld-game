@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T16:42:15.977Z",
-  "branch": "claude/autodev-20261216-0121-R1252",
-  "task": "R1252 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。地図の写真の目標「メニューのチャレンジで遊ぼう」に矢印が無いのは、行き先の無い目標だから。4章の塔の目標の行だけ青い枠なのは塔の色に合わせた見た目",
-  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1941/mobile-02-mode-select.jpg",
-   "shots/1941/mobile-20-custom-og-settings.jpg",
-   "shots/1941/mobile-36-chapter-2-play.jpg",
-   "shots/1941/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "0e03528",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49590346450"
- },
- {
   "at": "2026-12-15T16:53:46.077Z",
   "branch": "claude/autodev-20261216-0142-R1253",
   "task": "R1253 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1252 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。正方形の画面でカテイノジジョウが白っぽく写ったのは、撮った時の点滅と見た",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6700372",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51267454750"
+ },
+ {
+  "at": "2026-12-23T07:42:08.191Z",
+  "branch": "claude/autodev-20261223-1621-R1452",
+  "task": "R1452 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。24の「言葉を10個集めた（未達成）」は R419 で決めた実績名の書き方で、21のメニューにチャレンジが無いのは撮影用の簡易メニューのためなので変えない",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2171/mobile-02-mode-select.jpg",
+   "shots/2171/mobile-20-custom-og-settings.jpg",
+   "shots/2171/mobile-36-chapter-2-play.jpg",
+   "shots/2171/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c128243",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51277047256"
  }
 ]
