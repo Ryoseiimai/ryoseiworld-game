@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T12:36:53.710Z",
-  "branch": "claude/autodev-20261218-2121-R1271",
-  "task": "R1271 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。呼び出しの演出中にボタンが薄くなるのは、操作を止めている間の表示",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1968/mobile-02-mode-select.jpg",
-   "shots/1968/mobile-20-custom-og-settings.jpg",
-   "shots/1968/mobile-36-chapter-2-play.jpg",
-   "shots/1968/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "59b869f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50295242233"
- },
- {
   "at": "2026-12-18T12:48:31.071Z",
   "branch": "claude/autodev-20261218-2137-R1272",
   "task": "R1272 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1271 と同じ通し（ゲームは変えていない）を使った。外のメニューに「実績」と「戻る」だけなのは、確かめ用にわざと絞った場面（v5/index.html の openers.menu）。タイトルとメニューで実績の数が違うのは、保存済みの数と今の数を数えるため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2381be9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51446295873"
+ },
+ {
+  "at": "2026-12-23T22:49:42.580Z",
+  "branch": "claude/autodev-20261224-0721-R1470",
+  "task": "R1470 縦長のスマホで、部屋の床の下の暗い壁の縦の線が、画面の下の帯の所で途中から消えていたのを直した。下の帯にも壁の色と96pxごとの線を続けた。前と後は docs/shots/R1470。確認役が挙げたカテイノジジョウの水の輪と「ドラッグで動く」の札の重なりは、札が初めの数秒だけなので変えていない",
+  "summary": "部屋の床の下の壁の縦の線が、画面の下の帯で消えていたのを直した\n下の帯にも壁の色と線を続け、塔の部屋でも同じに出るようにした\n確認役の挙げた水の輪と札の重なりは、札が数秒だけなので残した",
+  "result": "pass",
+  "shots": [
+   "shots/2191/mobile-02-mode-select.jpg",
+   "shots/2191/mobile-20-custom-og-settings.jpg",
+   "shots/2191/mobile-36-chapter-2-play.jpg",
+   "shots/2191/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dc3e61f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51455121720"
  }
 ]
