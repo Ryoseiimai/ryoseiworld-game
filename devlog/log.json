@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T15:42:06.811Z",
-  "branch": "claude/autodev-20261216-0021-R1250",
-  "task": "R1250 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。呼び出しの間に敵の絵が消えるのと、精霊の場面で「話す」ボタンが地図に重なるのは小さい点なので直していない。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章のスクショ165枚を通し直した。エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった。ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1939/mobile-02-mode-select.jpg",
-   "shots/1939/mobile-20-custom-og-settings.jpg",
-   "shots/1939/mobile-36-chapter-2-play.jpg",
-   "shots/1939/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e9c16a8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49577025709"
- },
- {
   "at": "2026-12-15T15:55:52.529Z",
   "branch": "claude/autodev-20261216-0042-R1251",
   "task": "R1251 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1250 と同じ通し（ゲームは変えていない）を使った。パソコンのタイトルで「全章クリア」の札の区切り線が見えにくく、下の余白が少ないのは、文字が切れていない小さい点なので直していない。コンビニの絵は実在の店に似ていないと見た",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "598ebe3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51249664101"
+ },
+ {
+  "at": "2026-12-23T05:42:58.102Z",
+  "branch": "claude/autodev-20261223-1421-R1450",
+  "task": "R1450 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは R1438 で作りどおりと判定済みで、ソラの名札が小さく見える件も R927・R1195・R1286 で判定済み",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2169/mobile-02-mode-select.jpg",
+   "shots/2169/mobile-20-custom-og-settings.jpg",
+   "shots/2169/mobile-36-chapter-2-play.jpg",
+   "shots/2169/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "37e6c5c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51256958392"
  }
 ]
