@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T12:48:31.071Z",
-  "branch": "claude/autodev-20261218-2137-R1272",
-  "task": "R1272 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1271 と同じ通し（ゲームは変えていない）を使った。外のメニューに「実績」と「戻る」だけなのは、確かめ用にわざと絞った場面（v5/index.html の openers.menu）。タイトルとメニューで実績の数が違うのは、保存済みの数と今の数を数えるため",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nスクショは前の件と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1969/mobile-02-mode-select.jpg",
-   "shots/1969/mobile-20-custom-og-settings.jpg",
-   "shots/1969/mobile-36-chapter-2-play.jpg",
-   "shots/1969/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "309988e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50297012882"
- },
- {
   "at": "2026-12-18T13:45:10.447Z",
   "branch": "claude/autodev-20261218-2221-R1273",
   "task": "R1273 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。2章と4章の目標が「0/3」なのに敵が1体しか見えないのは、残りが画面の外や上の階にいる作り（帯の矢印がその向きを指す）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "dc3e61f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51455121720"
+ },
+ {
+  "at": "2026-12-23T23:52:18.017Z",
+  "branch": "claude/autodev-20261224-0821-R1471",
+  "task": "R1471 BUG KING 戦で、ボスの足もとの光の円盤が家の壁の前に浮き、壁が床に見えたのを直した。ボスの真下の道に影と光の輪を出し、高く浮くほど小さく薄くした。円盤の下の黒い影も高さに応じて薄くした。前と後は docs/shots/R1471。確認役が挙げた「話す」ボタンと地図の重なり、町のノイズの帯は今回は変えていない",
+  "summary": "BUG KING 戦で、ボスの光の円盤が家の壁の前に浮いて見えたのを直した\nボスの真下の道に影と光の輪を出し、高く浮くほど小さく薄くした\n確認役が挙げた「話す」ボタンと地図の重なりは今回は残した",
+  "result": "pass",
+  "shots": [
+   "shots/2193/mobile-02-mode-select.jpg",
+   "shots/2193/mobile-20-custom-og-settings.jpg",
+   "shots/2193/mobile-36-chapter-2-play.jpg",
+   "shots/2193/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6e9d406",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51465849852"
  }
 ]
