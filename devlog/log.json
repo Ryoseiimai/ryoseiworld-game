@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T16:53:46.077Z",
-  "branch": "claude/autodev-20261216-0142-R1253",
-  "task": "R1253 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1252 と同じ通し（ゲームは変えていない）を使った。勝った画面はどれも「おとなしくなった」だった。正方形の画面でカテイノジジョウが白っぽく写ったのは、撮った時の点滅と見た",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった。ゲームは変えていない\n写真は R1252 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1942/mobile-02-mode-select.jpg",
-   "shots/1942/mobile-20-custom-og-settings.jpg",
-   "shots/1942/mobile-36-chapter-2-play.jpg",
-   "shots/1942/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "152dea0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49593332007"
- },
- {
   "at": "2026-12-15T17:40:59.163Z",
   "branch": "claude/autodev-20261216-0221-R1254",
   "task": "R1254 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。「話す」ボタンが地図に重なるのと、呼び出しの間に敵の絵が消えるのは R1250 と同じ小さい点なので直していない。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c128243",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51277047256"
+ },
+ {
+  "at": "2026-12-23T07:55:25.533Z",
+  "branch": "claude/autodev-20261223-1642-R1453",
+  "task": "R1453 確認役が3つの画面の外の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1452 と同じ通し（ゲームは変えていない）を使った。38で机の画面だけボタンが「話す」になるのは、撮影のテストが左キーを時間で押すため主人公の位置が少しずれたからで、ゲームの不具合ではないので変えない",
+  "summary": "確認役が外の地図と1〜4章の始まり48枚を見た\n新しい不具合は無く、ゲームは変えなかった\n前の件 R1452 は自動確認に通った",
+  "result": "pass",
+  "shots": [
+   "shots/2172/mobile-02-mode-select.jpg",
+   "shots/2172/mobile-20-custom-og-settings.jpg",
+   "shots/2172/mobile-36-chapter-2-play.jpg",
+   "shots/2172/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e8a41c9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51279044519"
  }
 ]
