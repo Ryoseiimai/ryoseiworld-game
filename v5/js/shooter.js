@@ -2113,6 +2113,7 @@
     drawEnemyBullets(ctx, w);
     drawFx(ctx, w);
     drawThemeFront(ctx, S, w);
+    drawBossRoadShadow(ctx, S, w);
     drawZeroNoise(ctx, S, w);
     drawWordEffects(ctx, w);
     ctx.restore();
@@ -2319,7 +2320,8 @@
     // R763: カテイノジジョウ's black shadow sank into the dark stone bank of ミナモ's river the same way, so it seemed stuck to the wall (mobile-45); it gets the same light in its own warm colour.
     // R1469: in ミナモ's river (feet below MINAMO_WATER_Y) the shadow and the warm floor disc fade out, so no floor seems to lie on the water.
     var wade = w.bossId === 'kateino' && S.theme === 'minamo' ? clamp((b.y + (h / 2 - 4) * bsq.sy - MINAMO_WATER_Y) / 12, 0, 1) : 0;
-    if (d.feet) { ctx.globalAlpha = 1 - wade * 0.85; drawFeetShadow(ctx, bx, b.y + (h / 2 - 4) * bsq.sy, h * d.feet * bsq.sx); ctx.globalAlpha = 1; }
+    // R1471: high over the town road the black shadow under the disc made the house wall behind look like a floor; it thins as the boss rises (bossRoadLift).
+    if (d.feet) { ctx.globalAlpha = (1 - wade * 0.85) * (1 - 0.6 * clamp(bossRoadLift(w, S) / 160, 0, 1)); drawFeetShadow(ctx, bx, b.y + (h / 2 - 4) * bsq.sy, h * d.feet * bsq.sx); ctx.globalAlpha = 1; }
     // R777: BUG KING's legs spread out to the sides, so only the front foot reached the flat ring at the bottom of the picture and the side feet hung about 20px above it (mobile-43).
     // feetRing [up, rx, ry] (per drawH) lays the light as a floor disc raised by up, wide and tall enough to pass under every foot.
     if (d.feetGlow) {
@@ -2351,6 +2353,29 @@
       glow(ctx, cx, cy, pr * 1.8, 'rgba(255,236,120,0.9)', 0.75);
       ctx.strokeStyle = 'rgba(255,250,200,0.95)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, cy, pr, 0, Math.PI * 2); ctx.stroke();
     }
+  }
+
+  // R1471: BUG KING's floor disc floated in front of the house wall, far above the road (mobile-44), so it read as standing on the wall.
+  // How far BUG KING's feet are above the road drawn in front (town and neon only; 0 for other bosses, elsewhere, or on the road).
+  function bossRoadLift(w, S) {
+    var d = w.def, b = w.b;
+    if (w.bossId !== 'bugking' || (S.theme !== 'town' && S.theme !== 'neon')) return 0;
+    return Math.max(0, ROAD_TOP_Y - (b.y + (d.drawH / 2 - 4) * squashScale(b).sy));
+  }
+  // A soft shadow and a faint light in its colour lie on that road right under the boss, smaller and fainter the higher it hovers,
+  // so the disc reads as a hover light over the road like the hero's.
+  function drawBossRoadShadow(ctx, S, w) {
+    var lift = bossRoadLift(w, S), d = w.def, b = w.b;
+    if (lift < 24 || b.x > W + 220) return;
+    // y: on the road above the dashes, which stays clear of the bottom band on a phone.
+    var k = clamp(lift / 500, 0, 1), x = b.x + (b.kick || 0), y = ROAD_TOP_Y + 12, rx = d.drawH * d.feet * (1.25 - 0.5 * k), pulse = 0.85 + Math.sin(w.t * 3) * 0.15;
+    ctx.globalAlpha = 0.75 - 0.35 * k; drawFeetShadow(ctx, x, y, rx);
+    ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.16); ctx.translate(-x, -y);
+    glow(ctx, x, y, rx * 1.1, d.color, (0.7 - 0.3 * k) * pulse);
+    ctx.restore();
+    ctx.save(); ctx.globalAlpha = (0.5 - 0.2 * k) * pulse; ctx.strokeStyle = d.color; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.ellipse(x, y, rx * 0.8, rx * 0.12, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.restore(); ctx.globalAlpha = 1;
   }
 
   function drawFeetGlow(ctx, x, y, rx, color, alpha, ringRx, ringRy) {
