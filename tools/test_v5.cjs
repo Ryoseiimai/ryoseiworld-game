@@ -4633,6 +4633,14 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   const road=(html.match(/const GROUND_BAND=\{[^}]*\}/)||[''])[0];assert(/'=':'#5e7275'/.test(road)&&/'\+':'#c5c8a6'/.test(road),'R1468: road and walk colours match ground()');
   assert(/BACKDROP_TALL_W=(\d+)/.test(html)&&+html.match(/BACKDROP_TALL_W=(\d+)/)[1]>=162&&/bw0=tall\?BACKDROP_TALL_W:54/.test(bd),'R1468: the tall backdrop is wide enough for sharp road edges');}
  result.push('R1468: 縦長のスマホで、外の地図の道と歩道が画面の下の帯に続くようにした PASS');
+ // R1470: in a room the band below the stage continues the front wall (its colour and the upright lines every 96px), so the lines do not stop part way down the dark strip.
+ {const rb=(html.match(/function roomBand\([^\n]*/)||[''])[0],band=(html.match(/function backdropBand\([^\n]*/)||[''])[0],rs=(html.match(/function roomSurround\([^\n]*\n[^\n]*/)||[''])[0];
+  assert(rb&&/if\(groundBand\(sy,y,h\)\)return;if\(roomBand\(sy,y,h\)\)return;/.test(band),'R1470: the bottom band tries the room front wall after the ground');
+  assert(/g\.screen!=='field'\|\|sy<=0\|\|!roomFill\)return false/.test(rb)&&/m\.outside/.test(rb),'R1470: only the band below the stage in a room');
+  assert(/c\.front/.test(rb)&&/c\.frontLine/.test(rb)&&/Math\.floor\(x0\/96\)\*96/.test(rb)&&/x\+=96/.test(rb),'R1470: the band uses the front wall colour and the same 96px lines');
+  assert(/Math\.floor\(x0\/96\)\*96;x<x0\+W;x\+=96\)rect\(x,mh\+8,2,below-8,c\.frontLine\)/.test(rs),'R1470: the stage front wall lines are still every 96px, 2px wide');
+  assert(/\/1\.1\)/.test(rb)&&!/getImageData|drawImage/.test(rb),'R1470: the lines go through the 1.1 zoom and do not read pixels');}
+ result.push('R1470: 縦長のスマホで、部屋の床の下の壁の縦の線が、画面の下の帯まで続くようにした PASS');
  // R567: the greyed 「続きから」 on the title keeps a solid plate (no 45% opacity), so the ground does not show through its faint words.
  {const m=/#title-actions button:disabled\{([^}]*)\}/.exec(html);assert(m&&/opacity:1\b/.test(m[1])&&/background:#[0-9a-f]{6}(;|$)/.test(m[1]),'R567: greyed title buttons keep an opaque plate: '+(m&&m[1]));
   assert(html.indexOf(m[0])>html.indexOf('button:disabled{opacity:.45'),'R567: the title rule comes after the generic see-through rule');}
