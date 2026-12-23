@@ -5167,6 +5167,11 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(html.includes('#title-actions.with-hint>#title-hint{margin-top:calc(-16px - 1.65em);padding-top:calc(6px + 1.65em);border-radius:10px}'),'R1372: the hint plate reaches up behind the chapter line and its words stay where they were');
   assert(/\.title-actions\.with-hint\{[^}]*gap:12px/.test(html)&&/\.caption\{[^}]*line-height:1\.65;[^}]*padding:2px 10px/.test(html),'R1372: the reach (12px gap + 1.65em + 4px) matches the caption size');
   result.push('R1372: タイトルの章の行と案内は1枚の板で、縮小してもすき間の線が出ない PASS');}
+ // R1467: 戦いに勝った後、窓の右下に点滅する▼が出て、次の文で消える。
+ {const r=await runtime();r.tick();r.start();r.tick(1000);assert.equal(r.g.screen,'battle');const el=r.els.get('battle-log');assert(!el.classes.has('won'),'R1467: no ▼ before the win');
+  r.g.debugWin();r.tick(16);assert(el.classes.has('won'),'R1467: the win line shows the ▼');
+  assert(/\.battle-log\.won::after\{content:"▼";position:absolute;right:18px;bottom:10px;[^}]*animation:wonblink/.test(html),'R1467: the ▼ sits in the lower right of the log and blinks');
+  r.tick(2100);result.push('R1467: 戦いに勝った後、コマンドが暗い間も窓の右下に▼が点滅し、先へ進むのが分かる PASS');}
  // R1461: ネオンのミオ（neon_mio）は1章のミオと同じ人なので、きずな mio の守護霊がそばに出る。
  {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon,mio=m.objects.find(x=>x.id==='neon_mio');
   assert.equal(mio.bondId,'mio','R1461: neon_mio is linked to the mio bond');
