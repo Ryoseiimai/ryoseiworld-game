@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T09:40:14.903Z",
-  "branch": "claude/autodev-20261218-1821-R1266",
-  "task": "R1266 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの最初の画面だけ「ビート」が暗いのは、戦いが始まるまで押せない作り。パソコンの勝った画面で寝息の「z」が無いのは、色が落ちきる前に撮ったため",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1962/mobile-02-mode-select.jpg",
-   "shots/1962/mobile-20-custom-og-settings.jpg",
-   "shots/1962/mobile-36-chapter-2-play.jpg",
-   "shots/1962/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "40f7113",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50266776759"
- },
- {
   "at": "2026-12-18T10:01:16.945Z",
   "branch": "claude/autodev-20261218-1842-R1267",
   "task": "R1267 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。正方形の精霊の場面で車道を横切るざらざらした帯は、バグキングを倒すまで町を流れる砂嵐の演出（R1244 と同じ）。戦いの「ソラ」の札が小さく見えるのは、24pxで描いた字を縮めて写したため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b53d6b9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51382215953"
+ },
+ {
+  "at": "2026-12-23T17:53:55.266Z",
+  "branch": "claude/autodev-20261224-0221-R1465",
+  "task": "R1465 町の母の守護霊が、母とすぐ上のおばあさんの間に浮き、おばあさんの2つ目の霊に見えたのを直した。ほかの人の方が近い置き場所を避けるようにし、母の霊は母の頭の真上に出る（家の壁には乗らない）。ほかのマップの置き方は変わっていない。前と後は docs/shots/R1465",
+  "summary": "町の母の守護霊が、おばあさんの霊に見えたのを直した\n霊は、ほかの人の方が近い場所を避けて置くようにした\n母の霊は頭の真上に出る。ほかのマップは変わっていない",
+  "result": "pass",
+  "shots": [
+   "shots/2185/mobile-02-mode-select.jpg",
+   "shots/2185/mobile-20-custom-og-settings.jpg",
+   "shots/2185/mobile-36-chapter-2-play.jpg",
+   "shots/2185/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6c5d100",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51397578837"
  }
 ]
