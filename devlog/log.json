@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T17:53:49.865Z",
-  "branch": "claude/autodev-20261216-0241-R1255",
-  "task": "R1255 確認役が3つの画面のカスタム場面の後半と外の画面を見たが、新しい不具合は無かった。スクショは R1254 と同じ通し（ゲームは変えていない）を使った。タイトルの実績が5でメニューが7なのは、通しの場面が同じ保存で順に進むため（v5/js/outgame.js の smokeScenes）。クレジットの「Google」と共有の「X」は道具と投稿先の名前で、絵やキャラではない。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "確認役がカスタム場面の後半と外の画面を見た\n新しい不具合は無かった。ゲームは変えていない\n実績の数のずれは、通しの場面が同じ保存で進むためと確かめた",
-  "result": "pass",
-  "shots": [
-   "shots/1944/mobile-02-mode-select.jpg",
-   "shots/1944/mobile-20-custom-og-settings.jpg",
-   "shots/1944/mobile-36-chapter-2-play.jpg",
-   "shots/1944/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d91d9b3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49605810573"
- },
- {
   "at": "2026-12-18T03:49:35.950Z",
   "branch": "claude/autodev-20261218-1221-R1256",
   "task": "R1256 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの44枚を見て、友達の家の机のコントローラーが灰色の本体とひし形のボタンで実在のゲーム機のものに似て見えるのを見つけた（R1138 でボタンはピンクにしてあった）。本体の灰色だけをミント色で描くようにし、前と後の写真で確かめた。机・湯のみ・コースターの色はそのまま。tools/test_v5.cjs に確認を足した。ボタンのひし形の並びは絵の形なので変えていない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "251c811",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51287865229"
+ },
+ {
+  "at": "2026-12-23T09:43:53.325Z",
+  "branch": "claude/autodev-20261223-1821-R1455",
+  "task": "R1455 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。04と08の「電池」の字が小さく見える件は体力の札の26pxの字で24px以上あり、03と09でスマホだけ送りの案内が「タップ」なのはタッチの画面向けの出し分けなので変えない",
+  "summary": "全章のスクショ165枚を通し直した\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2174/mobile-02-mode-select.jpg",
+   "shots/2174/mobile-20-custom-og-settings.jpg",
+   "shots/2174/mobile-36-chapter-2-play.jpg",
+   "shots/2174/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6b86200",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51298783556"
  }
 ]
