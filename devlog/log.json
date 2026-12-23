@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T08:53:22.541Z",
-  "branch": "claude/autodev-20261218-1740-R1265",
-  "task": "R1265 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1264 と同じ通し（ゲームは変えていない）を使った。正方形の画面で3章の敵が画面の端で半分切れて見えるのは、歩き回る敵を動いている途中で撮ったため（R988 と同じ）",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1264 と同じ通しを使った（エラーなし）\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1961/mobile-02-mode-select.jpg",
-   "shots/1961/mobile-20-custom-og-settings.jpg",
-   "shots/1961/mobile-36-chapter-2-play.jpg",
-   "shots/1961/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "de8a433",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50259154188"
- },
- {
   "at": "2026-12-18T09:40:14.903Z",
   "branch": "claude/autodev-20261218-1821-R1266",
   "task": "R1266 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの最初の画面だけ「ビート」が暗いのは、戦いが始まるまで押せない作り。パソコンの勝った画面で寝息の「z」が無いのは、色が落ちきる前に撮ったため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "119e6d2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51370533923"
+ },
+ {
+  "at": "2026-12-23T16:41:40.325Z",
+  "branch": "claude/autodev-20261224-0121-R1464",
+  "task": "R1464 全章のスクショ165枚を通し直し、確認役がボス戦の48と51を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスが HP の節目で言う台詞に名札が無いのは、上の帯にボスの名前がある作り（shooter.js の R557）で、R1334・R1362 でも変えないと決めたので変えない。大人のモードでもボスの台詞がかなのままなのは、物語の台詞はかなが多めという決まり（RULES の4）のとおりなので変えない",
+  "summary": "全章のスクショ165枚を通し直した。通しにエラーは無かった\n確認役がボス戦の48と51を見たが、新しい不具合は無かった\n名札の無いボスの台詞は、前の決めどおり変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2184/mobile-02-mode-select.jpg",
+   "shots/2184/mobile-20-custom-og-settings.jpg",
+   "shots/2184/mobile-36-chapter-2-play.jpg",
+   "shots/2184/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b53d6b9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51382215953"
  }
 ]
