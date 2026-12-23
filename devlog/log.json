@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T11:40:38.860Z",
-  "branch": "claude/autodev-20261218-2021-R1269",
-  "task": "R1269 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章の「ランク 86位」の札が細く見えたが、太字24pxで描いている（v5/index.html の drawSign）。自分の部屋だけ出口が「← 外へ」なのは、階段が左にあるため",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1966/mobile-02-mode-select.jpg",
-   "shots/1966/mobile-20-custom-og-settings.jpg",
-   "shots/1966/mobile-36-chapter-2-play.jpg",
-   "shots/1966/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2a22635",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50286171044"
- },
- {
   "at": "2026-12-18T11:56:24.872Z",
   "branch": "claude/autodev-20261218-2043-R1270",
   "task": "R1270 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1269 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウ戦の途中でスマホとパソコンの「ビート」が暗いのは、戦いの状態が「遊ぶ」の間だけ押せる作り（v5/js/shooter.js の beatBtn.disabled）。倒した敵の文はどれも「おとなしくなった」だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b0fa2ba",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51422642282"
+ },
+ {
+  "at": "2026-12-23T21:09:51.834Z",
+  "branch": "claude/autodev-20261224-0521-R1468",
+  "task": "R1468 縦長のスマホで、ミナモとネオンの道が画面の下の端で切れ、その下の帯が草の1色だったのを直した。帯は地図のタイルから道・歩道・床の色を列ごとに塗り、町を直す前の青みも重ねる。帯の絵を4倍細かくし、道の縁がぼけないようにした。前と後は docs/shots/R1468",
+  "summary": "スマホでミナモとネオンの道が画面の下の端で切れて見えたのを直した\n画面の下の帯に、地図の道と歩道の色を列ごとに続けて塗った\n確認役の指摘で、町を直す前の青みと横のずれも合わせた",
+  "result": "pass",
+  "shots": [
+   "shots/2189/mobile-02-mode-select.jpg",
+   "shots/2189/mobile-20-custom-og-settings.jpg",
+   "shots/2189/mobile-36-chapter-2-play.jpg",
+   "shots/2189/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "bd10785",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51435262760"
  }
 ]
