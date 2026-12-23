@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T08:39:44.355Z",
-  "branch": "claude/autodev-20261218-1723-R1264",
-  "task": "R1264 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。全章クリア後の実績で「言葉を10個集めた」が未達成なのは、確かめ用の場面で言葉を集めていないため。スマホで選んだボタンが明るくならないのは、触る画面ではなぞった時の色を出さない作り（v5/index.html の hover:hover）",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1960/mobile-02-mode-select.jpg",
-   "shots/1960/mobile-20-custom-og-settings.jpg",
-   "shots/1960/mobile-36-chapter-2-play.jpg",
-   "shots/1960/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "16d00e0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50257335458"
- },
- {
   "at": "2026-12-18T08:53:22.541Z",
   "branch": "claude/autodev-20261218-1740-R1265",
   "task": "R1265 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1264 と同じ通し（ゲームは変えていない）を使った。正方形の画面で3章の敵が画面の端で半分切れて見えるのは、歩き回る敵を動いている途中で撮ったため（R988 と同じ）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2ee7290",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51358227477"
+ },
+ {
+  "at": "2026-12-23T15:46:02.959Z",
+  "branch": "claude/autodev-20261224-0021-R1463",
+  "task": "R1463 誰もいない部屋で「話す」を押すと「向こうを向いて、もう一度。」と出て、いない相手を探させていたのを直した。近くに何も無い時は「近くには何も無い。」と出し、近くに何かが後ろにある時だけ「向こうを向いて」と出す。確認役が3つの画面のメニューとボス戦と戦いの45枚も見たが、新しい不具合は無かった。前と後は docs/shots/R1463",
+  "summary": "誰もいない部屋で「話す」を押した時の文を「近くには何も無い。」にした\n近くの物が後ろにある時は、前と同じ「向こうを向いて」を出す\nテストを1つ足し、前と後のスクショを docs/shots/R1463 に置いた",
+  "result": "pass",
+  "shots": [
+   "shots/2183/mobile-02-mode-select.jpg",
+   "shots/2183/mobile-20-custom-og-settings.jpg",
+   "shots/2183/mobile-36-chapter-2-play.jpg",
+   "shots/2183/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "119e6d2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51370533923"
  }
 ]
