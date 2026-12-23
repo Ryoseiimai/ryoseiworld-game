@@ -2489,6 +2489,18 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   assert(Math.abs(cy+ry)<=6,'the disc front edge ('+(cy+ry).toFixed(1)+') meets the front foot at the bottom of the picture');
   assert(/drawFeetGlow\(ctx, bx, gy, [^\n]*fr \? h \* fr\[1\]/.test(sh),'drawBoss passes the disc size to drawFeetGlow');}
  result.push('R777: BUG KING の足元の光を床の円にし、横の足も光の上に乗るようにした PASS');
+ // R1469: カテイノジジョウ walked down onto ミナモ's river like a floor (mobile-48). Below the foot of the bank rings of water spread from its feet,
+ // and its shadow and floor disc fade there. Above the line nothing is drawn, and only カテイノジジョウ in ミナモ wades.
+ {const sh=fs.readFileSync(path.join(root,'js','shooter.js'),'utf8');
+  const src=(sh.match(/function drawWadeRipples\(ctx, x, footY, rx, t\) \{[^]*?\n  \}\n/)||[''])[0];assert(src,'drawWadeRipples exists');
+  const mk=()=>{const c={n:0,save(){},restore(){},beginPath(){},stroke(){c.n++;},fill(){c.n++;},ellipse(x,y,a,b){c.maxRx=Math.max(c.maxRx||0,a);}};return c;};
+  const f=new Function('MINAMO_WATER_Y',src+'\nreturn drawWadeRipples;')(650);
+  let c=mk();f(c,400,640,89,1.2);assert(c.n===0,'nothing is drawn above the foot of the bank');
+  c=mk();f(c,400,660,89,1.2);assert(c.n>=3,'rings are drawn in the water ('+c.n+')');assert(c.maxRx<=89*1.4,'rings stay near the feet ('+c.maxRx.toFixed(0)+')');
+  const body=(sh.match(/function drawBoss\(ctx, S, w\) \{[^]*?\n  \}\n/)||[''])[0];
+  assert(/var wade = w\.bossId === 'kateino' && S\.theme === 'minamo' \?/.test(body),'only カテイノジジョウ in ミナモ wades');
+  assert(body.indexOf('drawWadeRipples(')>0&&body.indexOf('drawWadeRipples(')<body.indexOf('drawSprite(ctx, S, d.sheet'),'the rings lie under the boss picture');}
+ result.push('R1469: カテイノジジョウ が川に下りた時、足もとに水の輪を出し、水の上に床があるように見えないようにした PASS');
  // R793: in the command battle BUG KING's side feet (picture x 55 and 295 of 349, y 250 and 255 of 288) hung above the flat shadow; its floor [up, rx, ry] raises and widens the shadow.
  // Every side foot must lie inside it at full size and at the smallest size (word card shown), with the 6px bob up or down, and the front edge must reach the front foot.
  {const ch1=scripts.find(s=>s.file==='v5/data/ch1.js').code,m=ch1.match(/bugking:\{name:'BUG KING'[^}]*?floor:\[(\d+),(\d+),(\d+)\]/);assert(m,'BUG KING has a floor shadow in the command battle');const [up,rx0,ry0]=m.slice(1).map(Number);

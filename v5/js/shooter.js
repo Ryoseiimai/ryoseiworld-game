@@ -2317,13 +2317,18 @@
     // R283: on the night street the black shadow sank into the dark wall and BUG KING still looked hung in the air (mobile-34),
     // so a faint light and a thin line in its colour lie over the shadow under the feet, like the hero's hover glow.
     // R763: カテイノジジョウ's black shadow sank into the dark stone bank of ミナモ's river the same way, so it seemed stuck to the wall (mobile-45); it gets the same light in its own warm colour.
-    if (d.feet) drawFeetShadow(ctx, bx, b.y + (h / 2 - 4) * bsq.sy, h * d.feet * bsq.sx);
+    // R1469: in ミナモ's river (feet below MINAMO_WATER_Y) the shadow and the warm floor disc fade out, so no floor seems to lie on the water.
+    var wade = w.bossId === 'kateino' && S.theme === 'minamo' ? clamp((b.y + (h / 2 - 4) * bsq.sy - MINAMO_WATER_Y) / 12, 0, 1) : 0;
+    if (d.feet) { ctx.globalAlpha = 1 - wade * 0.85; drawFeetShadow(ctx, bx, b.y + (h / 2 - 4) * bsq.sy, h * d.feet * bsq.sx); ctx.globalAlpha = 1; }
     // R777: BUG KING's legs spread out to the sides, so only the front foot reached the flat ring at the bottom of the picture and the side feet hung about 20px above it (mobile-43).
     // feetRing [up, rx, ry] (per drawH) lays the light as a floor disc raised by up, wide and tall enough to pass under every foot.
     if (d.feetGlow) {
       var fr = d.feetRing, gy = b.y + (h / 2 - 4 - (fr ? h * fr[0] : 0)) * bsq.sy;
-      drawFeetGlow(ctx, bx, gy, h * d.feet * 1.5 * bsq.sx, d.color, 0.6 + Math.sin(w.t * 3) * 0.1, fr ? h * fr[1] * bsq.sx : 0, fr ? h * fr[2] * bsq.sy : 0);
+      drawFeetGlow(ctx, bx, gy, h * d.feet * 1.5 * bsq.sx, d.color, (0.6 + Math.sin(w.t * 3) * 0.1) * (1 - wade * 0.8), fr ? h * fr[1] * bsq.sx : 0, fr ? h * fr[2] * bsq.sy : 0);
     }
+    // R1469: カテイノジジョウ swings down past the foot of ミナモ's bank (MINAMO_WATER_Y) and its legs then stood on the river
+    // like on a floor (mobile-48). Below that line rings of water spread from its feet, so it reads as wading in the shallows.
+    if (wade > 0) drawWadeRipples(ctx, bx, b.y + (h / 2 - 4) * bsq.sy, h * d.feet * bsq.sx, w.t);
     ctx.save(); ctx.translate(bx, b.y); ctx.scale(bsq.sx, bsq.sy); ctx.translate(-bx, -b.y);
     var mir = bossFrameMirrored(d, f);
     drawSprite(ctx, S, d.sheet, f[0], f[1], bx, b.y, h, mir, d.name);
@@ -2356,6 +2361,22 @@
     if (ringRx) { ctx.strokeStyle = color; ctx.lineWidth = 4; ctx.beginPath(); ctx.ellipse(x, y, ringRx, ringRy, 0, 0, Math.PI * 2); ctx.stroke(); }
     else { ctx.fillStyle = color; ctx.beginPath(); ctx.ellipse(x, y + 2, rx * 0.62, 4, 0, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
+  }
+  // Rings of water around feet at (x, footY) when they are in ミナモ's river; nothing above the foot of the bank.
+  function drawWadeRipples(ctx, x, footY, rx, t) {
+    var deep = footY - MINAMO_WATER_Y;
+    if (deep <= 0) return;
+    var a = Math.min(1, deep / 8), i, k;
+    ctx.save(); ctx.lineWidth = 3;
+    for (i = 0; i < 3; i++) {
+      k = (t * 0.6 + i / 3) % 1;
+      ctx.globalAlpha = a * (1 - k) * 0.75;
+      ctx.strokeStyle = '#d8f2ff';
+      ctx.beginPath(); ctx.ellipse(x, footY + 2, rx * (0.85 + k * 0.5), rx * (0.14 + k * 0.1), 0, 0, Math.PI * 2); ctx.stroke();
+    }
+    ctx.globalAlpha = a * 0.5; ctx.fillStyle = '#eaf8ff';
+    ctx.beginPath(); ctx.ellipse(x, footY + 2, rx * 0.85, 5, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
   }
   function drawFeetShadow(ctx, x, y, rx) {
     var ry = rx * 0.2, g = ctx.createRadialGradient(x, y, 0, x, y, rx);
