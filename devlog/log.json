@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T07:56:23.229Z",
-  "branch": "claude/autodev-20261218-1643-R1263",
-  "task": "R1263 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1262 と同じ通し（ゲームは変えていない）を使った。体力の説明の「0になると倒れる」は主人公の話で、敵の言い方ではない。クイズの問題が写真ごとに変わるのは、出題をまぜる作り",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1262 と同じ通しを使った（エラーなし）\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1959/mobile-02-mode-select.jpg",
-   "shots/1959/mobile-20-custom-og-settings.jpg",
-   "shots/1959/mobile-36-chapter-2-play.jpg",
-   "shots/1959/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "5306a14",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50250675758"
- },
- {
   "at": "2026-12-18T08:39:44.355Z",
   "branch": "claude/autodev-20261218-1723-R1264",
   "task": "R1264 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。全章クリア後の実績で「言葉を10個集めた」が未達成なのは、確かめ用の場面で言葉を集めていないため。スマホで選んだボタンが明るくならないのは、触る画面ではなぞった時の色を出さない作り（v5/index.html の hover:hover）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c53f748",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51346134625"
+ },
+ {
+  "at": "2026-12-23T14:49:30.946Z",
+  "branch": "claude/autodev-20261223-2321-R1462",
+  "task": "R1462 ネオンシティの「かずの ひと」4人のそばに、灰色の守護霊が出るようにした（STORY_V4.md の「人には それぞれ 守護霊」）。頭の上は数の札なので、守護霊は体の横の低い所に出す。札が消えたボスの後は、ほかの人と同じ置き方に戻る。近くに立つ人どうしの守護霊の光が1つにつながらないよう、となりの人の守護霊の場所もよけるようにした。前と後は docs/shots/R1462",
+  "summary": "ネオンの「かずの ひと」4人に、灰色の守護霊が体の横に出るようにした\n確認役が、近くの絵を描く子の守護霊と光が重なると指摘したので、となりの守護霊をよけるようにした\nテストを1つ足し、前と後のスクショを docs/shots/R1462 に置いた",
+  "result": "pass",
+  "shots": [
+   "shots/2182/mobile-02-mode-select.jpg",
+   "shots/2182/mobile-20-custom-og-settings.jpg",
+   "shots/2182/mobile-36-chapter-2-play.jpg",
+   "shots/2182/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2ee7290",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51358227477"
  }
 ]
