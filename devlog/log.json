@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T17:40:59.163Z",
-  "branch": "claude/autodev-20261216-0221-R1254",
-  "task": "R1254 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。「話す」ボタンが地図に重なるのと、呼び出しの間に敵の絵が消えるのは R1250 と同じ小さい点なので直していない。鍵の枝への push はルーチンの決まりで止められた（R493）",
-  "summary": "全章を通し直し、スクショ166枚を撮った。エラーは無かった\n確認役がタイトルからカスタム場面の前半を見た。新しい不具合は無かった\nゲームは変えていない。鍵の枝への push は決まりで止められた",
-  "result": "pass",
-  "shots": [
-   "shots/1943/mobile-02-mode-select.jpg",
-   "shots/1943/mobile-20-custom-og-settings.jpg",
-   "shots/1943/mobile-36-chapter-2-play.jpg",
-   "shots/1943/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "11ece03",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49603346700"
- },
- {
   "at": "2026-12-15T17:53:49.865Z",
   "branch": "claude/autodev-20261216-0241-R1255",
   "task": "R1255 確認役が3つの画面のカスタム場面の後半と外の画面を見たが、新しい不具合は無かった。スクショは R1254 と同じ通し（ゲームは変えていない）を使った。タイトルの実績が5でメニューが7なのは、通しの場面が同じ保存で順に進むため（v5/js/outgame.js の smokeScenes）。クレジットの「Google」と共有の「X」は道具と投稿先の名前で、絵やキャラではない。鍵の枝への push はルーチンの決まりで止められた（R493）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e8a41c9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51279044519"
+ },
+ {
+  "at": "2026-12-23T08:43:28.969Z",
+  "branch": "claude/autodev-20261223-1721-R1454",
+  "task": "R1454 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホで操作の案内が「ドラッグで動く」だけなのはキーボードが無い画面向けの出し分けで、48でカテイノジジョウが白く写るのは攻撃が当たった瞬間の光りなので変えない",
+  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2173/mobile-02-mode-select.jpg",
+   "shots/2173/mobile-20-custom-og-settings.jpg",
+   "shots/2173/mobile-36-chapter-2-play.jpg",
+   "shots/2173/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "251c811",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51287865229"
  }
 ]
