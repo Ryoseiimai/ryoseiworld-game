@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T05:53:53.592Z",
-  "branch": "claude/autodev-20261218-1443-R1260",
-  "task": "R1260 確認役が3つの画面のカスタム場面の後半と外の画面の22枚を見たが、新しい不具合は無かった。スクショは R1258 と同じ通し（ゲームは変えていない）を使った。倒した敵の文はどれも「静めた」だった。章の札で「続く」が1行になるのは見出しを3行に分けた見た目。コンビニの看板の帯は色も名前も違い、R1251 と同じく実在の店には似ていないと見た",
-  "summary": "確認役がカスタム場面の後半と外の画面の22枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nナオスライムの見た目は R1259 で今井さんの判断を待つ",
-  "result": "pass",
-  "shots": [
-   "shots/1956/mobile-02-mode-select.jpg",
-   "shots/1956/mobile-20-custom-og-settings.jpg",
-   "shots/1956/mobile-36-chapter-2-play.jpg",
-   "shots/1956/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e9e6740",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50234610473"
- },
- {
   "at": "2026-12-18T06:44:36.925Z",
   "branch": "claude/autodev-20261218-1521-R1261",
   "task": "R1261 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。2章と3章の白い砂嵐の帯は、バグキングを倒すまで流れるわざと入れた演出。外の町でキックボードに乗る絵は乗り物の切り替えで、意図した作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2ff3a25",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51321101254"
+ },
+ {
+  "at": "2026-12-23T12:40:38.895Z",
+  "branch": "claude/autodev-20261223-2121-R1459",
+  "task": "R1459 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の札が小さく見えるのは24px（index.html の soraTag）で、召喚中に敵が暗いのは召喚の演出なので変えない",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2179/mobile-02-mode-select.jpg",
+   "shots/2179/mobile-20-custom-og-settings.jpg",
+   "shots/2179/mobile-36-chapter-2-play.jpg",
+   "shots/2179/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5428a44",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51332712223"
  }
 ]
