@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-15T09:47:58.336Z",
-  "branch": "claude/autodev-20261215-1821-R1246",
-  "task": "R1246 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見て、スマホの画面で舞台の下の端に明るい1pxの線が出るのを見つけた（モード選びとプロローグ）。舞台の高さが693.3pxと半端で、下の地図が端の1行に透けていた。舞台の倍率を高さが整数pxになるようにそろえ、線が消えたのを前後の写真で確かめた。tools/smoke_v5.cjs に舞台の端が整数pxにあるかの確認を足した。パソコンで呼び出しの写真の時点がずれるのは撮り方の問題で、ゲームは変えていない",
-  "summary": "確認役がスマホの画面の下の端に明るい1pxの線を見つけた\n舞台の倍率を高さが整数pxになるようにそろえ、線を消した\n舞台の端が整数pxにあるかの確認を自動確認に足した",
-  "result": "pass",
-  "shots": [
-   "shots/1933/mobile-02-mode-select.jpg",
-   "shots/1933/mobile-20-custom-og-settings.jpg",
-   "shots/1933/mobile-36-chapter-2-play.jpg",
-   "shots/1933/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "679aa14",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/49509940246"
- },
- {
   "at": "2026-12-15T09:58:48.094Z",
   "branch": "claude/autodev-20261215-1848-R1247",
   "task": "R1247 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1246 と同じ通し（ゲームは変えていない）を使った。正方形のタイトルで主人公が街灯に重なって見えるのは、走っている途中の1コマ。記録の窓だけ最高ステージ12で上の表示が Lv 1 なのは、確かめ用の場面の作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "24b85b6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51218691347"
+ },
+ {
+  "at": "2026-12-23T02:50:16.552Z",
+  "branch": "claude/autodev-20261223-1121-R1445",
+  "task": "R1445 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。部屋で「話す」ボタンがはっきり出て外で薄いのは、外では人や看板の上に重なったときだけ薄くする作り（R520・R521 の behind）で、電気屋の奥の壁や図書館の受付に何も無いのは今の絵の作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2164/mobile-02-mode-select.jpg",
+   "shots/2164/mobile-20-custom-og-settings.jpg",
+   "shots/2164/mobile-36-chapter-2-play.jpg",
+   "shots/2164/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d1f4ce0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51230087859"
  }
 ]
