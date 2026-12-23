@@ -5158,6 +5158,13 @@ result.push('R801: タイトルの木の間に店の屋根の切れ端が出な�
   assert(html.includes('#title-actions.with-hint>#title-hint{margin-top:calc(-16px - 1.65em);padding-top:calc(6px + 1.65em);border-radius:10px}'),'R1372: the hint plate reaches up behind the chapter line and its words stay where they were');
   assert(/\.title-actions\.with-hint\{[^}]*gap:12px/.test(html)&&/\.caption\{[^}]*line-height:1\.65;[^}]*padding:2px 10px/.test(html),'R1372: the reach (12px gap + 1.65em + 4px) matches the caption size');
   result.push('R1372: タイトルの章の行と案内は1枚の板で、縮小してもすき間の線が出ない PASS');}
+ // R1461: ネオンのミオ（neon_mio）は1章のミオと同じ人なので、きずな mio の守護霊がそばに出る。
+ {const r=await runtime();r.tick();assert(r.g.debugStartChapter(3));while(r.g.dialogue)r.dialogue();const m=r.g.GAME_DATA.maps.neon,mio=m.objects.find(x=>x.id==='neon_mio');
+  assert.equal(mio.bondId,'mio','R1461: neon_mio is linked to the mio bond');
+  if(!r.g.summons.length)r.g.state.summons=['nao'];r.g.debugWarp('neon',mio.x,mio.y+1.1);r.tick(32);
+  const sp=r.g.spirits.find(s=>s.id==='neon_mio');assert(sp,'R1461: ミオ in ネオン has a spirit drawn: '+JSON.stringify(r.g.spirits));
+  assert.equal(sp.frame,12,'R1461: it is the mio spirit (frame 12)');
+  result.push('R1461: ネオンシティのミオにも、1章のミオと同じ守護霊が出る PASS');}
  await require('./test_outgame.cjs')({runtime,result,assert,html,root});
  fs.mkdirSync(path.join(root,'verification'),{recursive:true});fs.writeFileSync(path.join(root,'verification','node-results.txt'),result.join('\n')+'\n');
  console.log(result.join('\n'));
