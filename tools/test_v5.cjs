@@ -2233,6 +2233,11 @@ function walkUp(t,ms=200){t.key('ArrowUp');t.tick(ms);t.key('ArrowUp',true);}
   r.g.debugWarp('town',8,27);r.tick(300);r.g.state.battery=1;r.tick(300);assert.equal(r.els.get('toast').textContent,adult?'コンビニで充電できるよ':'コンビニで じゅうでん できるよ');
   r.g.state.battery=100;r.tick(300);r.g.interact();assert.equal(r.els.get('toast').textContent,adult?'向こうを向いて、もう一度。':'むこうを むいて、もう いちど。');}
  result.push('R336: おとなモードの町のお知らせ（保存した・保存できない・充電できる・向こうを向いて）を漢字かな交じりで出し、こどもモードは ひらがなのまま PASS');
+ // R1463: in the empty room (nobody and nothing near) the talk button says that nothing is near instead of 「向こうを向いて」; with something near but behind, it still says to turn round.
+ for(const mode of ['adult','kids']){const adult=mode==='adult',r=await runtime();r.tick();r.start(mode);await settle();r.tick(3000);r.g.debugWin();r.tick(2100);while(r.g.dialogue)r.dialogue();r.tick(300);
+  r.g.debugWarp('town',8,27);r.tick(300);r.g.state.battery=100;r.tick(300);r.g.interact();assert.equal(r.els.get('toast').textContent,adult?'向こうを向いて、もう一度。':'むこうを むいて、もう いちど。');
+  r.g.debugWarp('room',5,9);r.tick(300);while(r.g.dialogue)r.dialogue();r.tick(300);r.g.interact();assert.equal(r.els.get('toast').textContent,adult?'近くには何も無い。':'ちかくには なにも ない。');}
+ result.push('R1463: 誰もいない部屋の真ん中で話すを押すと「近くには何も無い。」と出し、近くに何かあれば「向こうを向いて」のまま PASS');
  // R337: the bus and train stop menus read in kanji in adult mode (電車・どこへ行く？); kids keep でんしゃ・どこへ いく？. Place names stay.
  for(const mode of ['adult','kids']){const adult=mode==='adult',r=await runtime();r.tick();r.start(mode);await settle();r.tick(3000);r.g.debugWin();r.tick(2100);while(r.g.dialogue)r.dialogue();r.tick(300);
   for(const [ev,title] of [['busStop','バス'],['trainStop',adult?'電車':'でんしゃ']]){r.g.debugSetFlag('minamoVisited');r.g.debugSetFlag('neonVisited');r.g.debugWarp('town',8,27);r.tick(300);r.g.debugEvent(ev);r.tick(300);

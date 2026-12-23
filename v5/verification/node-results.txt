@@ -211,6 +211,7 @@ R496: 戦闘のHPを「HP 60 / 60」と最大の値も出し、ステータス�
 R127: おとなモードの戦いの画面の電池と召喚の結果の文を漢字かな交じりで出し、こどもモードは ひらがなのまま PASS
 R335: おとなモードの戦いで、実行・for ループ・生成・アイテム・逃げるの結果の文と、最初の戦いの案内を漢字かな交じりで出し、こどもモードは ひらがなのまま PASS
 R336: おとなモードの町のお知らせ（保存した・保存できない・充電できる・向こうを向いて）を漢字かな交じりで出し、こどもモードは ひらがなのまま PASS
+R1463: 誰もいない部屋の真ん中で話すを押すと「近くには何も無い。」と出し、近くに何かあれば「向こうを向いて」のまま PASS
 R337: おとなモードのバスと電車の行き先の画面を「電車」「どこへ行く？」で出し、こどもモードは ひらがなのまま PASS
 R416: おとなモードの章の終わりの札の本文を漢字まじり（雲の門から…など）で出し、こどもモードは ひらがなのまま PASS
 R417: 2章の終わりの札を「こうえんで みんな わらってた。」にし、章の札の本文が章ごとにちがう PASS
@@ -618,5 +619,5 @@ og-share: tools/test_playables_v5.cjs passes: no OutGame file, x.com, clipboard,
 og-share: tools/outgame_copy.cjs lists every sentence in the table and the OGP text PASS
 og-title-brand: logo.png is an RGBA PNG, its four corners are transparent, and no opaque magenta pixel remains PASS
 og-title-brand: the title <h1> is an <img alt="RYOSEIWORLD"> PASS
-og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 70ms) PASS
+og-title-brand: tools/build_playables_v5.sh bundle includes assets/outgame/logo.png (build took 121ms) PASS
 og-zero-reload: ch4.js の clearDone:'zero' により、ゼロに勝った直後のリロードでも町のカード→THE END→エピローグ→タイトルまで再生され、終わったセーブは再生しない PASS
