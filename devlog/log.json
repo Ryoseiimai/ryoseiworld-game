@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T19:41:26.842Z",
-  "branch": "claude/autodev-20261219-0421-R1284",
-  "task": "R1284 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの写真で主人公がタイトルの道にいないのは、キックボードで横切る途中を撮ったため。章の札の「続く」が3行目にあるのは、見出しをわざと改行する作り（R350）",
-  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1983/mobile-02-mode-select.jpg",
-   "shots/1983/mobile-20-custom-og-settings.jpg",
-   "shots/1983/mobile-36-chapter-2-play.jpg",
-   "shots/1983/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c5897e4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50372229784"
- },
- {
   "at": "2026-12-18T20:39:40.087Z",
   "branch": "claude/autodev-20261219-0521-R1285",
   "task": "R1285 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、直す価値の高い不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章で顔が灰色の人は、数字に気を取られた人の3章用の絵（numberperson）。縦長の画面の下の平らな色は、地図の外の余白",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d9c2ea3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51539083542"
+ },
+ {
+  "at": "2026-12-24T08:40:09.490Z",
+  "branch": "claude/autodev-20261224-1721-R1483",
+  "task": "R1483 全章のスクショ166枚を通し直し、確認役が正方形の画面の地図・章の始まり・メニュー・ボス戦の27枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの「ランク 86位」の人のそばの灰色の絵は R1462 の守護霊で見た目は R388 の判断待ち、ボス戦の動かし方の板は始めの4.5秒だけ出る作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直し、確認役が正方形の画面27枚を見た\n新しい不具合は無く、ゲームは変えていない\nネオンの人のそばの灰色の絵は守護霊で、R388 の判断待ち",
+  "result": "pass",
+  "shots": [
+   "shots/2206/mobile-02-mode-select.jpg",
+   "shots/2206/mobile-20-custom-og-settings.jpg",
+   "shots/2206/mobile-36-chapter-2-play.jpg",
+   "shots/2206/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fa1e28d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51545904599"
  }
 ]
