@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T23:38:07.276Z",
-  "branch": "claude/autodev-20261219-0821-R1290",
-  "task": "R1290 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ボス戦の「ドラッグで動く」の札がスマホで1行、パソコンで2行なのは、触る画面かどうかで行数を変える作り（v5/js/shooter.js の touchOnly）",
-  "summary": "全章のスクショ165枚を通し直した（通しと手元の確認にエラーは無い）\n確認役が3つの画面のメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1991/mobile-02-mode-select.jpg",
-   "shots/1991/mobile-20-custom-og-settings.jpg",
-   "shots/1991/mobile-36-chapter-2-play.jpg",
-   "shots/1991/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ab483d2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50410638803"
- },
- {
   "at": "2026-12-18T23:49:46.927Z",
   "branch": "claude/autodev-20261219-0838-R1291",
   "task": "R1291 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1290 と同じ通し（ゲームは変えていない）を使った。プロローグの台詞がおとなモードでもひらがななのは、物語の台詞はどちらも同じという作り（モード選択の窓に書いてある）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e7f66fe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51586491951"
+ },
+ {
+  "at": "2026-12-24T13:45:55.570Z",
+  "branch": "claude/autodev-20261224-2221-R1490",
+  "task": "R1490 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの画面の13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウ戦の上下の茶色の板は壁が迫る演出、名札の無い台詞はボスの体力が減った時の台詞（R1298）なので変えない",
+  "summary": "確認役がパソコンのボス戦と戦いの画面の13枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し165枚と手元の確認にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2214/mobile-02-mode-select.jpg",
+   "shots/2214/mobile-20-custom-og-settings.jpg",
+   "shots/2214/mobile-36-chapter-2-play.jpg",
+   "shots/2214/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5a5c1ee",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51596129651"
  }
 ]
