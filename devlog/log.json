@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T20:51:17.005Z",
-  "branch": "claude/autodev-20261219-0540-R1286",
-  "task": "R1286 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1285 と同じ通し（ゲームは変えていない）を使った。ソラの名札が小さく見えるのは、スマホの写真が 540 の画面を 390 に縮めたため（soraTag はゲームの中で24px）。ボス戦の上下の黒い帯は、540x960 の画面を縦長のスマホに収めた余白",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た（R1285 と同じ通しのスクショ）\nソラの名札の文字はゲームの中で24pxあり、決まりに合っていた\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1985/mobile-02-mode-select.jpg",
-   "shots/1985/mobile-20-custom-og-settings.jpg",
-   "shots/1985/mobile-36-chapter-2-play.jpg",
-   "shots/1985/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6330a2d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50384151462"
- },
- {
   "at": "2026-12-18T21:42:36.974Z",
   "branch": "claude/autodev-20261219-0622-R1287",
   "task": "R1287 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの写真だけ道路に白い横帯があるのは、町のノイズの帯を一瞬出す作り（v5/index.html の drawNoise、R168）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e97952f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51548925941"
+ },
+ {
+  "at": "2026-12-24T09:39:50.526Z",
+  "branch": "claude/autodev-20261224-1821-R1485",
+  "task": "R1485 全章のスクショ166枚を通し直し、確認役が縦長の画面のカスタム場面・窓・章の始まり・メニューの30枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ネオンで動くノイズの玉が人に一瞬重なるのは歩き回る敵の位置、実績の数が章と合わないのは撮る手順が状態を組んだためなので変えない",
+  "summary": "確認役が縦長の画面のカスタム場面・窓・章の始まりの30枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2208/mobile-02-mode-select.jpg",
+   "shots/2208/mobile-20-custom-og-settings.jpg",
+   "shots/2208/mobile-36-chapter-2-play.jpg",
+   "shots/2208/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9fa7762",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51555752287"
  }
 ]
