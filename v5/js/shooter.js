@@ -2114,6 +2114,7 @@
     drawFx(ctx, w);
     drawThemeFront(ctx, S, w);
     drawBossRoadShadow(ctx, S, w);
+    drawHeroRoadShadow(ctx, S, w);
     drawZeroNoise(ctx, S, w);
     drawWordEffects(ctx, w);
     ctx.restore();
@@ -2374,6 +2375,23 @@
     glow(ctx, x, y, rx * 1.1, d.color, (0.7 - 0.3 * k) * pulse);
     ctx.restore();
     ctx.save(); ctx.globalAlpha = (0.5 - 0.2 * k) * pulse; ctx.strokeStyle = d.color; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.ellipse(x, y, rx * 0.8, rx * 0.12, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.restore(); ctx.globalAlpha = 1;
+  }
+
+  // R1473: in the BUG KING fight only the boss had a ring on the road below, so the ring read as a stray mark (mobile-44).
+  // The hero hovering over the same road now gets the same faint shadow and cyan ring, smaller and fainter the higher it is.
+  function heroRoadLift(w, S) {
+    var p = w.p;
+    if (!p || !p.risen || w.state === 'lose' || w.bossId !== 'bugking' || (S.theme !== 'town' && S.theme !== 'neon')) return 0;
+    return Math.max(0, ROAD_TOP_Y - (p.y + P_DRAW_H * 0.46 + 4));
+  }
+  function drawHeroRoadShadow(ctx, S, w) {
+    var lift = heroRoadLift(w, S), p = w.p;
+    if (lift < 24) return;
+    var k = clamp(lift / 500, 0, 1), x = p.x + 2, y = ROAD_TOP_Y + 12, rx = 40 * (1.25 - 0.5 * k), pulse = 0.85 + Math.sin(w.t * 3) * 0.15;
+    ctx.globalAlpha = 0.6 - 0.3 * k; drawFeetShadow(ctx, x, y, rx);
+    ctx.save(); ctx.globalAlpha = (0.45 - 0.2 * k) * pulse; ctx.strokeStyle = '#8ff8ff'; ctx.lineWidth = 3;
     ctx.beginPath(); ctx.ellipse(x, y, rx * 0.8, rx * 0.12, 0, 0, Math.PI * 2); ctx.stroke();
     ctx.restore(); ctx.globalAlpha = 1;
   }
