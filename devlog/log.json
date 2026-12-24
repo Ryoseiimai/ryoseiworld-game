@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T18:44:13.764Z",
-  "branch": "claude/autodev-20261219-0321-R1282",
-  "task": "R1282 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ボス戦の写真で「コンボ 0」のままなのは、撮る仕組みがビートを押さないため。コンボの数え方は tools/test_shooter.cjs で確かめている",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1980/mobile-02-mode-select.jpg",
-   "shots/1980/mobile-20-custom-og-settings.jpg",
-   "shots/1980/mobile-36-chapter-2-play.jpg",
-   "shots/1980/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c059d28",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50361761385"
- },
- {
   "at": "2026-12-18T18:57:31.089Z",
   "branch": "claude/autodev-20261219-0345-R1283",
   "task": "R1283 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1282 と同じ通し（ゲームは変えていない）を使った。同じ HP なのに目標の矢印が ↑ と → に分かれるのは、主人公の位置で向きを決める作り（v5/index.html の arrowTo、R1275 と同じ）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0f058b5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51530324228"
+ },
+ {
+  "at": "2026-12-24T07:40:40.505Z",
+  "branch": "claude/autodev-20261224-1621-R1481",
+  "task": "R1481 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホのスクショで文字が小さく見えるのは、540x960 の画面全体を縮めて写す作りなので変えない",
+  "summary": "全章のスクショ166枚を通し直し、確認役がスマホの画面18枚を見た\n新しい不具合は無く、ゲームは変えていない\nスマホで文字が小さく見えるのは画面全体を縮める作りなので変えない",
+  "result": "pass",
+  "shots": [
+   "shots/2204/mobile-02-mode-select.jpg",
+   "shots/2204/mobile-20-custom-og-settings.jpg",
+   "shots/2204/mobile-36-chapter-2-play.jpg",
+   "shots/2204/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "beb96f1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51536494197"
  }
 ]
