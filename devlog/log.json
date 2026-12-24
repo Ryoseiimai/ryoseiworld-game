@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T22:50:02.550Z",
-  "branch": "claude/autodev-20261219-0721-R1289",
-  "task": "R1289 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章のスマホの写真で駅の屋根を横切る白い帯は、ノイズの帯を一瞬出す作り（drawNoise、R1287 と同じ）。2章の動いた後の写真で左上に建物が細く見えるのは、地図の続き",
-  "summary": "全章のスクショ166枚を通し直した（通しと手元の確認にエラーは無い）\n確認役が3つの画面の地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1990/mobile-02-mode-select.jpg",
-   "shots/1990/mobile-20-custom-og-settings.jpg",
-   "shots/1990/mobile-36-chapter-2-play.jpg",
-   "shots/1990/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "fe89a35",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50402128580"
- },
- {
   "at": "2026-12-18T23:38:07.276Z",
   "branch": "claude/autodev-20261219-0821-R1290",
   "task": "R1290 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ボス戦の「ドラッグで動く」の札がスマホで1行、パソコンで2行なのは、触る画面かどうかで行数を変える作り（v5/js/shooter.js の touchOnly）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "04e5c24",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51578514364"
+ },
+ {
+  "at": "2026-12-24T12:47:02.128Z",
+  "branch": "claude/autodev-20261224-2121-R1489",
+  "task": "R1489 全章のスクショ166枚を通し直し、確認役がパソコンの地図・章の始まり・メニューと正方形のカスタム場面の29枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。コンビニのノイズが店員の横に浮くのは歩き回る敵の位置、召喚の間に敵の絵が消えるのは castHide の作りなので変えない",
+  "summary": "確認役がパソコンの地図・章の始まり・メニューと正方形のカスタム場面の29枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2213/mobile-02-mode-select.jpg",
+   "shots/2213/mobile-20-custom-og-settings.jpg",
+   "shots/2213/mobile-36-chapter-2-play.jpg",
+   "shots/2213/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e7f66fe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51586491951"
  }
 ]
