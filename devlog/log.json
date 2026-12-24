@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T16:53:50.186Z",
-  "branch": "claude/autodev-20261219-0140-R1279",
-  "task": "R1279 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1278 と同じ通し（ゲームは変えていない）を使った。呼び出しの演出中に主人公の HP の札が薄いのは、操作を止めている間の表示（v5/index.html の casting、R1271 と同じ）。武器の名前は SPEC_V7_MANABU.md の表どおり",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1278 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1977/mobile-02-mode-select.jpg",
-   "shots/1977/mobile-20-custom-og-settings.jpg",
-   "shots/1977/mobile-36-chapter-2-play.jpg",
-   "shots/1977/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "050922b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50341360220"
- },
- {
   "at": "2026-12-18T17:41:54.143Z",
   "branch": "claude/autodev-20261219-0221-R1280",
   "task": "R1280 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 の決まり。タイトルとメニューで実績の数が違うのは R1272 と同じ作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "94d2b89",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51510384644"
+ },
+ {
+  "at": "2026-12-24T05:44:35.752Z",
+  "branch": "claude/autodev-20261224-1421-R1478",
+  "task": "R1478 全章のスクショ166枚を通し直し、確認役がタイトル・カスタム場面・ボス戦・戦いの47枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。確認用のメニューの窓に実績の行しか無いのは R1376、ボスの半分の台詞に名札が無いのは R1298、きずなの次の♥5の案内は R1335、タイトルのキックボードの子が端で切れるのは横切る途中を撮ったため（R1327）なので変えない",
+  "summary": "全章のスクショ166枚を通し直し、確認役がタイトル・ボス戦・戦いを見た\n新しい不具合は無く、ゲームは変えていない\n挙がった点はどれも前の回で決めた形だったので変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2201/mobile-02-mode-select.jpg",
+   "shots/2201/mobile-20-custom-og-settings.jpg",
+   "shots/2201/mobile-36-chapter-2-play.jpg",
+   "shots/2201/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "78b4015",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51518835120"
  }
 ]
