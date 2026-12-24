@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T15:40:33.992Z",
-  "branch": "claude/autodev-20261219-0021-R1277",
-  "task": "R1277 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章の目標が「0/3」なのに敵が1体しか見えないのは、残りが画面の外にいる作り（v5/data/ch3.js）。ランクの札の人の顔が灰色なのは呪いにかかった見た目で、章を終えると戻る",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1974/mobile-02-mode-select.jpg",
-   "shots/1974/mobile-20-custom-og-settings.jpg",
-   "shots/1974/mobile-36-chapter-2-play.jpg",
-   "shots/1974/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6cd8533",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50326933067"
- },
- {
   "at": "2026-12-18T16:39:41.117Z",
   "branch": "claude/autodev-20261219-0121-R1278",
   "task": "R1278 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING の頭の青い帯と赤い×は古いパソコンの窓を思わせるが、どこにでもある窓の形で、ロゴや名前は無いので変えない。倒した敵の文はどれも「おとなしくなった」だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3a10775",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51501447529"
+ },
+ {
+  "at": "2026-12-24T04:00:00.462Z",
+  "branch": "claude/autodev-20261224-1244-R1476",
+  "task": "R1476 確認役がタイトルとカスタム場面の48枚、ネオンの地図、コマンドの戦いを見たが、新しい不具合は無かった。スクショは R1475 と同じ通し（ゲームは変えていない）を使った。3章で看板に背を向けたまま「調べる」が出るのは、押すと向きを促す R1463 の作り。タイトルとメニューで実績の数が違うのは撮る場面が記録を保存しないためで、遊ぶ時は起きない",
+  "summary": "確認役がタイトルとカスタム場面、ネオン、戦いの画面を見た\n新しい不具合は無く、ゲームは変えていない\n実績の数のずれは撮る場面の作りで、遊ぶ時は起きないと確かめた",
+  "result": "pass",
+  "shots": [
+   "shots/2199/mobile-02-mode-select.jpg",
+   "shots/2199/mobile-20-custom-og-settings.jpg",
+   "shots/2199/mobile-36-chapter-2-play.jpg",
+   "shots/2199/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "405ed51",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51503689536"
  }
 ]
