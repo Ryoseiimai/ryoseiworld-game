@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T06:56:49.261Z",
-  "branch": "claude/autodev-20261219-1543-R1301",
-  "task": "R1301 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1300 と同じ通し（ゲームは変えていない）を使った。章の始まりの写真に章のカードが写らないのは、撮るための章の呼び出し（v5/index.html の debugStartChapter）がカードを出さない作り",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1300 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2004/mobile-02-mode-select.jpg",
-   "shots/2004/mobile-20-custom-og-settings.jpg",
-   "shots/2004/mobile-36-chapter-2-play.jpg",
-   "shots/2004/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9f8e9c4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50456073078"
- },
- {
   "at": "2026-12-19T07:39:46.684Z",
   "branch": "claude/autodev-20261219-1621-R1302",
   "task": "R1302 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。半分の写真で75%の台詞が出るのは、撮るためにHPを一気に減らしたためで、前の回と同じ判断にした。ヒカクマオウ戦のビートのボタンが暗いのは、拍で明るさが変わる瞬間を撮ったためと見た",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ca82438",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51670660699"
+ },
+ {
+  "at": "2026-12-24T21:55:33.767Z",
+  "branch": "claude/autodev-20261225-0644-R1501",
+  "task": "R1501 確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1500 と同じ通し（ゲームは変えていない）を使った。挙がった所は R1483・R1484・R1490・R1491・R1492 などで決めた作りだった",
+  "summary": "確認役が正方形のボス戦と戦いの13枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2226/mobile-02-mode-select.jpg",
+   "shots/2226/mobile-20-custom-og-settings.jpg",
+   "shots/2226/mobile-36-chapter-2-play.jpg",
+   "shots/2226/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "30bbb8f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51672555613"
  }
 ]
