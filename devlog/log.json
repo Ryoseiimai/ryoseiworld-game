@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T17:41:54.143Z",
-  "branch": "claude/autodev-20261219-0221-R1280",
-  "task": "R1280 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 の決まり。タイトルとメニューで実績の数が違うのは R1272 と同じ作り",
-  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1978/mobile-02-mode-select.jpg",
-   "shots/1978/mobile-20-custom-og-settings.jpg",
-   "shots/1978/mobile-36-chapter-2-play.jpg",
-   "shots/1978/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ab3d1c3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50350223655"
- },
- {
   "at": "2026-12-18T17:57:47.802Z",
   "branch": "claude/autodev-20261219-0243-R1281",
   "task": "R1281 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1280 と同じ通し（ゲームは変えていない）を使った。町のポストの〒の印は R1140 で決めた郵便の記号。2章の始まりの道の白いざらざらは、ノイズの揺れをわざと短く出す作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "78b4015",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51518835120"
+ },
+ {
+  "at": "2026-12-24T06:44:33.301Z",
+  "branch": "claude/autodev-20261224-1521-R1479",
+  "task": "R1479 ミナモで、ときどき横切るノイズの帯がバス停の柱の上の丸い板を隠していたのを直した。人の顔と同じように、バス停の板の高さを帯がよける。手元で帯の位置を400回選ばせ、前は120回が板にかかり、後は0回だった。前と後は docs/shots/R1479",
+  "summary": "全章のスクショ166枚を通し、確認役がスマホの地図と章の画面を見た\nミナモのノイズの帯がバス停の丸い板を隠すので、板の高さをよけるようにした\n帯の位置を400回選ばせ、板にかかる回数が120回から0回になった",
+  "result": "pass",
+  "shots": [
+   "shots/2202/mobile-02-mode-select.jpg",
+   "shots/2202/mobile-20-custom-og-settings.jpg",
+   "shots/2202/mobile-36-chapter-2-play.jpg",
+   "shots/2202/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "145b2b6",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51527517483"
  }
 ]
