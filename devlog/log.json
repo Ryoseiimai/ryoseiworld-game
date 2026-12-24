@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T23:49:46.927Z",
-  "branch": "claude/autodev-20261219-0838-R1291",
-  "task": "R1291 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1290 と同じ通し（ゲームは変えていない）を使った。プロローグの台詞がおとなモードでもひらがななのは、物語の台詞はどちらも同じという作り（モード選択の窓に書いてある）",
-  "summary": "確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見た\nスクショは R1290 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1992/mobile-02-mode-select.jpg",
-   "shots/1992/mobile-20-custom-og-settings.jpg",
-   "shots/1992/mobile-36-chapter-2-play.jpg",
-   "shots/1992/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "80c455b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50412091028"
- },
- {
   "at": "2026-12-19T00:38:54.990Z",
   "branch": "claude/autodev-20261219-0921-R1292",
   "task": "R1292 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。通しのタイトルに「アニメを見る」が無いのは、アニメのアドレスが空の間は出さない作り。外の画面の写真だけは仮のアドレスを入れて撮っている（v5/js/outgame.js の withBothLinks）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "5a5c1ee",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51596129651"
+ },
+ {
+  "at": "2026-12-24T14:46:46.146Z",
+  "branch": "claude/autodev-20261224-2321-R1491",
+  "task": "R1491 全章のスクショ166枚を通し直し、確認役がスマホの画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING 戦の道の上の輪は、浮いている主人公とボスの真下に出す影で、R1471 と R1473 で決めた作り",
+  "summary": "確認役がスマホのボス戦と戦いの画面の13枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2215/mobile-02-mode-select.jpg",
+   "shots/2215/mobile-20-custom-og-settings.jpg",
+   "shots/2215/mobile-36-chapter-2-play.jpg",
+   "shots/2215/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e67def5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51605777342"
  }
 ]
