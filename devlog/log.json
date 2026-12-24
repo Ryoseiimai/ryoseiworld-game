@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T21:54:08.464Z",
-  "branch": "claude/autodev-20261219-0642-R1288",
-  "task": "R1288 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1287 と同じ通し（ゲームは変えていない）を使った。タイトルとメニューで実績の数が違うのは、通しの途中で章を始め直してから記録を入れ直す手順のため（v5/index.html の debugStartChapter）",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た（R1287 と同じ通しのスクショ）\n実績の数が画面で違うのは、確認の手順で記録を入れ直すためだった\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1988/mobile-02-mode-select.jpg",
-   "shots/1988/mobile-20-custom-og-settings.jpg",
-   "shots/1988/mobile-36-chapter-2-play.jpg",
-   "shots/1988/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "8d33f31",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50394788655"
- },
- {
   "at": "2026-12-18T22:40:46.104Z",
   "branch": "claude/autodev-20261219-0721-R1289",
   "task": "R1289 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの写真で電気屋の棚の下段が下端で切れるのは、舞台を縮めて写したため（文字は掛かっていない）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d83dc82",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51567162603"
+ },
+ {
+  "at": "2026-12-24T11:38:20.515Z",
+  "branch": "claude/autodev-20261224-2021-R1487",
+  "task": "R1487 全章のスクショ166枚を通し直し、確認役がスマホの画面のタイトル・カスタム場面と正方形のカスタム場面の26枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホのタイトルで主人公が左の端で切れるのは R626 の走って横切る絵、正方形で街灯と重なるのは R1327 の作りなので変えない",
+  "summary": "確認役がスマホのタイトル・カスタム場面と正方形のカスタム場面の26枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2210/mobile-02-mode-select.jpg",
+   "shots/2210/mobile-20-custom-og-settings.jpg",
+   "shots/2210/mobile-36-chapter-2-play.jpg",
+   "shots/2210/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "21808d9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51575439650"
  }
 ]
