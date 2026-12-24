@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T05:45:12.543Z",
-  "branch": "claude/autodev-20261219-1421-R1299",
-  "task": "R1299 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。武器の窓で Lv1 なのに武器が3つあるのは、カスタム場面で武器を足して撮る作り。四角い画面だけ台詞の枠に「Z / Enter」と出るのは、触るだけの画面でキーの案内を隠す作り（v5/index.html の .touch-only .kbd）",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2001/mobile-02-mode-select.jpg",
-   "shots/2001/mobile-20-custom-og-settings.jpg",
-   "shots/2001/mobile-36-chapter-2-play.jpg",
-   "shots/2001/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "8ebf953",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50449711345"
- },
- {
   "at": "2026-12-19T06:40:40.590Z",
   "branch": "claude/autodev-20261219-1521-R1300",
   "task": "R1300 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルで主人公が左の端で切れかけて見えるのは、走って入ってくる途中の一枚のため（R914）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f0967d2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51653847463"
+ },
+ {
+  "at": "2026-12-24T20:40:56.574Z",
+  "branch": "claude/autodev-20261225-0521-R1499",
+  "task": "R1499 全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R631・R1262・R1470 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を撮り直し、通しにエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2224/mobile-02-mode-select.jpg",
+   "shots/2224/mobile-20-custom-og-settings.jpg",
+   "shots/2224/mobile-36-chapter-2-play.jpg",
+   "shots/2224/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ab94321",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51661689089"
  }
 ]
