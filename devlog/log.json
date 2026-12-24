@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T08:43:22.485Z",
-  "branch": "claude/autodev-20261219-1721-R1303",
-  "task": "R1303 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。きずなが深まった写真で画面が桃色なのは、きずなの光の演出（v5/index.html の raiseBond）",
-  "summary": "全章のスクショ166枚を通し直した\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2006/mobile-02-mode-select.jpg",
-   "shots/2006/mobile-20-custom-og-settings.jpg",
-   "shots/2006/mobile-36-chapter-2-play.jpg",
-   "shots/2006/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e35555c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50465851452"
- },
- {
   "at": "2026-12-19T08:56:01.008Z",
   "branch": "claude/autodev-20261219-1743-R1304",
   "task": "R1304 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1303 と同じ通し（ゲームは変えていない）を使った。2章の終わりの札の上に1章の町が見えるのは、撮るための札（v5/index.html の chapter-card）をタイトルの町から呼ぶため。遊ぶ時は2章の地図の上に出る",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a352108",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51678679291"
+ },
+ {
+  "at": "2026-12-24T23:43:22.234Z",
+  "branch": "claude/autodev-20261225-0821-R1503",
+  "task": "R1503 全章のスクショ166枚を通し直し、確認役がスマホの画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった所は R168・R626・R1448・R1476・R1485 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2228/mobile-02-mode-select.jpg",
+   "shots/2228/mobile-20-custom-og-settings.jpg",
+   "shots/2228/mobile-36-chapter-2-play.jpg",
+   "shots/2228/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "484e286",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51686775024"
  }
 ]
