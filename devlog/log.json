@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T14:41:49.177Z",
-  "branch": "claude/autodev-20261218-2321-R1275",
-  "task": "R1275 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。最初の戦いが HP 30/60 で始まるのは、回復を見せるためにわざと減らした作り（v5/index.html の naming）。目標の矢印が ↑ と → に分かれるのは R1202 の作り",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1972/mobile-02-mode-select.jpg",
-   "shots/1972/mobile-20-custom-og-settings.jpg",
-   "shots/1972/mobile-36-chapter-2-play.jpg",
-   "shots/1972/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "625375d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50316415624"
- },
- {
   "at": "2026-12-18T14:54:34.619Z",
   "branch": "claude/autodev-20261218-2342-R1276",
   "task": "R1276 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1275 と同じ通し（ゲームは変えていない）を使った。実績と記録の窓で12件のうち9件だけ見えるのは、残りを「▼ 続き」で送る作り。倒した敵の言い方は「静めた」などで、壊す・殺すは無かった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "74401fb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51485352328"
+ },
+ {
+  "at": "2026-12-24T02:45:09.267Z",
+  "branch": "claude/autodev-20261224-1121-R1474",
+  "task": "R1474 全章のスクショ166枚を通し直し、確認役が章の始まり・遊ぶ画面・ボス戦・戦いの画面を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの駅を横切る白い点の帯は R168 のノイズの帯、メニューのデバッグモードは R323 のテスト用の店、ヒカクマオウ戦の緑の「自分のペース」が初めに無いのは R427・R737 で決めたヒント、ボス戦の始まりのビートが暗いのは R155 の作り、BUG KING の道の輪は R1471・R1473 で決めた形なので変えていない。カテイノジジョウが石垣の上に立つ時（mobile-47）も足もとは浮いて見えなかった",
+  "summary": "全章のスクショ166枚を通し直し、確認役が5件を挙げた\n5件とも前に決めた形だったので、ゲームは変えていない\nカテイノジジョウが石垣の上に立つ時も、足もとは浮いて見えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2196/mobile-02-mode-select.jpg",
+   "shots/2196/mobile-20-custom-og-settings.jpg",
+   "shots/2196/mobile-36-chapter-2-play.jpg",
+   "shots/2196/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fbf173c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51492426334"
  }
 ]
