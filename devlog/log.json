@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T13:45:10.447Z",
-  "branch": "claude/autodev-20261218-2221-R1273",
-  "task": "R1273 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。2章と4章の目標が「0/3」なのに敵が1体しか見えないのは、残りが画面の外や上の階にいる作り（帯の矢印がその向きを指す）",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1970/mobile-02-mode-select.jpg",
-   "shots/1970/mobile-20-custom-og-settings.jpg",
-   "shots/1970/mobile-36-chapter-2-play.jpg",
-   "shots/1970/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9407a3c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50306231279"
- },
- {
   "at": "2026-12-18T14:00:25.296Z",
   "branch": "claude/autodev-20261218-2247-R1274",
   "task": "R1274 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1273 と同じ通し（ゲームは変えていない）を使った。パソコンの画面でもカテイノジジョウが白っぽく写ったのは、攻撃が当たった時の光（R1262 と同じ）。倒した敵の文はどれも「おとなしくなった」だった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6e9d406",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51465849852"
+ },
+ {
+  "at": "2026-12-24T00:50:54.093Z",
+  "branch": "claude/autodev-20261224-0921-R1472",
+  "task": "R1472 全章のスクショ166枚を通し直し、確認役が地図・ボス戦・戦いの画面を見た。通しにエラーは無かった（ゲームは変えていない）。挙がった町の「話す」ボタンは砂場の上で透ける作り（R742）、ボス戦の「ドラッグで動く」は数秒で消える札（R502）、ネオンの守護霊は R1462 で決めた形なので変えない。戦いの「ソラ」の札を光に近づけかけたが、札と光を離す決まり（R596）に反すると確認役が挙げたので元に戻した",
+  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n挙がった5件はどれも前に決めた形だったので、ゲームは変えていない\nソラの札を光に近づけかけたが、R596 の決まりに反するので戻した",
+  "result": "pass",
+  "shots": [
+   "shots/2194/mobile-02-mode-select.jpg",
+   "shots/2194/mobile-20-custom-og-settings.jpg",
+   "shots/2194/mobile-36-chapter-2-play.jpg",
+   "shots/2194/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f40e986",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51475209193"
  }
 ]
