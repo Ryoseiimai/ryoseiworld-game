@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T20:39:40.087Z",
-  "branch": "claude/autodev-20261219-0521-R1285",
-  "task": "R1285 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、直す価値の高い不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章で顔が灰色の人は、数字に気を取られた人の3章用の絵（numberperson）。縦長の画面の下の平らな色は、地図の外の余白",
-  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n直す価値の高い不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1984/mobile-02-mode-select.jpg",
-   "shots/1984/mobile-20-custom-og-settings.jpg",
-   "shots/1984/mobile-36-chapter-2-play.jpg",
-   "shots/1984/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "93c253d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50382367509"
- },
- {
   "at": "2026-12-18T20:51:17.005Z",
   "branch": "claude/autodev-20261219-0540-R1286",
   "task": "R1286 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1285 と同じ通し（ゲームは変えていない）を使った。ソラの名札が小さく見えるのは、スマホの写真が 540 の画面を 390 に縮めたため（soraTag はゲームの中で24px）。ボス戦の上下の黒い帯は、540x960 の画面を縦長のスマホに収めた余白",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fa1e28d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51545904599"
+ },
+ {
+  "at": "2026-12-24T09:00:26.208Z",
+  "branch": "claude/autodev-20261224-1741-R1484",
+  "task": "R1484 全章のスクショ166枚を通し直し、確認役が横長とスマホの画面のボス戦と戦いの26枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING の左上の白い「C」はボスの絵の窓の帯の模様、戦いの背景の建物が端で切れるのは飾りなので変えない",
+  "summary": "確認役が横長とスマホの画面のボス戦と戦いの26枚を見た\n新しい不具合は無く、ゲームは変えていない\n同じ起動の前の件で、確認役が正方形の画面27枚を見た（R1483）",
+  "result": "pass",
+  "shots": [
+   "shots/2207/mobile-02-mode-select.jpg",
+   "shots/2207/mobile-20-custom-og-settings.jpg",
+   "shots/2207/mobile-36-chapter-2-play.jpg",
+   "shots/2207/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e97952f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51548925941"
  }
 ]
