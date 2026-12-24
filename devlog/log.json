@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T14:00:25.296Z",
-  "branch": "claude/autodev-20261218-2247-R1274",
-  "task": "R1274 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1273 と同じ通し（ゲームは変えていない）を使った。パソコンの画面でもカテイノジジョウが白っぽく写ったのは、攻撃が当たった時の光（R1262 と同じ）。倒した敵の文はどれも「おとなしくなった」だった",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない\nスクショは前の件と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/1971/mobile-02-mode-select.jpg",
-   "shots/1971/mobile-20-custom-og-settings.jpg",
-   "shots/1971/mobile-36-chapter-2-play.jpg",
-   "shots/1971/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "43e3dee",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50308549919"
- },
- {
   "at": "2026-12-18T14:41:49.177Z",
   "branch": "claude/autodev-20261218-2321-R1275",
   "task": "R1275 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。最初の戦いが HP 30/60 で始まるのは、回復を見せるためにわざと減らした作り（v5/index.html の naming）。目標の矢印が ↑ と → に分かれるのは R1202 の作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f40e986",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51475209193"
+ },
+ {
+  "at": "2026-12-24T01:58:01.851Z",
+  "branch": "claude/autodev-20261224-1021-R1473",
+  "task": "R1473 BUG KING 戦で、道の上の光の輪がボスの下にだけあり、何の印か分からなかったのを直した。浮いている主人公の真下の道にも、同じ影と水色の輪を出す。高く浮くほど小さく薄くする。前と後は docs/shots/R1473。確認役が挙げた部屋の下の帯（R1470）、ネオンの札と守護霊（R1462）、戦いの窓（R758）は前に決めた形なので変えていない",
+  "summary": "全章のスクショ166枚を通し、確認役が5件を挙げた\nBUG KING 戦で、主人公の真下の道にもボスと同じ影と輪を出した\nほかの4件は前に決めた形だったので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2195/mobile-02-mode-select.jpg",
+   "shots/2195/mobile-20-custom-og-settings.jpg",
+   "shots/2195/mobile-36-chapter-2-play.jpg",
+   "shots/2195/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "74401fb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51485352328"
  }
 ]
