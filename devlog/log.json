@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T16:39:41.117Z",
-  "branch": "claude/autodev-20261219-0121-R1278",
-  "task": "R1278 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING の頭の青い帯と赤い×は古いパソコンの窓を思わせるが、どこにでもある窓の形で、ロゴや名前は無いので変えない。倒した敵の文はどれも「おとなしくなった」だった",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1976/mobile-02-mode-select.jpg",
-   "shots/1976/mobile-20-custom-og-settings.jpg",
-   "shots/1976/mobile-36-chapter-2-play.jpg",
-   "shots/1976/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "7ce68c9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50338514880"
- },
- {
   "at": "2026-12-18T16:53:50.186Z",
   "branch": "claude/autodev-20261219-0140-R1279",
   "task": "R1279 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1278 と同じ通し（ゲームは変えていない）を使った。呼び出しの演出中に主人公の HP の札が薄いのは、操作を止めている間の表示（v5/index.html の casting、R1271 と同じ）。武器の名前は SPEC_V7_MANABU.md の表どおり",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "405ed51",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51503689536"
+ },
+ {
+  "at": "2026-12-24T04:46:18.629Z",
+  "branch": "claude/autodev-20261224-1321-R1477",
+  "task": "R1477 全章のスクショ165枚を通し直し、確認役がスマホと正方形の地図・章の始まり・メニュー・戦いの44枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。一番大きいと挙がった灰色の守護霊とノイズの見分けにくさは R388 で今井さんか司令塔の判断待ちなので変えない。きずなの窓の「▼ 続き」は押すと下へ送るボタン（R838）、ネオンの歩道の黒い敵は明るい歩道の上で見えている",
+  "summary": "全章のスクショ165枚を通し直し、確認役が地図・章・メニュー・戦いを見た\n新しい不具合は無く、ゲームは変えていない\n守護霊とノイズの見分けにくさは R388 の判断待ちなので変えなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2200/mobile-02-mode-select.jpg",
+   "shots/2200/mobile-20-custom-og-settings.jpg",
+   "shots/2200/mobile-36-chapter-2-play.jpg",
+   "shots/2200/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "94d2b89",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51510384644"
  }
 ]
