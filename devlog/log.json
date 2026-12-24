@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T01:43:26.337Z",
-  "branch": "claude/autodev-20261219-1021-R1294",
-  "task": "R1294 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウが姿より先に話すのは、どのボスも最初の一枚では画面に出ていない登場の作り（v5/js/shooter.js の lines.intro）",
-  "summary": "全章を通し直し、166枚のスクショを撮った（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1996/mobile-02-mode-select.jpg",
-   "shots/1996/mobile-20-custom-og-settings.jpg",
-   "shots/1996/mobile-36-chapter-2-play.jpg",
-   "shots/1996/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f567085",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50426022544"
- },
- {
   "at": "2026-12-19T01:56:02.350Z",
   "branch": "claude/autodev-20261219-1043-R1295",
   "task": "R1295 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1294 と同じ通し（ゲームは変えていない）を使った。きずなが深まった後の「ifバリア」の文が写っていないのは、写真が1行目で撮る作りのため。その文は tools/test_v5.cjs で確かめている",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b4215d6",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51625406369"
+ },
+ {
+  "at": "2026-12-24T16:53:45.238Z",
+  "branch": "claude/autodev-20261225-0143-R1494",
+  "task": "R1494 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1493 と同じ通し（ゲームは変えていない）を使った。挙がった所は前の件で決めた作りだった",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない\nスクショは R1493 と同じ通しを使った（ゲームは変えていないため）",
+  "result": "pass",
+  "shots": [
+   "shots/2218/mobile-02-mode-select.jpg",
+   "shots/2218/mobile-20-custom-og-settings.jpg",
+   "shots/2218/mobile-36-chapter-2-play.jpg",
+   "shots/2218/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "962506b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51627495781"
  }
 ]
