@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T00:38:54.990Z",
-  "branch": "claude/autodev-20261219-0921-R1292",
-  "task": "R1292 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。通しのタイトルに「アニメを見る」が無いのは、アニメのアドレスが空の間は出さない作り。外の画面の写真だけは仮のアドレスを入れて撮っている（v5/js/outgame.js の withBothLinks）",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1993/mobile-02-mode-select.jpg",
-   "shots/1993/mobile-20-custom-og-settings.jpg",
-   "shots/1993/mobile-36-chapter-2-play.jpg",
-   "shots/1993/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "537804a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50418338375"
- },
- {
   "at": "2026-12-19T00:52:42.676Z",
   "branch": "claude/autodev-20261219-0941-R1293",
   "task": "R1293 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1292 と同じ通し（ゲームは変えていない）を使った。町や部屋の人のそばの灰色のもやは、仲良し度が低い間の守護霊の絵で、ノイズの敵ではない（v5/index.html の drawSpirits）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e67def5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51605777342"
+ },
+ {
+  "at": "2026-12-24T15:41:21.152Z",
+  "branch": "claude/autodev-20261225-0021-R1492",
+  "task": "R1492 全章のスクショ166枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウ戦でボスの左の白い丸は主人公の弾が当たった時の光",
+  "summary": "確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2216/mobile-02-mode-select.jpg",
+   "shots/2216/mobile-20-custom-og-settings.jpg",
+   "shots/2216/mobile-36-chapter-2-play.jpg",
+   "shots/2216/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "738474c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51615012335"
  }
 ]
