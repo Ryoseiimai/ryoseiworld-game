@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-18T18:57:31.089Z",
-  "branch": "claude/autodev-20261219-0345-R1283",
-  "task": "R1283 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1282 と同じ通し（ゲームは変えていない）を使った。同じ HP なのに目標の矢印が ↑ と → に分かれるのは、主人公の位置で向きを決める作り（v5/index.html の arrowTo、R1275 と同じ）",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1282 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/1982/mobile-02-mode-select.jpg",
-   "shots/1982/mobile-20-custom-og-settings.jpg",
-   "shots/1982/mobile-36-chapter-2-play.jpg",
-   "shots/1982/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "242ae35",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50364316151"
- },
- {
   "at": "2026-12-18T19:41:26.842Z",
   "branch": "claude/autodev-20261219-0421-R1284",
   "task": "R1284 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの写真で主人公がタイトルの道にいないのは、キックボードで横切る途中を撮ったため。章の札の「続く」が3行目にあるのは、見出しをわざと改行する作り（R350）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "beb96f1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51536494197"
+ },
+ {
+  "at": "2026-12-24T07:59:39.513Z",
+  "branch": "claude/autodev-20261224-1640-R1482",
+  "task": "R1482 全章のスクショ166枚を通し直し、確認役が横長の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの左の端でおばけが半分切れるのはカメラの端、2章で矢印と逆に歩くのは撮る手順の歩き方なので変えない",
+  "summary": "全章のスクショ166枚を通し直し、確認役が横長の画面18枚を見た\n新しい不具合は無く、ゲームは変えていない\n同じ起動の前の件で、確認役がスマホの画面18枚を見た（R1481）",
+  "result": "pass",
+  "shots": [
+   "shots/2205/mobile-02-mode-select.jpg",
+   "shots/2205/mobile-20-custom-og-settings.jpg",
+   "shots/2205/mobile-36-chapter-2-play.jpg",
+   "shots/2205/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d9c2ea3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51539083542"
  }
 ]
