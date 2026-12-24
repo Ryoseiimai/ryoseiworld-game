@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T06:40:40.590Z",
-  "branch": "claude/autodev-20261219-1521-R1300",
-  "task": "R1300 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルで主人公が左の端で切れかけて見えるのは、走って入ってくる途中の一枚のため（R914）",
-  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2002/mobile-02-mode-select.jpg",
-   "shots/2002/mobile-20-custom-og-settings.jpg",
-   "shots/2002/mobile-36-chapter-2-play.jpg",
-   "shots/2002/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6c8ee44",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50454691994"
- },
- {
   "at": "2026-12-19T06:56:49.261Z",
   "branch": "claude/autodev-20261219-1543-R1301",
   "task": "R1301 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1300 と同じ通し（ゲームは変えていない）を使った。章の始まりの写真に章のカードが写らないのは、撮るための章の呼び出し（v5/index.html の debugStartChapter）がカードを出さない作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ab94321",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51661689089"
+ },
+ {
+  "at": "2026-12-24T21:41:50.135Z",
+  "branch": "claude/autodev-20261225-0621-R1500",
+  "task": "R1500 全章のスクショ166枚を通し直し、確認役がスマホの画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった所は R1298・R1471・R1483・R1484・R1490 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を撮り直し、通しにエラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2225/mobile-02-mode-select.jpg",
+   "shots/2225/mobile-20-custom-og-settings.jpg",
+   "shots/2225/mobile-36-chapter-2-play.jpg",
+   "shots/2225/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ca82438",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51670660699"
  }
 ]
