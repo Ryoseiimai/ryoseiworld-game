@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T19:42:07.549Z",
-  "branch": "claude/autodev-20261220-0421-R1322",
-  "task": "R1322 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。勝った時の文の枠に「次へ」の印が無いのは、勝った後は自動で進む作り（v5/index.html の win）なので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラー0）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2027/mobile-02-mode-select.jpg",
-   "shots/2027/mobile-20-custom-og-settings.jpg",
-   "shots/2027/mobile-36-chapter-2-play.jpg",
-   "shots/2027/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "91a0454",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50530284621"
- },
- {
   "at": "2026-12-19T19:57:08.045Z",
   "branch": "claude/autodev-20261220-0445-R1323",
   "task": "R1323 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1322 と同じ通し（ゲームは変えていない）を使った。パソコンのプロローグで会話の3行目と「Z / Enter / タップ」の間が狭いのは、重なってはいないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e7cecd1",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51786741233"
+ },
+ {
+  "at": "2026-12-25T13:45:28.111Z",
+  "branch": "claude/autodev-20261225-2221-R1522",
+  "task": "R1522 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R388・R640・R691・R695・R701・R1387・R1407 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2249/mobile-02-mode-select.jpg",
+   "shots/2249/mobile-20-custom-og-settings.jpg",
+   "shots/2249/mobile-36-chapter-2-play.jpg",
+   "shots/2249/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4298993",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51793233747"
  }
 ]
