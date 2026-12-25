@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T15:42:58.623Z",
-  "branch": "claude/autodev-20261220-0021-R1315",
-  "task": "R1315 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。守り霊の写真で道路に白い粒の帯が出るのは、数秒おきに一瞬出すノイズの演出（v5/index.html の drawNoise）",
-  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2019/mobile-02-mode-select.jpg",
-   "shots/2019/mobile-20-custom-og-settings.jpg",
-   "shots/2019/mobile-36-chapter-2-play.jpg",
-   "shots/2019/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "3873bfe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50505297550"
- },
- {
   "at": "2026-12-19T16:41:50.729Z",
   "branch": "claude/autodev-20261220-0121-R1316",
   "task": "R1316 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。記録の窓の「言葉を10個集めた（未達成）」は、実績の名前を達成の形で書き、まだの印を後ろに付ける作り（R419、v5/js/outgame.js の records）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3fa5b01",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51748001523"
+ },
+ {
+  "at": "2026-12-25T08:40:09.468Z",
+  "branch": "claude/autodev-20261225-1721-R1515",
+  "task": "R1515 全章のスクショ165枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R388・R640・R691・R695・R768 などで決めた作りだった",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がスマホの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2242/mobile-02-mode-select.jpg",
+   "shots/2242/mobile-20-custom-og-settings.jpg",
+   "shots/2242/mobile-36-chapter-2-play.jpg",
+   "shots/2242/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c96d073",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51755258630"
  }
 ]
