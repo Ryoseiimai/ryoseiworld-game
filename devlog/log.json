@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T01:56:00.725Z",
-  "branch": "claude/autodev-20261220-1044-R1334",
-  "task": "R1334 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1333 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウの「きのうの じぶんより すすんでる」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js の bursts）で、R1330 の BUG KING と同じ作りなので変えない",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nヒカクマオウの名札の無い台詞は決まったセリフなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2041/mobile-02-mode-select.jpg",
-   "shots/2041/mobile-20-custom-og-settings.jpg",
-   "shots/2041/mobile-36-chapter-2-play.jpg",
-   "shots/2041/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "62539fb",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50566703816"
- },
- {
   "at": "2026-12-20T02:41:40.023Z",
   "branch": "claude/autodev-20261220-1121-R1335",
   "task": "R1335 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。母のきずなが♥3で「次は♥5で新しい武器」と出て♥4を飛ばすのは、ごほうびのある次の♥を出す作り（v5/index.html の bondHint）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8659308",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51844575499"
+ },
+ {
+  "at": "2026-12-25T21:42:44.265Z",
+  "branch": "claude/autodev-20261226-0621-R1534",
+  "task": "R1534 全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R173・R631・R1282・R1298・R1310・R1490・R1491・R1508 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2263/mobile-02-mode-select.jpg",
+   "shots/2263/mobile-20-custom-og-settings.jpg",
+   "shots/2263/mobile-36-chapter-2-play.jpg",
+   "shots/2263/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d68a837",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51850858647"
  }
 ]
