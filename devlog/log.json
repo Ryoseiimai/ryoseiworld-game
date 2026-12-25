@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T12:40:44.380Z",
-  "branch": "claude/autodev-20261219-2121-R1309",
-  "task": "R1309 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。自分の部屋の出口の札だけ「← 外へ」なのは、階段の横に札を置くため矢印を横向きにした作り（R528）",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n部屋の出口の札だけ横向きの矢印なのは R528 の作りなので変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2012/mobile-02-mode-select.jpg",
-   "shots/2012/mobile-20-custom-og-settings.jpg",
-   "shots/2012/mobile-36-chapter-2-play.jpg",
-   "shots/2012/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "620d22b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50487664358"
- },
- {
   "at": "2026-12-19T13:05:45.279Z",
   "branch": "claude/autodev-20261219-2141-R1310",
   "task": "R1310 確認役がメニューとボス戦と戦いの45枚を見て、ボス戦の「BUG KING は焦りだした」の帯が上の台詞の枠と6pxしか離れず、ひと続きに見えるのを見つけた。間を14pxにした（v5/js/shooter.js の drawFieldTexts）。確かめを tools/test_v5.cjs に足した。前と後は desktop-45 で見比べた。ボスの行動の文におとなモードの漢字が無いのは、どのボスも同じで R349 の確かめがボスを外す作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "113b603",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51710332997"
+ },
+ {
+  "at": "2026-12-25T03:42:15.993Z",
+  "branch": "claude/autodev-20261225-1221-R1509",
+  "task": "R1509 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R1299・R1332・R1502 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2235/mobile-02-mode-select.jpg",
+   "shots/2235/mobile-20-custom-og-settings.jpg",
+   "shots/2235/mobile-36-chapter-2-play.jpg",
+   "shots/2235/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4e17de8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51717520728"
  }
 ]
