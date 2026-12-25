@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T11:44:02.366Z",
-  "branch": "claude/autodev-20261219-2021-R1307",
-  "task": "R1307 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。呼び出しの写真で敵が消えて見えるのは、仲間を主役にするため敵を薄くする作り（v5/index.html の castHide）",
-  "summary": "全章のスクショ165枚を通し直した（エラー無し）\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n呼び出しで敵が消えるのは仲間を主役にする作りなので変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2010/mobile-02-mode-select.jpg",
-   "shots/2010/mobile-20-custom-og-settings.jpg",
-   "shots/2010/mobile-36-chapter-2-play.jpg",
-   "shots/2010/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e9f471b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50482283634"
- },
- {
   "at": "2026-12-19T11:56:16.664Z",
   "branch": "claude/autodev-20261219-2044-R1308",
   "task": "R1308 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1307 と同じ通し（ゲームは変えていない）を使った。実績の「BUG KING を静めた」だけ「を」の前に空白があるのは、英字の名前と仮名を分ける書き方で、確かめ（tools/outgame_tests/achievement.cjs）もこの文を使う",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "64deb70",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51702033230"
+ },
+ {
+  "at": "2026-12-25T01:53:23.076Z",
+  "branch": "claude/autodev-20261225-1042-R1507",
+  "task": "R1507 確認役がスマホの画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1506 と同じ通し（ゲームは変えていない）を使った。字が小さく見えるのは R640 の判断待ち、ほかは R647・R1394・R1471 などで決めた作りだった",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは R1506 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2233/mobile-02-mode-select.jpg",
+   "shots/2233/mobile-20-custom-og-settings.jpg",
+   "shots/2233/mobile-36-chapter-2-play.jpg",
+   "shots/2233/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "90b5780",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51703785673"
  }
 ]
