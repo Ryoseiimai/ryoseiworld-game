@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T10:43:39.501Z",
-  "branch": "claude/autodev-20261219-1921-R1306",
-  "task": "R1306 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。きずなの窓で妹のごほうびだけ「へそくり」なのは、年下の妹がお小遣いを渡さないようにした作り（R936、v5/data/ch1.js の moneyWord）",
-  "summary": "全章のスクショ165枚を通し直した（エラー無し）\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\n妹の「へそくり」は R936 の作りなので変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2009/mobile-02-mode-select.jpg",
-   "shots/2009/mobile-20-custom-og-settings.jpg",
-   "shots/2009/mobile-36-chapter-2-play.jpg",
-   "shots/2009/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "589e28a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50476780984"
- },
- {
   "at": "2026-12-19T11:44:02.366Z",
   "branch": "claude/autodev-20261219-2021-R1307",
   "task": "R1307 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。呼び出しの写真で敵が消えて見えるのは、仲間を主役にするため敵を薄くする作り（v5/index.html の castHide）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2c96d9f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51695680008"
+ },
+ {
+  "at": "2026-12-25T01:39:02.155Z",
+  "branch": "claude/autodev-20261225-1021-R1506",
+  "task": "R1506 全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R631・R1298・R1490・R1499 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を撮り直し、通しにエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2232/mobile-02-mode-select.jpg",
+   "shots/2232/mobile-20-custom-og-settings.jpg",
+   "shots/2232/mobile-36-chapter-2-play.jpg",
+   "shots/2232/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "64deb70",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51702033230"
  }
 ]
