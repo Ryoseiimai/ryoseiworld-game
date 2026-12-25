@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T01:44:20.611Z",
-  "branch": "claude/autodev-20261220-1021-R1333",
-  "task": "R1333 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンと正方形の画面で24pxの字が18〜20pxに縮んで見えるのは、舞台を画面に合わせて縮める作り（v5/js/proto.js の scale）で、スマホの件（R640、判断待ち）と同じなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーは無かった）\n確認役が地図と1〜4章の始まりの48枚を見た\nパソコンで字が縮んで見えるのは R640 と同じなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2040/mobile-02-mode-select.jpg",
-   "shots/2040/mobile-20-custom-og-settings.jpg",
-   "shots/2040/mobile-36-chapter-2-play.jpg",
-   "shots/2040/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "93fd6fd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50565617011"
- },
- {
   "at": "2026-12-20T01:56:00.725Z",
   "branch": "claude/autodev-20261220-1044-R1334",
   "task": "R1334 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1333 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウの「きのうの じぶんより すすんでる」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js の bursts）で、R1330 の BUG KING と同じ作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1d85ad9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51838359825"
+ },
+ {
+  "at": "2026-12-25T20:48:51.435Z",
+  "branch": "claude/autodev-20261226-0521-R1533",
+  "task": "R1533 全章のスクショ166枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R502・R631・R846・R1282・R1298・R1338・R1394・R1490 などで決めた作りで、小さな字は R640 の判断待ちだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2261/mobile-02-mode-select.jpg",
+   "shots/2261/mobile-20-custom-og-settings.jpg",
+   "shots/2261/mobile-36-chapter-2-play.jpg",
+   "shots/2261/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8659308",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51844575499"
  }
 ]
