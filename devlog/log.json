@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T00:50:48.608Z",
-  "branch": "claude/autodev-20261220-0939-R1332",
-  "task": "R1332 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1331 と同じ通し（ゲームは変えていない）を使った。21のメニューに実績と戻るしか無いのは、外の画面の差し込み口だけを開いて撮る場面（v5/js/outgame.js の og-menu）で、本当のメニューは41で撮っているので変えない。実績の数が場面ごとに増えるのは、撮る順に実績が解けるためなので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n21のメニューが2つだけなのは撮るための場面なので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2038/mobile-02-mode-select.jpg",
-   "shots/2038/mobile-20-custom-og-settings.jpg",
-   "shots/2038/mobile-36-chapter-2-play.jpg",
-   "shots/2038/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9ba6941",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50560633611"
- },
- {
   "at": "2026-12-20T01:44:20.611Z",
   "branch": "claude/autodev-20261220-1021-R1333",
   "task": "R1333 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンと正方形の画面で24pxの字が18〜20pxに縮んで見えるのは、舞台を画面に合わせて縮める作り（v5/js/proto.js の scale）で、スマホの件（R640、判断待ち）と同じなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "884b856",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51836760119"
+ },
+ {
+  "at": "2026-12-25T19:53:33.812Z",
+  "branch": "claude/autodev-20261226-0442-R1532",
+  "task": "R1532 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1531 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R631・R1282・R1298・R1338・R1394・R1490・R1508 などで決めた作りだった",
+  "summary": "確認役がパソコンのボス戦と戦いの13枚を見た\nスクショは R1531 と同じ通しを使い、エラーは無かった\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2260/mobile-02-mode-select.jpg",
+   "shots/2260/mobile-20-custom-og-settings.jpg",
+   "shots/2260/mobile-36-chapter-2-play.jpg",
+   "shots/2260/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "1d85ad9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51838359825"
  }
 ]
