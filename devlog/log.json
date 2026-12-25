@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T23:53:09.628Z",
-  "branch": "claude/autodev-20261220-0840-R1330",
-  "task": "R1330 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1329 と同じ通し（ゲームは変えていない）を使った。BUG KING の上の枠の「// あとで直す」に名札が無いのは、HP が減った時に言う決まったセリフ（v5/js/shooter.js と v5/data/ch1.js）なので変えない",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nBUG KING の「// あとで直す」はセリフの作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2036/mobile-02-mode-select.jpg",
-   "shots/2036/mobile-20-custom-og-settings.jpg",
-   "shots/2036/mobile-36-chapter-2-play.jpg",
-   "shots/2036/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6fc8304",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50555085449"
- },
- {
   "at": "2026-12-20T00:38:36.088Z",
   "branch": "claude/autodev-20261220-0921-R1331",
   "task": "R1331 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの町の画面で右下の「話す」ボタンが近くの子どもの絵に少しかかるのは、押す場所を画面の隅に固定する作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1fc2401",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51822429949"
+ },
+ {
+  "at": "2026-12-25T18:42:18.541Z",
+  "branch": "claude/autodev-20261226-0321-R1530",
+  "task": "R1530 全章のスクショ165枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R388・R640・R691・R701・R1387・R1407 などで決めた作りだった",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がスマホの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2258/mobile-02-mode-select.jpg",
+   "shots/2258/mobile-20-custom-og-settings.jpg",
+   "shots/2258/mobile-36-chapter-2-play.jpg",
+   "shots/2258/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a920331",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51829462046"
  }
 ]
