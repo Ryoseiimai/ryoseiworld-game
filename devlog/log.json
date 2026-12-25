@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T00:38:36.088Z",
-  "branch": "claude/autodev-20261220-0921-R1331",
-  "task": "R1331 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの町の画面で右下の「話す」ボタンが近くの子どもの絵に少しかかるのは、押す場所を画面の隅に固定する作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2037/mobile-02-mode-select.jpg",
-   "shots/2037/mobile-20-custom-og-settings.jpg",
-   "shots/2037/mobile-36-chapter-2-play.jpg",
-   "shots/2037/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "1efcd45",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50559488377"
- },
- {
   "at": "2026-12-20T00:50:48.608Z",
   "branch": "claude/autodev-20261220-0939-R1332",
   "task": "R1332 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1331 と同じ通し（ゲームは変えていない）を使った。21のメニューに実績と戻るしか無いのは、外の画面の差し込み口だけを開いて撮る場面（v5/js/outgame.js の og-menu）で、本当のメニューは41で撮っているので変えない。実績の数が場面ごとに増えるのは、撮る順に実績が解けるためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a920331",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51829462046"
+ },
+ {
+  "at": "2026-12-25T19:41:47.843Z",
+  "branch": "claude/autodev-20261226-0421-R1531",
+  "task": "R1531 全章のスクショ166枚を通し直し、確認役が正方形の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R312・R388・R1353・R1407・R1409・R1505 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が正方形の画面の地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2259/mobile-02-mode-select.jpg",
+   "shots/2259/mobile-20-custom-og-settings.jpg",
+   "shots/2259/mobile-36-chapter-2-play.jpg",
+   "shots/2259/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "884b856",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51836760119"
  }
 ]
