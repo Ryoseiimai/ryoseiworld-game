@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T11:56:16.664Z",
-  "branch": "claude/autodev-20261219-2044-R1308",
-  "task": "R1308 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1307 と同じ通し（ゲームは変えていない）を使った。実績の「BUG KING を静めた」だけ「を」の前に空白があるのは、英字の名前と仮名を分ける書き方で、確かめ（tools/outgame_tests/achievement.cjs）もこの文を使う",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスクショは前の件と同じ通し（165枚・エラー無し）を使った\n実績の「BUG KING を」の空白は英字と仮名を分ける書き方なので変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2011/mobile-02-mode-select.jpg",
-   "shots/2011/mobile-20-custom-og-settings.jpg",
-   "shots/2011/mobile-36-chapter-2-play.jpg",
-   "shots/2011/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "addbdc7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50483471007"
- },
- {
   "at": "2026-12-19T12:40:44.380Z",
   "branch": "claude/autodev-20261219-2121-R1309",
   "task": "R1309 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。自分の部屋の出口の札だけ「← 外へ」なのは、階段の横に札を置くため矢印を横向きにした作り（R528）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "90b5780",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51703785673"
+ },
+ {
+  "at": "2026-12-25T02:46:38.662Z",
+  "branch": "claude/autodev-20261225-1121-R1508",
+  "task": "R1508 全章のスクショ166枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ヒカクマオウ戦だけ始めからボスの台詞が出るのは演出の違いで、止まる・はみ出す所は無い",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が正方形のボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2234/mobile-02-mode-select.jpg",
+   "shots/2234/mobile-20-custom-og-settings.jpg",
+   "shots/2234/mobile-36-chapter-2-play.jpg",
+   "shots/2234/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "113b603",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51710332997"
  }
 ]
