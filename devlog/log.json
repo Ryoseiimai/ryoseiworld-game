@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T14:40:29.307Z",
-  "branch": "claude/autodev-20261219-2321-R1313",
-  "task": "R1313 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ミナモの看板の字が右の柱に近いのは、板を広げられず字を4px詰めて中央に置いた作り（R524、v5/data/ch2.js の minamo_sign）なので変えない",
-  "summary": "全章のスクショ166枚を通し直した（通しと手元の確認にエラーなし）\n確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nミナモの看板の字が柱に近いのは R524 の作りなので変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2017/mobile-02-mode-select.jpg",
-   "shots/2017/mobile-20-custom-og-settings.jpg",
-   "shots/2017/mobile-36-chapter-2-play.jpg",
-   "shots/2017/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "dbefa2b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50499205177"
- },
- {
   "at": "2026-12-19T14:54:25.024Z",
   "branch": "claude/autodev-20261219-2341-R1314",
   "task": "R1314 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1313 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の半分の写真で本音の台詞と口ぐせの吹き出しが同時に出るのは、上の帯と吹き出しを別々に出す作り（v5/js/shooter.js の bursts）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d5c02b0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51733942495"
+ },
+ {
+  "at": "2026-12-25T06:48:13.239Z",
+  "branch": "claude/autodev-20261225-1521-R1513",
+  "task": "R1513 全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R1490・R1491・R1508 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2240/mobile-02-mode-select.jpg",
+   "shots/2240/mobile-20-custom-og-settings.jpg",
+   "shots/2240/mobile-36-chapter-2-play.jpg",
+   "shots/2240/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7e33b69",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51740634460"
  }
 ]
