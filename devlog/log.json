@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T18:43:32.990Z",
-  "branch": "claude/autodev-20261220-0321-R1320",
-  "task": "R1320 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。撮るためのメニューの写真にチャレンジが無いのは、撮る場面（v5/index.html の 'menu'）が外の画面の行だけでメニューを作るためで、本物のメニューには出るので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2024/mobile-02-mode-select.jpg",
-   "shots/2024/mobile-20-custom-og-settings.jpg",
-   "shots/2024/mobile-36-chapter-2-play.jpg",
-   "shots/2024/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "3e3efe2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50524204306"
- },
- {
   "at": "2026-12-19T18:58:34.184Z",
   "branch": "claude/autodev-20261220-0344-R1321",
   "task": "R1321 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1320 と同じ通し（ゲームは変えていない）を使った。3章の横長の写真で街灯の柱を白い粒の帯が横切るのは、BUG KING を静めるまで町に流す静電気の帯の演出（v5/index.html の drawNoise）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b080a2d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51778711635"
+ },
+ {
+  "at": "2026-12-25T12:39:05.626Z",
+  "branch": "claude/autodev-20261225-2121-R1520",
+  "task": "R1520 全章のスクショ165枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R886・R1312・R1332・R884 などで決めた作りだった",
+  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2247/mobile-02-mode-select.jpg",
+   "shots/2247/mobile-20-custom-og-settings.jpg",
+   "shots/2247/mobile-36-chapter-2-play.jpg",
+   "shots/2247/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3736286",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51785157903"
  }
 ]
