@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T13:41:13.819Z",
-  "branch": "claude/autodev-20261219-2221-R1311",
-  "task": "R1311 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。町の地図で「話す」ボタンが子どもの絵に重なるのは、ボタンが地図の上に浮く作りなので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、通しと手元の確認も通った",
-  "result": "pass",
-  "shots": [
-   "shots/2015/mobile-02-mode-select.jpg",
-   "shots/2015/mobile-20-custom-og-settings.jpg",
-   "shots/2015/mobile-36-chapter-2-play.jpg",
-   "shots/2015/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "a4dfd50",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50493339695"
- },
- {
   "at": "2026-12-19T13:56:50.995Z",
   "branch": "claude/autodev-20261219-2243-R1312",
   "task": "R1312 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1311 と同じ通し（ゲームは変えていない）を使った。タイトルの実績が5/12でメニューが7/12なのは、撮るための場面が記録を保存せず、タイトルは保存から数えるため（v5/index.html の save）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "244a25f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51724963457"
+ },
+ {
+  "at": "2026-12-25T05:41:25.083Z",
+  "branch": "claude/autodev-20261225-1421-R1511",
+  "task": "R1511 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R1304・R1327・R1335・R1376 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役が正方形のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2237/mobile-02-mode-select.jpg",
+   "shots/2237/mobile-20-custom-og-settings.jpg",
+   "shots/2237/mobile-36-chapter-2-play.jpg",
+   "shots/2237/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "25776d8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51732368625"
  }
 ]
