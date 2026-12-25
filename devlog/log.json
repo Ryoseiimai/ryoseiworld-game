@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T17:43:31.377Z",
-  "branch": "claude/autodev-20261220-0221-R1318",
-  "task": "R1318 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札の字が小さく見えるのは、v5/index.html の文字の大きさが24px以上で決まりどおりなので変えない",
-  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2022/mobile-02-mode-select.jpg",
-   "shots/2022/mobile-20-custom-og-settings.jpg",
-   "shots/2022/mobile-36-chapter-2-play.jpg",
-   "shots/2022/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "0e92ab4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50517817141"
- },
- {
   "at": "2026-12-19T17:55:11.017Z",
   "branch": "claude/autodev-20261220-0244-R1319",
   "task": "R1319 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1318 と同じ通し（ゲームは変えていない）を使った。HP のひとこと「0になると倒れる」は主人公たちの体力の説明で、敵の言い方の決まりには当たらないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0db79cb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51764906271"
+ },
+ {
+  "at": "2026-12-25T10:43:57.029Z",
+  "branch": "claude/autodev-20261225-1921-R1518",
+  "task": "R1518 全章のスクショ165枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R1312・R1332・R1395・R1423 などで決めた作りだった",
+  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2245/mobile-02-mode-select.jpg",
+   "shots/2245/mobile-20-custom-og-settings.jpg",
+   "shots/2245/mobile-36-chapter-2-play.jpg",
+   "shots/2245/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "beac6e8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51771297242"
  }
 ]
