@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T09:49:10.561Z",
-  "branch": "claude/autodev-20261219-1821-R1305",
-  "task": "R1305 確認役が地図と1〜4章の始まりの48枚を見て、3章に着いた時に右端でノイズが半分切れて写るのを見つけた。そのノイズ（v5/data/ch3.js の nz2）を2マス東へ動かし、着いた画面に入らないようにした。確かめを tools/test_v5.cjs に足した。前は mobile-37 の右端に半分の敵、後は写らない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\n3章に着いた画面の右端で半分切れていたノイズを2マス東へ動かした\n切れて写らない確かめを足し、通しと手元の確認は通った",
-  "result": "pass",
-  "shots": [
-   "shots/2008/mobile-02-mode-select.jpg",
-   "shots/2008/mobile-20-custom-og-settings.jpg",
-   "shots/2008/mobile-36-chapter-2-play.jpg",
-   "shots/2008/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "21454b7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50471656733"
- },
- {
   "at": "2026-12-19T10:43:39.501Z",
   "branch": "claude/autodev-20261219-1921-R1306",
   "task": "R1306 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。きずなの窓で妹のごほうびだけ「へそくり」なのは、年下の妹がお小遣いを渡さないようにした作り（R936、v5/data/ch1.js の moneyWord）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8999406",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51694044247"
+ },
+ {
+  "at": "2026-12-25T00:52:37.480Z",
+  "branch": "claude/autodev-20261225-0939-R1505",
+  "task": "R1505 確認役が正方形の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1504 と同じ通し（ゲームは変えていない）を使った。妹のきずなが「次は♥4」なのは ch1.js でごほうびを♥2と♥4に決めた作り、ノイズの玉が人に重なるのは歩き回る敵の位置",
+  "summary": "確認役が正方形の地図・章の始まり・メニューの18枚を見た\nスクショは R1504 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2231/mobile-02-mode-select.jpg",
+   "shots/2231/mobile-20-custom-og-settings.jpg",
+   "shots/2231/mobile-36-chapter-2-play.jpg",
+   "shots/2231/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2c96d9f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51695680008"
  }
 ]
