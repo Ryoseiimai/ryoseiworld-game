@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T13:05:45.279Z",
-  "branch": "claude/autodev-20261219-2141-R1310",
-  "task": "R1310 確認役がメニューとボス戦と戦いの45枚を見て、ボス戦の「BUG KING は焦りだした」の帯が上の台詞の枠と6pxしか離れず、ひと続きに見えるのを見つけた。間を14pxにした（v5/js/shooter.js の drawFieldTexts）。確かめを tools/test_v5.cjs に足した。前と後は desktop-45 で見比べた。ボスの行動の文におとなモードの漢字が無いのは、どのボスも同じで R349 の確かめがボスを外す作りなので変えない",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\nボス戦の知らせの帯と上の台詞の枠の間を6pxから14pxに広げた\n確かめを tools/test_v5.cjs に足し、通しと手元の確認は通った",
-  "result": "pass",
-  "shots": [
-   "shots/2013/mobile-02-mode-select.jpg",
-   "shots/2013/mobile-20-custom-og-settings.jpg",
-   "shots/2013/mobile-36-chapter-2-play.jpg",
-   "shots/2013/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "671f01d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50489852206"
- },
- {
   "at": "2026-12-19T13:41:13.819Z",
   "branch": "claude/autodev-20261219-2221-R1311",
   "task": "R1311 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。町の地図で「話す」ボタンが子どもの絵に重なるのは、ボタンが地図の上に浮く作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4e17de8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51717520728"
+ },
+ {
+  "at": "2026-12-25T04:43:27.062Z",
+  "branch": "claude/autodev-20261225-1321-R1510",
+  "task": "R1510 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R914・R1332・R1360 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2236/mobile-02-mode-select.jpg",
+   "shots/2236/mobile-20-custom-og-settings.jpg",
+   "shots/2236/mobile-36-chapter-2-play.jpg",
+   "shots/2236/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "244a25f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51724963457"
  }
 ]
