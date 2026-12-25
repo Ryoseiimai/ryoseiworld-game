@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T03:41:55.916Z",
-  "branch": "claude/autodev-20261220-1221-R1337",
-  "task": "R1337 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章で光る看板の真横に立つと▼と金色の「調べる」が看板に向き、近くの人とどちらが相手か分かりにくいが、仕様どおりなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n3章の看板の横で話す相手が分かりにくい点は、仕様どおりなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2044/mobile-02-mode-select.jpg",
-   "shots/2044/mobile-20-custom-og-settings.jpg",
-   "shots/2044/mobile-36-chapter-2-play.jpg",
-   "shots/2044/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "46acb22",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50576109758"
- },
- {
   "at": "2026-12-20T03:55:59.346Z",
   "branch": "claude/autodev-20261220-1242-R1338",
   "task": "R1338 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1337 と同じ通し（ゲームは変えていない）を使った。勝った後の自販機と BUG KING が怒り顔の絵のままなのは、同じ絵を灰色にして Zzz を付けて静まったことを見せる作りで、新しい絵が要るので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e39fe02",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51858116180"
+ },
+ {
+  "at": "2026-12-25T23:44:42.146Z",
+  "branch": "claude/autodev-20261226-0821-R1537",
+  "task": "R1537 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった灰色のもやは R1423、ほかは R1304・R1312・R1332・R1376・R409 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n灰色のもやは守護霊の3段階の見せ方で、決めた作りだった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2266/mobile-02-mode-select.jpg",
+   "shots/2266/mobile-20-custom-og-settings.jpg",
+   "shots/2266/mobile-36-chapter-2-play.jpg",
+   "shots/2266/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "be07633",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51864982807"
  }
 ]
