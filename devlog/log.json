@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T14:54:25.024Z",
-  "branch": "claude/autodev-20261219-2341-R1314",
-  "task": "R1314 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1313 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の半分の写真で本音の台詞と口ぐせの吹き出しが同時に出るのは、上の帯と吹き出しを別々に出す作り（v5/js/shooter.js の bursts）なので変えない",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（スクショは R1313 の通しを使った）\n本音と口ぐせが同時に出るのは作りどおりと判断した",
-  "result": "pass",
-  "shots": [
-   "shots/2018/mobile-02-mode-select.jpg",
-   "shots/2018/mobile-20-custom-og-settings.jpg",
-   "shots/2018/mobile-36-chapter-2-play.jpg",
-   "shots/2018/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "53b48d4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50500468222"
- },
- {
   "at": "2026-12-19T15:42:58.623Z",
   "branch": "claude/autodev-20261220-0021-R1315",
   "task": "R1315 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。守り霊の写真で道路に白い粒の帯が出るのは、数秒おきに一瞬出すノイズの演出（v5/index.html の drawNoise）",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7e33b69",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51740634460"
+ },
+ {
+  "at": "2026-12-25T07:43:16.573Z",
+  "branch": "claude/autodev-20261225-1621-R1514",
+  "task": "R1514 全章のスクショ166枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R872・R1298・R1490・R1491・R1508 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2241/mobile-02-mode-select.jpg",
+   "shots/2241/mobile-20-custom-og-settings.jpg",
+   "shots/2241/mobile-36-chapter-2-play.jpg",
+   "shots/2241/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3fa5b01",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51748001523"
  }
 ]
