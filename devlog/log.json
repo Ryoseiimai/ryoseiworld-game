@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T17:55:11.017Z",
-  "branch": "claude/autodev-20261220-0244-R1319",
-  "task": "R1319 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1318 と同じ通し（ゲームは変えていない）を使った。HP のひとこと「0になると倒れる」は主人公たちの体力の説明で、敵の言い方の決まりには当たらないので変えない",
-  "summary": "確認役がタイトルとカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nスクショは R1318 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/2023/mobile-02-mode-select.jpg",
-   "shots/2023/mobile-20-custom-og-settings.jpg",
-   "shots/2023/mobile-36-chapter-2-play.jpg",
-   "shots/2023/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "5f64ee1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50519241715"
- },
- {
   "at": "2026-12-19T18:43:32.990Z",
   "branch": "claude/autodev-20261220-0321-R1320",
   "task": "R1320 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。撮るためのメニューの写真にチャレンジが無いのは、撮る場面（v5/index.html の 'menu'）が外の画面の行だけでメニューを作るためで、本物のメニューには出るので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "beac6e8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51771297242"
+ },
+ {
+  "at": "2026-12-25T11:47:20.789Z",
+  "branch": "claude/autodev-20261225-2021-R1519",
+  "task": "R1519 全章のスクショ165枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R884・R1259・R1304・R1376・R1448 などで決めた作りだった",
+  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2246/mobile-02-mode-select.jpg",
+   "shots/2246/mobile-20-custom-og-settings.jpg",
+   "shots/2246/mobile-36-chapter-2-play.jpg",
+   "shots/2246/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b080a2d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51778711635"
  }
 ]
