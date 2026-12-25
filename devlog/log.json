@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T08:56:01.008Z",
-  "branch": "claude/autodev-20261219-1743-R1304",
-  "task": "R1304 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1303 と同じ通し（ゲームは変えていない）を使った。2章の終わりの札の上に1章の町が見えるのは、撮るための札（v5/index.html の chapter-card）をタイトルの町から呼ぶため。遊ぶ時は2章の地図の上に出る",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\nスクショは R1303 と同じ通しを使った\n新しい不具合は無かったので、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2007/mobile-02-mode-select.jpg",
-   "shots/2007/mobile-20-custom-og-settings.jpg",
-   "shots/2007/mobile-36-chapter-2-play.jpg",
-   "shots/2007/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "1fdd2c1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50466971392"
- },
- {
   "at": "2026-12-19T09:49:10.561Z",
   "branch": "claude/autodev-20261219-1821-R1305",
   "task": "R1305 確認役が地図と1〜4章の始まりの48枚を見て、3章に着いた時に右端でノイズが半分切れて写るのを見つけた。そのノイズ（v5/data/ch3.js の nz2）を2マス東へ動かし、着いた画面に入らないようにした。確かめを tools/test_v5.cjs に足した。前は mobile-37 の右端に半分の敵、後は写らない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "484e286",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51686775024"
+ },
+ {
+  "at": "2026-12-25T00:38:16.814Z",
+  "branch": "claude/autodev-20261225-0921-R1504",
+  "task": "R1504 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューにチャレンジが無いのは R1376、2章の終わりの札の上の1章の町は R1304 の作り。会話の案内と状態の欄の文字は、元の画面で24px以上ある",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が正方形のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2230/mobile-02-mode-select.jpg",
+   "shots/2230/mobile-20-custom-og-settings.jpg",
+   "shots/2230/mobile-36-chapter-2-play.jpg",
+   "shots/2230/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8999406",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51694044247"
  }
 ]
