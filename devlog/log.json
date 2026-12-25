@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T19:57:08.045Z",
-  "branch": "claude/autodev-20261220-0445-R1323",
-  "task": "R1323 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1322 と同じ通し（ゲームは変えていない）を使った。パソコンのプロローグで会話の3行目と「Z / Enter / タップ」の間が狭いのは、重なってはいないので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\nスクショは R1322 と同じ通しを使った",
-  "result": "pass",
-  "shots": [
-   "shots/2028/mobile-02-mode-select.jpg",
-   "shots/2028/mobile-20-custom-og-settings.jpg",
-   "shots/2028/mobile-36-chapter-2-play.jpg",
-   "shots/2028/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c9855c4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50531729878"
- },
- {
   "at": "2026-12-19T20:38:59.769Z",
   "branch": "claude/autodev-20261220-0521-R1324",
   "task": "R1324 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。THE END の札の上に1章の町が見えるのは、撮るための札をタイトルの町から呼ぶためで、2章の終わりの札（R1304）と同じ作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4298993",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51793233747"
+ },
+ {
+  "at": "2026-12-25T13:59:12.513Z",
+  "branch": "claude/autodev-20261225-2247-R1523",
+  "task": "R1523 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1522 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R173・R1282・R1394・R1471・R1490・R1508 などで決めた作りだった",
+  "summary": "確認役がパソコンのボス戦と戦いの13枚を見た\nスクショは R1522 と同じ通しのものを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2250/mobile-02-mode-select.jpg",
+   "shots/2250/mobile-20-custom-og-settings.jpg",
+   "shots/2250/mobile-36-chapter-2-play.jpg",
+   "shots/2250/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5e28385",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51794927804"
  }
 ]
