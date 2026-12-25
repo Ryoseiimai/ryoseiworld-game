@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T02:53:06.139Z",
-  "branch": "claude/autodev-20261220-1141-R1336",
-  "task": "R1336 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1335 と同じ通し（ゲームは変えていない）を使った。2章を終えた札の上に1章の家とコンビニが見えるのは、THE END と同じ終わりの画面と背景を使う作り（v5/index.html の endingCard）なので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n2章を終えた札の上の1章の町は、終わりの画面と同じ作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2043/mobile-02-mode-select.jpg",
-   "shots/2043/mobile-20-custom-og-settings.jpg",
-   "shots/2043/mobile-36-chapter-2-play.jpg",
-   "shots/2043/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2b7018f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50571834343"
- },
- {
   "at": "2026-12-20T03:41:55.916Z",
   "branch": "claude/autodev-20261220-1221-R1337",
   "task": "R1337 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章で光る看板の真横に立つと▼と金色の「調べる」が看板に向き、近くの人とどちらが相手か分かりにくいが、仕様どおりなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ae0afd0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51852436370"
+ },
+ {
+  "at": "2026-12-25T22:45:46.036Z",
+  "branch": "claude/autodev-20261226-0721-R1536",
+  "task": "R1536 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった白い点線は町のノイズの帯で R175・R532・R578 で決めた作り、ほかは R1304・R1312・R1332・R1376・R1423 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n白い点線は町のノイズの帯で、決めた作りだった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2265/mobile-02-mode-select.jpg",
+   "shots/2265/mobile-20-custom-og-settings.jpg",
+   "shots/2265/mobile-36-chapter-2-play.jpg",
+   "shots/2265/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e39fe02",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51858116180"
  }
 ]
