@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T20:38:59.769Z",
-  "branch": "claude/autodev-20261220-0521-R1324",
-  "task": "R1324 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。THE END の札の上に1章の町が見えるのは、撮るための札をタイトルの町から呼ぶためで、2章の終わりの札（R1304）と同じ作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2029/mobile-02-mode-select.jpg",
-   "shots/2029/mobile-20-custom-og-settings.jpg",
-   "shots/2029/mobile-36-chapter-2-play.jpg",
-   "shots/2029/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "b3e9441",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50535894824"
- },
- {
   "at": "2026-12-19T20:52:46.100Z",
   "branch": "claude/autodev-20261220-0539-R1325",
   "task": "R1325 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1324 と同じ通し（ゲームは変えていない）を使った。スマホの写真で札の字が小さく見え、地図の下の端が見えるのは、舞台が縦長の画面で縮む件（R640、判断待ち）と同じなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "5e28385",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51794927804"
+ },
+ {
+  "at": "2026-12-25T14:40:48.512Z",
+  "branch": "claude/autodev-20261225-2321-R1524",
+  "task": "R1524 全章のスクショ166枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R1282・R1298・R1491・R1508 などで決めた作りだった",
+  "summary": "全章を通し直し、スクショ166枚にエラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2251/mobile-02-mode-select.jpg",
+   "shots/2251/mobile-20-custom-og-settings.jpg",
+   "shots/2251/mobile-36-chapter-2-play.jpg",
+   "shots/2251/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ad97847",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51800071014"
  }
 ]
