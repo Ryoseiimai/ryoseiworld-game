@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T21:40:52.732Z",
-  "branch": "claude/autodev-20261220-0621-R1326",
-  "task": "R1326 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューに「デバッグモード」が出るのは、Web 版だけで出してお金を動かさないテスト用の作り（v5/index.html の menu と openCheats）なので変えない",
-  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2031/mobile-02-mode-select.jpg",
-   "shots/2031/mobile-20-custom-og-settings.jpg",
-   "shots/2031/mobile-36-chapter-2-play.jpg",
-   "shots/2031/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "5cfec2d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50542242470"
- },
- {
   "at": "2026-12-19T22:39:07.649Z",
   "branch": "claude/autodev-20261220-0721-R1327",
   "task": "R1327 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンのタイトルで走る RYOSEI が左端で半分切れるのは、左から入ってくる途中で撮れたためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "aeeb1f3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51801750432"
+ },
+ {
+  "at": "2026-12-25T15:44:01.033Z",
+  "branch": "claude/autodev-20261226-0021-R1526",
+  "task": "R1526 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R640・R1299・R1312・R1332・R1395・R1423 などで決めた作りだった",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2254/mobile-02-mode-select.jpg",
+   "shots/2254/mobile-20-custom-og-settings.jpg",
+   "shots/2254/mobile-36-chapter-2-play.jpg",
+   "shots/2254/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "62bde8f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51807596256"
  }
 ]
