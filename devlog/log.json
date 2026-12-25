@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-19T13:56:50.995Z",
-  "branch": "claude/autodev-20261219-2243-R1312",
-  "task": "R1312 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1311 と同じ通し（ゲームは変えていない）を使った。タイトルの実績が5/12でメニューが7/12なのは、撮るための場面が記録を保存せず、タイトルは保存から数えるため（v5/index.html の save）",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（スクショは R1311 の通しを使った）\n実績の数の差は撮るための場面の作りと分かった",
-  "result": "pass",
-  "shots": [
-   "shots/2016/mobile-02-mode-select.jpg",
-   "shots/2016/mobile-20-custom-og-settings.jpg",
-   "shots/2016/mobile-36-chapter-2-play.jpg",
-   "shots/2016/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bd3b9a4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50494734139"
- },
- {
   "at": "2026-12-19T14:40:29.307Z",
   "branch": "claude/autodev-20261219-2321-R1313",
   "task": "R1313 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ミナモの看板の字が右の柱に近いのは、板を広げられず字を4px詰めて中央に置いた作り（R524、v5/data/ch2.js の minamo_sign）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "25776d8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51732368625"
+ },
+ {
+  "at": "2026-12-25T05:55:29.261Z",
+  "branch": "claude/autodev-20261225-1442-R1512",
+  "task": "R1512 確認役が正方形の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1511 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R388・R691・R695・R701 の判断待ちと、R1202・R1505 などで決めた作りだった",
+  "summary": "確認役が正方形の地図・章の始まり・メニューの18枚を見た\nスクショは R1511 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2238/mobile-02-mode-select.jpg",
+   "shots/2238/mobile-20-custom-og-settings.jpg",
+   "shots/2238/mobile-36-chapter-2-play.jpg",
+   "shots/2238/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d5c02b0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51733942495"
  }
 ]
