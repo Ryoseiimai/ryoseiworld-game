@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T11:43:26.617Z",
-  "branch": "claude/autodev-20261220-2021-R1350",
-  "task": "R1350 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの始まりで「ビート」のボタンが暗い写真と光る写真があるのは、拍に合わせて光る途中を撮った瞬間の差なので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2058/mobile-02-mode-select.jpg",
-   "shots/2058/mobile-20-custom-og-settings.jpg",
-   "shots/2058/mobile-36-chapter-2-play.jpg",
-   "shots/2058/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2723978",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50619677174"
- },
- {
   "at": "2026-12-20T11:58:43.941Z",
   "branch": "claude/autodev-20261220-2044-R1351",
   "task": "R1351 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1350 と同じ通し（ゲームは変えていない）を使った。パソコンの10で公園の上の道に砂嵐の帯が出るのは、顔と札を避けて出るノイズの帯を撮った瞬間（R621 と同じ）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fa0f11e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51934942476"
+ },
+ {
+  "at": "2026-12-26T10:54:52.220Z",
+  "branch": "claude/autodev-20261226-1941-R1550",
+  "task": "R1550 確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1549 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R473・R884・R1209・R1312・R1332・R1419・R1428 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンのタイトルからカスタム場面の24枚を見た\nスクショは R1549 と同じ通しを使った\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2283/mobile-02-mode-select.jpg",
+   "shots/2283/mobile-20-custom-og-settings.jpg",
+   "shots/2283/mobile-36-chapter-2-play.jpg",
+   "shots/2283/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "467fe36",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51936394631"
  }
 ]
