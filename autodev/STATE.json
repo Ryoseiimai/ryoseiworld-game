@@ -5,7 +5,7 @@
     "branch": "claude/autodev-20261226-1021-R1539",
     "attempts": 1,
     "conflicts": 0,
-    "retriggers": 0,
+    "retriggers": 1,
     "started_at": "2026-12-26T10:21:30+09:00"
   },
   "history": [
