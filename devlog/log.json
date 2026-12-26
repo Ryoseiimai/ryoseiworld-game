@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T12:55:44.277Z",
-  "branch": "claude/autodev-20261220-2144-R1353",
-  "task": "R1353 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1352 と同じ通し（ゲームは変えていない）を使った。スマホの3章で「ランク 86位」の札のしっぽが人の頭に触れるのは、その人のランクを示す吹き出し（R413）で文字は重なっていないので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2061/mobile-02-mode-select.jpg",
-   "shots/2061/mobile-20-custom-og-settings.jpg",
-   "shots/2061/mobile-36-chapter-2-play.jpg",
-   "shots/2061/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c0b9118",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50626955576"
- },
- {
   "at": "2026-12-20T13:44:30.541Z",
   "branch": "claude/autodev-20261220-2221-R1354",
   "task": "R1354 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューのデバッグモードは R51 で作ったもの、パソコンのボス戦で「ドラッグで動く」が先に出るのは R314 の決まりなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "9c67777",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51943081101"
+ },
+ {
+  "at": "2026-12-26T12:39:32.995Z",
+  "branch": "claude/autodev-20261226-2121-R1553",
+  "task": "R1553 全章のスクショ166枚を通し直し、確認役がパソコンの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R614・R649・R675・R695・R701・R868・R936 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、手元の確認にもエラーは無かった\n確認役がパソコンの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2286/mobile-02-mode-select.jpg",
+   "shots/2286/mobile-20-custom-og-settings.jpg",
+   "shots/2286/mobile-36-chapter-2-play.jpg",
+   "shots/2286/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fa04f6e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51947627623"
  }
 ]
