@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T13:44:30.541Z",
-  "branch": "claude/autodev-20261220-2221-R1354",
-  "task": "R1354 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューのデバッグモードは R51 で作ったもの、パソコンのボス戦で「ドラッグで動く」が先に出るのは R314 の決まりなので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2062/mobile-02-mode-select.jpg",
-   "shots/2062/mobile-20-custom-og-settings.jpg",
-   "shots/2062/mobile-36-chapter-2-play.jpg",
-   "shots/2062/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bdb5bca",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50631897279"
- },
- {
   "at": "2026-12-20T13:57:31.992Z",
   "branch": "claude/autodev-20261220-2245-R1355",
   "task": "R1355 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1354 と同じ通し（ゲームは変えていない）を使った。町で「話す」ボタンが町の人の足元に重なるのは、ボタンが画面の上に固定された操作の札で、人の顔や文字は隠れていないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fa04f6e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51947627623"
+ },
+ {
+  "at": "2026-12-26T13:57:03.416Z",
+  "branch": "claude/autodev-20261226-2221-R1554",
+  "task": "R1554 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R503・R614・R649・R695・R701・R868・R936 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、手元の確認にもエラーは無かった\n確認役がスマホの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2287/mobile-02-mode-select.jpg",
+   "shots/2287/mobile-20-custom-og-settings.jpg",
+   "shots/2287/mobile-36-chapter-2-play.jpg",
+   "shots/2287/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0a3ac15",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51954360402"
  }
 ]
