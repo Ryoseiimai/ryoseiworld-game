@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T09:37:44.761Z",
-  "branch": "claude/autodev-20261220-1821-R1347",
-  "task": "R1347 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。パソコンの9と10で主人公が同じ場所なのに目標の矢印が「↑」から「→」に変わるのは、ノイズが動いた分の差で、一番近いノイズを指す作りなので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2055/mobile-02-mode-select.jpg",
-   "shots/2055/mobile-20-custom-og-settings.jpg",
-   "shots/2055/mobile-36-chapter-2-play.jpg",
-   "shots/2055/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "3aaf3a5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50607612758"
- },
- {
   "at": "2026-12-20T09:54:11.516Z",
   "branch": "claude/autodev-20261220-1840-R1348",
   "task": "R1348 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1347 と同じ通し（ゲームは変えていない）を使った。実績の一覧で取れていない実績が「言葉を10個集めた（未達成）」と出るのは、☆と（未達成）の印で取れていないことを見せる作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f333954",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51921966368"
+ },
+ {
+  "at": "2026-12-26T09:42:15.617Z",
+  "branch": "claude/autodev-20261226-1821-R1547",
+  "task": "R1547 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R173・R557・R631・R648・R834・R846 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した。エラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2280/mobile-02-mode-select.jpg",
+   "shots/2280/mobile-20-custom-og-settings.jpg",
+   "shots/2280/mobile-36-chapter-2-play.jpg",
+   "shots/2280/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d4e1217",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51928640460"
  }
 ]
