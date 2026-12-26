@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T21:52:50.417Z",
-  "branch": "claude/autodev-20261221-0640-R1367",
-  "task": "R1367 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1366 と同じ通し（ゲームは変えていない）を使った。召喚の場面（08）で大きい画面だけ「ナオスライムを呼んだ！」と HP 30 なのは、HP が戻る前の一瞬を撮ったためで、きずなのメニュー（11・12）の目標の矢印が大きい画面だけ横向きなのも、撮った時の主人公の位置の違いなので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）\n画面ごとの違いは、撮った瞬間の違いだった",
-  "result": "pass",
-  "shots": [
-   "shots/2077/mobile-02-mode-select.jpg",
-   "shots/2077/mobile-20-custom-og-settings.jpg",
-   "shots/2077/mobile-36-chapter-2-play.jpg",
-   "shots/2077/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2214eae",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50683766809"
- },
- {
   "at": "2026-12-20T22:40:10.606Z",
   "branch": "claude/autodev-20261221-0721-R1368",
   "task": "R1368 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトル（15・16）の実績が「5 / 12」でメニュー（21）が「7 / 12」なのは、検証用の debugStartChapter が記録を消した後に撮るためで、本物の遊びでは起きないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "59fe2b8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52012510300"
+ },
+ {
+  "at": "2026-12-26T22:42:14.774Z",
+  "branch": "claude/autodev-20261227-0721-R1567",
+  "task": "R1567 全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R392・R502・R557・R621・R631・R846・R1330・R1394 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2302/mobile-02-mode-select.jpg",
+   "shots/2302/mobile-20-custom-og-settings.jpg",
+   "shots/2302/mobile-36-chapter-2-play.jpg",
+   "shots/2302/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "94d18b0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52018326186"
  }
 ]
