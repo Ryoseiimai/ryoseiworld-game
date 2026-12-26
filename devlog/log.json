@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T12:43:10.947Z",
-  "branch": "claude/autodev-20261220-2121-R1352",
-  "task": "R1352 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。実績の一覧が「言葉を40個集めた」の所で切れているのは、下の「▼続き」で送って読む作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーは無かった）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2060/mobile-02-mode-select.jpg",
-   "shots/2060/mobile-20-custom-og-settings.jpg",
-   "shots/2060/mobile-36-chapter-2-play.jpg",
-   "shots/2060/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "1f3eaaa",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50625707775"
- },
- {
   "at": "2026-12-20T12:55:44.277Z",
   "branch": "claude/autodev-20261220-2144-R1353",
   "task": "R1353 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1352 と同じ通し（ゲームは変えていない）を使った。スマホの3章で「ランク 86位」の札のしっぽが人の頭に触れるのは、その人のランクを示す吹き出し（R413）で文字は重なっていないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "45b10f9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51941632192"
+ },
+ {
+  "at": "2026-12-26T11:56:01.326Z",
+  "branch": "claude/autodev-20261226-2044-R1552",
+  "task": "R1552 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1551 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R473・R626・R825・R862・R882・R884・R886 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\nスクショは R1551 と同じ通しを使った\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2285/mobile-02-mode-select.jpg",
+   "shots/2285/mobile-20-custom-og-settings.jpg",
+   "shots/2285/mobile-36-chapter-2-play.jpg",
+   "shots/2285/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9c67777",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51943081101"
  }
 ]
