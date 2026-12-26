@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T21:39:47.064Z",
-  "branch": "claude/autodev-20261221-0621-R1366",
-  "task": "R1366 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ましかくの画面でボスの色が違うのは、弾が当たった時の白い点滅（v5/js/shooter.js の b.flash）を撮ったためで、メニューの「デバッグモード」は Playables 以外で出す作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2076/mobile-02-mode-select.jpg",
-   "shots/2076/mobile-20-custom-og-settings.jpg",
-   "shots/2076/mobile-36-chapter-2-play.jpg",
-   "shots/2076/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "dd2f947",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50682581573"
- },
- {
   "at": "2026-12-20T21:52:50.417Z",
   "branch": "claude/autodev-20261221-0640-R1367",
   "task": "R1367 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1366 と同じ通し（ゲームは変えていない）を使った。召喚の場面（08）で大きい画面だけ「ナオスライムを呼んだ！」と HP 30 なのは、HP が戻る前の一瞬を撮ったためで、きずなのメニュー（11・12）の目標の矢印が大きい画面だけ横向きなのも、撮った時の主人公の位置の違いなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "06b2716",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52011193274"
+ },
+ {
+  "at": "2026-12-26T21:49:56.490Z",
+  "branch": "claude/autodev-20261227-0638-R1566",
+  "task": "R1566 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1565 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R502・R615・R631・R1330・R1338・R1394 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは R1565 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2301/mobile-02-mode-select.jpg",
+   "shots/2301/mobile-20-custom-og-settings.jpg",
+   "shots/2301/mobile-36-chapter-2-play.jpg",
+   "shots/2301/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "59fe2b8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52012510300"
  }
 ]
