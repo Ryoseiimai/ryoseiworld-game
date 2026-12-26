@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T06:54:55.649Z",
-  "branch": "claude/autodev-20261220-1543-R1343",
-  "task": "R1343 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1342 と同じ通し（ゲームは変えていない）を使った。タイトルの案内「チャレンジも、ことばノートのおさらいもできるよ」の口調がくだけているのは、R409・R437 で決めた文（判断待ちの R490 と同じ所）なので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使った（エラーなし）\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2051/mobile-02-mode-select.jpg",
-   "shots/2051/mobile-20-custom-og-settings.jpg",
-   "shots/2051/mobile-36-chapter-2-play.jpg",
-   "shots/2051/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "434be1f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50592862109"
- },
- {
   "at": "2026-12-20T07:42:43.962Z",
   "branch": "claude/autodev-20261220-1622-R1344",
   "task": "R1344 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルを走る主人公が写真ごとに写ったり写らなかったりするのは、走っている途中を撮った瞬間の差（R1327 と同じ）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1c87d86",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51904407699"
+ },
+ {
+  "at": "2026-12-26T06:51:27.118Z",
+  "branch": "claude/autodev-20261226-1521-R1543",
+  "task": "R1543 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R168・R175・R626・R884・R1332・R1423・R1439 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2274/mobile-02-mode-select.jpg",
+   "shots/2274/mobile-20-custom-og-settings.jpg",
+   "shots/2274/mobile-36-chapter-2-play.jpg",
+   "shots/2274/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "498b870",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51910414369"
  }
 ]
