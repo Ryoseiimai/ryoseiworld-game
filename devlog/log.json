@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T06:43:26.024Z",
-  "branch": "claude/autodev-20261220-1521-R1342",
-  "task": "R1342 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。HPが半分の画面で75%の時の台詞が出ているのは、越えた区切りの台詞を順に出す作り（v5/js/shooter.js の burst）で、50%の分は後に出るので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2049/mobile-02-mode-select.jpg",
-   "shots/2049/mobile-20-custom-og-settings.jpg",
-   "shots/2049/mobile-36-chapter-2-play.jpg",
-   "shots/2049/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "cc6dc18",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50591744077"
- },
- {
   "at": "2026-12-20T06:54:55.649Z",
   "branch": "claude/autodev-20261220-1543-R1343",
   "task": "R1343 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1342 と同じ通し（ゲームは変えていない）を使った。タイトルの案内「チャレンジも、ことばノートのおさらいもできるよ」の口調がくだけているのは、R409・R437 で決めた文（判断待ちの R490 と同じ所）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7e252c3",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51902980455"
+ },
+ {
+  "at": "2026-12-26T05:51:50.309Z",
+  "branch": "claude/autodev-20261226-1440-R1542",
+  "task": "R1542 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1541 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R1213・R1332・R1356 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見た\nスクショは R1541 と同じ通しを使った。ゲームは変えていない\n挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2273/mobile-02-mode-select.jpg",
+   "shots/2273/mobile-20-custom-og-settings.jpg",
+   "shots/2273/mobile-36-chapter-2-play.jpg",
+   "shots/2273/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "1c87d86",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51904407699"
  }
 ]
