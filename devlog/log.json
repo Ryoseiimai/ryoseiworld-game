@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T07:42:43.962Z",
-  "branch": "claude/autodev-20261220-1622-R1344",
-  "task": "R1344 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルを走る主人公が写真ごとに写ったり写らなかったりするのは、走っている途中を撮った瞬間の差（R1327 と同じ）なので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2052/mobile-02-mode-select.jpg",
-   "shots/2052/mobile-20-custom-og-settings.jpg",
-   "shots/2052/mobile-36-chapter-2-play.jpg",
-   "shots/2052/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9921b17",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50596870879"
- },
- {
   "at": "2026-12-20T08:40:35.630Z",
   "branch": "claude/autodev-20261220-1721-R1345",
   "task": "R1345 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。正方形の画面の38で動くノイズが左の端で切れて見えるのは、動いている途中の一枚で、着いた時の画面は R1305 で直してある（R1317 と同じ）ので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "498b870",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51910414369"
+ },
+ {
+  "at": "2026-12-26T07:40:34.711Z",
+  "branch": "claude/autodev-20261226-1621-R1544",
+  "task": "R1544 全章のスクショ166枚を通し直し、確認役がパソコンの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R649・R822・R868・R936・R1202・R1457 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がパソコンの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2276/mobile-02-mode-select.jpg",
+   "shots/2276/mobile-20-custom-og-settings.jpg",
+   "shots/2276/mobile-36-chapter-2-play.jpg",
+   "shots/2276/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fa0c875",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51915721574"
  }
 ]
