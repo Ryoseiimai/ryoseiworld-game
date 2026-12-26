@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T16:40:13.861Z",
-  "branch": "claude/autodev-20261221-0121-R1359",
-  "task": "R1359 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの05だけ「正解」で他の画面は「不正解」なのは、問題と選択肢の並びが毎回変わり1番目を押して撮るためなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2068/mobile-02-mode-select.jpg",
-   "shots/2068/mobile-20-custom-og-settings.jpg",
-   "shots/2068/mobile-36-chapter-2-play.jpg",
-   "shots/2068/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "50db4f4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50650645480"
- },
- {
   "at": "2026-12-20T16:52:17.335Z",
   "branch": "claude/autodev-20261221-0141-R1360",
   "task": "R1360 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1359 と同じ通し（ゲームは変えていない）を使った。「アニメを見る」ボタンがカスタムの通しのタイトルに無く外の画面のタイトルにあるのは、外の画面の場面だけアニメの行き先を入れて撮るためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "aafe340",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51975764977"
+ },
+ {
+  "at": "2026-12-26T17:41:36.402Z",
+  "branch": "claude/autodev-20261227-0221-R1559",
+  "task": "R1559 全章のスクショ165枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R473・R884・R1209・R1312・R1332・R1419・R1428 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2293/mobile-02-mode-select.jpg",
+   "shots/2293/mobile-20-custom-og-settings.jpg",
+   "shots/2293/mobile-36-chapter-2-play.jpg",
+   "shots/2293/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3c45261",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51982919447"
  }
 ]
