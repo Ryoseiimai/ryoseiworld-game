@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T20:44:00.243Z",
-  "branch": "claude/autodev-20261221-0521-R1365",
-  "task": "R1365 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。塔の目標の札だけ枠が青いのは、3つの画面で同じに出る塔の見た目なので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2075/mobile-02-mode-select.jpg",
-   "shots/2075/mobile-20-custom-og-settings.jpg",
-   "shots/2075/mobile-36-chapter-2-play.jpg",
-   "shots/2075/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ff4deef",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50676399326"
- },
- {
   "at": "2026-12-20T21:39:47.064Z",
   "branch": "claude/autodev-20261221-0621-R1366",
   "task": "R1366 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ましかくの画面でボスの色が違うのは、弾が当たった時の白い点滅（v5/js/shooter.js の b.flash）を撮ったためで、メニューの「デバッグモード」は Playables 以外で出す作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "96849d0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52005128704"
+ },
+ {
+  "at": "2026-12-26T21:37:09.756Z",
+  "branch": "claude/autodev-20261227-0621-R1565",
+  "task": "R1565 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R617・R631・R834・R1282・R1298・R1338・R1394・R1490 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2300/mobile-02-mode-select.jpg",
+   "shots/2300/mobile-20-custom-og-settings.jpg",
+   "shots/2300/mobile-36-chapter-2-play.jpg",
+   "shots/2300/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "06b2716",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52011193274"
  }
 ]
