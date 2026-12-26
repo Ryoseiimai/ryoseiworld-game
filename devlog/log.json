@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T08:40:35.630Z",
-  "branch": "claude/autodev-20261220-1721-R1345",
-  "task": "R1345 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。正方形の画面の38で動くノイズが左の端で切れて見えるのは、動いている途中の一枚で、着いた時の画面は R1305 で直してある（R1317 と同じ）ので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2053/mobile-02-mode-select.jpg",
-   "shots/2053/mobile-20-custom-og-settings.jpg",
-   "shots/2053/mobile-36-chapter-2-play.jpg",
-   "shots/2053/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e3be748",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50602224244"
- },
- {
   "at": "2026-12-20T08:52:49.808Z",
   "branch": "claude/autodev-20261220-1741-R1346",
   "task": "R1346 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1345 と同じ通し（ゲームは変えていない）を使った。スマホのボス戦だけ移動の案内が「ドラッグで動く」の1行なのは、マウスの無い画面でキーボードの案内を隠す作り（v5/index.html の R156）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "fa0c875",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51915721574"
+ },
+ {
+  "at": "2026-12-26T07:53:16.958Z",
+  "branch": "claude/autodev-20261226-1641-R1545",
+  "task": "R1545 確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1544 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R388・R649・R868・R936・R1202・R1220・R1457 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホの地図・章の始まり・メニューの18枚を見た\nスクショは R1544 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2277/mobile-02-mode-select.jpg",
+   "shots/2277/mobile-20-custom-og-settings.jpg",
+   "shots/2277/mobile-36-chapter-2-play.jpg",
+   "shots/2277/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "66ff26e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51917042553"
  }
 ]
