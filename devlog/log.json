@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T09:54:11.516Z",
-  "branch": "claude/autodev-20261220-1840-R1348",
-  "task": "R1348 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1347 と同じ通し（ゲームは変えていない）を使った。実績の一覧で取れていない実績が「言葉を10個集めた（未達成）」と出るのは、☆と（未達成）の印で取れていないことを見せる作りなので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\nスクショは R1347 と同じ通しを使った\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2056/mobile-02-mode-select.jpg",
-   "shots/2056/mobile-20-custom-og-settings.jpg",
-   "shots/2056/mobile-36-chapter-2-play.jpg",
-   "shots/2056/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "cdce6ed",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50608998176"
- },
- {
   "at": "2026-12-20T10:40:49.245Z",
   "branch": "claude/autodev-20261220-1921-R1349",
   "task": "R1349 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホの3章で灰色の砂嵐の帯が木の幹を横切るのは、町を静める前に数秒おきに300msだけ出るノイズの帯（v5/index.html の drawNoise）を撮った瞬間なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d4e1217",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51928640460"
+ },
+ {
+  "at": "2026-12-26T09:55:16.155Z",
+  "branch": "claude/autodev-20261226-1844-R1548",
+  "task": "R1548 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1547 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R423・R502・R557・R631・R834・R846・R1426・R1464 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは R1547 と同じ通しを使った\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2281/mobile-02-mode-select.jpg",
+   "shots/2281/mobile-20-custom-og-settings.jpg",
+   "shots/2281/mobile-36-chapter-2-play.jpg",
+   "shots/2281/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8b9adbe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51930132091"
  }
 ]
