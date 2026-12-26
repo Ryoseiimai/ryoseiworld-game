@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T05:56:57.013Z",
-  "branch": "claude/autodev-20261220-1441-R1341",
-  "task": "R1341 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。正方形の画面の34で目標の矢印が「↑」のまま残るのは、縦と横の差が近い間は前の矢印を出し続けてちらつかせない作り（v5/index.html の arrowTo）なので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2048/mobile-02-mode-select.jpg",
-   "shots/2048/mobile-20-custom-og-settings.jpg",
-   "shots/2048/mobile-36-chapter-2-play.jpg",
-   "shots/2048/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "36d3606",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50587754880"
- },
- {
   "at": "2026-12-20T06:43:26.024Z",
   "branch": "claude/autodev-20261220-1521-R1342",
   "task": "R1342 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。HPが半分の画面で75%の時の台詞が出ているのは、越えた区切りの台詞を順に出す作り（v5/js/shooter.js の burst）で、50%の分は後に出るので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a07bd9f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51897423665"
+ },
+ {
+  "at": "2026-12-26T05:38:44.280Z",
+  "branch": "claude/autodev-20261226-1421-R1541",
+  "task": "R1541 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は台詞の枠の小さな補助文字など前からの作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n挙がった点はどれも前に決めた作りだった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2272/mobile-02-mode-select.jpg",
+   "shots/2272/mobile-20-custom-og-settings.jpg",
+   "shots/2272/mobile-36-chapter-2-play.jpg",
+   "shots/2272/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7e252c3",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51902980455"
  }
 ]
