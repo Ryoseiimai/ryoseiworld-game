@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T04:47:58.273Z",
-  "branch": "claude/autodev-20261220-1321-R1339",
-  "task": "R1339 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンの11と12だけ目標の矢印が「→」なのは、歩き回るノイズのうち一番近いものを指す作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2046/mobile-02-mode-select.jpg",
-   "shots/2046/mobile-20-custom-og-settings.jpg",
-   "shots/2046/mobile-36-chapter-2-play.jpg",
-   "shots/2046/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bdb531a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50581579327"
- },
- {
   "at": "2026-12-20T05:37:40.001Z",
   "branch": "claude/autodev-20261220-1426-R1340",
   "task": "R1340 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは全章を通し直した166枚（エラーなし、ゲームは変えていない）を使った。お礼の札の「GoogleのLyria」と共有の窓の「Xで投稿」に会社の名前が出るのは、SPEC_V9_MUSIC.md と R473・R825 で決めた作り（v5/data/outgame.js）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3caf283",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51871396104"
+ },
+ {
+  "at": "2026-12-26T03:33:43.734Z",
+  "branch": "claude/autodev-20261226-1021-R1539",
+  "task": "R1539 全章のスクショ166枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R502・R631・R1282・R1310・R1426・R1450・R1490 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n挙がった点はどれも前に決めた作りだった。ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2270/mobile-02-mode-select.jpg",
+   "shots/2270/mobile-20-custom-og-settings.jpg",
+   "shots/2270/mobile-36-chapter-2-play.jpg",
+   "shots/2270/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0827ec7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51889728368"
  }
 ]
