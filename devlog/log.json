@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T22:40:10.606Z",
-  "branch": "claude/autodev-20261221-0721-R1368",
-  "task": "R1368 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトル（15・16）の実績が「5 / 12」でメニュー（21）が「7 / 12」なのは、検証用の debugStartChapter が記録を消した後に撮るためで、本物の遊びでは起きないので変えない",
-  "summary": "全章のスクショ166枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2078/mobile-02-mode-select.jpg",
-   "shots/2078/mobile-20-custom-og-settings.jpg",
-   "shots/2078/mobile-36-chapter-2-play.jpg",
-   "shots/2078/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c028711",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50688756503"
- },
- {
   "at": "2026-12-20T22:52:49.008Z",
   "branch": "claude/autodev-20261221-0740-R1369",
   "task": "R1369 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1368 と同じ通し（ゲームは変えていない）を使った。パソコンのミナモとましかくのネオンだけ道に白い砂嵐の帯が出るのは、外の地図で数秒おきに一瞬出るノイズの演出（v5/index.html の noiseBandY）を撮ったためで、スマホのネオンだけ「調べる」なのは主人公が看板の隣にいたためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "94d18b0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52018326186"
+ },
+ {
+  "at": "2026-12-26T23:39:13.691Z",
+  "branch": "claude/autodev-20261227-0821-R1568",
+  "task": "R1568 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R473・R779・R825・R884・R1312・R1419・R1428 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2303/mobile-02-mode-select.jpg",
+   "shots/2303/mobile-20-custom-og-settings.jpg",
+   "shots/2303/mobile-36-chapter-2-play.jpg",
+   "shots/2303/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "7ca5246",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52024920605"
  }
 ]
