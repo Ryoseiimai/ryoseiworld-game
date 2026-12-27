@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T08:00:09.270Z",
-  "branch": "claude/autodev-20261221-1645-R1382",
-  "task": "R1382 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1381 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の48で上下に茶色い帯が出るのはボスの壁の演出で、勝った画面でボタンが暗いのは勝ちの演出の途中を撮ったためなので変えない",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見た（R1381 と同じ通し）\n新しい不具合は無かった（ゲームは変えていない）\n迷った点: 戦いの「ソラ」の名札が24pxより少し小さく見えると確認役が言った",
-  "result": "pass",
-  "shots": [
-   "shots/2094/mobile-02-mode-select.jpg",
-   "shots/2094/mobile-20-custom-og-settings.jpg",
-   "shots/2094/mobile-36-chapter-2-play.jpg",
-   "shots/2094/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "4caaf8a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50754382744"
- },
- {
   "at": "2026-12-21T08:43:37.206Z",
   "branch": "claude/autodev-20261221-1721-R1383",
   "task": "R1383 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札は細い字なので小さく見えるが、コードで24pxと確かめ、手元の確認もそれを調べているので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "5af9022",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52075102245"
+ },
+ {
+  "at": "2026-12-27T07:54:18.506Z",
+  "branch": "claude/autodev-20261227-1640-R1582",
+  "task": "R1582 確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1581 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R51・R503・R520・R602・R701・R839・R862・R936・R1186・R1293 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\nスクショは R1581 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2319/mobile-02-mode-select.jpg",
+   "shots/2319/mobile-20-custom-og-settings.jpg",
+   "shots/2319/mobile-36-chapter-2-play.jpg",
+   "shots/2319/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "15c2d3f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52076542022"
  }
 ]
