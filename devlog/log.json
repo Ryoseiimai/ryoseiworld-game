@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T07:44:51.315Z",
-  "branch": "claude/autodev-20261221-1621-R1381",
-  "task": "R1381 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。上の情報の枠の後ろに地図の物が透けて見えるのは半透明の枠の作りで、部屋の中で相手がいなくても「話す」ボタンが出るのは3つの画面で同じ作りなので変えない",
-  "summary": "全章を通し直し、確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無かった（通しにエラーは無い）\n上の情報の枠に地図が透けるのは半透明の作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2093/mobile-02-mode-select.jpg",
-   "shots/2093/mobile-20-custom-og-settings.jpg",
-   "shots/2093/mobile-36-chapter-2-play.jpg",
-   "shots/2093/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d9988d0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50752472684"
- },
- {
   "at": "2026-12-21T08:00:09.270Z",
   "branch": "claude/autodev-20261221-1645-R1382",
   "task": "R1382 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1381 と同じ通し（ゲームは変えていない）を使った。カテイノジジョウ戦の48で上下に茶色い帯が出るのはボスの壁の演出で、勝った画面でボタンが暗いのは勝ちの演出の途中を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3b8572f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52070775506"
+ },
+ {
+  "at": "2026-12-27T07:38:35.527Z",
+  "branch": "claude/autodev-20261227-1621-R1581",
+  "task": "R1581 全章のスクショ165枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R503・R520・R602・R839・R862・R1186・R1293 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した（エラーは無かった）\n確認役がスマホの町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2318/mobile-02-mode-select.jpg",
+   "shots/2318/mobile-20-custom-og-settings.jpg",
+   "shots/2318/mobile-36-chapter-2-play.jpg",
+   "shots/2318/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "5af9022",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52075102245"
  }
 ]
