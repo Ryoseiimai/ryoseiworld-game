@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T18:40:23.739Z",
-  "branch": "claude/autodev-20261222-0321-R1396",
-  "task": "R1396 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホの15と16でタイトルにキックボードの子がいないのは、約6秒で画面の外を通って一周する作りで撮った時刻のちがいなので変えない",
-  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスマホでタイトルの子がいないのは一周の途中を撮ったためなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2109/mobile-02-mode-select.jpg",
-   "shots/2109/mobile-20-custom-og-settings.jpg",
-   "shots/2109/mobile-36-chapter-2-play.jpg",
-   "shots/2109/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "14cabc1",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50869856725"
- },
- {
   "at": "2026-12-21T18:55:07.730Z",
   "branch": "claude/autodev-20261222-0343-R1397",
   "task": "R1397 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1396 と同じ通し（ゲームは変えていない）を使った。スマホで地図の下端から下が地面の色だけになるのは、カメラが地図の最後の行をボタンの帯の真上で止める作り（R248）で、3章のノイズの帯が街灯の柱を横切るのは町のノイズの演出なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1f28d07",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52137814885"
+ },
+ {
+  "at": "2026-12-27T16:53:16.853Z",
+  "branch": "claude/autodev-20261228-0139-R1596",
+  "task": "R1596 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1595 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R419・R467・R626・R646・R815・R826・R857・R867・R870・R872・R884 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見た\nスクショは R1595 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2334/mobile-02-mode-select.jpg",
+   "shots/2334/mobile-20-custom-og-settings.jpg",
+   "shots/2334/mobile-36-chapter-2-play.jpg",
+   "shots/2334/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "1b2aa51",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52139272526"
  }
 ]
