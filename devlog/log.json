@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T17:40:54.473Z",
-  "branch": "claude/autodev-20261222-0221-R1395",
-  "task": "R1395 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。11と12で目標の札の矢印がパソコンだけ横向きなのは、矢印が主人公から目的地の向きを指す作りで、パソコンだけ立ち位置がちがったためなので変えない",
-  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nパソコンだけ目標の矢印が横向きなのは立ち位置のちがいなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2108/mobile-02-mode-select.jpg",
-   "shots/2108/mobile-20-custom-og-settings.jpg",
-   "shots/2108/mobile-36-chapter-2-play.jpg",
-   "shots/2108/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "023f65b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50858164457"
- },
- {
   "at": "2026-12-21T18:40:23.739Z",
   "branch": "claude/autodev-20261222-0321-R1396",
   "task": "R1396 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホの15と16でタイトルにキックボードの子がいないのは、約6秒で画面の外を通って一周する作りで撮った時刻のちがいなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c2ad659",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52132362796"
+ },
+ {
+  "at": "2026-12-27T16:38:39.770Z",
+  "branch": "claude/autodev-20261228-0121-R1595",
+  "task": "R1595 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R292・R430・R473・R488・R520・R825・R884・R1336・R1360・R1364・R1447 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。タイトルで主人公が街灯と重なる一コマは走る途中の絵なので直さなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2333/mobile-02-mode-select.jpg",
+   "shots/2333/mobile-20-custom-og-settings.jpg",
+   "shots/2333/mobile-36-chapter-2-play.jpg",
+   "shots/2333/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "1f28d07",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52137814885"
  }
 ]
