@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T06:47:15.184Z",
-  "branch": "claude/autodev-20261221-1533-R1380",
-  "task": "R1380 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。実績の「BUG KING を静めた」だけ「を」の前に空白があるのは、英字の名前とかなの間を空ける書き方なので変えない",
-  "summary": "全章を通し直し、確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無かった（通しと手元の確認にエラーは無い）\n実績の「BUG KING を静めた」の空白は英字の後の書き方なので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2092/mobile-02-mode-select.jpg",
-   "shots/2092/mobile-20-custom-og-settings.jpg",
-   "shots/2092/mobile-36-chapter-2-play.jpg",
-   "shots/2092/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "8929ce6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50744070468"
- },
- {
   "at": "2026-12-21T07:44:51.315Z",
   "branch": "claude/autodev-20261221-1621-R1381",
   "task": "R1381 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。上の情報の枠の後ろに地図の物が透けて見えるのは半透明の枠の作りで、部屋の中で相手がいなくても「話す」ボタンが出るのは3つの画面で同じ作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b2da18e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52069454545"
+ },
+ {
+  "at": "2026-12-27T06:55:30.408Z",
+  "branch": "claude/autodev-20261227-1544-R1580",
+  "task": "R1580 確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1579 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R51・R602・R839・R908・R1186・R1232・R1377 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンの町・章の始まり・メニューの18枚を見た\nスクショは R1579 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2317/mobile-02-mode-select.jpg",
+   "shots/2317/mobile-20-custom-og-settings.jpg",
+   "shots/2317/mobile-36-chapter-2-play.jpg",
+   "shots/2317/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3b8572f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52070775506"
  }
 ]
