@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T09:41:46.960Z",
-  "branch": "claude/autodev-20261221-1821-R1384",
-  "task": "R1384 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルの実績が5/12でメニューが7/12なのは、確認用の場面が記録を保存せずに書き換えたためで、パソコンとましかくだけボタンが1つ明るいのはマウスの位置の色なので変えない",
-  "summary": "全章のスクショ165枚を通し直した（エラーなし）\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n実績の数の差は確認用の場面の作りなので変えない（ゲームは変えていない）",
-  "result": "pass",
-  "shots": [
-   "shots/2097/mobile-02-mode-select.jpg",
-   "shots/2097/mobile-20-custom-og-settings.jpg",
-   "shots/2097/mobile-36-chapter-2-play.jpg",
-   "shots/2097/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "7eca8a4",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50770876621"
- },
- {
   "at": "2026-12-21T09:55:42.104Z",
   "branch": "claude/autodev-20261221-1842-R1385",
   "task": "R1385 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1384 と同じ通し（ゲームは変えていない）を使った。1章の矢印がパソコンだけ上向きなのは近くのカラスが斜めの境目にいたためで、3章でパソコンだけ看板の手前で止まるのは撮影の道具が決まった時間だけキーを押すためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6e63761",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52081473584"
+ },
+ {
+  "at": "2026-12-27T08:51:31.373Z",
+  "branch": "claude/autodev-20261227-1739-R1584",
+  "task": "R1584 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1583 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R87・R349・R502・R557・R626・R647・R846・R1282・R1394・R1434 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは R1583 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2321/mobile-02-mode-select.jpg",
+   "shots/2321/mobile-20-custom-og-settings.jpg",
+   "shots/2321/mobile-36-chapter-2-play.jpg",
+   "shots/2321/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6045418",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52082862699"
  }
 ]
