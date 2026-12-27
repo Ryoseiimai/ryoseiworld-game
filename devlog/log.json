@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T00:56:35.945Z",
-  "branch": "claude/autodev-20261221-0943-R1371",
-  "task": "R1371 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1370 と同じ通し（ゲームは変えていない）を使った。パソコンの11と12だけ目標の矢印が「→」なのは、撮った時の主人公と目標の位置の差によるもので、「話す」ボタンは半透明で人物が見えるので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは R1370 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2082/mobile-02-mode-select.jpg",
-   "shots/2082/mobile-20-custom-og-settings.jpg",
-   "shots/2082/mobile-36-chapter-2-play.jpg",
-   "shots/2082/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2714c18",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50702930719"
- },
- {
   "at": "2026-12-21T01:51:41.937Z",
   "branch": "claude/autodev-20261221-1021-R1372",
   "task": "R1372 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見た。スマホとましかくのタイトルで、章の行と案内の2枚の札の間に1pxの明るい線が出ていたので、案内の札を章の行の後ろまで広げて1枚の板にした（文字の位置は同じ）。パソコンとましかくで1つのボタンだけ明るいのは、マウスを乗せた時の色を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f58dde9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52038064481"
+ },
+ {
+  "at": "2026-12-27T01:52:04.334Z",
+  "branch": "claude/autodev-20261227-1040-R1571",
+  "task": "R1571 確認役がパソコンの町・章・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1570 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R524・R725・R839・R864・R903・R1252・R1326・R1445・R1457 などで決めた作りで、小さな字は R640、守護霊とノイズの見分けは R388 の判断待ち",
+  "summary": "確認役がパソコンの町・章・メニューの18枚を見た\nスクショは前の件と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2307/mobile-02-mode-select.jpg",
+   "shots/2307/mobile-20-custom-og-settings.jpg",
+   "shots/2307/mobile-36-chapter-2-play.jpg",
+   "shots/2307/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c462950",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52039599169"
  }
 ]
