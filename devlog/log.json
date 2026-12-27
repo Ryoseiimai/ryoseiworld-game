@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T12:39:36.246Z",
-  "branch": "claude/autodev-20261221-2121-R1388",
-  "task": "R1388 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。実績の「BUG KING を静めた」だけ「を」の前に空白があるのは、英字の名前と仮名の間を空ける書き方なので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n全章のスクショ166枚を通し直し、通しにエラーは無かった（ゲームは変えていない）\n「BUG KING を静めた」の空白は英字の後を空ける書き方なので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2101/mobile-02-mode-select.jpg",
-   "shots/2101/mobile-20-custom-og-settings.jpg",
-   "shots/2101/mobile-36-chapter-2-play.jpg",
-   "shots/2101/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "dbc68ec",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50800660880"
- },
- {
   "at": "2026-12-21T13:48:01.635Z",
   "branch": "claude/autodev-20261221-2221-R1389",
   "task": "R1389 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。上の枠の「Lv・HP」とクエストの行が24pxより小さく見えると挙がったが、コードで24px（スマホの狭い画面では28〜31px）と確かめ、見えたのは字の形の高さなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "59bc626",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52095639296"
+ },
+ {
+  "at": "2026-12-27T10:59:05.784Z",
+  "branch": "claude/autodev-20261227-1945-R1588",
+  "task": "R1588 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1587 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R310・R383・R409・R789・R871・R936・R941 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\nスクショは R1587 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2325/mobile-02-mode-select.jpg",
+   "shots/2325/mobile-20-custom-og-settings.jpg",
+   "shots/2325/mobile-36-chapter-2-play.jpg",
+   "shots/2325/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "365673f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52097042238"
  }
 ]
