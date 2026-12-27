@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T16:42:06.627Z",
-  "branch": "claude/autodev-20261222-0121-R1393",
-  "task": "R1393 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章でネオンの人の顔が灰色なのはヒカクマオウを静める前の作り（R654）で、4章の塔でだけ目標の帯が青い枠なのは塔の部屋の作りなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n全章を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）\nネオンの人の灰色の顔は3章のボスを静める前の作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2106/mobile-02-mode-select.jpg",
-   "shots/2106/mobile-20-custom-og-settings.jpg",
-   "shots/2106/mobile-36-chapter-2-play.jpg",
-   "shots/2106/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c822ad8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50847020802"
- },
- {
   "at": "2026-12-21T16:56:58.857Z",
   "branch": "claude/autodev-20261222-0143-R1394",
   "task": "R1394 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1393 と同じ通し（ゲームは変えていない）を使った。ヒカクマオウ戦の49で「ビート」ボタンが暗いのはボスが出る前の押せない間の見た目（R155）で、48と51で主人公が正面を向くのは攻撃が当たった直後の姿なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c271943",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52123878123"
+ },
+ {
+  "at": "2026-12-27T15:41:52.006Z",
+  "branch": "claude/autodev-20261228-0021-R1593",
+  "task": "R1593 全章のスクショ165枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R87・R155・R502・R557・R631・R647・R728・R846・R1282・R1338・R1394 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2331/mobile-02-mode-select.jpg",
+   "shots/2331/mobile-20-custom-og-settings.jpg",
+   "shots/2331/mobile-36-chapter-2-play.jpg",
+   "shots/2331/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "85badf4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52130662501"
  }
 ]
