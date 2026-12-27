@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-20T22:52:49.008Z",
-  "branch": "claude/autodev-20261221-0740-R1369",
-  "task": "R1369 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1368 と同じ通し（ゲームは変えていない）を使った。パソコンのミナモとましかくのネオンだけ道に白い砂嵐の帯が出るのは、外の地図で数秒おきに一瞬出るノイズの演出（v5/index.html の noiseBandY）を撮ったためで、スマホのネオンだけ「調べる」なのは主人公が看板の隣にいたためなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1368 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2080/mobile-02-mode-select.jpg",
-   "shots/2080/mobile-20-custom-og-settings.jpg",
-   "shots/2080/mobile-36-chapter-2-play.jpg",
-   "shots/2080/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "16e0f18",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50690127284"
- },
- {
   "at": "2026-12-21T00:40:19.529Z",
   "branch": "claude/autodev-20261221-0922-R1370",
   "task": "R1370 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウ戦の後半で上と下に出るベージュの帯は「壁が固い」を見せる演出で、BUG KING の「// あとで直す」はねらった台詞なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "7ca5246",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52024920605"
+ },
+ {
+  "at": "2026-12-27T00:41:54.212Z",
+  "branch": "claude/autodev-20261227-0921-R1569",
+  "task": "R1569 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R419・R473・R825・R826・R833・R868・R876・R884・R912 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2305/mobile-02-mode-select.jpg",
+   "shots/2305/mobile-20-custom-og-settings.jpg",
+   "shots/2305/mobile-36-chapter-2-play.jpg",
+   "shots/2305/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ff14d6f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52031905465"
  }
 ]
