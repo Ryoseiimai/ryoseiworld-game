@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T23:55:06.413Z",
-  "branch": "claude/autodev-20261222-0841-R1405",
-  "task": "R1405 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1404 と同じ通し（ゲームは変えていない）を使った。38で画面の左端に敵の絵が数ピクセル見えるのは、画面の外の敵が動いて少し入ったところを撮ったためで、3章の「86位」の札はおとなモードで「86い」を書き換える作りなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1404 と同じ通しを使い、ゲームは変えていない\n38で左端に敵が少し見えるのは画面の外の敵が動いたためで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2119/mobile-02-mode-select.jpg",
-   "shots/2119/mobile-20-custom-og-settings.jpg",
-   "shots/2119/mobile-36-chapter-2-play.jpg",
-   "shots/2119/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "315157d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50927930853"
- },
- {
   "at": "2026-12-22T00:43:45.540Z",
   "branch": "claude/autodev-20261222-0934-R1406",
   "task": "R1406 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウの導入の間だけ「ビート」が暗いのは、導入にことばカードが無いときは押せなくする作り（shooter.js）で、カテイノジジョウが白っぽい画面があるのは当たった瞬間に光る演出を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "32a2c14",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52174466093"
+ },
+ {
+  "at": "2026-12-27T23:08:52.346Z",
+  "branch": "claude/autodev-20261228-0721-R1605",
+  "task": "R1605 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R409・R419・R437・R473・R490・R825・R884 などで決めた作りか判断待ちで、小さな字は R640 の判断待ち",
+  "summary": "全章を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りか判断待ちだった\n手元の確認と全章の通しにエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2345/mobile-02-mode-select.jpg",
+   "shots/2345/mobile-20-custom-og-settings.jpg",
+   "shots/2345/mobile-36-chapter-2-play.jpg",
+   "shots/2345/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b9fee55",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52184748237"
  }
 ]
