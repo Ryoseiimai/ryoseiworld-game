@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T03:46:05.438Z",
-  "branch": "claude/autodev-20261221-1221-R1375",
-  "task": "R1375 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。パソコンの09だけ画面が白っぽいのは場面が切り替わる途中を撮ったためで、10の「話す」ボタンが男の子の足に少しかかるのは3つの画面で同じで押すのに困らないので変えない",
-  "summary": "全章を通し直し、スクショ165枚を撮った。エラーは無かった\n確認役がタイトルからカスタム場面の前半の36枚を見て、不具合は無かった\nパソコンの09が白っぽいのは切り替えの途中を撮ったためで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2087/mobile-02-mode-select.jpg",
-   "shots/2087/mobile-20-custom-og-settings.jpg",
-   "shots/2087/mobile-36-chapter-2-play.jpg",
-   "shots/2087/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "fb5a0d5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50722312911"
- },
- {
   "at": "2026-12-21T04:43:32.091Z",
   "branch": "claude/autodev-20261221-1321-R1376",
   "task": "R1376 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニュー（21）の窓に実績と戻るしか無いのは実績の行だけを調べる確認用の窓のためで、スマホのタイトル（15・16）だけスクーターの主人公が写らないのは走る動きの途中を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "94a789a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52050626618"
+ },
+ {
+  "at": "2026-12-27T03:48:16.816Z",
+  "branch": "claude/autodev-20261227-1238-R1575",
+  "task": "R1575 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1574 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R155・R310・R482・R502・R557・R1298・R1394・R1464 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは前の件と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2311/mobile-02-mode-select.jpg",
+   "shots/2311/mobile-20-custom-og-settings.jpg",
+   "shots/2311/mobile-36-chapter-2-play.jpg",
+   "shots/2311/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "11603bd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52051817333"
  }
 ]
