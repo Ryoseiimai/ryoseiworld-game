@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T19:53:08.110Z",
-  "branch": "claude/autodev-20261222-0440-R1399",
-  "task": "R1399 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1398 と同じ通し（ゲームは変えていない）を使った。スマホで地図と部屋の場面だけ上下に暗い帯が出るのは舞台を540x960のまま縦長の画面に置く作り（R1390 の帯と同じ）で、10で「話す」ボタンが住人に重なるのはボタンの置き場が決まっている作りなので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nスクショは R1398 と同じ通しを使った（ゲームは変えていない）\nスマホの地図の場面の上下の暗い帯は画面の置き方の作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2113/mobile-02-mode-select.jpg",
-   "shots/2113/mobile-20-custom-og-settings.jpg",
-   "shots/2113/mobile-36-chapter-2-play.jpg",
-   "shots/2113/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ac8542a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50883379785"
- },
- {
   "at": "2026-12-21T20:48:06.617Z",
   "branch": "claude/autodev-20261222-0521-R1400",
   "task": "R1400 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。実績の数がタイトルとメニューで違うのは、セーブの中身と今の遊びの状態を数えているためで不具合ではない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "207a690",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52147405359"
+ },
+ {
+  "at": "2026-12-27T19:08:30.578Z",
+  "branch": "claude/autodev-20261228-0321-R1599",
+  "task": "R1599 全章のスクショ166枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R312・R413・R503・R524・R528・R621・R838・R895・R936 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した（エラーは無かった）\n確認役がスマホの町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2338/mobile-02-mode-select.jpg",
+   "shots/2338/mobile-20-custom-og-settings.jpg",
+   "shots/2338/mobile-36-chapter-2-play.jpg",
+   "shots/2338/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a6a9788",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52156027400"
  }
 ]
