@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T18:55:07.730Z",
-  "branch": "claude/autodev-20261222-0343-R1397",
-  "task": "R1397 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1396 と同じ通し（ゲームは変えていない）を使った。スマホで地図の下端から下が地面の色だけになるのは、カメラが地図の最後の行をボタンの帯の真上で止める作り（R248）で、3章のノイズの帯が街灯の柱を横切るのは町のノイズの演出なので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1396 と同じ通しを使った（ゲームは変えていない）\nスマホで地図の下が地面の色だけなのはカメラの止め方なので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2110/mobile-02-mode-select.jpg",
-   "shots/2110/mobile-20-custom-og-settings.jpg",
-   "shots/2110/mobile-36-chapter-2-play.jpg",
-   "shots/2110/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "a372582",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50872809142"
- },
- {
   "at": "2026-12-21T19:38:17.995Z",
   "branch": "claude/autodev-20261222-0421-R1398",
   "task": "R1398 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。メニューの後ろが紺一色に見えるのは塔1階の暗い床に窓の影を重ねた作りで、53と55で勝った後の主人公の姿が画面ごとにちがうのは撮った瞬間のアニメの差なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "1b2aa51",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52139272526"
+ },
+ {
+  "at": "2026-12-27T17:45:15.559Z",
+  "branch": "claude/autodev-20261228-0221-R1597",
+  "task": "R1597 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がりそうな点は R473・R640・R646・R845・R867・R884・R914・R924・R941・R1157・R1255 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2335/mobile-02-mode-select.jpg",
+   "shots/2335/mobile-20-custom-og-settings.jpg",
+   "shots/2335/mobile-36-chapter-2-play.jpg",
+   "shots/2335/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "54c7679",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52145903597"
  }
 ]
