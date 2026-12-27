@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T04:56:10.500Z",
-  "branch": "claude/autodev-20261221-1343-R1377",
-  "task": "R1377 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1376 と同じ通し（ゲームは変えていない）を使った。3章の始まりでパソコンだけ「話す」ボタンなのは、撮る時に歩いた距離が短く看板の隣に届かなかったためで、1章と2章の始まりが地図だけの画面より暗いのはノイズを静める前の町の演出なので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、不具合は無かった\nスクショは R1376 と同じ通しを使った（ゲームは変えていない）\n3章の始まりでパソコンだけ「話す」なのは歩いた距離の差で、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2089/mobile-02-mode-select.jpg",
-   "shots/2089/mobile-20-custom-og-settings.jpg",
-   "shots/2089/mobile-36-chapter-2-play.jpg",
-   "shots/2089/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "dae6cd2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50730415216"
- },
- {
   "at": "2026-12-21T05:44:33.979Z",
   "branch": "claude/autodev-20261221-1422-R1378",
   "task": "R1378 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホの47だけ「ビート」ボタンが金色なのは点滅の途中を撮ったためで、ましかくの47とパソコンの48のボスが白く光るのは攻撃が当たった瞬間を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a4e57cd",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52052960062"
+ },
+ {
+  "at": "2026-12-27T04:47:31.774Z",
+  "branch": "claude/autodev-20261227-1321-R1577",
+  "task": "R1577 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R184・R378・R473・R825・R833・R872・R884・R1332 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2313/mobile-02-mode-select.jpg",
+   "shots/2313/mobile-20-custom-og-settings.jpg",
+   "shots/2313/mobile-36-chapter-2-play.jpg",
+   "shots/2313/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a9c3c79",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52057740108"
  }
 ]
