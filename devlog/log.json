@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T21:43:41.617Z",
-  "branch": "claude/autodev-20261222-0621-R1401",
-  "task": "R1401 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。2章の始まりで矢印が近くの灰色のもやと逆の右を向くのは、もやが敵ではない飾りで、矢印は一番近い敵を指す作りなので変えない",
-  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\n2章の矢印がもやと逆を向くのは、もやが飾りで敵ではないためで変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2115/mobile-02-mode-select.jpg",
-   "shots/2115/mobile-20-custom-og-settings.jpg",
-   "shots/2115/mobile-36-chapter-2-play.jpg",
-   "shots/2115/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e0784b6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50904266396"
- },
- {
   "at": "2026-12-21T21:56:11.620Z",
   "branch": "claude/autodev-20261222-0644-R1402",
   "task": "R1402 確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。スクショは R1401 と同じ通し（ゲームは変えていない）を使った。勝った後の53と55でボタンが全部暗いのは約1.9秒後に自動で地図へ戻る間の見た目で、ボス戦の案内がスマホだけ1行なのはキーボードの無い端末向けの出し分けなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ee34c7c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52159695976"
+ },
+ {
+  "at": "2026-12-27T19:51:57.475Z",
+  "branch": "claude/autodev-20261228-0440-R1601",
+  "task": "R1601 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1600 と同じ通し（ゲームは変えていない）を使った。挙がった点は R173・R502・R557・R631・R647・R846・R1282・R1314・R1338・R1394・R1464 などで決めた作りで、ヒントの最後の文に「。」が無いのはほかのヒントと同じ書き方。小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンのボス戦と戦いの13枚を見た（R1600 と同じ通し）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった\nヒントの最後の文に「。」が無いのは、ほかのヒントと同じ書き方だった",
+  "result": "pass",
+  "shots": [
+   "shots/2340/mobile-02-mode-select.jpg",
+   "shots/2340/mobile-20-custom-og-settings.jpg",
+   "shots/2340/mobile-36-chapter-2-play.jpg",
+   "shots/2340/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "61b44f2",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52161364306"
  }
 ]
