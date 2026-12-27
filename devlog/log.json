@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T19:38:17.995Z",
-  "branch": "claude/autodev-20261222-0421-R1398",
-  "task": "R1398 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。メニューの後ろが紺一色に見えるのは塔1階の暗い床に窓の影を重ねた作りで、53と55で勝った後の主人公の姿が画面ごとにちがうのは撮った瞬間のアニメの差なので変えない",
-  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\nメニューの後ろが紺一色なのは塔1階の暗い床と影の作りなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2112/mobile-02-mode-select.jpg",
-   "shots/2112/mobile-20-custom-og-settings.jpg",
-   "shots/2112/mobile-36-chapter-2-play.jpg",
-   "shots/2112/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f5806d9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50880736483"
- },
- {
   "at": "2026-12-21T19:53:08.110Z",
   "branch": "claude/autodev-20261222-0440-R1399",
   "task": "R1399 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1398 と同じ通し（ゲームは変えていない）を使った。スマホで地図と部屋の場面だけ上下に暗い帯が出るのは舞台を540x960のまま縦長の画面に置く作り（R1390 の帯と同じ）で、10で「話す」ボタンが住人に重なるのはボタンの置き場が決まっている作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "54c7679",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52145903597"
+ },
+ {
+  "at": "2026-12-27T17:57:01.035Z",
+  "branch": "claude/autodev-20261228-0245-R1598",
+  "task": "R1598 確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1597 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R51・R503・R602・R705・R839・R908・R1186・R1232・R1377 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンの町・章の始まり・メニューの18枚を見た\nスクショは R1597 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2336/mobile-02-mode-select.jpg",
+   "shots/2336/mobile-20-custom-og-settings.jpg",
+   "shots/2336/mobile-36-chapter-2-play.jpg",
+   "shots/2336/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "207a690",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52147405359"
  }
 ]
