@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T10:45:11.718Z",
-  "branch": "claude/autodev-20261221-1921-R1386",
-  "task": "R1386 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札が小さく見えるのはスクショが縮んでいるためで、R1383 でコードの24pxを確かめ済み。パソコンの55だけ「Zzz」が無いのは点滅の途中を撮ったため",
-  "summary": "確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\n全章のスクショ165枚を通し直し、通しにエラーは無かった（ゲームは変えていない）\nソラの名札が小さく見えるのは縮んだスクショのためで、コードは24pxのまま",
-  "result": "pass",
-  "shots": [
-   "shots/2099/mobile-02-mode-select.jpg",
-   "shots/2099/mobile-20-custom-og-settings.jpg",
-   "shots/2099/mobile-36-chapter-2-play.jpg",
-   "shots/2099/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bab6df5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50781689066"
- },
- {
   "at": "2026-12-21T11:40:24.005Z",
   "branch": "claude/autodev-20261221-2021-R1387",
   "task": "R1387 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。10で右下の「話す」ボタンが公園の子の下半身に重なるのは、ボタンが決まった場所にある作りで3つの画面で同じなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "105dd10",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52088512212"
+ },
+ {
+  "at": "2026-12-27T09:56:04.341Z",
+  "branch": "claude/autodev-20261227-1844-R1586",
+  "task": "R1586 確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1585 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R473・R520・R825・R884・R1336・R1360・R1364・R1447 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンのタイトルからカスタム場面の24枚を見た\nスクショは R1585 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2323/mobile-02-mode-select.jpg",
+   "shots/2323/mobile-20-custom-og-settings.jpg",
+   "shots/2323/mobile-36-chapter-2-play.jpg",
+   "shots/2323/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8f71abe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52090072220"
  }
 ]
