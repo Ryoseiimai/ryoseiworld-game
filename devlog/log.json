@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T23:37:26.102Z",
-  "branch": "claude/autodev-20261222-0821-R1404",
-  "task": "R1404 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。21で外のメニューの窓に「実績」と「戻る」しか無いのは、外の画面の差し込み口だけを開いて撮る場面（R884）なので変えない",
-  "summary": "全章のスクショ166枚を通し直し、通しにエラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\n外のメニューの窓が2つのボタンだけなのは撮る場面の作りで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2118/mobile-02-mode-select.jpg",
-   "shots/2118/mobile-20-custom-og-settings.jpg",
-   "shots/2118/mobile-36-chapter-2-play.jpg",
-   "shots/2118/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "4456a65",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50925347390"
- },
- {
   "at": "2026-12-21T23:55:06.413Z",
   "branch": "claude/autodev-20261222-0841-R1405",
   "task": "R1405 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1404 と同じ通し（ゲームは変えていない）を使った。38で画面の左端に敵の絵が数ピクセル見えるのは、画面の外の敵が動いて少し入ったところを撮ったためで、3章の「86位」の札はおとなモードで「86い」を書き換える作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b6e09e2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52168521352"
+ },
+ {
+  "at": "2026-12-27T21:43:03.778Z",
+  "branch": "claude/autodev-20261228-0621-R1604",
+  "task": "R1604 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R430・R473・R761・R789・R825・R833・R884・R913・R941・R1360・R1440 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がりそうな点はどれも前に決めた作りだった\n手元の確認と全章の通しにエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2343/mobile-02-mode-select.jpg",
+   "shots/2343/mobile-20-custom-og-settings.jpg",
+   "shots/2343/mobile-36-chapter-2-play.jpg",
+   "shots/2343/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "32a2c14",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52174466093"
  }
 ]
