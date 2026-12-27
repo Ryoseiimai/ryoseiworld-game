@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T09:55:42.104Z",
-  "branch": "claude/autodev-20261221-1842-R1385",
-  "task": "R1385 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1384 と同じ通し（ゲームは変えていない）を使った。1章の矢印がパソコンだけ上向きなのは近くのカラスが斜めの境目にいたためで、3章でパソコンだけ看板の手前で止まるのは撮影の道具が決まった時間だけキーを押すためなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1384 と同じ通しを使った（ゲームは変えていない）\n3つの画面の差は撮影の時間と敵の位置によるものと確かめた",
-  "result": "pass",
-  "shots": [
-   "shots/2098/mobile-02-mode-select.jpg",
-   "shots/2098/mobile-20-custom-og-settings.jpg",
-   "shots/2098/mobile-36-chapter-2-play.jpg",
-   "shots/2098/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "cf40924",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50773179039"
- },
- {
   "at": "2026-12-21T10:45:11.718Z",
   "branch": "claude/autodev-20261221-1921-R1386",
   "task": "R1386 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。戦いの「ソラ」の名札が小さく見えるのはスクショが縮んでいるためで、R1383 でコードの24pxを確かめ済み。パソコンの55だけ「Zzz」が無いのは点滅の途中を撮ったため",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6045418",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52082862699"
+ },
+ {
+  "at": "2026-12-27T09:40:36.896Z",
+  "branch": "claude/autodev-20261227-1821-R1585",
+  "task": "R1585 全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R502・R557・R631・R648・R846・R1282・R1338・R1394・R1426・R1464 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した（ゲームは変えていない）\n確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2322/mobile-02-mode-select.jpg",
+   "shots/2322/mobile-20-custom-og-settings.jpg",
+   "shots/2322/mobile-36-chapter-2-play.jpg",
+   "shots/2322/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "105dd10",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52088512212"
  }
 ]
