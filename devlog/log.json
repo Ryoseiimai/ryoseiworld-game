@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T15:42:47.086Z",
-  "branch": "claude/autodev-20261222-0021-R1391",
-  "task": "R1391 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。05でスマホが「不正解」、正方形が「正解！」と結果がちがうのは、撮った場面のちがいで表示は崩れていないので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\n全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった（ゲームは変えていない）\n05の正解と不正解のちがいは撮った場面のちがいなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2104/mobile-02-mode-select.jpg",
-   "shots/2104/mobile-20-custom-og-settings.jpg",
-   "shots/2104/mobile-36-chapter-2-play.jpg",
-   "shots/2104/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "98f8bbe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50834986228"
- },
- {
   "at": "2026-12-21T15:55:27.804Z",
   "branch": "claude/autodev-20261222-0044-R1392",
   "task": "R1392 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1391 と同じ通し（ゲームは変えていない）を使った。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 で決めた音楽の出どころと投稿のボタンなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f289867",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52109543457"
+ },
+ {
+  "at": "2026-12-27T13:44:41.808Z",
+  "branch": "claude/autodev-20261227-2221-R1591",
+  "task": "R1591 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R2・R51・R383・R503・R520・R528・R654・R862・R936・R1186・R1293・R1393 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2328/mobile-02-mode-select.jpg",
+   "shots/2328/mobile-20-custom-og-settings.jpg",
+   "shots/2328/mobile-36-chapter-2-play.jpg",
+   "shots/2328/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c98a1be",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52116240582"
  }
 ]
