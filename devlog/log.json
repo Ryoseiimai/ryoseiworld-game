@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T01:51:41.937Z",
-  "branch": "claude/autodev-20261221-1021-R1372",
-  "task": "R1372 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見た。スマホとましかくのタイトルで、章の行と案内の2枚の札の間に1pxの明るい線が出ていたので、案内の札を章の行の後ろまで広げて1枚の板にした（文字の位置は同じ）。パソコンとましかくで1つのボタンだけ明るいのは、マウスを乗せた時の色を撮ったためなので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\nタイトルの2枚の札の間に出る1pxの線を消して1枚の板にした\n前と後の画素を比べ、線が消えて文字の位置が同じことを確かめた",
-  "result": "pass",
-  "shots": [
-   "shots/2083/mobile-02-mode-select.jpg",
-   "shots/2083/mobile-20-custom-og-settings.jpg",
-   "shots/2083/mobile-36-chapter-2-play.jpg",
-   "shots/2083/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ba16139",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50709224332"
- },
- {
   "at": "2026-12-21T02:44:18.552Z",
   "branch": "claude/autodev-20261221-1121-R1373",
   "task": "R1373 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホの外の地図で道が画面の下の方で切れ、その下が一色の帯になるのは、縦長のスマホで画面の上下に出す余白を地面の色1色でぬる作り（R566・R818）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c462950",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52039599169"
+ },
+ {
+  "at": "2026-12-27T02:42:33.230Z",
+  "branch": "claude/autodev-20261227-1121-R1572",
+  "task": "R1572 全章のスクショ166枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R503・R528・R774・R839・R900・R936 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。エラーは無かった\n確認役がスマホの町・章・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2308/mobile-02-mode-select.jpg",
+   "shots/2308/mobile-20-custom-og-settings.jpg",
+   "shots/2308/mobile-36-chapter-2-play.jpg",
+   "shots/2308/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "22fa671",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52044869585"
  }
 ]
