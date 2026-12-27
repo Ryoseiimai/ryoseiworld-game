@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-21T15:55:27.804Z",
-  "branch": "claude/autodev-20261222-0044-R1392",
-  "task": "R1392 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1391 と同じ通し（ゲームは変えていない）を使った。終わりの札の「GoogleのLyria」と「Xで投稿」は R473・R825 で決めた音楽の出どころと投稿のボタンなので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見て、新しい不具合は無かった\nスクショは R1391 と同じ通しを使った（ゲームは変えていない）\n終わりの札の会社名は R473 で決めた音楽の出どころなので変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2105/mobile-02-mode-select.jpg",
-   "shots/2105/mobile-20-custom-og-settings.jpg",
-   "shots/2105/mobile-36-chapter-2-play.jpg",
-   "shots/2105/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "00792d3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50837799569"
- },
- {
   "at": "2026-12-21T16:42:06.627Z",
   "branch": "claude/autodev-20261222-0121-R1393",
   "task": "R1393 全章のスクショ165枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。3章でネオンの人の顔が灰色なのはヒカクマオウを静める前の作り（R654）で、4章の塔でだけ目標の帯が青い枠なのは塔の部屋の作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c98a1be",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52116240582"
+ },
+ {
+  "at": "2026-12-27T14:46:57.088Z",
+  "branch": "claude/autodev-20261227-2321-R1592",
+  "task": "R1592 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R502・R557・R631・R647・R846・R1282・R1314・R1338・R1394・R1464 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2330/mobile-02-mode-select.jpg",
+   "shots/2330/mobile-20-custom-og-settings.jpg",
+   "shots/2330/mobile-36-chapter-2-play.jpg",
+   "shots/2330/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c271943",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52123878123"
  }
 ]
