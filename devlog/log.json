@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T04:48:13.948Z",
-  "branch": "claude/autodev-20261222-1321-R1413",
-  "task": "R1413 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。38でスマホだけ右下が「調べる」なのは主人公がネオンの看板の横で止まったためで、34でスマホだけ矢印が「→」なのは斜め45度の近くで前の矢印を使う作り（R1407）なので変えない",
-  "summary": "全章を通し直し、確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えていない\n38でスマホだけ「調べる」なのは止まった位置の差で、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2128/mobile-02-mode-select.jpg",
-   "shots/2128/mobile-20-custom-og-settings.jpg",
-   "shots/2128/mobile-36-chapter-2-play.jpg",
-   "shots/2128/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "89cbd03",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50973801467"
- },
- {
   "at": "2026-12-22T05:40:19.130Z",
   "branch": "claude/autodev-20261222-1421-R1414",
   "task": "R1414 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。47でボスの台詞の枠が少し下なのは出てくる途中を撮ったためで、スマホだけ「矢印・WASDでも動く」が無いのはタッチの画面ではキーの案内を出さない作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "048268e",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52211388579"
+ },
+ {
+  "at": "2026-12-28T03:42:53.380Z",
+  "branch": "claude/autodev-20261228-1221-R1612",
+  "task": "R1612 全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R392・R422・R423・R427・R502・R557・R631・R728・R846・R1282・R1310・R1406・R1438・R1464 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した。通しと手元の確認にエラーは無かった\n確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった\nゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2354/mobile-02-mode-select.jpg",
+   "shots/2354/mobile-20-custom-og-settings.jpg",
+   "shots/2354/mobile-36-chapter-2-play.jpg",
+   "shots/2354/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "cbddf25",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52217485231"
  }
 ]
