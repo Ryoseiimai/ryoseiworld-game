@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T06:48:40.821Z",
-  "branch": "claude/autodev-20261222-1521-R1416",
-  "task": "R1416 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。13と14のHPは今回は3つの画面とも60で、チャレンジの記録と実績の数も画面どうしで合っていた",
-  "summary": "全章を通し直し、166枚のスクショを撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2131/mobile-02-mode-select.jpg",
-   "shots/2131/mobile-20-custom-og-settings.jpg",
-   "shots/2131/mobile-36-chapter-2-play.jpg",
-   "shots/2131/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9057e2b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50992134436"
- },
- {
   "at": "2026-12-22T07:44:40.068Z",
   "branch": "claude/autodev-20261222-1621-R1417",
   "task": "R1417 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。近くに誰もいなくても右下が「話す」なのはボタンの置き場が決まっている作りで、2章と3章で主人公の進んだ距離が画面ごとに違うのは撮った時間の差なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b5adacb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52226112184"
+ },
+ {
+  "at": "2026-12-28T05:41:30.718Z",
+  "branch": "claude/autodev-20261228-1421-R1615",
+  "task": "R1615 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R430・R467・R578・R617・R779・R826・R835・R843・R858・R871・R876・R884 などで決めた作りで、小さな字は R640 の判断待ち。敵の窓にHPの数字が無いのは壊れではないので直さなかった",
+  "summary": "全章のスクショ166枚を撮り直し、通しと手元の確認にエラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n敵の窓にHPの数字が無い点は壊れではないので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2357/mobile-02-mode-select.jpg",
+   "shots/2357/mobile-20-custom-og-settings.jpg",
+   "shots/2357/mobile-36-chapter-2-play.jpg",
+   "shots/2357/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d2ded1d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52232047588"
  }
 ]
