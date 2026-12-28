@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T22:51:16.902Z",
-  "branch": "claude/autodev-20261223-0739-R1439",
-  "task": "R1439 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1438 と同じ通し（ゲームは変えていない）を使った。05で2つの画面が不正解なのは、おさらいの問題と答えの順が毎回変わり撮影は最初のボタンを押す作り（index.html の smokeScenes）で、10で「話す」ボタンが子どもに少し重なるのは画面に固定したボタンの下を人が歩く作りで、主人公が動けば見えるので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2157/mobile-02-mode-select.jpg",
-   "shots/2157/mobile-20-custom-og-settings.jpg",
-   "shots/2157/mobile-36-chapter-2-play.jpg",
-   "shots/2157/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "635ab67",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51188933140"
- },
- {
   "at": "2026-12-22T23:39:55.713Z",
   "branch": "claude/autodev-20261223-0821-R1440",
   "task": "R1440 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。square の15と16でキックボードの主人公が写らないのは左から右へ走り抜ける動きの撮った瞬間の差で、14で Lv1 なのに最高ステージ12の記録があるのは撮影用に作った状態なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6c2bc70",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52381672917"
+ },
+ {
+  "at": "2026-12-28T21:44:30.602Z",
+  "branch": "claude/autodev-20261229-0621-R1638",
+  "task": "R1638 全章のスクショ165枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。コンボが0のままなのはビートを押した時だけ増える作り（shooter.js）で撮影では押していないため、ドラッグの札は動くと消える作り（R502）。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった\nコンボ0はビートを押した時だけ増える作りで、撮影では押していない",
+  "result": "pass",
+  "shots": [
+   "shots/2382/mobile-02-mode-select.jpg",
+   "shots/2382/mobile-20-custom-og-settings.jpg",
+   "shots/2382/mobile-36-chapter-2-play.jpg",
+   "shots/2382/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d8fbc7e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52390260616"
  }
 ]
