@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T14:44:32.969Z",
-  "branch": "claude/autodev-20261222-2321-R1428",
-  "task": "R1428 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。デスクトップとスクエアだけボタンが1つ明るいのは撮影中のマウスが乗った印（button:hover）で、24で記録が9件で切れて「▼ 続き」が出るのは長い一覧を折りたたむ作り（fitModalDown）なので変えない",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2144/mobile-02-mode-select.jpg",
-   "shots/2144/mobile-20-custom-og-settings.jpg",
-   "shots/2144/mobile-36-chapter-2-play.jpg",
-   "shots/2144/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e1255c0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51083629056"
- },
- {
   "at": "2026-12-22T15:00:28.980Z",
   "branch": "claude/autodev-20261222-2345-R1429",
   "task": "R1429 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1428 と同じ通し（ゲームは変えていない）を使った。スマホで地図の上下に暗い帯が出るのは540x960の画面を縦横比を保って縮めた余白（R746）で、square-38でおばけの敵が半分切れるのは画面の端にいるためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "527c77f",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52316201125"
+ },
+ {
+  "at": "2026-12-28T14:58:08.772Z",
+  "branch": "claude/autodev-20261228-2344-R1627",
+  "task": "R1627 確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1626 と同じ通し（ゲームは変えていない）を使った。挙がった点は R10・R168・R388・R528・R797・R861・R1462 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった\nスクショは R1626 と同じ通しを使い、その通しにエラーは無かった\n挙がった点は前の回で決めた作りか判断待ちなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2371/mobile-02-mode-select.jpg",
+   "shots/2371/mobile-20-custom-og-settings.jpg",
+   "shots/2371/mobile-36-chapter-2-play.jpg",
+   "shots/2371/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e42c5b1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52318438788"
  }
 ]
