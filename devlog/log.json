@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T15:45:56.031Z",
-  "branch": "claude/autodev-20261223-0021-R1430",
-  "task": "R1430 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。44〜51でスマホだけ「矢印・WASDでも動く」が無いのはタッチの画面ではキーの案内を出さない作り（.touch-only）で、47でスマホだけ台詞の枠が少し上なのは撮った瞬間の動きの差なので変えない",
-  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2146/mobile-02-mode-select.jpg",
-   "shots/2146/mobile-20-custom-og-settings.jpg",
-   "shots/2146/mobile-36-chapter-2-play.jpg",
-   "shots/2146/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bb0abf7",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51097734958"
- },
- {
   "at": "2026-12-22T16:50:04.650Z",
   "branch": "claude/autodev-20261223-0121-R1431",
   "task": "R1431 全章のスクショ166枚を通し直し、確認役がタイトルからカスタム場面の前半の36枚を見た。デスクトップだけ呼び出しの場面（08）を回復の前に撮り、09〜12で HP 30 のまま写っていたので、撮影が回復の台詞を待つように直した（index.html の smokeScenes）。01と06でデスクトップだけスクーターの主人公が写らないのは走り抜ける動きの撮った瞬間の差なので変えない。前と後は docs/shots/R1431",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3d5d15a",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52327477167"
+ },
+ {
+  "at": "2026-12-28T16:43:08.440Z",
+  "branch": "claude/autodev-20261229-0121-R1629",
+  "task": "R1629 全章のスクショ165枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ヒカクマオウ戦の始めにビートが暗いのは R626・R1229 で決めた押せない作りで、BUG KING の「// あとで直す」はボスの台詞（R557）。小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった\n全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n挙がった点は前の回で決めた作りか判断待ちなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2373/mobile-02-mode-select.jpg",
+   "shots/2373/mobile-20-custom-og-settings.jpg",
+   "shots/2373/mobile-36-chapter-2-play.jpg",
+   "shots/2373/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "aff4aeb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52337782549"
  }
 ]
