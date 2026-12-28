@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T00:58:08.121Z",
-  "branch": "claude/autodev-20261222-0946-R1407",
-  "task": "R1407 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1406 と同じ通し（ゲームは変えていない）を使った。11でパソコンだけ案内の矢印が「→」なのは、斜め45度の近くでは前の矢印をそのまま使う作りで、スマホの戦いの画面にも上下に暗い帯が出るのは地図と同じく舞台を540x960のまま置く作りなので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見て、新しい不具合は無かった\nスクショは R1406 と同じ通しを使い、ゲームは変えていない\n11でパソコンだけ矢印が「→」なのは前の向きを使う作りで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2121/mobile-02-mode-select.jpg",
-   "shots/2121/mobile-20-custom-og-settings.jpg",
-   "shots/2121/mobile-36-chapter-2-play.jpg",
-   "shots/2121/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f0165c8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50938280137"
- },
- {
   "at": "2026-12-22T01:42:02.962Z",
   "branch": "claude/autodev-20261222-1021-R1408",
   "task": "R1408 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。15の通しのタイトルに「アニメを見る」が無いのは、アニメのリンクが空の間はボタンを出さない作り（R912・R1360）で、外の画面の16だけ仮のリンクを入れて撮っている",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "556054d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52188602274"
+ },
+ {
+  "at": "2026-12-28T00:41:46.704Z",
+  "branch": "claude/autodev-20261228-0921-R1607",
+  "task": "R1607 全章のスクショ165枚を通し直し、確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R363・R492・R503・R789・R866・R936・R1186・R1232・R1277・R1377・R1449・R1479 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章を通し直し、確認役がパソコンの町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りか判断待ちだった\n手元の確認と全章の通しにエラーは無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2347/mobile-02-mode-select.jpg",
+   "shots/2347/mobile-20-custom-og-settings.jpg",
+   "shots/2347/mobile-36-chapter-2-play.jpg",
+   "shots/2347/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "2cf66cf",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52195567103"
  }
 ]
