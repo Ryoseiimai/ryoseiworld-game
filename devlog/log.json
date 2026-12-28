@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T00:53:14.255Z",
-  "branch": "claude/autodev-20261223-0939-R1443",
-  "task": "R1443 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1442 と同じ通し（ゲームは変えていない）を使った。08で敵の絵が見えないのは呼び出したナオスライムを中央に出す見せ方で、敵の名前と HP の帯は上に残っており、05でスクエアだけ答えの改行が違うのは答えの文が毎回変わるためなので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2161/mobile-02-mode-select.jpg",
-   "shots/2161/mobile-20-custom-og-settings.jpg",
-   "shots/2161/mobile-36-chapter-2-play.jpg",
-   "shots/2161/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "09f73ed",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51210759483"
- },
- {
   "at": "2026-12-23T01:40:02.559Z",
   "branch": "claude/autodev-20261223-1021-R1444",
   "task": "R1444 全章のスクショ165枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。21のメニューにチャレンジの行が無いのは撮影用に作った外の画面だけのメニュー（index.html の openers.menu）で、22の「Xで投稿」はシェア先を示す機能の表示なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "871a4b7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52401355547"
+ },
+ {
+  "at": "2026-12-28T23:38:16.163Z",
+  "branch": "claude/autodev-20261229-0821-R1642",
+  "task": "R1642 全章のスクショ165枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。会社の名前が出る2か所は R473・R825 で決めた作りで、挙がった点は R862・R1304・R1622 などで決めた作り。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n挙がった点は前の回で決めた作りか、小さな字の判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2387/mobile-02-mode-select.jpg",
+   "shots/2387/mobile-20-custom-og-settings.jpg",
+   "shots/2387/mobile-36-chapter-2-play.jpg",
+   "shots/2387/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4af4934",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52408565792"
  }
 ]
