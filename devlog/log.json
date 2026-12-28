@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T18:46:16.368Z",
-  "branch": "claude/autodev-20261223-0322-R1433",
-  "task": "R1433 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。34でスマホだけ目標の矢印が「→」なのは、斜めのときに前の向きを保つ作り（index.html の arrowTo）で、38でデスクトップだけ看板の印が無いのは撮った瞬間の動きの差なので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2150/mobile-02-mode-select.jpg",
-   "shots/2150/mobile-20-custom-og-settings.jpg",
-   "shots/2150/mobile-36-chapter-2-play.jpg",
-   "shots/2150/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "0a6885b",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51137679357"
- },
- {
   "at": "2026-12-22T19:44:52.742Z",
   "branch": "claude/autodev-20261223-0421-R1434",
   "task": "R1434 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。45で「あとで直す」の枠とボスの帯が近いのは重なっておらず、勝った画面でコマンドが薄いのは戦いが終わって押せない作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "052b6ef",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52347670273"
+ },
+ {
+  "at": "2026-12-28T18:41:53.688Z",
+  "branch": "claude/autodev-20261229-0321-R1632",
+  "task": "R1632 全章のスクショ165枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトルの左端の主人公は R1622 で決めた走り抜ける途中の1枚で、実績の数が場面ごとに違うのは撮影用に場面ごとに状態を作るため。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n挙がった3点は前の回で決めた作りか撮影の作りで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2376/mobile-02-mode-select.jpg",
+   "shots/2376/mobile-20-custom-og-settings.jpg",
+   "shots/2376/mobile-36-chapter-2-play.jpg",
+   "shots/2376/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3827dc8",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52358774698"
  }
 ]
