@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T16:50:04.650Z",
-  "branch": "claude/autodev-20261223-0121-R1431",
-  "task": "R1431 全章のスクショ166枚を通し直し、確認役がタイトルからカスタム場面の前半の36枚を見た。デスクトップだけ呼び出しの場面（08）を回復の前に撮り、09〜12で HP 30 のまま写っていたので、撮影が回復の台詞を待つように直した（index.html の smokeScenes）。01と06でデスクトップだけスクーターの主人公が写らないのは走り抜ける動きの撮った瞬間の差なので変えない。前と後は docs/shots/R1431",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n呼び出しの撮影がデスクトップだけ回復の前で、HP 30 が後の4枚に残っていた\n撮影が回復の台詞を待つように直し、確認を1つ足した",
-  "result": "pass",
-  "shots": [
-   "shots/2147/mobile-02-mode-select.jpg",
-   "shots/2147/mobile-20-custom-og-settings.jpg",
-   "shots/2147/mobile-36-chapter-2-play.jpg",
-   "shots/2147/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "3fcc4e3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51112022650"
- },
- {
   "at": "2026-12-22T17:43:15.869Z",
   "branch": "claude/autodev-20261223-0221-R1432",
   "task": "R1432 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。実績の「静めた」は R458 でそろえた言い方で、16と19の「アニメを見る」は撮影用に両方のリンクを入れる作り（js/outgame.js の withBothLinks）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "aff4aeb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52337782549"
+ },
+ {
+  "at": "2026-12-28T17:10:23.972Z",
+  "branch": "claude/autodev-20261229-0145-R1630",
+  "task": "R1630 確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1629 と同じ通し（ゲームは変えていない）を使った。挙がった点は R557・R173・R626・R1229・R1621 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった\nスクショは前の件と同じ通しを使い、ゲームは変えていない\n挙がった点は前の回で決めた作りか判断待ちだった",
+  "result": "pass",
+  "shots": [
+   "shots/2374/mobile-02-mode-select.jpg",
+   "shots/2374/mobile-20-custom-og-settings.jpg",
+   "shots/2374/mobile-36-chapter-2-play.jpg",
+   "shots/2374/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "258bcf5",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52340255666"
  }
 ]
