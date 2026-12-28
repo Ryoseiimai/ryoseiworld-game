@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T00:38:37.149Z",
-  "branch": "claude/autodev-20261223-0921-R1442",
-  "task": "R1442 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。43と51でビートのボタンが金色に光るのは拍に合わせて光る作りで、48と50でボスが白く光るのは攻撃が当たった一瞬の光なので変えない",
-  "summary": "全章のスクショ165枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2160/mobile-02-mode-select.jpg",
-   "shots/2160/mobile-20-custom-og-settings.jpg",
-   "shots/2160/mobile-36-chapter-2-play.jpg",
-   "shots/2160/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "a146dcd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51208620806"
- },
- {
   "at": "2026-12-23T00:53:14.255Z",
   "branch": "claude/autodev-20261223-0939-R1443",
   "task": "R1443 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1442 と同じ通し（ゲームは変えていない）を使った。08で敵の絵が見えないのは呼び出したナオスライムを中央に出す見せ方で、敵の名前と HP の帯は上に残っており、05でスクエアだけ答えの改行が違うのは答えの文が毎回変わるためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "6dba618",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52399204136"
+ },
+ {
+  "at": "2026-12-28T22:52:36.207Z",
+  "branch": "claude/autodev-20261229-0740-R1641",
+  "task": "R1641 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1640 と同じ通し（ゲームは変えていない）を使った。挙がった点は R564・R862・R1622・R1632 などで決めた作りで、塔2階の地図の下の暗い所は縦長の画面で地図より下が空くだけ。小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n挙がった点は、前の回で決めた作りか、小さな字の判断待ち（R640）だった\nスクショは R1640 と同じ通しを使い、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2385/mobile-02-mode-select.jpg",
+   "shots/2385/mobile-20-custom-og-settings.jpg",
+   "shots/2385/mobile-36-chapter-2-play.jpg",
+   "shots/2385/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "871a4b7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52401355547"
  }
 ]
