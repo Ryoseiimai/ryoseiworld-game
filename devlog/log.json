@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T12:54:43.388Z",
-  "branch": "claude/autodev-20261222-2141-R1425",
-  "task": "R1425 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1424 と同じ通し（ゲームは変えていない）を使った。34で desktop だけ矢印が「↑」なのは斜め45度の近くで前の矢印を使う作り（R1407）で、36と38の白い砂嵐の帯はノイズの演出（R168）を撮ったものなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1424 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2141/mobile-02-mode-select.jpg",
-   "shots/2141/mobile-20-custom-og-settings.jpg",
-   "shots/2141/mobile-36-chapter-2-play.jpg",
-   "shots/2141/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e09113a",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51060416260"
- },
- {
   "at": "2026-12-22T13:38:58.604Z",
   "branch": "claude/autodev-20261222-2221-R1426",
   "task": "R1426 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。47と49のボスの最初の台詞にだけ名札があるのは R728 で残した作りで、square-47 でカテイノジジョウが白っぽいのは当たった瞬間の光（R796・R821）を撮ったものなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c7d6486",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52297215361"
+ },
+ {
+  "at": "2026-12-28T13:41:06.670Z",
+  "branch": "claude/autodev-20261228-2221-R1624",
+  "task": "R1624 全章のスクショ165枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューが2行だけなのは撮影用の作り物の窓で、主人公が街灯に重なるのは R1622 で決めた走り抜ける途中の1枚",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n挙がった点は前の回で決めた作りか判断待ちなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2368/mobile-02-mode-select.jpg",
+   "shots/2368/mobile-20-custom-og-settings.jpg",
+   "shots/2368/mobile-36-chapter-2-play.jpg",
+   "shots/2368/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "3973a57",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52305391767"
  }
 ]
