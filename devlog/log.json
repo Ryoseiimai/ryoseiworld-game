@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T20:45:27.831Z",
-  "branch": "claude/autodev-20261223-0521-R1435",
-  "task": "R1435 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。デスクトップの11と12だけ目標の矢印が「→」なのは、動くノイズの敵の一番近いものを指し、斜めのときに前の向きを保つ作り（index.html の arrowTo）で、square-10の白い帯はノイズの演出なので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がタイトルからカスタム場面の前半の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2152/mobile-02-mode-select.jpg",
-   "shots/2152/mobile-20-custom-og-settings.jpg",
-   "shots/2152/mobile-36-chapter-2-play.jpg",
-   "shots/2152/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ba248be",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51163021962"
- },
- {
   "at": "2026-12-22T21:38:17.692Z",
   "branch": "claude/autodev-20261223-0621-R1436",
   "task": "R1436 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。19の「GoogleのLyria」は R473 で決めた音楽の出どころの表記で、タイトルとメニューで実績の数が違うのはタイトルが保存した分を数える作り（R878）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "521b990",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52361165636"
+ },
+ {
+  "at": "2026-12-28T19:38:50.440Z",
+  "branch": "claude/autodev-20261229-0421-R1634",
+  "task": "R1634 全章のスクショ166枚を通し直し、確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R168・R388・R503・R528・R691・R695・R742 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった\n挙がった点は前の回で決めた作りで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2378/mobile-02-mode-select.jpg",
+   "shots/2378/mobile-20-custom-og-settings.jpg",
+   "shots/2378/mobile-36-chapter-2-play.jpg",
+   "shots/2378/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a490ffe",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52368720560"
  }
 ]
