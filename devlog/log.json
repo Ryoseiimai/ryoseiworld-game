@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T10:52:34.302Z",
-  "branch": "claude/autodev-20261222-1921-R1421",
-  "task": "R1421 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。4章の目標の札だけ青い枠なのは塔の札の作り（.quest.tower）で、自分の部屋の出口だけ「← 外へ」なのは R528 の作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2137/mobile-02-mode-select.jpg",
-   "shots/2137/mobile-20-custom-og-settings.jpg",
-   "shots/2137/mobile-36-chapter-2-play.jpg",
-   "shots/2137/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ce0bfef",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51036961913"
- },
- {
   "at": "2026-12-22T11:45:31.040Z",
   "branch": "claude/autodev-20261222-2021-R1422",
   "task": "R1422 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。45と48と51で体力が半分を切っても75%の台詞が出るのは、撮影で体力を一気に減らし区切りの台詞を順番に出す作り（shooter.js）で、54の BUG KING のコマンド戦闘は撮影の呼び出しで作った戦い（ch1.js の敵の表）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b571264",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52276374704"
+ },
+ {
+  "at": "2026-12-28T10:52:23.157Z",
+  "branch": "claude/autodev-20261228-1941-R1620",
+  "task": "R1620 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1619 と同じ通し（ゲームは変えていない）を使った。ボスの台詞に名札が無いのと、ボスが入る前に台詞が出るのは、R557・R173 などで決めた作り",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\nスクショは R1619 と同じ通しを使い、新しい不具合は無かった\nボスの台詞に名札が無いのは決めた作りなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2363/mobile-02-mode-select.jpg",
+   "shots/2363/mobile-20-custom-og-settings.jpg",
+   "shots/2363/mobile-36-chapter-2-play.jpg",
+   "shots/2363/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "fae5aaf",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52278212017"
  }
 ]
