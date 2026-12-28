@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T21:51:56.619Z",
-  "branch": "claude/autodev-20261223-0639-R1437",
-  "task": "R1437 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1436 と同じ通し（ゲームは変えていない）を使った。38でスマホだけボタンが「調べる」で看板に▼が出るのは主人公が看板の調べる範囲に入った瞬間を撮った差で、35と36の白い帯は BUG KING の前に町を横切るノイズの演出なので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2154/mobile-02-mode-select.jpg",
-   "shots/2154/mobile-20-custom-og-settings.jpg",
-   "shots/2154/mobile-36-chapter-2-play.jpg",
-   "shots/2154/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "fd2a6ea",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51177210142"
- },
- {
   "at": "2026-12-22T22:38:00.890Z",
   "branch": "claude/autodev-20261223-0721-R1438",
   "task": "R1438 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは導入にことばカードが無い作り（R1406）で、53と55で勝った敵の顔が変わらないのは敵の絵が1枚の作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b7606af",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52371134802"
+ },
+ {
+  "at": "2026-12-28T20:40:34.030Z",
+  "branch": "claude/autodev-20261229-0521-R1636",
+  "task": "R1636 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R388・R1269・R1301・R1326・R1393・R1401・R1457・R1462 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった\n挙がった点は前の回で決めた作りか、R388・R640 の判断待ちだった",
+  "result": "pass",
+  "shots": [
+   "shots/2380/mobile-02-mode-select.jpg",
+   "shots/2380/mobile-20-custom-og-settings.jpg",
+   "shots/2380/mobile-36-chapter-2-play.jpg",
+   "shots/2380/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "65c90b0",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52379527957"
  }
 ]
