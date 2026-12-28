@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T21:38:17.692Z",
-  "branch": "claude/autodev-20261223-0621-R1436",
-  "task": "R1436 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。19の「GoogleのLyria」は R473 で決めた音楽の出どころの表記で、タイトルとメニューで実績の数が違うのはタイトルが保存した分を数える作り（R878）なので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2153/mobile-02-mode-select.jpg",
-   "shots/2153/mobile-20-custom-og-settings.jpg",
-   "shots/2153/mobile-36-chapter-2-play.jpg",
-   "shots/2153/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6202fe9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51174628509"
- },
- {
   "at": "2026-12-22T21:51:56.619Z",
   "branch": "claude/autodev-20261223-0639-R1437",
   "task": "R1437 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1436 と同じ通し（ゲームは変えていない）を使った。38でスマホだけボタンが「調べる」で看板に▼が出るのは主人公が看板の調べる範囲に入った瞬間を撮った差で、35と36の白い帯は BUG KING の前に町を横切るノイズの演出なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a490ffe",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52368720560"
+ },
+ {
+  "at": "2026-12-28T19:51:44.235Z",
+  "branch": "claude/autodev-20261229-0440-R1635",
+  "task": "R1635 確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1634 と同じ通し（ゲームは変えていない）を使った。挙がった点は R51・R388・R503・R691・R695・R742・R1269・R1462 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった\nスクショは R1634 と同じ通しを使い、ゲームは変えていない\n挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2379/mobile-02-mode-select.jpg",
+   "shots/2379/mobile-20-custom-og-settings.jpg",
+   "shots/2379/mobile-36-chapter-2-play.jpg",
+   "shots/2379/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b7606af",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52371134802"
  }
 ]
