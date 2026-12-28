@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T02:38:05.805Z",
-  "branch": "claude/autodev-20261222-1121-R1410",
-  "task": "R1410 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスの台詞だけがひらがなの分かち書きなのは、物語の台詞は STORY のトーン、学びの部分は漢字かな交じりという決まり（RULES の4）どおりで、パソコンの47で上の札が少し下なのは画面が揺れる途中を撮ったためなので変えない",
-  "summary": "全章を通し直し、165枚のスクショにエラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見て、新しい不具合は無かった\nボスの台詞がひらがななのは物語の台詞の決まりどおりで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2125/mobile-02-mode-select.jpg",
-   "shots/2125/mobile-20-custom-og-settings.jpg",
-   "shots/2125/mobile-36-chapter-2-play.jpg",
-   "shots/2125/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "78842dc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50954245797"
- },
- {
   "at": "2026-12-22T02:49:47.899Z",
   "branch": "claude/autodev-20261222-1138-R1411",
   "task": "R1411 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1410 と同じ通し（ゲームは変えていない）を使った。05のクイズが画面ごとに違うのは問題をくじで選ぶ作りで、03で頭の「!」がパソコンにだけ出るのは撮った瞬間がずれたためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "360aa77",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52203256279"
+ },
+ {
+  "at": "2026-12-28T01:58:46.248Z",
+  "branch": "claude/autodev-20261228-1021-R1609",
+  "task": "R1609 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R2・R51・R383・R398・R492・R503・R520・R528・R602・R691・R695・R701・R862・R936・R1186・R1293・R1600 などで決めた作りか判断待ちで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショを通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りか判断待ちだった\n通しと手元の確認にエラーは無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2350/mobile-02-mode-select.jpg",
+   "shots/2350/mobile-20-custom-og-settings.jpg",
+   "shots/2350/mobile-36-chapter-2-play.jpg",
+   "shots/2350/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "dc2befc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52204805305"
  }
 ]
