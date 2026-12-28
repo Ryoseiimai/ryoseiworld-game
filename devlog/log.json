@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T01:54:43.069Z",
-  "branch": "claude/autodev-20261222-1044-R1409",
-  "task": "R1409 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1408 と同じ通し（ゲームは変えていない）を使った。37と38で敵が右下にいるのに矢印が「↓」なのは、斜め45度の近くでは前の矢印をそのまま使う作り（R1407）で、26で「← 外へ」の札が階段の右にあるのは左の階段を指しているため",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見て、新しい不具合は無かった\nスクショは R1408 と同じ通しを使い、ゲームは変えていない\n37と38の矢印が「↓」なのは前の向きを使う作りで、変えない",
-  "result": "pass",
-  "shots": [
-   "shots/2124/mobile-02-mode-select.jpg",
-   "shots/2124/mobile-20-custom-og-settings.jpg",
-   "shots/2124/mobile-36-chapter-2-play.jpg",
-   "shots/2124/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "82b54dc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/50947639653"
- },
- {
   "at": "2026-12-22T02:38:05.805Z",
   "branch": "claude/autodev-20261222-1121-R1410",
   "task": "R1410 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスの台詞だけがひらがなの分かち書きなのは、物語の台詞は STORY のトーン、学びの部分は漢字かな交じりという決まり（RULES の4）どおりで、パソコンの47で上の札が少し下なのは画面が揺れる途中を撮ったためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "34ecdca",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52196975995"
+ },
+ {
+  "at": "2026-12-28T01:46:17.524Z",
+  "branch": "claude/autodev-20261228-1021-R1609",
+  "task": "R1609 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R2・R51・R383・R398・R492・R503・R520・R528・R602・R691・R695・R701・R862・R936・R1186・R1293・R1600 などで決めた作りか判断待ちで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショを通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。挙がった点はどれも前に決めた作りか判断待ちだった\n通しと手元の確認にエラーは無かった（ゲームは変えていない）",
+  "result": "pass",
+  "shots": [
+   "shots/2349/mobile-02-mode-select.jpg",
+   "shots/2349/mobile-20-custom-og-settings.jpg",
+   "shots/2349/mobile-36-chapter-2-play.jpg",
+   "shots/2349/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "360aa77",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52203256279"
  }
 ]
