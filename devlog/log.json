@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T17:43:15.869Z",
-  "branch": "claude/autodev-20261223-0221-R1432",
-  "task": "R1432 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。実績の「静めた」は R458 でそろえた言い方で、16と19の「アニメを見る」は撮影用に両方のリンクを入れる作り（js/outgame.js の withBothLinks）なので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2149/mobile-02-mode-select.jpg",
-   "shots/2149/mobile-20-custom-og-settings.jpg",
-   "shots/2149/mobile-36-chapter-2-play.jpg",
-   "shots/2149/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d266053",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51123233132"
- },
- {
   "at": "2026-12-22T18:46:16.368Z",
   "branch": "claude/autodev-20261223-0322-R1433",
   "task": "R1433 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。34でスマホだけ目標の矢印が「→」なのは、斜めのときに前の向きを保つ作り（index.html の arrowTo）で、38でデスクトップだけ看板の印が無いのは撮った瞬間の動きの差なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "258bcf5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52340255666"
+ },
+ {
+  "at": "2026-12-28T17:39:41.419Z",
+  "branch": "claude/autodev-20261229-0221-R1631",
+  "task": "R1631 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。召喚の間に敵の絵が消えるのは R564 の作り、2章の終わりの札の上に町が見えるのは R1304 の撮影用の札で、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった\n挙がった2点は前の回で決めた作りで、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2375/mobile-02-mode-select.jpg",
+   "shots/2375/mobile-20-custom-og-settings.jpg",
+   "shots/2375/mobile-36-chapter-2-play.jpg",
+   "shots/2375/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "052b6ef",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52347670273"
  }
 ]
