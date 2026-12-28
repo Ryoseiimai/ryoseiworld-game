@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T19:44:52.742Z",
-  "branch": "claude/autodev-20261223-0421-R1434",
-  "task": "R1434 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。45で「あとで直す」の枠とボスの帯が近いのは重なっておらず、勝った画面でコマンドが薄いのは戦いが終わって押せない作りなので変えない",
-  "summary": "全章を通し直し、スクショ166枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2151/mobile-02-mode-select.jpg",
-   "shots/2151/mobile-20-custom-og-settings.jpg",
-   "shots/2151/mobile-36-chapter-2-play.jpg",
-   "shots/2151/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "71bbcdc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51150215982"
- },
- {
   "at": "2026-12-22T20:45:27.831Z",
   "branch": "claude/autodev-20261223-0521-R1435",
   "task": "R1435 全章のスクショ166枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。デスクトップの11と12だけ目標の矢印が「→」なのは、動くノイズの敵の一番近いものを指し、斜めのときに前の向きを保つ作り（index.html の arrowTo）で、square-10の白い帯はノイズの演出なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "3827dc8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52358774698"
+ },
+ {
+  "at": "2026-12-28T18:55:25.297Z",
+  "branch": "claude/autodev-20261229-0344-R1633",
+  "task": "R1633 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1632 と同じ通し（ゲームは変えていない）を使った。挙がった点は R1615・R1622・R1624・R1632 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りだった\nスクショは R1632 と同じ通しを使い、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2377/mobile-02-mode-select.jpg",
+   "shots/2377/mobile-20-custom-og-settings.jpg",
+   "shots/2377/mobile-36-chapter-2-play.jpg",
+   "shots/2377/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "521b990",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52361165636"
  }
 ]
