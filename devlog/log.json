@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T22:38:00.890Z",
-  "branch": "claude/autodev-20261223-0721-R1438",
-  "task": "R1438 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは導入にことばカードが無い作り（R1406）で、53と55で勝った敵の顔が変わらないのは敵の絵が1枚の作りなので変えない",
-  "summary": "全章を通し直し、スクショ165枚を撮った\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2156/mobile-02-mode-select.jpg",
-   "shots/2156/mobile-20-custom-og-settings.jpg",
-   "shots/2156/mobile-36-chapter-2-play.jpg",
-   "shots/2156/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "7bb4c69",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51186646904"
- },
- {
   "at": "2026-12-22T22:51:16.902Z",
   "branch": "claude/autodev-20261223-0739-R1439",
   "task": "R1439 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1438 と同じ通し（ゲームは変えていない）を使った。05で2つの画面が不正解なのは、おさらいの問題と答えの順が毎回変わり撮影は最初のボタンを押す作り（index.html の smokeScenes）で、10で「話す」ボタンが子どもに少し重なるのは画面に固定したボタンの下を人が歩く作りで、主人公が動けば見えるので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "65c90b0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52379527957"
+ },
+ {
+  "at": "2026-12-28T20:53:15.746Z",
+  "branch": "claude/autodev-20261229-0541-R1637",
+  "task": "R1637 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1636 と同じ通し（ゲームは変えていない）を使った。挙がった点は R87・R173・R557・R640・R728・R1406・R1438・R1458・R1490 などで決めた作りか判断待ちで、ヒカクマオウ戦で数字が見えない1枚は撮った瞬間のもの",
+  "summary": "確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった\nスクショは R1636 と同じ通しを使い、ゲームは変えていない\n倒した敵は「おとなしくなった」で、決まりどおりだった",
+  "result": "pass",
+  "shots": [
+   "shots/2381/mobile-02-mode-select.jpg",
+   "shots/2381/mobile-20-custom-og-settings.jpg",
+   "shots/2381/mobile-36-chapter-2-play.jpg",
+   "shots/2381/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "6c2bc70",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52381672917"
  }
 ]
