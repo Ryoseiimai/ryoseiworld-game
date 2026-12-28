@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-22T09:50:29.806Z",
-  "branch": "claude/autodev-20261222-1821-R1420",
-  "task": "R1420 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。13と14でスマホだけHPが60なのは前の戦いで受けた傷の差で、24の「言葉を10個集めた（未達成）」は R419 で決めた書き方なので変えない",
-  "summary": "全章のスクショ166枚を通し直した\n確認役がカスタム場面の後半と外の画面の36枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2136/mobile-02-mode-select.jpg",
-   "shots/2136/mobile-20-custom-og-settings.jpg",
-   "shots/2136/mobile-36-chapter-2-play.jpg",
-   "shots/2136/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "83bf9dc",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51024407588"
- },
- {
   "at": "2026-12-22T10:52:34.302Z",
   "branch": "claude/autodev-20261222-1921-R1421",
   "task": "R1421 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。4章の目標の札だけ青い枠なのは塔の札の作り（.quest.tower）で、自分の部屋の出口だけ「← 外へ」なのは R528 の作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "262a21d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52268611523"
+ },
+ {
+  "at": "2026-12-28T10:40:28.378Z",
+  "branch": "claude/autodev-20261228-1922-R1619",
+  "task": "R1619 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスの台詞と帯が同時に出るのは R173 の判断待ちで、カテイノジジョウの上下の茶色の帯は壁の演出",
+  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった\n台詞と帯が同時に出るのは R173 の判断待ちなので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2362/mobile-02-mode-select.jpg",
+   "shots/2362/mobile-20-custom-og-settings.jpg",
+   "shots/2362/mobile-36-chapter-2-play.jpg",
+   "shots/2362/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b571264",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52276374704"
  }
 ]
