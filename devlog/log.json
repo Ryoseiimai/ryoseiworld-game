@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T04:54:09.916Z",
-  "branch": "claude/autodev-20261223-1341-R1449",
-  "task": "R1449 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1448 と同じ通し（ゲームは変えていない）を使った。スマホで外の地図の絵が下の帯の所で横に切れるのは R640 で人の判断を待つ件で、34でクエストの矢印が画面ごとに違うのはカラスの動いた位置の差なので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは前の件と同じ通しを使い、エラーは無かった\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2168/mobile-02-mode-select.jpg",
-   "shots/2168/mobile-20-custom-og-settings.jpg",
-   "shots/2168/mobile-36-chapter-2-play.jpg",
-   "shots/2168/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "598ebe3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51249664101"
- },
- {
   "at": "2026-12-23T05:42:58.102Z",
   "branch": "claude/autodev-20261223-1421-R1450",
   "task": "R1450 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは R1438 で作りどおりと判定済みで、ソラの名札が小さく見える件も R927・R1195・R1286 で判定済み",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0c1e741",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52435613361"
+ },
+ {
+  "at": "2026-12-29T03:38:46.225Z",
+  "branch": "claude/autodev-20261229-1221-R1648",
+  "task": "R1648 全章のスクショ166枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R173・R502・R557・R626・R1229・R1619・R1638 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りか R640 の判断待ちだった",
+  "result": "pass",
+  "shots": [
+   "shots/2393/mobile-02-mode-select.jpg",
+   "shots/2393/mobile-20-custom-og-settings.jpg",
+   "shots/2393/mobile-36-chapter-2-play.jpg",
+   "shots/2393/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c97f969",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52441265955"
  }
 ]
