@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T07:01:31.757Z",
-  "branch": "claude/autodev-20261224-1545-R1480",
-  "task": "R1480 全章のスクショ165枚を通し直し、確認役が正方形の画面のタイトル・カスタム場面・成績の窓・戦いの28枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。町を横切る灰色の帯は R168 の演出、実績の「言葉」とタイトルの「ことば」はおとなとこどもの表記の分け方、プロローグがおとなでもひらがななのはモード選択の画面の説明どおりなので変えない",
-  "summary": "全章のスクショ165枚を通し直し、確認役が正方形の画面28枚を見た\n新しい不具合は無く、ゲームは変えていない\n同じ起動の前の件で、ミナモの帯がバス停の板を隠さないようにした（R1479）",
-  "result": "pass",
-  "shots": [
-   "shots/2203/mobile-02-mode-select.jpg",
-   "shots/2203/mobile-20-custom-og-settings.jpg",
-   "shots/2203/mobile-36-chapter-2-play.jpg",
-   "shots/2203/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "0f058b5",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51530324228"
- },
- {
   "at": "2026-12-24T07:40:40.505Z",
   "branch": "claude/autodev-20261224-1621-R1481",
   "task": "R1481 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホのスクショで文字が小さく見えるのは、540x960 の画面全体を縮めて写す作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "f5d2ef8",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52610194316"
+ },
+ {
+  "at": "2026-12-29T21:44:50.049Z",
+  "branch": "claude/autodev-20261230-0621-R1675",
+  "task": "R1675 全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった（ゲームは変えていない）。挙がった点は R557・R626・R1229 などで決めた作りで、コンボ0は撮影でビートを押していないため。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない\n倒した敵の文は「おとなしくなった」だった",
+  "result": "pass",
+  "shots": [
+   "shots/2427/mobile-02-mode-select.jpg",
+   "shots/2427/mobile-20-custom-og-settings.jpg",
+   "shots/2427/mobile-36-chapter-2-play.jpg",
+   "shots/2427/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "825c0dd",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52618826933"
  }
 ]
