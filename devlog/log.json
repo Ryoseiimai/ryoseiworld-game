@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T03:57:20.999Z",
-  "branch": "claude/autodev-20261223-1243-R1447",
-  "task": "R1447 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1446 と同じ通し（ゲームは変えていない）を使った。10で「話す」ボタンが人の足元に重なるのは、外では重なったときだけ薄くする作り（R520・R521 の behind）で、square-10 の白い横帯は町のノイズがランダムに出る作り（drawNoise）なので変えない",
-  "summary": "確認役がタイトルからカスタム場面の前半の36枚を見た\nスクショは前の件と同じ通しを使い、エラーは無かった\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2166/mobile-02-mode-select.jpg",
-   "shots/2166/mobile-20-custom-og-settings.jpg",
-   "shots/2166/mobile-36-chapter-2-play.jpg",
-   "shots/2166/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "9ad4507",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51240650769"
- },
- {
   "at": "2026-12-23T04:41:15.040Z",
   "branch": "claude/autodev-20261223-1321-R1448",
   "task": "R1448 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。タイトル（15・16）の実績5/12がメニュー（21・24）で7/12になるのは、18の撮影でチャレンジの最高ステージを12にしたためで、19の「GoogleのLyria」は音楽を作った道具の表記（R473）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ec19c38",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52427356064"
+ },
+ {
+  "at": "2026-12-29T02:43:04.172Z",
+  "branch": "claude/autodev-20261229-1121-R1646",
+  "task": "R1646 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R173・R502・R557・R626・R728・R1229・R1637・R1638 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショを通し直し、通しにエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りか判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2391/mobile-02-mode-select.jpg",
+   "shots/2391/mobile-20-custom-og-settings.jpg",
+   "shots/2391/mobile-36-chapter-2-play.jpg",
+   "shots/2391/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a2110d1",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52433849778"
  }
 ]
