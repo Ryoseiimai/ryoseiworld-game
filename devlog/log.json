@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T10:58:25.157Z",
-  "branch": "claude/autodev-20261223-1945-R1457",
-  "task": "R1457 確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1456 と同じ通し（ゲームは変えていない）を使った。「ランク 86位」の札が小さく見えるのは看板の24pxの字（index.html の drawSign）で、desktop-38 の左端の切れ端は画面の端の物が切れる作りなので変えない",
-  "summary": "確認役が地図と1〜4章の始まりの48枚を見た\nスクショは R1456 と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2177/mobile-02-mode-select.jpg",
-   "shots/2177/mobile-20-custom-og-settings.jpg",
-   "shots/2177/mobile-36-chapter-2-play.jpg",
-   "shots/2177/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "41644c8",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51313200873"
- },
- {
   "at": "2026-12-23T11:37:52.164Z",
   "branch": "claude/autodev-20261223-2021-R1458",
   "task": "R1458 全章のスクショ165枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。54でボスの戦いにも「逃げる」があるのは押すと「道を塞いでいる」と出て逃げられない作り（index.html の run）で、半分の帯がBUG KINGだけなのは half の台詞がBUG KINGだけにある作り（shooter.js）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "65432dc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52472114187"
+ },
+ {
+  "at": "2026-12-29T07:43:43.194Z",
+  "branch": "claude/autodev-20261229-1621-R1655",
+  "task": "R1655 全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。倒した時の文は「おとなしくなった」で、ボスの途中の台詞に名札が無いのは R557 の作り。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2402/mobile-02-mode-select.jpg",
+   "shots/2402/mobile-20-custom-og-settings.jpg",
+   "shots/2402/mobile-36-chapter-2-play.jpg",
+   "shots/2402/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "9c906c4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52473459650"
  }
 ]

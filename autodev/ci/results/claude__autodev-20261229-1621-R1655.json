@@ -1,22 +1,22 @@
 {
   "branch": "claude/autodev-20261229-1621-R1655",
-  "sha": "65432dc8528ab5b0f2d606dabdc4a471bb1d8ed1",
+  "sha": "9c906c4432ef18970bc4bd7a59a6a2207092e512",
   "result": "pass",
   "checks": {
     "fence": "pass",
-    "merge": "ff",
+    "merge": "merge",
     "test_v5": "pass",
     "smoke": "pass"
   },
   "errors": [],
   "shots": [
-    "devlog/shots/2401/mobile-02-mode-select.jpg",
-    "devlog/shots/2401/mobile-20-custom-og-settings.jpg",
-    "devlog/shots/2401/mobile-36-chapter-2-play.jpg",
-    "devlog/shots/2401/mobile-54-battle-bugking.jpg"
+    "devlog/shots/2402/mobile-02-mode-select.jpg",
+    "devlog/shots/2402/mobile-20-custom-og-settings.jpg",
+    "devlog/shots/2402/mobile-36-chapter-2-play.jpg",
+    "devlog/shots/2402/mobile-54-battle-bugking.jpg"
   ],
-  "at": "2026-12-29T07:32:49.554Z",
-  "merged_sha": "65432dc8528ab5b0f2d606dabdc4a471bb1d8ed1",
-  "tested_base": "bd5d0b2d31dc31da1e571b4f487ed4b3392dd0a3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52472114187"
+  "at": "2026-12-29T07:43:43.194Z",
+  "merged_sha": "7ce8c0e9e708c106c6b919ed83adf5054caef770",
+  "tested_base": "4c198b8cf95c1d327f818fd0df88b0da49601f1b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52473459650"
 }
