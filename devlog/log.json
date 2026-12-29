@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T21:59:08.614Z",
-  "branch": "claude/autodev-20261224-0621-R1469",
-  "task": "R1469 カテイノジジョウ戦で、ボスが石垣の足もとより下へ動くと川の水の上に床のように立って見えたのを直した。水の中では足もとの影と光の円を消し、水の輪を出す。前と後は docs/shots/R1469。確認役が挙げたヒカクマオウの足元に影が無いのは R241 で浮くボスと決めた形なので変えていない",
-  "summary": "カテイノジジョウが川の水の上に立って見えたのを直した\n水の中では足もとの影と光の円を消し、水の輪を出した\n確認役の指摘で、輪の大きさと浅い所の濃さを合わせた",
-  "result": "pass",
-  "shots": [
-   "shots/2190/mobile-02-mode-select.jpg",
-   "shots/2190/mobile-20-custom-og-settings.jpg",
-   "shots/2190/mobile-36-chapter-2-play.jpg",
-   "shots/2190/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "2381be9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51446295873"
- },
- {
   "at": "2026-12-23T22:49:42.580Z",
   "branch": "claude/autodev-20261224-0721-R1470",
   "task": "R1470 縦長のスマホで、部屋の床の下の暗い壁の縦の線が、画面の下の帯の所で途中から消えていたのを直した。下の帯にも壁の色と96pxごとの線を続けた。前と後は docs/shots/R1470。確認役が挙げたカテイノジジョウの水の輪と「ドラッグで動く」の札の重なりは、札が初めの数秒だけなので変えていない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e1bc85c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52531396225"
+ },
+ {
+  "at": "2026-12-29T14:40:32.224Z",
+  "branch": "claude/autodev-20261229-2321-R1664",
+  "task": "R1664 全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。小さな字は R640 の判断待ちで、ボスの出だしと名札の無い台詞は R173・R557・R728 で決めた作り",
+  "summary": "全章のスクショ166枚を通し直し、確認役がパソコンのボス戦と戦いの13枚を見た\n新しい不具合は無く、通しと手元の確認（627件）にもエラーは無かった\n倒した敵の文は「おとなしくなった」で、決まりに合っていた",
+  "result": "pass",
+  "shots": [
+   "shots/2415/mobile-02-mode-select.jpg",
+   "shots/2415/mobile-20-custom-og-settings.jpg",
+   "shots/2415/mobile-36-chapter-2-play.jpg",
+   "shots/2415/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "4d5fc6b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52541811151"
  }
 ]
