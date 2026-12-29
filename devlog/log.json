@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T00:50:54.093Z",
-  "branch": "claude/autodev-20261224-0921-R1472",
-  "task": "R1472 全章のスクショ166枚を通し直し、確認役が地図・ボス戦・戦いの画面を見た。通しにエラーは無かった（ゲームは変えていない）。挙がった町の「話す」ボタンは砂場の上で透ける作り（R742）、ボス戦の「ドラッグで動く」は数秒で消える札（R502）、ネオンの守護霊は R1462 で決めた形なので変えない。戦いの「ソラ」の札を光に近づけかけたが、札と光を離す決まり（R596）に反すると確認役が挙げたので元に戻した",
-  "summary": "全章のスクショ166枚を通し直した。通しにエラーは無かった\n挙がった5件はどれも前に決めた形だったので、ゲームは変えていない\nソラの札を光に近づけかけたが、R596 の決まりに反するので戻した",
-  "result": "pass",
-  "shots": [
-   "shots/2194/mobile-02-mode-select.jpg",
-   "shots/2194/mobile-20-custom-og-settings.jpg",
-   "shots/2194/mobile-36-chapter-2-play.jpg",
-   "shots/2194/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f40e986",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51475209193"
- },
- {
   "at": "2026-12-24T01:58:01.851Z",
   "branch": "claude/autodev-20261224-1021-R1473",
   "task": "R1473 BUG KING 戦で、道の上の光の輪がボスの下にだけあり、何の印か分からなかったのを直した。浮いている主人公の真下の道にも、同じ影と水色の輪を出す。高く浮くほど小さく薄くする。前と後は docs/shots/R1473。確認役が挙げた部屋の下の帯（R1470）、ネオンの札と守護霊（R1462）、戦いの窓（R758）は前に決めた形なので変えていない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "a1eee70",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52563865758"
+ },
+ {
+  "at": "2026-12-29T17:40:03.095Z",
+  "branch": "claude/autodev-20261230-0221-R1667",
+  "task": "R1667 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R419・R473・R640・R825・R842・R843・R884・R912・R1082・R1304・R1308・R1332・R1419 などで決めた作りか判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、通しと手元の確認（627件）にもエラーは無かった\n挙がった小さな字やタイトルの主人公の切れは、前に決めた作りか判断待ちなので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2418/mobile-02-mode-select.jpg",
+   "shots/2418/mobile-20-custom-og-settings.jpg",
+   "shots/2418/mobile-36-chapter-2-play.jpg",
+   "shots/2418/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8f2f095",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52575134815"
  }
 ]
