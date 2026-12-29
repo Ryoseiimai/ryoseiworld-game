@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T06:48:00.011Z",
-  "branch": "claude/autodev-20261223-1521-R1451",
-  "task": "R1451 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。04の戦いでソラの名札が小さく見える件は R927・R1195・R1286 で判定済みで、07の「下へ」「上へ」の札は24px近くあり文字も切れていないので変えない",
-  "summary": "全章のスクショ165枚を通し直し、エラーは無かった\n確認役がタイトルからカスタム場面の前半36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2170/mobile-02-mode-select.jpg",
-   "shots/2170/mobile-20-custom-og-settings.jpg",
-   "shots/2170/mobile-36-chapter-2-play.jpg",
-   "shots/2170/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6700372",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51267454750"
- },
- {
   "at": "2026-12-23T07:42:08.191Z",
   "branch": "claude/autodev-20261223-1621-R1452",
   "task": "R1452 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。24の「言葉を10個集めた（未達成）」は R419 で決めた実績名の書き方で、21のメニューにチャレンジが無いのは撮影用の簡易メニューのためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "67f907b",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52442805203"
+ },
+ {
+  "at": "2026-12-29T04:39:43.721Z",
+  "branch": "claude/autodev-20261229-1321-R1650",
+  "task": "R1650 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R467・R473・R825・R826・R862・R884 などで決めた作りで、町の道路の白い帯はノイズの演出、塔2階の地図の下の暗い所は縦長の画面で地図より下が空くだけ。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した。通しと手元の確認にエラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった。挙がった点は前の回で決めた作りか、判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2395/mobile-02-mode-select.jpg",
+   "shots/2395/mobile-20-custom-og-settings.jpg",
+   "shots/2395/mobile-36-chapter-2-play.jpg",
+   "shots/2395/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "767d13d",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52449064249"
  }
 ]
