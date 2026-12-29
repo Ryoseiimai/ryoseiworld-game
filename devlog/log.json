@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T08:40:09.490Z",
-  "branch": "claude/autodev-20261224-1721-R1483",
-  "task": "R1483 全章のスクショ166枚を通し直し、確認役が正方形の画面の地図・章の始まり・メニュー・ボス戦の27枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの「ランク 86位」の人のそばの灰色の絵は R1462 の守護霊で見た目は R388 の判断待ち、ボス戦の動かし方の板は始めの4.5秒だけ出る作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直し、確認役が正方形の画面27枚を見た\n新しい不具合は無く、ゲームは変えていない\nネオンの人のそばの灰色の絵は守護霊で、R388 の判断待ち",
-  "result": "pass",
-  "shots": [
-   "shots/2206/mobile-02-mode-select.jpg",
-   "shots/2206/mobile-20-custom-og-settings.jpg",
-   "shots/2206/mobile-36-chapter-2-play.jpg",
-   "shots/2206/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "fa1e28d",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51545904599"
- },
- {
   "at": "2026-12-24T09:00:26.208Z",
   "branch": "claude/autodev-20261224-1741-R1484",
   "task": "R1484 全章のスクショ166枚を通し直し、確認役が横長とスマホの画面のボス戦と戦いの26枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING の左上の白い「C」はボスの絵の窓の帯の模様、戦いの背景の建物が端で切れるのは飾りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "b256908",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52628466329"
+ },
+ {
+  "at": "2026-12-29T22:55:01.719Z",
+  "branch": "claude/autodev-20261230-0744-R1678",
+  "task": "R1678 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1677 と同じ通し（ゲームは変えていない）を使った。挙がった点は R430・R467・R473・R564・R826・R862・R884・R1304 などで決めた作りで、小さな字は R640 の判断待ち。2章の終わりのカードの背景は R1304 のとおり撮影用の呼び方による",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た（スクショは R1677 と同じ通し）\n新しい不具合は無く、ゲームは変えていない\n2章の終わりのカードの背景は R1304 で決めた撮影用の作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2430/mobile-02-mode-select.jpg",
+   "shots/2430/mobile-20-custom-og-settings.jpg",
+   "shots/2430/mobile-36-chapter-2-play.jpg",
+   "shots/2430/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "089747e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52630333481"
  }
 ]
