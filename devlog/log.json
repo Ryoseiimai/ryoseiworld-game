@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T16:41:40.325Z",
-  "branch": "claude/autodev-20261224-0121-R1464",
-  "task": "R1464 全章のスクショ165枚を通し直し、確認役がボス戦の48と51を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスが HP の節目で言う台詞に名札が無いのは、上の帯にボスの名前がある作り（shooter.js の R557）で、R1334・R1362 でも変えないと決めたので変えない。大人のモードでもボスの台詞がかなのままなのは、物語の台詞はかなが多めという決まり（RULES の4）のとおりなので変えない",
-  "summary": "全章のスクショ165枚を通し直した。通しにエラーは無かった\n確認役がボス戦の48と51を見たが、新しい不具合は無かった\n名札の無いボスの台詞は、前の決めどおり変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2184/mobile-02-mode-select.jpg",
-   "shots/2184/mobile-20-custom-og-settings.jpg",
-   "shots/2184/mobile-36-chapter-2-play.jpg",
-   "shots/2184/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "b53d6b9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51382215953"
- },
- {
   "at": "2026-12-23T17:53:55.266Z",
   "branch": "claude/autodev-20261224-0221-R1465",
   "task": "R1465 町の母の守護霊が、母とすぐ上のおばあさんの間に浮き、おばあさんの2つ目の霊に見えたのを直した。ほかの人の方が近い置き場所を避けるようにし、母の霊は母の頭の真上に出る（家の壁には乗らない）。ほかのマップの置き方は変わっていない。前と後は docs/shots/R1465",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8d44beb",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52502124299"
+ },
+ {
+  "at": "2026-12-29T10:58:21.312Z",
+  "branch": "claude/autodev-20261229-1946-R1659",
+  "task": "R1659 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1658 と同じ通し（ゲームは変えていない）を使った。挙がった点は R430・R467・R473・R564・R745・R825・R826・R884 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見た\nスクショは R1658 と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2409/mobile-02-mode-select.jpg",
+   "shots/2409/mobile-20-custom-og-settings.jpg",
+   "shots/2409/mobile-36-chapter-2-play.jpg",
+   "shots/2409/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "d06d3c7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52504121188"
  }
 ]
