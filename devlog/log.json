@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T03:40:24.100Z",
-  "branch": "claude/autodev-20261223-1221-R1446",
-  "task": "R1446 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。48でカテイノジジョウ戦の茶色い帯に名前が出ないのは、操作ヒントや台詞が出ている間は「しんぱいの かべ」の名前を描かない作り（shooter.js の wallLabels）で、-half の3枚で75%の台詞が出ているのは撮影でHPを一度に減らしたためなので変えない",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2165/mobile-02-mode-select.jpg",
-   "shots/2165/mobile-20-custom-og-settings.jpg",
-   "shots/2165/mobile-36-chapter-2-play.jpg",
-   "shots/2165/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "85913fe",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51238279272"
- },
- {
   "at": "2026-12-23T03:57:20.999Z",
   "branch": "claude/autodev-20261223-1243-R1447",
   "task": "R1447 確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。スクショは R1446 と同じ通し（ゲームは変えていない）を使った。10で「話す」ボタンが人の足元に重なるのは、外では重なったときだけ薄くする作り（R520・R521 の behind）で、square-10 の白い横帯は町のノイズがランダムに出る作り（drawNoise）なので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "473f103",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52425642319"
+ },
+ {
+  "at": "2026-12-29T01:52:25.138Z",
+  "branch": "claude/autodev-20261229-1041-R1645",
+  "task": "R1645 確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1644 と同じ通し（ゲームは変えていない）を使った。2章の道路の白い砂嵐の帯は町のノイズの演出で、心配の壁と敵が見えないのは画面の外にいる作り（R1273）。ほかに挙がった点は R51・R388・R503・R528・R691・R695・R742・R1462 で決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった（スクショは R1644 と同じ通しを使った）\n挙がった点は前の回で決めた作りか、判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2390/mobile-02-mode-select.jpg",
+   "shots/2390/mobile-20-custom-og-settings.jpg",
+   "shots/2390/mobile-36-chapter-2-play.jpg",
+   "shots/2390/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ec19c38",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52427356064"
  }
 ]
