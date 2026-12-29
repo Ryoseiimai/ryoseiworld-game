@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T01:58:01.851Z",
-  "branch": "claude/autodev-20261224-1021-R1473",
-  "task": "R1473 BUG KING 戦で、道の上の光の輪がボスの下にだけあり、何の印か分からなかったのを直した。浮いている主人公の真下の道にも、同じ影と水色の輪を出す。高く浮くほど小さく薄くする。前と後は docs/shots/R1473。確認役が挙げた部屋の下の帯（R1470）、ネオンの札と守護霊（R1462）、戦いの窓（R758）は前に決めた形なので変えていない",
-  "summary": "全章のスクショ166枚を通し、確認役が5件を挙げた\nBUG KING 戦で、主人公の真下の道にもボスと同じ影と輪を出した\nほかの4件は前に決めた形だったので変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2195/mobile-02-mode-select.jpg",
-   "shots/2195/mobile-20-custom-og-settings.jpg",
-   "shots/2195/mobile-36-chapter-2-play.jpg",
-   "shots/2195/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "74401fb",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51485352328"
- },
- {
   "at": "2026-12-24T02:45:09.267Z",
   "branch": "claude/autodev-20261224-1121-R1474",
   "task": "R1474 全章のスクショ166枚を通し直し、確認役が章の始まり・遊ぶ画面・ボス戦・戦いの画面を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの駅を横切る白い点の帯は R168 のノイズの帯、メニューのデバッグモードは R323 のテスト用の店、ヒカクマオウ戦の緑の「自分のペース」が初めに無いのは R427・R737 で決めたヒント、ボス戦の始まりのビートが暗いのは R155 の作り、BUG KING の道の輪は R1471・R1473 で決めた形なので変えていない。カテイノジジョウが石垣の上に立つ時（mobile-47）も足もとは浮いて見えなかった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "8f2f095",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52575134815"
+ },
+ {
+  "at": "2026-12-29T17:52:07.734Z",
+  "branch": "claude/autodev-20261230-0240-R1668",
+  "task": "R1668 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1667 と同じ通し（ゲームは変えていない）を使った。挙がった点は R430・R467・R473・R535・R564・R825・R826・R842・R884・R912・R913・R1650 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのタイトルからカスタム場面の24枚を見た（スクショは R1667 と同じ通し）\n新しい不具合は無く、ゲームは変えていない\n挙がった小さな字や主人公の切れは、前に決めた作りか判断待ちなので変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2419/mobile-02-mode-select.jpg",
+   "shots/2419/mobile-20-custom-og-settings.jpg",
+   "shots/2419/mobile-36-chapter-2-play.jpg",
+   "shots/2419/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0a2657f",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52577624925"
  }
 ]
