@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T05:42:58.102Z",
-  "branch": "claude/autodev-20261223-1421-R1450",
-  "task": "R1450 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。49でヒカクマオウだけ仕組みの札が無いのは R1438 で作りどおりと判定済みで、ソラの名札が小さく見える件も R927・R1195・R1286 で判定済み",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2169/mobile-02-mode-select.jpg",
-   "shots/2169/mobile-20-custom-og-settings.jpg",
-   "shots/2169/mobile-36-chapter-2-play.jpg",
-   "shots/2169/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "37e6c5c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51256958392"
- },
- {
   "at": "2026-12-23T06:48:00.011Z",
   "branch": "claude/autodev-20261223-1521-R1451",
   "task": "R1451 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。04の戦いでソラの名札が小さく見える件は R927・R1195・R1286 で判定済みで、07の「下へ」「上へ」の札は24px近くあり文字も切れていないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c97f969",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52441265955"
+ },
+ {
+  "at": "2026-12-29T03:50:02.037Z",
+  "branch": "claude/autodev-20261229-1239-R1649",
+  "task": "R1649 確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1648 と同じ通し（ゲームは変えていない）を使った。挙がった点は R430・R467・R564・R745・R826・R862・R884・R1622・R1642 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった（スクショは R1648 と同じ通しを使った）\n挙がった点は前の回で決めた作りか、判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2394/mobile-02-mode-select.jpg",
+   "shots/2394/mobile-20-custom-og-settings.jpg",
+   "shots/2394/mobile-36-chapter-2-play.jpg",
+   "shots/2394/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "67f907b",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52442805203"
  }
 ]
