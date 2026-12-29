@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T02:50:16.552Z",
-  "branch": "claude/autodev-20261223-1121-R1445",
-  "task": "R1445 全章のスクショ166枚を通し直し、確認役が3つの画面の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。部屋で「話す」ボタンがはっきり出て外で薄いのは、外では人や看板の上に重なったときだけ薄くする作り（R520・R521 の behind）で、電気屋の奥の壁や図書館の受付に何も無いのは今の絵の作りなので変えない",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が地図と1〜4章の始まりの48枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2164/mobile-02-mode-select.jpg",
-   "shots/2164/mobile-20-custom-og-settings.jpg",
-   "shots/2164/mobile-36-chapter-2-play.jpg",
-   "shots/2164/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d1f4ce0",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51230087859"
- },
- {
   "at": "2026-12-23T03:40:24.100Z",
   "branch": "claude/autodev-20261223-1221-R1446",
   "task": "R1446 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。48でカテイノジジョウ戦の茶色い帯に名前が出ないのは、操作ヒントや台詞が出ている間は「しんぱいの かべ」の名前を描かない作り（shooter.js の wallLabels）で、-half の3枚で75%の台詞が出ているのは撮影でHPを一度に減らしたためなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "95820d5",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52417188354"
+ },
+ {
+  "at": "2026-12-29T01:41:04.966Z",
+  "branch": "claude/autodev-20261229-1021-R1644",
+  "task": "R1644 全章のスクショ165枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R388・R503・R528・R691・R695・R742・R1269・R1326・R1462 などで決めた作りで、4章の塔1階で目標が「0 / 3」なのにノイズが1体なのは R1273 の作り。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった\n挙がった点は前の回で決めた作りか、判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2389/mobile-02-mode-select.jpg",
+   "shots/2389/mobile-20-custom-og-settings.jpg",
+   "shots/2389/mobile-36-chapter-2-play.jpg",
+   "shots/2389/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "473f103",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52425642319"
  }
 ]
