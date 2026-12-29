@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T19:06:13.549Z",
-  "branch": "claude/autodev-20261224-0321-R1466",
-  "task": "R1466 町の母の守護霊が、R1465 の後も上のおばあさんの霊に見えたのを直した。おばあさんを1マス上と少し右に、花だんを少し左に動かした。母の霊は母の左上に出て、おばあさんの霊は花だんにかからない。前と後は docs/shots/R1466",
-  "summary": "町の母の守護霊が、上のおばあさんの霊に見えたのを直した\nおばあさんを1マス上と少し右に、花だんを少し左に動かした\n母の霊は母の左上に出て、おばあさんの霊は花だんにかからない",
-  "result": "pass",
-  "shots": [
-   "shots/2187/mobile-02-mode-select.jpg",
-   "shots/2187/mobile-20-custom-og-settings.jpg",
-   "shots/2187/mobile-36-chapter-2-play.jpg",
-   "shots/2187/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f10bb1f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51412421931"
- },
- {
   "at": "2026-12-23T19:58:42.103Z",
   "branch": "claude/autodev-20261224-0421-R1467",
   "task": "R1467 ふつうの戦いに勝った後の約1.9秒、コマンドが暗いだけで止まって見えたのを直した。文の窓の右下に点滅する▼を出し、次の文で消す。前と後は docs/shots/R1467。確認役が挙げたネオンのかずのひとの守護霊の置き方は R1462 で決めた形なので変えていない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "c30abc9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52511922154"
+ },
+ {
+  "at": "2026-12-29T11:56:43.516Z",
+  "branch": "claude/autodev-20261229-2045-R1661",
+  "task": "R1661 確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1660 と同じ通し（ゲームは変えていない）を使った。挙がった点は R388・R695・R742・R1462 などで決めた作りか判断待ちで、3章の遊ぶ画面の右の端の細い黒い線は小さな見た目の点として次の確認で見る。小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンの町・章の始まり・メニューの18枚を見た\nスクショは R1660 と同じ通しを使った\n新しい不具合は無く、3章の右の端の細い黒い線は小さな点として残した",
+  "result": "pass",
+  "shots": [
+   "shots/2411/mobile-02-mode-select.jpg",
+   "shots/2411/mobile-20-custom-og-settings.jpg",
+   "shots/2411/mobile-36-chapter-2-play.jpg",
+   "shots/2411/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "536a2f7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52513822432"
  }
 ]
