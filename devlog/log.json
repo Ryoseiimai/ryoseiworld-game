@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T08:43:28.969Z",
-  "branch": "claude/autodev-20261223-1721-R1454",
-  "task": "R1454 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホで操作の案内が「ドラッグで動く」だけなのはキーボードが無い画面向けの出し分けで、48でカテイノジジョウが白く写るのは攻撃が当たった瞬間の光りなので変えない",
-  "summary": "全章のスクショ166枚を通し直した\n確認役がメニューとボス戦と戦いの45枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2173/mobile-02-mode-select.jpg",
-   "shots/2173/mobile-20-custom-og-settings.jpg",
-   "shots/2173/mobile-36-chapter-2-play.jpg",
-   "shots/2173/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "251c811",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51287865229"
- },
- {
   "at": "2026-12-23T09:43:53.325Z",
   "branch": "claude/autodev-20261223-1821-R1455",
   "task": "R1455 全章のスクショ165枚を通し直し、確認役が3つの画面のタイトルからカスタム場面の前半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。04と08の「電池」の字が小さく見える件は体力の札の26pxの字で24px以上あり、03と09でスマホだけ送りの案内が「タップ」なのはタッチの画面向けの出し分けなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "ac3d2de",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52456843202"
+ },
+ {
+  "at": "2026-12-29T06:39:11.856Z",
+  "branch": "claude/autodev-20261229-1521-R1653",
+  "task": "R1653 全章のスクショ166枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R51・R388・R503・R528・R691・R695・R742・R1259・R1385・R1437・R1462 などで決めた作りか判断待ちで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した（エラーは無かった）\n確認役がスマホの町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りか判断待ちだった",
+  "result": "pass",
+  "shots": [
+   "shots/2399/mobile-02-mode-select.jpg",
+   "shots/2399/mobile-20-custom-og-settings.jpg",
+   "shots/2399/mobile-36-chapter-2-play.jpg",
+   "shots/2399/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "42db61c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52464660864"
  }
 ]
