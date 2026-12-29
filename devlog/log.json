@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T07:55:25.533Z",
-  "branch": "claude/autodev-20261223-1642-R1453",
-  "task": "R1453 確認役が3つの画面の外の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1452 と同じ通し（ゲームは変えていない）を使った。38で机の画面だけボタンが「話す」になるのは、撮影のテストが左キーを時間で押すため主人公の位置が少しずれたからで、ゲームの不具合ではないので変えない",
-  "summary": "確認役が外の地図と1〜4章の始まり48枚を見た\n新しい不具合は無く、ゲームは変えなかった\n前の件 R1452 は自動確認に通った",
-  "result": "pass",
-  "shots": [
-   "shots/2172/mobile-02-mode-select.jpg",
-   "shots/2172/mobile-20-custom-og-settings.jpg",
-   "shots/2172/mobile-36-chapter-2-play.jpg",
-   "shots/2172/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "e8a41c9",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51279044519"
- },
- {
   "at": "2026-12-23T08:43:28.969Z",
   "branch": "claude/autodev-20261223-1721-R1454",
   "task": "R1454 全章のスクショ166枚を通し直し、確認役が3つの画面のメニューとボス戦と戦いの45枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホで操作の案内が「ドラッグで動く」だけなのはキーボードが無い画面向けの出し分けで、48でカテイノジジョウが白く写るのは攻撃が当たった瞬間の光りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "11b27dc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52450682442"
+ },
+ {
+  "at": "2026-12-29T05:41:45.930Z",
+  "branch": "claude/autodev-20261229-1421-R1652",
+  "task": "R1652 全章のスクショ165枚を通し直し、確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R51・R388・R503・R528・R691・R695・R742・R1462 などで決めた作りか判断待ちで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直した（エラーは無かった）\n確認役がパソコンの町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りか判断待ちだった",
+  "result": "pass",
+  "shots": [
+   "shots/2398/mobile-02-mode-select.jpg",
+   "shots/2398/mobile-20-custom-og-settings.jpg",
+   "shots/2398/mobile-36-chapter-2-play.jpg",
+   "shots/2398/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ac3d2de",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52456843202"
  }
 ]
