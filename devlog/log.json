@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T07:59:39.513Z",
-  "branch": "claude/autodev-20261224-1640-R1482",
-  "task": "R1482 全章のスクショ166枚を通し直し、確認役が横長の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの左の端でおばけが半分切れるのはカメラの端、2章で矢印と逆に歩くのは撮る手順の歩き方なので変えない",
-  "summary": "全章のスクショ166枚を通し直し、確認役が横長の画面18枚を見た\n新しい不具合は無く、ゲームは変えていない\n同じ起動の前の件で、確認役がスマホの画面18枚を見た（R1481）",
-  "result": "pass",
-  "shots": [
-   "shots/2205/mobile-02-mode-select.jpg",
-   "shots/2205/mobile-20-custom-og-settings.jpg",
-   "shots/2205/mobile-36-chapter-2-play.jpg",
-   "shots/2205/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d9c2ea3",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51539083542"
- },
- {
   "at": "2026-12-24T08:40:09.490Z",
   "branch": "claude/autodev-20261224-1721-R1483",
   "task": "R1483 全章のスクショ166枚を通し直し、確認役が正方形の画面の地図・章の始まり・メニュー・ボス戦の27枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。ネオンの「ランク 86位」の人のそばの灰色の絵は R1462 の守護霊で見た目は R388 の判断待ち、ボス戦の動かし方の板は始めの4.5秒だけ出る作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "db7b908",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52620792701"
+ },
+ {
+  "at": "2026-12-29T22:44:03.928Z",
+  "branch": "claude/autodev-20261230-0721-R1677",
+  "task": "R1677 全章のスクショ166枚を通し直し、確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった（ゲームは変えていない）。挙がった点は R430・R467・R473・R535・R564・R825・R826・R862・R884・R912 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がスマホのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない。小さな字は R640 の判断待ち",
+  "result": "pass",
+  "shots": [
+   "shots/2429/mobile-02-mode-select.jpg",
+   "shots/2429/mobile-20-custom-og-settings.jpg",
+   "shots/2429/mobile-36-chapter-2-play.jpg",
+   "shots/2429/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "b256908",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52628466329"
  }
 ]
