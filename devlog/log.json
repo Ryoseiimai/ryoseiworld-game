@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T07:42:08.191Z",
-  "branch": "claude/autodev-20261223-1621-R1452",
-  "task": "R1452 全章のスクショ166枚を通し直し、確認役が3つの画面のカスタム場面の後半の36枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。24の「言葉を10個集めた（未達成）」は R419 で決めた実績名の書き方で、21のメニューにチャレンジが無いのは撮影用の簡易メニューのためなので変えない",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がカスタム場面の後半36枚を見た\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2171/mobile-02-mode-select.jpg",
-   "shots/2171/mobile-20-custom-og-settings.jpg",
-   "shots/2171/mobile-36-chapter-2-play.jpg",
-   "shots/2171/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "c128243",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51277047256"
- },
- {
   "at": "2026-12-23T07:55:25.533Z",
   "branch": "claude/autodev-20261223-1642-R1453",
   "task": "R1453 確認役が3つの画面の外の地図と1〜4章の始まりの48枚を見たが、新しい不具合は無かった。スクショは R1452 と同じ通し（ゲームは変えていない）を使った。38で机の画面だけボタンが「話す」になるのは、撮影のテストが左キーを時間で押すため主人公の位置が少しずれたからで、ゲームの不具合ではないので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "767d13d",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52449064249"
+ },
+ {
+  "at": "2026-12-29T04:53:19.480Z",
+  "branch": "claude/autodev-20261229-1340-R1651",
+  "task": "R1651 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1650 と同じ通し（ゲームは変えていない）を使った。挙がった点は R467・R473・R825・R826・R862・R884 などで決めた作りで、タイトルで主人公が左端で半分切れるのは横切る動きの途中を撮ったもの。小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無かった（スクショは R1650 と同じ通しを使った）\n挙がった点は前の回で決めた作りか、判断待ち（R640）だった",
+  "result": "pass",
+  "shots": [
+   "shots/2396/mobile-02-mode-select.jpg",
+   "shots/2396/mobile-20-custom-og-settings.jpg",
+   "shots/2396/mobile-36-chapter-2-play.jpg",
+   "shots/2396/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "11b27dc",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52450682442"
  }
 ]
