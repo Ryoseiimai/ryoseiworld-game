@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T04:00:00.462Z",
-  "branch": "claude/autodev-20261224-1244-R1476",
-  "task": "R1476 確認役がタイトルとカスタム場面の48枚、ネオンの地図、コマンドの戦いを見たが、新しい不具合は無かった。スクショは R1475 と同じ通し（ゲームは変えていない）を使った。3章で看板に背を向けたまま「調べる」が出るのは、押すと向きを促す R1463 の作り。タイトルとメニューで実績の数が違うのは撮る場面が記録を保存しないためで、遊ぶ時は起きない",
-  "summary": "確認役がタイトルとカスタム場面、ネオン、戦いの画面を見た\n新しい不具合は無く、ゲームは変えていない\n実績の数のずれは撮る場面の作りで、遊ぶ時は起きないと確かめた",
-  "result": "pass",
-  "shots": [
-   "shots/2199/mobile-02-mode-select.jpg",
-   "shots/2199/mobile-20-custom-og-settings.jpg",
-   "shots/2199/mobile-36-chapter-2-play.jpg",
-   "shots/2199/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "405ed51",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51503689536"
- },
- {
   "at": "2026-12-24T04:46:18.629Z",
   "branch": "claude/autodev-20261224-1321-R1477",
   "task": "R1477 全章のスクショ165枚を通し直し、確認役がスマホと正方形の地図・章の始まり・メニュー・戦いの44枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。一番大きいと挙がった灰色の守護霊とノイズの見分けにくさは R388 で今井さんか司令塔の判断待ちなので変えない。きずなの窓の「▼ 続き」は押すと下へ送るボタン（R838）、ネオンの歩道の黒い敵は明るい歩道の上で見えている",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "53618e4",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52589055494"
+ },
+ {
+  "at": "2026-12-29T19:44:19.173Z",
+  "branch": "claude/autodev-20261230-0421-R1671",
+  "task": "R1671 全章のスクショ166枚を通し直し、確認役がスマホの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった（ゲームは変えていない）。挙がった点は R51・R388・R528・R640・R691・R695・R742・R1269・R1462 などで決めた作りか判断待ちで、ミナモの道路にメニューのボタンが乗るのは字が読めるので直さない",
+  "summary": "全章のスクショ166枚を通し直し、手元の通しにエラーは無かった\n確認役がスマホの町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2422/mobile-02-mode-select.jpg",
+   "shots/2422/mobile-20-custom-og-settings.jpg",
+   "shots/2422/mobile-36-chapter-2-play.jpg",
+   "shots/2422/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e35367e",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52597484985"
  }
 ]
