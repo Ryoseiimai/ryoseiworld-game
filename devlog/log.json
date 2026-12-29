@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T17:53:55.266Z",
-  "branch": "claude/autodev-20261224-0221-R1465",
-  "task": "R1465 町の母の守護霊が、母とすぐ上のおばあさんの間に浮き、おばあさんの2つ目の霊に見えたのを直した。ほかの人の方が近い置き場所を避けるようにし、母の霊は母の頭の真上に出る（家の壁には乗らない）。ほかのマップの置き方は変わっていない。前と後は docs/shots/R1465",
-  "summary": "町の母の守護霊が、おばあさんの霊に見えたのを直した\n霊は、ほかの人の方が近い場所を避けて置くようにした\n母の霊は頭の真上に出る。ほかのマップは変わっていない",
-  "result": "pass",
-  "shots": [
-   "shots/2185/mobile-02-mode-select.jpg",
-   "shots/2185/mobile-20-custom-og-settings.jpg",
-   "shots/2185/mobile-36-chapter-2-play.jpg",
-   "shots/2185/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "6c5d100",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51397578837"
- },
- {
   "at": "2026-12-23T19:06:13.549Z",
   "branch": "claude/autodev-20261224-0321-R1466",
   "task": "R1466 町の母の守護霊が、R1465 の後も上のおばあさんの霊に見えたのを直した。おばあさんを1マス上と少し右に、花だんを少し左に動かした。母の霊は母の左上に出て、おばあさんの霊は花だんにかからない。前と後は docs/shots/R1466",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d06d3c7",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52504121188"
+ },
+ {
+  "at": "2026-12-29T11:44:10.630Z",
+  "branch": "claude/autodev-20261229-2021-R1660",
+  "task": "R1660 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R430・R467・R473・R564・R745・R825・R862・R884 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショを通し直し、エラーは無かった\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2410/mobile-02-mode-select.jpg",
+   "shots/2410/mobile-20-custom-og-settings.jpg",
+   "shots/2410/mobile-36-chapter-2-play.jpg",
+   "shots/2410/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "c30abc9",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52511922154"
  }
 ]
