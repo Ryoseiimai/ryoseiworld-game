@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T12:54:46.855Z",
-  "branch": "claude/autodev-20261223-2140-R1460",
-  "task": "R1460 確認役が3つの画面のカスタム場面の後半と外の画面の36枚を見たが、新しい不具合は無かった。スクショは R1459 と同じ通し（ゲームは変えていない）を使った。メニューの窓に「実績」と「戻る」しか無いのは自動確認用の窓（index.html の openers.menu）で、実績の数が場面で違うのは撮る順番のためなので変えない",
-  "summary": "確認役がカスタム場面の後半と外の画面の36枚を見た\nスクショは R1459 と同じ通しを使った\n新しい不具合は無く、ゲームは変えなかった",
-  "result": "pass",
-  "shots": [
-   "shots/2180/mobile-02-mode-select.jpg",
-   "shots/2180/mobile-20-custom-og-settings.jpg",
-   "shots/2180/mobile-36-chapter-2-play.jpg",
-   "shots/2180/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "961964e",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51335041636"
- },
- {
   "at": "2026-12-23T13:49:11.631Z",
   "branch": "claude/autodev-20261223-2222-R1461",
   "task": "R1461 ネオンシティのミオのそばに守護霊が出なかったのを直した。ミオの id が neon_mio で、きずなの mio と食いちがっていたため。ミオに bondId を足し、守護霊ときずなを mio から読むようにした。前と後のスクショ（square-38）で守護霊が出たのを確かめた。「かずの ひと」に守護霊が無いのと、部屋で人がいなくても「話す」が出るのは今回は変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "d6aac2c",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52481760816"
+ },
+ {
+  "at": "2026-12-29T09:31:19.845Z",
+  "branch": "claude/autodev-20261229-1821-R1657",
+  "task": "R1657 遊んで一番気になる所を1つ直す",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2405/mobile-02-mode-select.jpg",
+   "shots/2405/mobile-20-custom-og-settings.jpg",
+   "shots/2405/mobile-36-chapter-2-play.jpg",
+   "shots/2405/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "233142c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52490194881"
  }
 ]
