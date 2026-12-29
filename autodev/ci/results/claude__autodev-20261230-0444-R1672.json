@@ -1,0 +1,22 @@
+{
+  "branch": "claude/autodev-20261230-0444-R1672",
+  "sha": "616d6136818e8b6efabf5a696e05fe979bb36a1c",
+  "result": "pass",
+  "checks": {
+    "fence": "pass",
+    "merge": "ff",
+    "test_v5": "pass",
+    "smoke": "pass"
+  },
+  "errors": [],
+  "shots": [
+    "devlog/shots/2423/mobile-02-mode-select.jpg",
+    "devlog/shots/2423/mobile-20-custom-og-settings.jpg",
+    "devlog/shots/2423/mobile-36-chapter-2-play.jpg",
+    "devlog/shots/2423/mobile-54-battle-bugking.jpg"
+  ],
+  "at": "2026-12-29T19:55:49.713Z",
+  "merged_sha": "616d6136818e8b6efabf5a696e05fe979bb36a1c",
+  "tested_base": "f9089365593671793b615065ac4db0e5d36a9399",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52599693054"
+}
