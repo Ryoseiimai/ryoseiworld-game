@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T15:46:02.959Z",
-  "branch": "claude/autodev-20261224-0021-R1463",
-  "task": "R1463 誰もいない部屋で「話す」を押すと「向こうを向いて、もう一度。」と出て、いない相手を探させていたのを直した。近くに何も無い時は「近くには何も無い。」と出し、近くに何かが後ろにある時だけ「向こうを向いて」と出す。確認役が3つの画面のメニューとボス戦と戦いの45枚も見たが、新しい不具合は無かった。前と後は docs/shots/R1463",
-  "summary": "誰もいない部屋で「話す」を押した時の文を「近くには何も無い。」にした\n近くの物が後ろにある時は、前と同じ「向こうを向いて」を出す\nテストを1つ足し、前と後のスクショを docs/shots/R1463 に置いた",
-  "result": "pass",
-  "shots": [
-   "shots/2183/mobile-02-mode-select.jpg",
-   "shots/2183/mobile-20-custom-og-settings.jpg",
-   "shots/2183/mobile-36-chapter-2-play.jpg",
-   "shots/2183/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "119e6d2",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51370533923"
- },
- {
   "at": "2026-12-23T16:41:40.325Z",
   "branch": "claude/autodev-20261224-0121-R1464",
   "task": "R1464 全章のスクショ165枚を通し直し、確認役がボス戦の48と51を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。ボスが HP の節目で言う台詞に名札が無いのは、上の帯にボスの名前がある作り（shooter.js の R557）で、R1334・R1362 でも変えないと決めたので変えない。大人のモードでもボスの台詞がかなのままなのは、物語の台詞はかなが多めという決まり（RULES の4）のとおりなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0c13cd0",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52500040518"
+ },
+ {
+  "at": "2026-12-29T10:45:13.103Z",
+  "branch": "claude/autodev-20261229-1921-R1658",
+  "task": "R1658 全章のスクショ165枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R430・R467・R473・R564・R745・R825・R826・R862・R884・R1622 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ165枚を通し直し、通しにエラーは無かった\n確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2408/mobile-02-mode-select.jpg",
+   "shots/2408/mobile-20-custom-og-settings.jpg",
+   "shots/2408/mobile-36-chapter-2-play.jpg",
+   "shots/2408/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "8d44beb",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52502124299"
  }
 ]
