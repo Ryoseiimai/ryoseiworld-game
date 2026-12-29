@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-23T21:09:51.834Z",
-  "branch": "claude/autodev-20261224-0521-R1468",
-  "task": "R1468 縦長のスマホで、ミナモとネオンの道が画面の下の端で切れ、その下の帯が草の1色だったのを直した。帯は地図のタイルから道・歩道・床の色を列ごとに塗り、町を直す前の青みも重ねる。帯の絵を4倍細かくし、道の縁がぼけないようにした。前と後は docs/shots/R1468",
-  "summary": "スマホでミナモとネオンの道が画面の下の端で切れて見えたのを直した\n画面の下の帯に、地図の道と歩道の色を列ごとに続けて塗った\n確認役の指摘で、町を直す前の青みと横のずれも合わせた",
-  "result": "pass",
-  "shots": [
-   "shots/2189/mobile-02-mode-select.jpg",
-   "shots/2189/mobile-20-custom-og-settings.jpg",
-   "shots/2189/mobile-36-chapter-2-play.jpg",
-   "shots/2189/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "bd10785",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51435262760"
- },
- {
   "at": "2026-12-23T21:59:08.614Z",
   "branch": "claude/autodev-20261224-0621-R1469",
   "task": "R1469 カテイノジジョウ戦で、ボスが石垣の足もとより下へ動くと川の水の上に床のように立って見えたのを直した。水の中では足もとの影と光の円を消し、水の輪を出す。前と後は docs/shots/R1469。確認役が挙げたヒカクマオウの足元に影が無いのは R241 で浮くボスと決めた形なので変えていない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "0ba4046",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52521171512"
+ },
+ {
+  "at": "2026-12-29T13:43:53.207Z",
+  "branch": "claude/autodev-20261229-2221-R1663",
+  "task": "R1663 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。小さな字は R640 の判断待ちで、3章の右の端の細い黒い線は正方形の画面でも出ていなかった",
+  "summary": "全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、通しと手元の確認にもエラーは無かった\n3章の右の端の細い黒い線は、正方形の画面でも出ていなかった",
+  "result": "pass",
+  "shots": [
+   "shots/2413/mobile-02-mode-select.jpg",
+   "shots/2413/mobile-20-custom-og-settings.jpg",
+   "shots/2413/mobile-36-chapter-2-play.jpg",
+   "shots/2413/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "e1bc85c",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52531396225"
  }
 ]
