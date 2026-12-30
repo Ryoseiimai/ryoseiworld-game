@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T16:41:46.204Z",
-  "branch": "claude/autodev-20261225-0122-R1493",
-  "task": "R1493 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった5つは前の件で決めた作りだった",
-  "summary": "確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2217/mobile-02-mode-select.jpg",
-   "shots/2217/mobile-20-custom-og-settings.jpg",
-   "shots/2217/mobile-36-chapter-2-play.jpg",
-   "shots/2217/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "b4215d6",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51625406369"
- },
- {
   "at": "2026-12-24T16:53:45.238Z",
   "branch": "claude/autodev-20261225-0143-R1494",
   "task": "R1494 確認役がスマホのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1493 と同じ通し（ゲームは変えていない）を使った。挙がった所は前の件で決めた作りだった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "95aff55",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52673548665"
+ },
+ {
+  "at": "2026-12-30T04:39:16.021Z",
+  "branch": "claude/autodev-20261230-1321-R1688",
+  "task": "R1688 全章のスクショ166枚を通し直し、確認役がパソコンの町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R640・R646・R845・R1617・R1679・R1680・R1681 などで決めた作りで、遊ぶ画面が主人公について左右にずれるのも壊れではない",
+  "summary": "全章のスクショ166枚を通し直し、通しと手元の確認にエラーは無かった\n確認役がパソコンの町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2441/mobile-02-mode-select.jpg",
+   "shots/2441/mobile-20-custom-og-settings.jpg",
+   "shots/2441/mobile-36-chapter-2-play.jpg",
+   "shots/2441/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "a9aeff4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52679077985"
  }
 ]
