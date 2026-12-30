@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T10:48:25.260Z",
-  "branch": "claude/autodev-20261224-1921-R1486",
-  "task": "R1486 全章のスクショ166枚を通し直し、確認役が横長の画面のタイトル・カスタム場面・窓と正方形の戦いの28枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。目標の矢印が↑と→で違うのは R1202、キックボードの子と街灯の重なりは R1327、章の終わりの札の上の1章の町は R1304、メニューの窓が実績だけなのは R1376 の作りなので変えない",
-  "summary": "確認役が横長のタイトル・カスタム場面・窓と正方形の戦いの28枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2209/mobile-02-mode-select.jpg",
-   "shots/2209/mobile-20-custom-og-settings.jpg",
-   "shots/2209/mobile-36-chapter-2-play.jpg",
-   "shots/2209/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "d83dc82",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51567162603"
- },
- {
   "at": "2026-12-24T11:38:20.515Z",
   "branch": "claude/autodev-20261224-2021-R1487",
   "task": "R1487 全章のスクショ166枚を通し直し、確認役がスマホの画面のタイトル・カスタム場面と正方形のカスタム場面の26枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。スマホのタイトルで主人公が左の端で切れるのは R626 の走って横切る絵、正方形で街灯と重なるのは R1327 の作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "96b28a2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52646879804"
+ },
+ {
+  "at": "2026-12-30T00:57:54.728Z",
+  "branch": "claude/autodev-20261230-0945-R1681",
+  "task": "R1681 確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1680 と同じ通し（ゲームは変えていない）を使った。挙がった点は R51・R388・R528・R691・R695・R742・R936・R1317・R1462・R1671 などで決めた作りで、小さな字は R640 の判断待ち。3章の右の端の黒い線は出なかった",
+  "summary": "確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、挙がった11点はどれも前の回で決めた作りだった\nスクショは R1680 の通しを使い、3章の右の端の黒い線は出なかった",
+  "result": "pass",
+  "shots": [
+   "shots/2433/mobile-02-mode-select.jpg",
+   "shots/2433/mobile-20-custom-og-settings.jpg",
+   "shots/2433/mobile-36-chapter-2-play.jpg",
+   "shots/2433/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "0b14313",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52648810367"
  }
 ]
