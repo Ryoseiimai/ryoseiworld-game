@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T13:45:55.570Z",
-  "branch": "claude/autodev-20261224-2221-R1490",
-  "task": "R1490 全章のスクショ165枚を通し直し、確認役がパソコンのボス戦と戦いの画面の13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウ戦の上下の茶色の板は壁が迫る演出、名札の無い台詞はボスの体力が減った時の台詞（R1298）なので変えない",
-  "summary": "確認役がパソコンのボス戦と戦いの画面の13枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し165枚と手元の確認にエラーは無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2214/mobile-02-mode-select.jpg",
-   "shots/2214/mobile-20-custom-og-settings.jpg",
-   "shots/2214/mobile-36-chapter-2-play.jpg",
-   "shots/2214/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "5a5c1ee",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51596129651"
- },
- {
   "at": "2026-12-24T14:46:46.146Z",
   "branch": "claude/autodev-20261224-2321-R1491",
   "task": "R1491 全章のスクショ166枚を通し直し、確認役がスマホの画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。BUG KING 戦の道の上の輪は、浮いている主人公とボスの真下に出す影で、R1471 と R1473 で決めた作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2892ac2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52663850735"
+ },
+ {
+  "at": "2026-12-30T02:58:03.747Z",
+  "branch": "claude/autodev-20261230-1144-R1685",
+  "task": "R1685 確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1684 と同じ通し（ゲームは変えていない）を使った。挙がった点は R430・R467・R473・R564・R745・R825・R826・R862・R884・R1304 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がパソコンのタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、挙がった点はどれも前の回で決めた作りだった\nスクショは R1684 の通しを使い、文字の重なりやはみ出しも無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2438/mobile-02-mode-select.jpg",
+   "shots/2438/mobile-20-custom-og-settings.jpg",
+   "shots/2438/mobile-36-chapter-2-play.jpg",
+   "shots/2438/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "517f9a7",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52665418383"
  }
 ]
