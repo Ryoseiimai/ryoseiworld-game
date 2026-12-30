@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-25T13:45:28.111Z",
-  "branch": "claude/autodev-20261225-2221-R1522",
-  "task": "R1522 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R388・R640・R691・R695・R701・R1387・R1407 などで決めた作りだった",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2249/mobile-02-mode-select.jpg",
-   "shots/2249/mobile-20-custom-og-settings.jpg",
-   "shots/2249/mobile-36-chapter-2-play.jpg",
-   "shots/2249/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "4298993",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51793233747"
- },
- {
   "at": "2026-12-25T13:59:12.513Z",
   "branch": "claude/autodev-20261225-2247-R1523",
   "task": "R1523 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1522 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R173・R1282・R1394・R1471・R1490・R1508 などで決めた作りだった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "53c39ec",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52855617592"
+ },
+ {
+  "at": "2026-12-30T23:43:41.688Z",
+  "branch": "claude/autodev-20261231-0821-R1717",
+  "task": "R1717 全章のスクショ165枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R640・R742・R1409・R1425・R1457・R1462・R1617・R1688・R1690 などで決めた作り。小さな字は R640 の判断待ち。章の始まりの絵に章の名前の札が写らない点は、前の正方形の画面の確認でも作りとして通っている",
+  "summary": "全章のスクショ165枚を通し直した（ゲームは変えていない）\n確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2472/mobile-02-mode-select.jpg",
+   "shots/2472/mobile-20-custom-og-settings.jpg",
+   "shots/2472/mobile-36-chapter-2-play.jpg",
+   "shots/2472/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "620c151",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52862823844"
  }
 ]
