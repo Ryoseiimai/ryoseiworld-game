@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-25T00:38:16.814Z",
-  "branch": "claude/autodev-20261225-0921-R1504",
-  "task": "R1504 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューにチャレンジが無いのは R1376、2章の終わりの札の上の1章の町は R1304 の作り。会話の案内と状態の欄の文字は、元の画面で24px以上ある",
-  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役が正方形のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2230/mobile-02-mode-select.jpg",
-   "shots/2230/mobile-20-custom-og-settings.jpg",
-   "shots/2230/mobile-36-chapter-2-play.jpg",
-   "shots/2230/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "8999406",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51694044247"
- },
- {
   "at": "2026-12-25T00:52:37.480Z",
   "branch": "claude/autodev-20261225-0939-R1505",
   "task": "R1505 確認役が正方形の画面の地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1504 と同じ通し（ゲームは変えていない）を使った。妹のきずなが「次は♥4」なのは ch1.js でごほうびを♥2と♥4に決めた作り、ノイズの玉が人に重なるのは歩き回る敵の位置",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "4d74d13",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52740938706"
+ },
+ {
+  "at": "2026-12-30T11:53:46.830Z",
+  "branch": "claude/autodev-20261230-2042-R1699",
+  "task": "R1699 確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1698 と同じ通し（ゲームは変えていない）を使った。挙がった点は R51・R499・R513・R742・R1462・R1482・R1671・R1679・R1688 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2453/mobile-02-mode-select.jpg",
+   "shots/2453/mobile-20-custom-og-settings.jpg",
+   "shots/2453/mobile-36-chapter-2-play.jpg",
+   "shots/2453/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f109451",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52742991199"
  }
 ]
