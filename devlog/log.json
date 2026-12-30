@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T15:41:21.152Z",
-  "branch": "claude/autodev-20261225-0021-R1492",
-  "task": "R1492 全章のスクショ166枚を通し直し、確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。カテイノジジョウ戦でボスの左の白い丸は主人公の弾が当たった時の光",
-  "summary": "確認役が正方形の画面のボス戦と戦いの13枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2216/mobile-02-mode-select.jpg",
-   "shots/2216/mobile-20-custom-og-settings.jpg",
-   "shots/2216/mobile-36-chapter-2-play.jpg",
-   "shots/2216/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "738474c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51615012335"
- },
- {
   "at": "2026-12-24T16:41:46.204Z",
   "branch": "claude/autodev-20261225-0122-R1493",
   "task": "R1493 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった5つは前の件で決めた作りだった",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "357dba9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52671719091"
+ },
+ {
+  "at": "2026-12-30T03:58:12.805Z",
+  "branch": "claude/autodev-20261230-1244-R1687",
+  "task": "R1687 確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。スクショは R1686 と同じ通し（ゲームは変えていない）を使った。挙がった点は R467・R473・R564・R742・R769・R825・R826・R862・R884・R912・R1304・R1675 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、町の「話す」ボタンの位置などは前の回で決めた作りだった\nスクショは R1686 の通しを使い、文字の重なりやはみ出しも無かった",
+  "result": "pass",
+  "shots": [
+   "shots/2440/mobile-02-mode-select.jpg",
+   "shots/2440/mobile-20-custom-og-settings.jpg",
+   "shots/2440/mobile-36-chapter-2-play.jpg",
+   "shots/2440/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "95aff55",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52673548665"
  }
 ]
