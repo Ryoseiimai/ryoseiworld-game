@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T11:57:00.421Z",
-  "branch": "claude/autodev-20261224-2040-R1488",
-  "task": "R1488 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューとパソコンのカスタム場面の窓の27枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。メニューのデバッグモードは R868、部屋の札だけ「← 外へ」なのは R903 の作りなので変えない",
-  "summary": "確認役がスマホの地図・章の始まり・メニューとパソコンの窓の27枚を見た\n新しい不具合は無く、ゲームは変えていない\n全章の通し166枚と手元の確認にエラーは無かった",
-  "result": "pass",
-  "shots": [
-   "shots/2212/mobile-02-mode-select.jpg",
-   "shots/2212/mobile-20-custom-og-settings.jpg",
-   "shots/2212/mobile-36-chapter-2-play.jpg",
-   "shots/2212/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "04e5c24",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51578514364"
- },
- {
   "at": "2026-12-24T12:47:02.128Z",
   "branch": "claude/autodev-20261224-2121-R1489",
   "task": "R1489 全章のスクショ166枚を通し直し、確認役がパソコンの地図・章の始まり・メニューと正方形のカスタム場面の29枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。コンビニのノイズが店員の横に浮くのは歩き回る敵の位置、召喚の間に敵の絵が消えるのは castHide の作りなので変えない",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "19ea8cc",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52655596074"
+ },
+ {
+  "at": "2026-12-30T01:57:16.053Z",
+  "branch": "claude/autodev-20261230-1045-R1683",
+  "task": "R1683 確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1682 と同じ通し（ゲームは変えていない）を使った。挙がった点は R173・R502・R557・R626・R728・R1229・R1619 などで決めた作りで、小さな字は R640 の判断待ち",
+  "summary": "確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、挙がった8点はどれも前の回で決めた作りだった\nスクショは R1682 の通しを使い、負けた敵の言い方も決まりどおりだった",
+  "result": "pass",
+  "shots": [
+   "shots/2435/mobile-02-mode-select.jpg",
+   "shots/2435/mobile-20-custom-og-settings.jpg",
+   "shots/2435/mobile-36-chapter-2-play.jpg",
+   "shots/2435/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "ee6426a",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52657322537"
  }
 ]
