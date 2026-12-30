@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T18:47:38.939Z",
-  "branch": "claude/autodev-20261225-0321-R1497",
-  "task": "R1497 全章のスクショ166枚を通し直し、確認役がパソコンの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。きずなの「次は♥3で…」のハートがクリーム色なのは、まだ届いていない目標を表す R519 の作り。灰色の丸と目標のノイズの見分けは R388 の判断待ち",
-  "summary": "全章のスクショ166枚を撮り直し、通しにエラーは無かった\n確認役がパソコンの地図・章の始まり・メニューの18枚を見た\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2221/mobile-02-mode-select.jpg",
-   "shots/2221/mobile-20-custom-og-settings.jpg",
-   "shots/2221/mobile-36-chapter-2-play.jpg",
-   "shots/2221/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "f4fc76f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51645203116"
- },
- {
   "at": "2026-12-24T19:44:17.890Z",
   "branch": "claude/autodev-20261225-0421-R1498",
   "task": "R1498 全章のスクショ166枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。スマホで文字が約17pxに縮んで見えるのは R640 の判断待ち、灰色の守護霊が友達の頭の横に浮くのは R824 の作り",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "e8b0338",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52696605185"
+ },
+ {
+  "at": "2026-12-30T07:44:36.546Z",
+  "branch": "claude/autodev-20261230-1621-R1692",
+  "task": "R1692 全章のスクショ166枚を通し直し、確認役がスマホのボス戦と戦いの13枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R426・R502・R557・R626・R631・R640・R1229・R1298 などで決めた作りで、コンボ0は撮影でビートを押していないため。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直し、エラーは無かった\n確認役がスマホのボス戦と戦いの13枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2445/mobile-02-mode-select.jpg",
+   "shots/2445/mobile-20-custom-og-settings.jpg",
+   "shots/2445/mobile-36-chapter-2-play.jpg",
+   "shots/2445/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "bcd1dde",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52704028189"
  }
 ]
