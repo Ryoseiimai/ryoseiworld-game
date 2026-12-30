@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-24T21:55:33.767Z",
-  "branch": "claude/autodev-20261225-0644-R1501",
-  "task": "R1501 確認役が正方形の画面のボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1500 と同じ通し（ゲームは変えていない）を使った。挙がった所は R1483・R1484・R1490・R1491・R1492 などで決めた作りだった",
-  "summary": "確認役が正方形のボス戦と戦いの13枚を見た\nスクショは前の件と同じ通しを使った\n新しい不具合は無く、ゲームは変えていない",
-  "result": "pass",
-  "shots": [
-   "shots/2226/mobile-02-mode-select.jpg",
-   "shots/2226/mobile-20-custom-og-settings.jpg",
-   "shots/2226/mobile-36-chapter-2-play.jpg",
-   "shots/2226/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "30bbb8f",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51672555613"
- },
- {
   "at": "2026-12-24T22:39:49.805Z",
   "branch": "claude/autodev-20261225-0721-R1502",
   "task": "R1502 全章のスクショ166枚を通し直し、確認役がパソコンのタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。会話の窓の「Z / Enter / タップ」の案内が小さく見えたのは画面を縮めて写したためで、元は24px以上ある",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "201d8f2",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52714622865"
+ },
+ {
+  "at": "2026-12-30T09:45:00.038Z",
+  "branch": "claude/autodev-20261230-1821-R1696",
+  "task": "R1696 全章のスクショ166枚を通し直し、確認役が正方形の画面のタイトルからカスタム場面の24枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がった点は R168・R473・R621・R825・R826・R862・R884・R912・R1304・R1651 などで決めた作りで、コンボ0は撮影でビートを押していないため。小さな字は R640 の判断待ち",
+  "summary": "全章のスクショ166枚を通し直した\n確認役が正方形の画面のタイトルからカスタム場面の24枚を見た\n新しい不具合は無く、挙がった点は前の回で決めた作りだった",
+  "result": "pass",
+  "shots": [
+   "shots/2449/mobile-02-mode-select.jpg",
+   "shots/2449/mobile-20-custom-og-settings.jpg",
+   "shots/2449/mobile-36-chapter-2-play.jpg",
+   "shots/2449/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "892e560",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52721981605"
  }
 ]
