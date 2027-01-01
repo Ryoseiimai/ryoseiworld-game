@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-27T19:38:07.749Z",
-  "branch": "claude/autodev-20261228-0421-R1600",
-  "task": "R1600 全章のスクショ166枚を通し直し、確認役が正方形の画面の町・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しにエラーは無かった（ゲームは変えていない）。挙がった点は R51・R503・R691・R695・R701 などで決めた作りか判断待ちで、ネオンのノイズが札の人に重なるのは動く敵が通る途中だった。小さな字は R640 の判断待ち",
-  "summary": "全章のスクショ166枚を通し直した（エラーは無かった）\n確認役が正方形の画面の町・章の始まり・メニューの18枚を見た\n新しい不具合は無かった。ノイズが札の人に重なるのは動く敵が通る途中だった",
-  "result": "pass",
-  "shots": [
-   "shots/2339/mobile-02-mode-select.jpg",
-   "shots/2339/mobile-20-custom-og-settings.jpg",
-   "shots/2339/mobile-36-chapter-2-play.jpg",
-   "shots/2339/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "ee34c7c",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/52159695976"
- },
- {
   "at": "2026-12-27T19:51:57.475Z",
   "branch": "claude/autodev-20261228-0440-R1601",
   "task": "R1601 確認役がパソコンのボス戦と戦いの13枚を見たが、新しい不具合は無かった。スクショは R1600 と同じ通し（ゲームは変えていない）を使った。挙がった点は R173・R502・R557・R631・R647・R846・R1282・R1314・R1338・R1394・R1464 などで決めた作りで、ヒントの最後の文に「。」が無いのはほかのヒントと同じ書き方。小さな字は R640 の判断待ち",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "82221c9",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/53216497847"
+ },
+ {
+  "at": "2027-01-01T23:53:40.657Z",
+  "branch": "claude/autodev-20270102-0842-R1795",
+  "task": "R1795 前の回に撮った全章のスクショ166枚（その後 v5 は変わっていない）で、確認役がスマホの戦い・ボスの場面の13枚を見たが、新しい不具合は無かった（ゲームは変えていない）。ボスの最初の台詞にだけ名札が付くのは R728 で決めた作り。ほかに挙がった点は R552・R557・R626・R640・R1229・R1675 などで決め済みのもの",
+  "summary": "前の回に撮った全章のスクショ166枚を使った（v5 は変わっていない）\n確認役がスマホの戦い・ボスの場面の13枚を見た\n新しい不具合は無かったので、ゲームは変えていない",
+  "result": "pass",
+  "shots": [
+   "shots/2557/mobile-02-mode-select.jpg",
+   "shots/2557/mobile-20-custom-og-settings.jpg",
+   "shots/2557/mobile-36-chapter-2-play.jpg",
+   "shots/2557/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "88abb01",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/53218094997"
  }
 ]
