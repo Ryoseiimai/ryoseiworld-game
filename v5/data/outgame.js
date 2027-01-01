@@ -56,7 +56,8 @@ RYW.registerOutGame?.({
   // R486: おとなの文だけ「作った人 RYOSEIWORLD」と項目名と名前が空き1つでつながり、R475「守護霊：ナオスライム」R476「最高ステージ：12」と形が違ったので「：」でつなぐ（こどもは空いたまま）
   {text:['作った人：RYOSEIWORLD','つくった ひと RYOSEIWORLD']},
   // R473: おとなの文だけ「Google の Lyria で」と語の間が空き、R472 で詰めたタイトルの「AIを学ぶRPG」や「Xで投稿」と食い違ったので詰める（こどもは空いたまま）
-  {text:['音楽の一部はGoogleのLyriaで\n作りました','おんがくの いちぶは Google の Lyria で\nつくりました'],when:{music:true}},
+  // R1757: こどもの文は1行目が カードの はばに おさまらず「Lyria で」だけが 1行に のこったので、「いちぶは」の後でも 折る
+  {text:['音楽の一部はGoogleのLyriaで\n作りました','おんがくの いちぶは\nGoogle の Lyria で\nつくりました'],when:{music:true}},
   {text:['アニメ第1話もあります','アニメ だい1わも あります'],when:{link:'anime'}}
  ]},
  // 12 rows. `secret` ones show '？？？' until earned (js/outgame.js BODY.records). `when` never uses

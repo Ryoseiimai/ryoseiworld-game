@@ -38,6 +38,12 @@ module.exports = async function credit({ runtime, result, assert }) {
   }
   result.push('og-ending-epilogue(credit): validate() accepts the shipped credits/about rows and catches a broken one PASS');
 
+  // R1757: the THE END card is about 20 characters wide at 25px; the kids' Lyria line was 24 and wrapped so 「Lyria で」 stood alone.
+  // Every written line of the credits (both modes) stays within 19 characters (「つくった ひと RYOSEIWORLD」, one line on the card), so the card never wraps a line on its own.
+  for (const ln of raw.credits.lines) for (const t of ln.text) for (const part of t.split('\n'))
+    assert(part.length <= 19, 'R1757: credit line fits on the THE END card: ' + part + ' (' + part.length + ')');
+  result.push('og-ending-epilogue(credit): every credits line is 19 characters or less, so no word is left alone on a wrapped line PASS');
+
   // --- The finale: towns -> THE END card (only with `credit`) -> epilogue; an unknown id is skipped ---
   {
     const r = await runtime(); r.tick();
