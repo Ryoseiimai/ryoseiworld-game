@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-26T18:52:44.454Z",
-  "branch": "claude/autodev-20261227-0341-R1562",
-  "task": "R1562 確認役がパソコンの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。スクショは R1561 と同じ通し（ゲームは変えていない）を使った。挙がりそうな点は R868・R903・R1273・R1277・R1326 などで決めた作りで、小さな字は R640 の判断待ち",
-  "summary": "確認役がパソコンの地図・章の始まり・メニューの18枚を見た\nスクショは R1561 と同じ通しを使った（ゲームは変えていない）\n新しい不具合は無かった。挙がった点はどれも前に決めた作りだった",
-  "result": "pass",
-  "shots": [
-   "shots/2296/mobile-02-mode-select.jpg",
-   "shots/2296/mobile-20-custom-og-settings.jpg",
-   "shots/2296/mobile-36-chapter-2-play.jpg",
-   "shots/2296/mobile-54-battle-bugking.jpg"
-  ],
-  "sha": "fded8bd",
-  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/51991650951"
- },
- {
   "at": "2026-12-26T19:41:57.837Z",
   "branch": "claude/autodev-20261227-0421-R1563",
   "task": "R1563 全章のスクショ165枚を通し直し、確認役がスマホの地図・章の始まり・メニューの18枚を見たが、新しい不具合は無かった。通しと手元の確認にエラーは無かった（ゲームは変えていない）。挙がりそうな点は R51・R184・R197・R286・R306・R353・R839・R936 などで決めた作りで、小さな字は R640 の判断待ち",
@@ -2998,5 +2983,20 @@
   ],
   "sha": "2da5806",
   "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/53055471201"
+ },
+ {
+  "at": "2027-01-01T00:53:05.735Z",
+  "branch": "claude/autodev-20270101-0921-R1757",
+  "task": "R1757 確認役が3つの画面のエンディングとエピローグの42枚を見た。こどもモードの THE END のカードで「Lyria で」だけが1行に残っていたので、v5/data/outgame.js の文を「いちぶは」の後でも折るようにし、クレジットの1行が19字までかを tools/outgame_tests/credit.cjs で確かめる。クリア後に「続きから」が押せないと挙がったのは撮影で保存の手順を外したためで、保存を入れて撮り直すと押せた。光る点と入力欄の上の空きは前の回で決めた作り",
+  "summary": "確認役が3つの画面のエンディングとエピローグの42枚を見た\nこどもの THE END で「Lyria で」だけが1行に残るのを直した\nクレジットの1行が19字までかを確かめるテストを足した",
+  "result": "pass",
+  "shots": [
+   "shots/2516/mobile-02-mode-select.jpg",
+   "shots/2516/mobile-20-custom-og-settings.jpg",
+   "shots/2516/mobile-36-chapter-2-play.jpg",
+   "shots/2516/mobile-54-battle-bugking.jpg"
+  ],
+  "sha": "f6d77b4",
+  "run_url": "https://github.com/Ryoseiimai/ryoseiworld-game/actions/runs/53064015093"
  }
 ]
